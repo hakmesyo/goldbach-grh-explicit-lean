@@ -15,6 +15,22 @@ It contains
 
 The article is the reference for what is proved and for the trusted base; this file only says how to rebuild and check.
 
+## Repository, archive and release versions
+
+* Repository: https://github.com/hakmesyo/goldbach-grh-explicit-lean
+* Archived version v1.0.0: https://doi.org/10.5281/zenodo.24715112; all versions: https://doi.org/10.5281/zenodo.24715111
+* The paper refers to v1.0.0 (commit `7188e4a66227227b780be2394d67de5ee501ff25`).
+
+**v1.0.1** changes only citation and metadata files: `README.md`, `CITATION.cff`, `.zenodo.json`, `MANIFEST.sha256`,
+`.gitignore`, and the new `.gitattributes`. It also adds five log files that the `.gitignore` of v1.0.0 excluded
+by mistake (pattern `neg/`), although `MANIFEST.sha256` of v1.0.0 lists them:
+`logs/faz5_M8c/20261129-234328/out/neg/{P.lean,N1.lean,N2.lean,mkneg.json}` and
+`logs/faz5_docfix/20261130-171929/out/neg/mkneg.json`. The folders `lean/` and `numerics/`, and every other file of
+v1.0.0, are byte-identical in v1.0.1. `.gitattributes` (`* -text`) keeps git from changing line endings on checkout,
+so that the hashes in `MANIFEST.sha256` and in the article hold in a clone. To check v1.0.0 itself from a git clone
+on Windows, clone without line-ending conversion (`git clone -c core.autocrlf=false <repository URL>`, then
+`git checkout v1.0.0`); the Zenodo archive of v1.0.0 contains the committed bytes.
+
 ## Versions
 
 | Component | Version |
@@ -185,8 +201,10 @@ Musa Ataş, *A Machine-Checked Explicit Bound for Goldbach Exceptions under GRH*
 
 To cite this archive, use the metadata in `CITATION.cff`.
 
-* Repository: TBD
-* DOI of this archive: TBD (assigned by Zenodo at the first release)
+* Repository: https://github.com/hakmesyo/goldbach-grh-explicit-lean
+* Archived version v1.0.0 (cited by the article): https://doi.org/10.5281/zenodo.24715112
+* All versions: https://doi.org/10.5281/zenodo.24715111
+* Author ORCID: https://orcid.org/0000-0002-9406-0076
 
 ## License
 

@@ -1,0 +1,3 @@
+# Store and check out every file byte for byte (no line-ending conversion),
+# so that MANIFEST.sha256 and the hashes printed in the article hold in a clone.
+* -text

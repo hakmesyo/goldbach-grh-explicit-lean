@@ -5,7 +5,8 @@
   "creators": [
     {
       "name": "Ataş, Musa",
-      "affiliation": "Siirt University, Department of Computer Engineering, Siirt, Türkiye"
+      "affiliation": "Siirt University, Department of Computer Engineering, Siirt, Türkiye",
+      "orcid": "0000-0002-9406-0076"
     }
   ],
   "keywords": [
@@ -20,6 +21,13 @@
   ],
   "access_right": "open",
   "license": "Apache-2.0",
-  "version": "1.0.0",
-  "related_identifiers": []
+  "version": "1.0.1",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/hakmesyo/goldbach-grh-explicit-lean",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
 }

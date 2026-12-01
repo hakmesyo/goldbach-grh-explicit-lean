@@ -1,0 +1,21 @@
+{
+ "P": {
+  "replacements": {},
+  "bridge_first_line": 140,
+  "n_lines": 194
+ },
+ "N1": {
+  "replacements": {
+   "22 / 5": 2
+  },
+  "bridge_first_line": 140,
+  "n_lines": 194
+ },
+ "N2": {
+  "replacements": {
+   "4 * 10 ^ 18": 2
+  },
+  "bridge_first_line": 140,
+  "n_lines": 194
+ }
+}
