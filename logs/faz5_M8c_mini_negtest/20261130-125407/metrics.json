@@ -1,0 +1,159 @@
+{
+ "n_cases": 18,
+ "n_pass": 18,
+ "all_pass": true,
+ "cases_with_other_false_criteria": {
+  "g_fingerprint_equal": [
+   "g_fingerprint_equal",
+   "h_fingerprint_negctrl"
+  ],
+  "l_boxsharp_unchanged": [
+   "l_boxsharp_unchanged",
+   "o_build_diff_scope"
+  ]
+ },
+ "cases": {
+  "P": {
+   "pass": true,
+   "false_criteria": []
+  },
+  "a_prereg_sha": {
+   "target": "a_prereg_sha",
+   "pass": true,
+   "false_criteria": [
+    "a_prereg_sha"
+   ],
+   "only_target_false": true
+  },
+  "b_old_olean_start": {
+   "target": "b_old_olean_start",
+   "pass": true,
+   "false_criteria": [
+    "b_old_olean_start"
+   ],
+   "only_target_false": true
+  },
+  "c_sources_vs_m8c": {
+   "target": "c_sources_vs_m8c",
+   "pass": true,
+   "false_criteria": [
+    "c_sources_vs_m8c"
+   ],
+   "only_target_false": true
+  },
+  "d_forbidden_tokens": {
+   "target": "d_forbidden_tokens",
+   "pass": true,
+   "false_criteria": [
+    "d_forbidden_tokens"
+   ],
+   "only_target_false": true
+  },
+  "e_builds": {
+   "target": "e_builds",
+   "pass": true,
+   "false_criteria": [
+    "e_builds"
+   ],
+   "only_target_false": true
+  },
+  "f_comment_only_source_diff": {
+   "target": "f_comment_only_source_diff",
+   "pass": true,
+   "false_criteria": [
+    "f_comment_only_source_diff"
+   ],
+   "only_target_false": true
+  },
+  "g_fingerprint_equal": {
+   "target": "g_fingerprint_equal",
+   "pass": true,
+   "false_criteria": [
+    "g_fingerprint_equal",
+    "h_fingerprint_negctrl"
+   ],
+   "only_target_false": false
+  },
+  "h_fingerprint_negctrl": {
+   "target": "h_fingerprint_negctrl",
+   "pass": true,
+   "false_criteria": [
+    "h_fingerprint_negctrl"
+   ],
+   "only_target_false": true
+  },
+  "h2_negctrl_scope": {
+   "target": "h_fingerprint_negctrl",
+   "pass": true,
+   "false_criteria": [
+    "h_fingerprint_negctrl"
+   ],
+   "only_target_false": true
+  },
+  "i_bridge_typeconst_axioms": {
+   "target": "i_bridge_typeconst_axioms",
+   "pass": true,
+   "false_criteria": [
+    "i_bridge_typeconst_axioms"
+   ],
+   "only_target_false": true
+  },
+  "j_statement_closure": {
+   "target": "j_statement_closure",
+   "pass": true,
+   "false_criteria": [
+    "j_statement_closure"
+   ],
+   "only_target_false": true
+  },
+  "k_leanchecker": {
+   "target": "k_leanchecker",
+   "pass": true,
+   "false_criteria": [
+    "k_leanchecker"
+   ],
+   "only_target_false": true
+  },
+  "l_boxsharp_unchanged": {
+   "target": "l_boxsharp_unchanged",
+   "pass": true,
+   "false_criteria": [
+    "l_boxsharp_unchanged",
+    "o_build_diff_scope"
+   ],
+   "only_target_false": false
+  },
+  "m_new_oleans_rebuilt": {
+   "target": "m_new_oleans_rebuilt",
+   "pass": true,
+   "false_criteria": [
+    "m_new_oleans_rebuilt"
+   ],
+   "only_target_false": true
+  },
+  "n_old_olean_end": {
+   "target": "n_old_olean_end",
+   "pass": true,
+   "false_criteria": [
+    "n_old_olean_end"
+   ],
+   "only_target_false": true
+  },
+  "o_build_diff_scope": {
+   "target": "o_build_diff_scope",
+   "pass": true,
+   "false_criteria": [
+    "o_build_diff_scope"
+   ],
+   "only_target_false": true
+  },
+  "p_sources_start_eq_end": {
+   "target": "p_sources_start_eq_end",
+   "pass": true,
+   "false_criteria": [
+    "p_sources_start_eq_end"
+   ],
+   "only_target_false": true
+  }
+ }
+}

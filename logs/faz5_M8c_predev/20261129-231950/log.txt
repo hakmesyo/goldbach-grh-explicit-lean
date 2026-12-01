@@ -1,0 +1,4 @@
+M8C_OLEAN n_old=128 equal=128 missing=0 differ=0 other_differ=0 root_changed=0 added_new=0 added_other=0
+rc=0
+869df27a5da7a86d0a244210020b026b07902d51e91fe669c13f3b59fc52c39a *build_sha256_predev.txt
+{"experiment": "faz5_M8c_predev", "n_old_olean": 128, "n_old_olean_equal": 128, "old_olean_all_equal": true, "n_files_build": 1032, "build_list_sha256": "869df27a5da7a86d0a244210020b026b07902d51e91fe669c13f3b59fc52c39a", "build_list_identical_to_m8b_end": true, "m8b_end_list_sha256": "869df27a5da7a86d0a244210020b026b07902d51e91fe669c13f3b59fc52c39a"}

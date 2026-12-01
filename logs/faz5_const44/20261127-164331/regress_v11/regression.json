@@ -1,0 +1,57 @@
+{
+ "files": {
+  "BoxEstar.lean": {
+   "sha256_regenerated": "1d10358631f3f0035ebeaf5a3d6122f261d1e697c0c102da1794895888e06102",
+   "sha256_archived": "1d10358631f3f0035ebeaf5a3d6122f261d1e697c0c102da1794895888e06102",
+   "byte_identical": true
+  },
+  "BoxLemmaU.lean": {
+   "sha256_regenerated": "27cc8df1b5cdf92fede8bac180794199df770e1b8785c07d10a93506f8549fb8",
+   "sha256_archived": "27cc8df1b5cdf92fede8bac180794199df770e1b8785c07d10a93506f8549fb8",
+   "byte_identical": true
+  },
+  "Compose.lean": {
+   "sha256_regenerated": "4ef4027a25046ec34dc256eb046be0b41e1e1702ba69821eaace6d78b3e9704d",
+   "sha256_archived": "4ef4027a25046ec34dc256eb046be0b41e1e1702ba69821eaace6d78b3e9704d",
+   "byte_identical": true
+  },
+  "EstarForms.lean": {
+   "sha256_regenerated": "e8a815d48710223f038df0ad7c38d87276881c9d45c3322dcce9a47304a017ad",
+   "sha256_archived": "e8a815d48710223f038df0ad7c38d87276881c9d45c3322dcce9a47304a017ad",
+   "byte_identical": true
+  },
+  "EstarMono.lean": {
+   "sha256_regenerated": "de215d404ee1491d75fb96a8eb3cf06dcc690911ba5447c8c446492bae61f7c6",
+   "sha256_archived": "de215d404ee1491d75fb96a8eb3cf06dcc690911ba5447c8c446492bae61f7c6",
+   "byte_identical": true
+  },
+  "EulerProducts.lean": {
+   "sha256_regenerated": "422f49e7efa741bc75dd804d00e938f830da54a96d8dd45cb581d93d53295622",
+   "sha256_archived": "422f49e7efa741bc75dd804d00e938f830da54a96d8dd45cb581d93d53295622",
+   "byte_identical": true
+  },
+  "LemmaUa1.lean": {
+   "sha256_regenerated": "35ce31c64bf923558bc2c8d7ce91a078e8e135adb6f10c0652c5350cb430c454",
+   "sha256_archived": "35ce31c64bf923558bc2c8d7ce91a078e8e135adb6f10c0652c5350cb430c454",
+   "byte_identical": true
+  },
+  "Primes10k.lean": {
+   "sha256_regenerated": "892e9f62baa98596564721059b76e8e8359842192c0330e10ad536d62a3932d1",
+   "sha256_archived": "892e9f62baa98596564721059b76e8e8359842192c0330e10ad536d62a3932d1",
+   "byte_identical": true
+  },
+  "SharpBounds.lean": {
+   "sha256_regenerated": "67cdccd28b68b79cb93001e30a9ee83fcc1c81e4d71632ebabd0f8287559704e",
+   "sha256_archived": "67cdccd28b68b79cb93001e30a9ee83fcc1c81e4d71632ebabd0f8287559704e",
+   "byte_identical": true
+  },
+  "SharpDefs.lean": {
+   "sha256_regenerated": "cb3aa748be616bce5841209f45368f507faaf41703ce3af9cad5222813ebc3d8",
+   "sha256_archived": "cb3aa748be616bce5841209f45368f507faaf41703ce3af9cad5222813ebc3d8",
+   "byte_identical": true
+  }
+ },
+ "all_byte_identical": true,
+ "archive": "<data>/results_big/faz5_const44/archive_pre_20261127-163517",
+ "cert_python_v11_equal_to_step2b_except_new_keys": true
+}

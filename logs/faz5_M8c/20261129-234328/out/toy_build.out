@@ -1,0 +1,5 @@
+✔ [2/5] Built M8cToy.Good (11s)
+ℹ [3/5] Built M8cToy.Bad (12s)
+info: M8cToy/Bad.lean:14:0: 'M8cToy.bad' does not depend on any axioms
+✔ [4/5] Built M8cToy (1.8s)
+Build completed successfully (5 jobs).

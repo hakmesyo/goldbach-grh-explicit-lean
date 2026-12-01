@@ -1,0 +1,5 @@
+m8b_root_replay found a problem in M8cToy.Bad: while replaying declaration 'M8cToy.bad':
+(kernel) declaration type mismatch, 'M8cToy.bad' has type
+  True
+but it is expected to have type
+  False

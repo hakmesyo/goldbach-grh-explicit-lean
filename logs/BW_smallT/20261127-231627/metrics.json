@@ -1,0 +1,26 @@
+{
+  "seed": 0,
+  "prec_bits": 256,
+  "flint_version": "0.9.0",
+  "source_file": "<data>\\sources\\arxiv_2412.15470v2\\src\\main.tex",
+  "source_sha256": "65f865c96862c1d03c1c885ae34e65b8dac89c189cb8c9a0d284697d7d754423",
+  "source_lines_quoted": [
+    "197-201",
+    "974-991"
+  ],
+  "intermediate_bound_ball": "[3.39905758882342884643191047540 +/- 3.23e-30]",
+  "intermediate_bound_upper": "[3.399057588823428846431910 +/- 4.76e-25]",
+  "intermediate_upper_le_3.3991": true,
+  "rhs_at_e_ball": "[3.88617000000000000000000000000 +/- 3e-34]",
+  "rhs_at_e_lower": "[3.886170000000000000000000 +/- 3e-29]",
+  "rhs_at_e_ge_3.8862": false,
+  "rhs_at_e_ge_3.8861": true,
+  "rhs_at_Tmax_ball": "[6.87850542241380853749966006107 +/- 2.73e-30]",
+  "rhs_increasing_T_gt_1": true,
+  "rhs_derivative": "0.11200/T + 0.12567/(T*log T)",
+  "margin_at_e_ball": "[0.487112411176571153568089524597 +/- 2.30e-31]",
+  "margin_at_e_lower": "[0.4871124111765711535680895 +/- 2.46e-26]",
+  "margin_at_Tmax_ball": "[3.47944783359037969106774958567 +/- 5.02e-31]",
+  "second_estimate_holds_on_e_to_Tmax": true,
+  "T_max": 30610046000
+}

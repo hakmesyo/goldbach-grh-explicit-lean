@@ -1,0 +1,4 @@
+(i) Statement.lean, kural R ile: 04ccd73dbd8d27c5e5eb2bc771abeeea01f77a54adfb02371c289631fa1eeca0 satir 61 bayt 2409
+(ii) appC verbatim, R1+R4+R5 ile: 04ccd73dbd8d27c5e5eb2bc771abeeea01f77a54adfb02371c289631fa1eeca0 satir 61 bayt 2409
+esit: True
+RUN_DIR <project>\results\statement_hash\20261130-171242

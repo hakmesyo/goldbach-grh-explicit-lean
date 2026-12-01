@@ -1,0 +1,2 @@
+cwd: <project>
+<data>/venv/Scripts/python.exe -B code/numerics/constants_4d_pre.py --prime-cut 100000000 --lambda-cut 100000000 --ce-cut 80 --theta-J 8 --n0-configs 3:10:100,100:20:1000,1000000:20:1000 --d1-diag 1000000000000:20 --n0-tol 1e-6 --seed 0 --out results/4d_pre/20261126-211505 --progress results/_progress/4d_pre.txt

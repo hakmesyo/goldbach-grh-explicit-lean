@@ -1,0 +1,194 @@
+{
+ "cases": {
+  "P": {
+   "exit": 0,
+   "all_success": true,
+   "false": [],
+   "pass": true
+  },
+  "a_prereg_sha": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "a_prereg_sha"
+   ],
+   "pass": true
+  },
+  "b_old_olean_start": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "b_old_olean_start"
+   ],
+   "pass": true
+  },
+  "c_old_sources_unchanged": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "c_old_sources_unchanged",
+    "t_sources_start_eq_end"
+   ],
+   "pass": true
+  },
+  "d_new_sources_forbidden_tokens": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "d_new_sources_forbidden_tokens"
+   ],
+   "pass": true
+  },
+  "e_builds": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "e_builds"
+   ],
+   "pass": true
+  },
+  "f_statement_imports": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "f_statement_imports"
+   ],
+   "pass": true
+  },
+  "g_statement_closure": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "g_statement_closure"
+   ],
+   "pass": true
+  },
+  "h_statement_closure_negctrl": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "h_statement_closure_negctrl"
+   ],
+   "pass": true
+  },
+  "i_bridge_typeconst_axioms": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "i_bridge_typeconst_axioms"
+   ],
+   "pass": true
+  },
+  "j_bridge_negtest": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "j_bridge_negtest"
+   ],
+   "pass": true
+  },
+  "k_dependency_closure_csv": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "k_dependency_closure_csv"
+   ],
+   "pass": true
+  },
+  "l_paper_only_absent": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "l_paper_only_absent"
+   ],
+   "pass": true
+  },
+  "m_proxy_absent": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "m_proxy_absent"
+   ],
+   "pass": true
+  },
+  "n_closure_negctrl": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "n_closure_negctrl"
+   ],
+   "pass": true
+  },
+  "o_boxsharp": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "o_boxsharp"
+   ],
+   "pass": true
+  },
+  "p_leanchecker_new": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "p_leanchecker_new"
+   ],
+   "pass": true
+  },
+  "q_leanchecker_negctrl": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "q_leanchecker_negctrl"
+   ],
+   "pass": true
+  },
+  "r_provenance": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "r_provenance"
+   ],
+   "pass": true
+  },
+  "s_old_olean_end": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "s_old_olean_end"
+   ],
+   "pass": true
+  },
+  "t_sources_start_eq_end": {
+   "exit": 1,
+   "target_false": true,
+   "all_success": false,
+   "false": [
+    "t_sources_start_eq_end"
+   ],
+   "pass": true
+  }
+ },
+ "n_cases": 21,
+ "n_pass": 21,
+ "all_pass": true
+}

@@ -1,0 +1,4 @@
+extra/BadNoSkip.lean:10:0: error: (kernel) declaration type mismatch, 'M8cToy.badNoSkip' has type
+  True
+but it is expected to have type
+  False

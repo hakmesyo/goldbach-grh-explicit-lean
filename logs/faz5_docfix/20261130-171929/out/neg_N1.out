@@ -1,0 +1,13 @@
+<data>/results_big/faz5_docfix/20261130-171929/out/neg/N1.lean:184:2: error: Type mismatch
+  Goldbach.Final.final_theoremA (grh_iff.mp hG) (Goldbach.D1_BMOR_imp_D1_used (d1_iff.mp hD1)) (d2_iff.mp hD2) X hX
+has type
+  ↑(Goldbach.E X) ≤ 22 / 5 * √↑X * Real.log ↑X ^ 3
+but is expected to have type
+  ↑(Goldbach.E X) ≤ 21 / 5 * √↑X * Real.log ↑X ^ 3
+<data>/results_big/faz5_docfix/20261130-171929/out/neg/N1.lean:191:2: error: Type mismatch
+  Goldbach.Final.final_corollaryC (grh_iff.mp hG) (Goldbach.D1_BMOR_imp_D1_used (d1_iff.mp hD1)) (d2_iff.mp hD2)
+    ((bg_iff (4 * 10 ^ 18)).mp hBG) X hX
+has type
+  ↑(Goldbach.E X) ≤ 22 / 5 * √↑X * Real.log ↑X ^ 3
+but is expected to have type
+  ↑(Goldbach.E X) ≤ 21 / 5 * √↑X * Real.log ↑X ^ 3

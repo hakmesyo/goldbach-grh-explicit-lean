@@ -1,0 +1,2 @@
+cwd: <project>
+<data>\venv\Scripts\python.exe -B code/scripts/freeze_lean_v8_1.py --seed 0

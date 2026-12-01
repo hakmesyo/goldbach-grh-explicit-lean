@@ -1,0 +1,67 @@
+declarations dumped: 5493
+def Goldbach.TheoremA_used : Prop :=
+Goldbach.GRHHyp →
+  Goldbach.D1_used → Goldbach.D2_BW → ∀ (X : ℕ), 4 * 10 ^ 18 ≤ X → ↑(Goldbach.E X) ≤ 22 / 5 * √↑X * Real.log ↑X ^ 3
+def Goldbach.CorollaryC_used : Prop :=
+Goldbach.GRHHyp →
+  Goldbach.D1_used →
+    Goldbach.D2_BW →
+      Goldbach.BinaryGoldbachUpTo (4 * 10 ^ 18) → ∀ (X : ℕ), 4 ≤ X → ↑(Goldbach.E X) ≤ 22 / 5 * √↑X * Real.log ↑X ^ 3
+def Goldbach.GRHHyp : Prop :=
+∀ (N : ℕ) [inst : NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ),
+  0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
+def Goldbach.D1_used : Prop :=
+∀ (q : ℕ) [inst : NeZero q] (χ : DirichletCharacter ℂ q),
+  χ.IsPrimitive →
+    1 < q →
+      ∀ (T : ℝ),
+        5 / 7 ≤ T →
+          ↑(Goldbach.zeroCountL χ T) ≤
+              max 0
+                (T / Real.pi * Real.log (↑q * T / (2 * Real.pi * Real.exp 1)) + 1 / 4 +
+                  (22737 / 100000 * Goldbach.bmorEll q T + 2 * Real.log (1 + Goldbach.bmorEll q T) - 1 / 2)) ∧
+            (1567 / 1000 < Goldbach.bmorEll q T →
+              T / Real.pi * Real.log (↑q * T / (2 * Real.pi * Real.exp 1)) - 1 / 4 -
+                  (22737 / 100000 * Goldbach.bmorEll q T + 2 * Real.log (1 + Goldbach.bmorEll q T) - 1 / 2) ≤
+                ↑(Goldbach.zeroCountL χ T))
+def Goldbach.D2_BW : Prop :=
+∀ (T : ℝ),
+  Real.exp 1 ≤ T →
+    |↑(Goldbach.zeroCountZeta T) - T / (2 * Real.pi) * Real.log (T / (2 * Real.pi * Real.exp 1))| ≤
+      14 / 125 * Real.log T + 12567 / 100000 * Real.log (Real.log T) + 377417 / 100000
+def Goldbach.D1_BMOR : Prop :=
+∀ (q : ℕ) [inst : NeZero q] (χ : DirichletCharacter ℂ q),
+  χ.IsPrimitive →
+    1 < q →
+      ∀ (T : ℝ),
+        5 / 7 ≤ T →
+          (Goldbach.bmorEll q T ≤ 1567 / 1000 → Goldbach.zeroCountL χ T = 0) ∧
+            (1567 / 1000 < Goldbach.bmorEll q T →
+              ‖↑↑(Goldbach.zeroCountL χ T) -
+                    (↑(T / Real.pi * Real.log (↑q * T / (2 * Real.pi * Real.exp 1))) - χ (-1) / 4)‖ ≤
+                22737 / 100000 * Goldbach.bmorEll q T + 2 * Real.log (1 + Goldbach.bmorEll q T) - 1 / 2)
+def Goldbach.E : ℕ → ℕ :=
+fun X => (Goldbach.goldbachExceptions X).card
+def Goldbach.Elementary.PropKstar_analytic : Prop :=
+Goldbach.GRHHyp →
+  Goldbach.D1_used →
+    Goldbach.D2_BW →
+      ∀ (N : ℝ),
+        Goldbach.Cert.Sharp.Nst ≤ N →
+          Goldbach.Elementary.V (667 / 1250) N ≤
+            Goldbach.Cert.Sharp.Kp Goldbach.Cert.Estar.Ifin * N ^ (5 / 2) * Real.log N ^ 3
+def Goldbach.C_A : ℝ :=
+22 / 5
+def Goldbach.X0_A : ℕ :=
+4 * 10 ^ 18
+Goldbach.Analytic.LowOrder.theoremA_used_holds : Goldbach.TheoremA_used
+Goldbach.Analytic.LowOrder.corollaryC_used_holds : Goldbach.CorollaryC_used
+Goldbach.Analytic.LowOrder.propKstar_analytic_holds : Goldbach.Elementary.PropKstar_analytic
+@Goldbach.Analytic.LowOrder.norm_Tcal_le_cert_nohyp : ∀ {N : ℝ},
+  0 < Goldbach.Cert.Sharp.lam * N →
+    1 ≤ Goldbach.Analytic.LowOrder.Qn N →
+      ∀ {n : ℕ},
+        1 ≤ n →
+          ‖Goldbach.Analytic.LowOrder.Tcal N n‖ ≤
+            Goldbach.Cert.cTP 10000 * ↑(Goldbach.Analytic.LowOrder.Qn N) / Real.pi ^ 2 * Goldbach.Elementary.rho n *
+              Goldbach.Analytic.LowOrder.varpi N n

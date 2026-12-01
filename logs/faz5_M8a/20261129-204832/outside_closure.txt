@@ -1,0 +1,6 @@
+# Goldbach/**/*.lean modules outside the import closure of Goldbach.lean (not part of the library build)
+Goldbach.Pilot.GammaDecay
+Goldbach.Pilot.Landau
+Goldbach.Pilot.LowerBoundL
+Goldbach.Pilot.Parseval
+Goldbach.Pilot.RectResidue

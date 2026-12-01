@@ -1,0 +1,3 @@
+'Goldbach.Final.final_theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StatementBridge.mainTheorem_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StatementBridge.corollary_holds' depends on axioms: [propext, Classical.choice, Quot.sound]

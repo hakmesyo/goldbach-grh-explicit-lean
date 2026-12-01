@@ -1,0 +1,23 @@
+== record start 2026-11-29 20:49:00
+2026-11-29 20:49:04 env.txt written
+2026-11-29 20:49:04 step 1 done: source_path: <data>/cache/lean/.lake/build   (code/lean/.lake -> <data>/cache/lean/.lake);target_path: <data>/results_big/faz5_M8a/20261129-204832/old_build;moved_files: 0 (build dir absent before the move);build_dir_after_move: absent;
+closure 128 modules (non-Axioms 96, Axioms 32); outside 5; last = Goldbach.Analytic.M7eAxioms; notes 0
+2026-11-29 20:49:06 build order: 128 modules + root
+2026-11-29 21:29:24 == build exit=0 seconds=2418 calls=129/129
+filtered 13283 of 1260557 lines; 1344718 bytes
+12
+2026-11-29 21:32:23 == decl dump exit=0
+2026-11-29 21:32:38 == final check exit=0
+a_clean_start True
+b_all_built True
+c_root_exit0 True
+d_no_errors True
+e_no_sorry True
+f_forbidden_zero True
+g_axioms_same True
+h_decl_dump_same True
+i_sources_unchanged True
+j_packages_untouched True
+k_time_ok True
+all_success_criteria True
+2026-11-29 21:32:45 == metrics exit=0 (0 = all_success_criteria); record end

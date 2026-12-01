@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "experiment": "4d_pre_n0split",
+    "prec_bits": 120,
+    "args": {
+      "combined": "3:10:100",
+      "d1": "10000000000000:20:1000",
+      "zeta_t1": 20,
+      "tol": 1e-06,
+      "out": "results/4d_pre_n0split/20261126-211804",
+      "progress": "results/_progress/4d_pre_n0split.txt",
+      "seed": 0
+    },
+    "note": "ara sabitler, C degil; C/a_1 HESAPLANMADI",
+    "source": "lemmas_4c_part3.md §4 Lemma G'; critic part3 C-1 (iki parcali (G)); D1 = BMOR Thm 1.1, D2 = Bellotti-Wong Thm 1.1 ikinci tahmin (literature.md Tur 8)"
+  },
+  "N_plus_zeta_e": {
+    "interval": [
+      "3091052939413/1000000000000",
+      "1545526469707/500000000000"
+    ],
+    "formula": "max(0, e/(2pi) log(1/(2pi)) + 0.11200 + 0.12567*0 + 3.77417)",
+    "direction": "iki yonlu kapsama"
+  },
+  "n0_combined": {
+    "q1": 3,
+    "t1": 10,
+    "x_star": 100,
+    "interval": [
+      "6182105878827/1000000000000",
+      "61821059629/10000000000"
+    ],
+    "rational_upper": "3091053/500000",
+    "active_entry": "n0K",
+    "argmax_logq_t": [
+      0.0,
+      0.0
+    ],
+    "entries": {
+      "n0K": [
+        "6182105878827/1000000000000",
+        "61821059629/10000000000"
+      ],
+      "tau_I": [
+        "9989762823/31250000000",
+        "319672410337/1000000000000"
+      ],
+      "tau_I_zeta": [
+        "0",
+        "0"
+      ],
+      "tau_II": [
+        "153254583123/100000000000",
+        "1532545831231/1000000000000"
+      ],
+      "tau_II_zeta": [
+        "1565286151177/500000000000",
+        "3130572584277/1000000000000"
+      ]
+    },
+    "direction": "ust"
+  },
+  "n0_D1": {
+    "q1": 10000000000000,
+    "t1": 20,
+    "x_star": 1000,
+    "interval": [
+      "372452351031/500000000000",
+      "186226367311/250000000000"
+    ],
+    "rational_upper": "372453/500000",
+    "active_entry": "box_q3_q1_t0_t1",
+    "argmax_logq_t": [
+      6.731905892784409,
+      1.1920928955078125e-06
+    ],
+    "box_iterations": 26902,
+    "nonfinite_forced_splits": 432,
+    "entries": {
+      "box_q3_q1_t0_t1": [
+        "372452351031/500000000000",
+        "186226367311/250000000000"
+      ],
+      "tau_I": [
+        "120593754779/500000000000",
+        "241187509559/1000000000000"
+      ],
+      "tau_II": [
+        "339337847489/500000000000",
+        "678675694979/1000000000000"
+      ]
+    },
+    "lower_limit_5_over_7pi_plus_0.22737": [
+      "888152743/1953125000",
+      "454734204417/1000000000000"
+    ],
+    "definition": "sup_{q>=3,t>=0} [N^{+,+1}_q(t) - t/pi log(q(t+e))]^+ / log(q(t+e))",
+    "reduction": "Lemma G'(2) ispati adim 1 (kutu, yalniz D1), adim 2 (tau_I), adim 4 (tau_II)",
+    "direction": "ust"
+  },
+  "n0_zeta": {
+    "t1": 20,
+    "interval": [
+      "6182105878827/1000000000000",
+      "3091052979697/500000000000"
+    ],
+    "rational_upper": "3091053/500000",
+    "entries": {
+      "sup_0_t1": [
+        "6182105878827/1000000000000",
+        "3091052979697/500000000000"
+      ],
+      "tail_R_zeta_t1_plus": [
+        "0",
+        "0"
+      ]
+    },
+    "value_at_t0": [
+      "6182105878827/1000000000000",
+      "1545526469707/250000000000"
+    ],
+    "definition": "sup_{t>=0} [2N^+_zeta(t) - t/pi log(t+e)]^+ / log(t+e); t<e: N^+_zeta(t) = N^+_zeta(e)",
+    "reduction": "[0,t1] titiz 1-boyutlu sup; t>t1: (F3) pay <= R_zeta(t1)^+ (R_zeta azalan), payda >= 1",
+    "direction": "ust"
+  }
+}

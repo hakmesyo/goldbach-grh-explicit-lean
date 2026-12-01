@@ -1,0 +1,4 @@
+source_path: <data>/cache/lean/.lake/build   (code/lean/.lake -> <data>/cache/lean/.lake)
+target_path: <data>/results_big/faz5_M8a/20261129-204832/old_build
+moved_files: 0 (build dir absent before the move)
+build_dir_after_move: absent

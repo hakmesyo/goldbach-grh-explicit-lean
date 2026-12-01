@@ -1,0 +1,2 @@
+# big files of this run (outside MEGA): path, size bytes, sha256 (per-file list: orig_copy_sha256.txt)
+<data>/results_big/faz5_M8pre/20261129-194657/orig  2447226  (directory; 133 files)

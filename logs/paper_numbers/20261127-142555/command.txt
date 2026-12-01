@@ -1,0 +1,3 @@
+cwd: <project>
+<data>/venv/Scripts/python.exe -B code/numerics/paper_numbers.py --out results/paper_numbers/20261127-142555 --seed 0
+exit: 0

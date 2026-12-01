@@ -1,0 +1,9 @@
+Goldbach/Cert/BoxCore.lean:19:(no `native_decide`, no `sorry`).
+Goldbach/Cert/Enc.lean:15:`Real.eulerMascheroniConstant_lt_two_thirds`). No `sorry`, no `native_decide`.
+Goldbach/Cert/ListProd.lean:17:`native_decide`, no extra axiom).
+Goldbach/Cert/Primes10k.lean:7:Certified facts (kernel reduction, `decide +kernel`; no `native_decide`):
+Goldbach/Cert/Prototype.lean:8:`results/4d_C/20261126-221304/metrics.json`). No `sorry`, no `native_decide`; only
+Goldbach/Elementary/Chebyshev.lean:21:Proved here (no `sorry`, no hypothesis beyond the stated ones):
+Goldbach/Elementary/Chebyshev.lean:490:/-- **Theorem A (main formal statement) from Proposition K̄\*** (fully proved, no `sorry`; definitions.md
+Goldbach/SmallCheck.lean:4:# Small sanity check of `E` (no `native_decide`)
+Goldbach/TheoremA.lean:136:/-- **Reduction: Theorem A ⇒ Corollary C** (fully proved, no `sorry`). For `X < 4·10^18` the

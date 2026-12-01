@@ -1,0 +1,8 @@
+# Lake build directory and downloaded packages
+lean/.lake/
+# outputs of the commands in README.md
+neg/
+work/
+.venv/
+__pycache__/
+*.pyc

@@ -1,0 +1,113 @@
+{
+ "experiment": "faz5_M8a",
+ "run_dir": "<project>/results/faz5_M8a/20261129-204832",
+ "seed": 0,
+ "build_seconds": 2418,
+ "total_seconds": 2619,
+ "n_modules_closure": 128,
+ "n_modules_with_root": 129,
+ "moved_build": [
+  "source_path: <data>/cache/lean/.lake/build   (code/lean/.lake -> <data>/cache/lean/.lake)",
+  "target_path: <data>/results_big/faz5_M8a/20261129-204832/old_build",
+  "moved_files: 0 (build dir absent before the move)",
+  "build_dir_after_move: absent"
+ ],
+ "b_built": {
+  "n_built_goldbach": 129,
+  "modules_not_built_exactly_once": [],
+  "modules_first_status_not_built": [],
+  "built_targets_outside_closure": [],
+  "goldbach_status_targets_outside_closure": [],
+  "status_verbs": {
+   "Ran": 1807,
+   "Replayed": 1086432,
+   "Built": 129
+  },
+  "calls_building_other_than_target": [],
+  "n_calls": 129
+ },
+ "c_exit_codes": {
+  "n_calls_recorded": 129,
+  "nonzero": {},
+  "root_exit": 0
+ },
+ "d_error_lines": 0,
+ "d_failed_status": 0,
+ "e_sorry_warnings": 0,
+ "d_error_examples": [],
+ "f_forbidden": {
+  "n_library_files": 129,
+  "n_all_files": 134,
+  "library_hits": [],
+  "outside_closure_hits_info": [],
+  "raw_grep_lines": 9,
+  "raw_grep_same_as_m8pre": true
+ },
+ "g_axioms": {
+  "g1_print_axioms_same": true,
+  "g1_n": 12,
+  "g2_hypcheck_same": true,
+  "g2_n": 107,
+  "g3_n_unique_entries": 2320,
+  "g3_n_unique_entries_m8pre": 2320,
+  "g3_only_m8a": [],
+  "g3_only_m8pre": [],
+  "g3_set_same": true,
+  "g4_nonstandard": [],
+  "g4_all_standard_subset": true,
+  "g5_final_axioms": {
+   "Goldbach.Final.final_theoremA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Goldbach.Final.final_corollaryC": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ]
+  },
+  "g5_finaldefeq_ok": 2,
+  "g5_final_check_same": true,
+  "g5_ok": true
+ },
+ "h_decl_dump": {
+  "dump_bytes_identical": true,
+  "dump_lines": 5493,
+  "dump_lines_m8pre": 5493,
+  "dump_sha256": "1fc3c48a82d0c1a93133b3f9168a228687e5cc9821660db8bb32e2520cecebd0",
+  "dump_sha256_m8pre": "1fc3c48a82d0c1a93133b3f9168a228687e5cc9821660db8bb32e2520cecebd0",
+  "signatures_bytes_identical": true,
+  "signatures_lines": 67,
+  "signatures_lines_m8pre": 67,
+  "signatures_sha256": "0968b19469d372a576a16f58df0949f1374219b093fa4c7f120911f8a62c4fea",
+  "signatures_sha256_m8pre": "0968b19469d372a576a16f58df0949f1374219b093fa4c7f120911f8a62c4fea"
+ },
+ "i_sources": {
+  "n_files_start": 144,
+  "n_files_end": 144,
+  "start_eq_end": true,
+  "changed": [],
+  "n_lean_files": 137,
+  "lean_diff_vs_m8pre_end": [],
+  "prereg_sha_now": "d32cd8580b7ab85ad1393e57b8359db9384ce6fa4d0d5424c3febc052fd178bc",
+  "prereg_sha_recorded": "d32cd8580b7ab85ad1393e57b8359db9384ce6fa4d0d5424c3febc052fd178bc"
+ },
+ "j_packages_newer_files": 0,
+ "j_non_goldbach_built_status": 0,
+ "per_module_seconds_top10": [],
+ "criteria": {
+  "a_clean_start": true,
+  "b_all_built": true,
+  "c_root_exit0": true,
+  "d_no_errors": true,
+  "e_no_sorry": true,
+  "f_forbidden_zero": true,
+  "g_axioms_same": true,
+  "h_decl_dump_same": true,
+  "i_sources_unchanged": true,
+  "j_packages_untouched": true,
+  "k_time_ok": true
+ },
+ "all_success_criteria": true
+}

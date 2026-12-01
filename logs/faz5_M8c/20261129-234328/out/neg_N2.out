@@ -1,0 +1,16 @@
+<data>/results_big/faz5_M8c/20261129-234328/out/neg/N2.lean:171:22: error: Application type mismatch: The argument
+  hX
+has type
+  4 * 10 ^ 17 ≤ X
+but is expected to have type
+  4 * 10 ^ 18 ≤ X
+in the application
+  Goldbach.Final.final_theoremA (grh_iff.mp hG) (Goldbach.D1_BMOR_imp_D1_used (d1_iff.mp hD1)) (d2_iff.mp hD2) X hX
+<data>/results_big/faz5_M8c/20261129-234328/out/neg/N2.lean:178:35: error: Application type mismatch: The argument
+  hBG
+has type
+  Statement.BinaryGoldbachUpTo (4 * 10 ^ 17)
+but is expected to have type
+  Statement.BinaryGoldbachUpTo (4 * 10 ^ 18)
+in the application
+  (bg_iff (4 * 10 ^ 18)).mp hBG

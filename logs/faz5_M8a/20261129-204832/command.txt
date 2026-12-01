@@ -1,0 +1,7 @@
+cwd: <project>
+command: bash code/scripts/faz5_M8a_build.sh --run <project>/results/faz5_M8a/20261129-204832 --m8pre <project>/results/faz5_M8pre/20261129-201936 --seed 0   (2026-11-29 20:49:00)
+step 1: mv <data>/cache/lean/.lake/build <data>/results_big/faz5_M8a/20261129-204832/old_build   (Goldbach build artefacts only; .lake/packages untouched)
+step 2: (cd code/lean && for M in $(cat <run>/build_order.txt); do lake -v --no-cache build $M; done; lake -v --no-cache build)
+step 3: (cd code/lean && M8PRE_OUT=<run>/decl_dump.txt lake env lean ../scripts/m8pre_decl_dump.lean > <run>/decl_signatures.txt)
+step 4: (cd code/lean && lake env lean ../scripts/m8pre_final_check.lean > <run>/final_check.txt)
+step 5: python -B code/scripts/m8a_util.py filterlog / metrics

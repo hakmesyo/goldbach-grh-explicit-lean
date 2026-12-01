@@ -1,0 +1,26 @@
+{
+ "Primes10k.lean": {
+  "sha256": "892e9f62baa98596564721059b76e8e8359842192c0330e10ad536d62a3932d1",
+  "bytes": 30332
+ },
+ "EulerProducts.lean": {
+  "sha256": "422f49e7efa741bc75dd804d00e938f830da54a96d8dd45cb581d93d53295622",
+  "bytes": 69747
+ },
+ "SharpDefs.lean": {
+  "sha256": "3c73cb3510e819489ee5fa3e3c8109eed4b7dd281b79db8aba8135d5135fa81e",
+  "bytes": 10835
+ },
+ "SharpBounds.lean": {
+  "sha256": "37785a0f56a91e961958389dc89f40bc8dc1f4096c7f2a3c72df64027b7125be",
+  "bytes": 114026
+ },
+ "LemmaUa1.lean": {
+  "sha256": "51befb190e811bb6e91a5ee6746afd1e2d9dfe0b1bd8e135f740f946eb21ace6",
+  "bytes": 14739
+ },
+ "Compose.lean": {
+  "sha256": "917721a18c3f20d47ee03e311ed168758fbab29c76651f0b8d5f1827790b25e7",
+  "bytes": 10140
+ }
+}

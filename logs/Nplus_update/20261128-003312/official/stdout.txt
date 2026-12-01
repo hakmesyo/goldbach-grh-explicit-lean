@@ -1,0 +1,47 @@
+4d_C basladi 2026-11-28T00:35:07.094969 prec=120 args={'out': 'results/Nplus_update/20261128-003312/official', 'progress': 'results/_progress/Nplus_update_official.txt', 'prime_cut': 100000000, 'quad_n': 200000, 'quad_T': 40, 'gamma1m': 14, 'n0_d1': '10000000000000:20:1000', 'n0_zeta_t1': 20, 'smoke': False, 'seed': 0}
+elek: 5761455 asal <= 100000000 (0.7 s)
+Euler/c_Lambda 52.5s
+n0: {"n0_D1_interval": ["372452351031/500000000000", "186226367311/250000000000"], "n0_D1_used": "372453/500000", "n0_D1_active_entry": "box", "n0_D1_argmax_logq_t": [6.731905892784409, 1.1920928955078125e-06], "n0_D1_entries": {"box": ["372452351031/500000000000", "186226367311/250000000000"], "tau_I": ["120593754779/500000000000", "241187509559/1000000000000"], "tau_II": ["339337847489/500000000000", "678675694979/1000000000000"]}, "n0_D1_box_iter": 26906, "n0_D1_nonfinite_forced_splits": 434, "n0_zeta_interval": ["6182105878827/1000000000000", "3091052979697/500000000000"], "n0_zeta_used": "3091053/500000", "n0_zeta_entries": {"sup_0_t1": ["6182105878827/1000000000000", "3091052979697/500000000000"], "tail_R_zeta_t1_plus": ["0", "0"]}, "n0_vee_used": "3091053/500000", "lower_limit_D1_5/(7pi)+0.22737": ["888152743/1953125000", "454734204417/1000000000000"], "lower_limit_zeta_2N+zeta(e)": ["6182105878827/1000000000000", "1545526469707/250000000000"], "previous_run": {"n0D1": "372453/500000", "n0z": "3091053/500000"}, "matches_previous": {"n0D1": true, "n0z": true}, "params": {"q1": 10000000000000, "t1": 20, "x_star": 1000, "t1_zeta": 20}, "source": "lemmas_4c_part3.md \u00a74R.2 Lemma G' (Rev. 1) parca 2, 3"}
+z0 in [10.956 +/- 2.04e-4]; Delta_K4(0;14) in [10.956 +/- 2.04e-4]; J1(0) in [5.08 +/- 5.58e-3]; kuyruklar z:[4.271049245975271026725796175213714e-24 +/- 4.11e-58] j:[3.081026605499752073245407328087212e-28 +/- 6.54e-62]
+z0 in [10.956 +/- 3.65e-4]; Delta_K4(0;14) in [10.956 +/- 3.65e-4]; J1(0) in [5.08 +/- 6.51e-3]; kuyruklar z:[4.271049245975271026725796175213714e-24 +/- 4.11e-58] j:[3.081026605499752073245407328087212e-28 +/- 6.54e-62]
+4d-6: {"z0": ["10955796156459/1000000000000", "10956117617097/1000000000000"], "z0_quad_n_half": ["684727226547/62500000000", "10956278545357/1000000000000"], "J10": ["5083726116651/1000000000000", "508557938347/100000000000"], "J10_quad_n_half": ["5082800013851/1000000000000", "5086506183087/1000000000000"], "plateau_[0,e)_exact": ["5370401747343/500000000000", "10740803494687/1000000000000"], "int_[e,gamma1m]": ["107496328179/500000000000", "107657058493/500000000000"], "int_[gamma1m,T]": ["1083/200000000000", "339/62500000000"], "tail_z_[T,inf)": ["0", "1/1000000000000"], "gamma1_minus": 14, "Delta_zeta_K4": ["2191159230209/200000000000", "1369514701459/125000000000"], "share_of_z0": ["62498165993/62500000000", "40001173839/40000000000"], "note": "TANI: gamma_1 >= 14 projede birincil kaynaktan DOGRULANMADI; Delta yalniz tani, C'ye girmez (B-W varyanti kullanilir)"}
+asama 1: 6156 nokta
+asama 2: 729 nokta
+asama 3: 729 nokta
+asama en iyileri: {"1": ["1/2", "221/625", "100000000000000", 4.4335984809757365], "2": ["5453/10000", "241/625", "56000000000000", 4.352761511982968], "3": ["667/1250", "3773/10000", "64670000000000", 4.348287043125463]}
+(E*) deneme 0: {'lam': '667/1250', 'kap': '3773/10000', 'Ns': '64670000000000', 'C_upper': 4.348287043125463, 'Estar_ok': True}
+SECILEN: {'b': '207/50', 'lambda': '667/1250', 'kappa': '3773/10000', 'N_star': '64670000000000', 'X0': '4000000000000000000', 'P': 100000000, 't0': 'x^{3/2}', 'q1_t1_xstar': [10000000000000, 20, 1000], 't1_zeta': 20, 'n1': '1/pi', 'n0_D1': '372453/500000', 'n0_zeta': '3091053/500000'} C in [4.348287043125 +/- 7.21e-13] rasyonel ust 2174143521563/500000000000
+bitti 2026-11-28T00:39:49.149585 toplam 282.1s
+[4d_C_A6sharp] C_4d.main bitti (282.2s); ek olcumler basliyor
+elek: 5761455 asal <= 100000000 (1.1 s)
+euler_and_clambda(100000000,100000000) 59.7s, pi(X) = 5761455
+z0 in [10.956 +/- 2.04e-4]; Delta_K4(0;14) in [10.956 +/- 2.04e-4]; J1(0) in [5.08 +/- 5.58e-3]; kuyruklar z:[4.271049245975271026725796175213714e-24 +/- 4.11e-58] j:[3.081026605499752073245407328087212e-28 +/- 6.54e-62]
+quad n=200000 3.4s
+n0 tol=1e-06: D1 372453/500000 z 3091053/500000 boxes [{'sup': 'sup_box_2d', 'splits': 26906, 'leaves': 26907, 'boxes_evaluated': 53814}, {'sup': 'sup_1d', 'splits': 427, 'leaves': 428, 'boxes_evaluated': 855}, {'sup': 'sup_1d', 'splits': 3, 'leaves': 4, 'boxes_evaluated': 7}] (2.6s)
+[full] new_selected: C_A6sharp in [4.348287043125 +/- 7.21e-13] cond {'C1': True, 'C2': True, 'C3': True, 'C4': True, 'C7': True, 'C6': True, 'C5': True}
+[full] old_4d: C_A6sharp in [4.460093945668 +/- 8.55e-13] cond {'C1': True, 'C2': True, 'C3': True, 'C4': True, 'C7': True, 'C6': True, 'C5': True}
+elek: 1229 asal <= 10000 (0.0 s)
+euler_and_clambda(10000,10000) 0.0s, pi(X) = 1229
+z0 in [11.0 +/- 0.0742]; Delta_K4(0;14) in [11.0 +/- 0.0742]; J1(0) in [5e+0 +/- 0.413]; kuyruklar z:[4.271049245975271026725796175213714e-24 +/- 4.11e-58] j:[3.094148477810696068674798458054799e-28 +/- 3.31e-62]
+quad n=1000 0.0s
+n0 tol=0.001: D1 372629/500000 z 3091053/500000 boxes [{'sup': 'sup_box_2d', 'splits': 1202, 'leaves': 1203, 'boxes_evaluated': 2406}, {'sup': 'sup_1d', 'splits': 101, 'leaves': 102, 'boxes_evaluated': 203}, {'sup': 'sup_1d', 'splits': 3, 'leaves': 4, 'boxes_evaluated': 7}] (0.1s)
+[composite_coarse_lemma] new_selected: C_A6sharp in [4.35 +/- 1.31e-3] cond {'C1': True, 'C2': True, 'C3': True, 'C4': True, 'C7': True, 'C6': True, 'C5': True}
+[composite_coarse_lemma] old_4d: C_A6sharp in [4.46 +/- 4.52e-3] cond {'C1': True, 'C2': True, 'C3': True, 'C4': True, 'C7': True, 'C6': True, 'C5': True}
+psi(10000) in [10013.3966932631147837203245944702 +/- 2.22e-29]; prime powers 1280; 0.0s
+z0 in [11.0 +/- 0.0742]; Delta_K4(0;14) in [11.0 +/- 0.0742]; J1(0) in [5e+0 +/- 0.287]; kuyruklar z:[4.271049245975271026725796175213714e-24 +/- 4.11e-58] j:[3.081731990022308543391370095312433e-28 +/- 4.86e-62]
+quad n=1000 0.0s
+[composite_coarse_cheb] new_selected: C_A6sharp in [4.35 +/- 1.31e-3] cond {'C1': True, 'C2': True, 'C3': True, 'C4': True, 'C7': True, 'C6': True, 'C5': True}
+[composite_coarse_cheb] old_4d: C_A6sharp in [4.46 +/- 4.52e-3] cond {'C1': True, 'C2': True, 'C3': True, 'C4': True, 'C7': True, 'C6': True, 'C5': True}
+elek: 9592 asal <= 100000 (0.0 s)
+euler_and_clambda(100000,100000) 0.1s, pi(X) = 9592
+z0 in [11.0 +/- 0.0504]; Delta_K4(0;14) in [11.0 +/- 0.0504]; J1(0) in [5.1 +/- 0.0707]; kuyruklar z:[4.271049245975271026725796175213714e-24 +/- 4.11e-58] j:[3.085955801985498829955227402696399e-28 +/- 6.50e-62]
+quad n=5000 0.1s
+n0 tol=0.0001: D1 14899/20000 z 3091053/500000 boxes [{'sup': 'sup_box_2d', 'splits': 2717, 'leaves': 2718, 'boxes_evaluated': 5436}, {'sup': 'sup_1d', 'splits': 200, 'leaves': 201, 'boxes_evaluated': 401}, {'sup': 'sup_1d', 'splits': 3, 'leaves': 4, 'boxes_evaluated': 7}] (0.3s)
+[composite_mid_lemma] new_selected: C_A6sharp in [4.3486 +/- 6.43e-5] cond {'C1': True, 'C2': True, 'C3': True, 'C4': True, 'C7': True, 'C6': True, 'C5': True}
+[composite_mid_lemma] old_4d: C_A6sharp in [4.4604 +/- 6.45e-5] cond {'C1': True, 'C2': True, 'C3': True, 'C4': True, 'C7': True, 'C6': True, 'C5': True}
+psi(100000) in [100051.564025657954250923140327611 +/- 8.83e-28]; prime powers 9700; 0.0s
+z0 in [11.0 +/- 0.0504]; Delta_K4(0;14) in [11.0 +/- 0.0504]; J1(0) in [5.1 +/- 0.0523]; kuyruklar z:[4.271049245975271026725796175213714e-24 +/- 4.11e-58] j:[3.081036830132208495040795887021955e-28 +/- 3.38e-62]
+quad n=5000 0.1s
+[composite_mid_cheb] new_selected: C_A6sharp in [4.3486 +/- 6.43e-5] cond {'C1': True, 'C2': True, 'C3': True, 'C4': True, 'C7': True, 'C6': True, 'C5': True}
+[composite_mid_cheb] old_4d: C_A6sharp in [4.4604 +/- 6.45e-5] cond {'C1': True, 'C2': True, 'C3': True, 'C4': True, 'C7': True, 'C6': True, 'C5': True}
+[4d_C_A6sharp] bitti 2026-11-28T00:40:56.672209 toplam 349.6s; durum: bitti

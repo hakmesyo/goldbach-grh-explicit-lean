@@ -1,0 +1,4 @@
+cwd: <project>
+command: bash code/scripts/faz5_docfix2_run.sh --run <project>/results/faz5_docfix/20261130-171929 --seed 0   (2026-11-30 17:19:55)
+env: RUN_LIMIT_S=6900
+steps (each: separate process, sequential; raw outputs in <data>/results_big/faz5_docfix/20261130-171929/out): see log.txt and calls.txt

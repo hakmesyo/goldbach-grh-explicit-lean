@@ -1,0 +1,36 @@
+# DRAFT - fields marked TBD are to be completed by the author before the first release.
+cff-version: 1.2.0
+message: "If you use this software or these records, please cite the article and this archive."
+type: software
+title: "A Machine-Checked Explicit Bound for Goldbach Exceptions under GRH: Lean 4 development and interval-arithmetic programs"
+authors:
+  - family-names: "Ataş"
+    given-names: "Musa"
+    affiliation: "Siirt University, Department of Computer Engineering, Siirt, Türkiye"
+abstract: >-
+  Lean 4 (Mathlib) formalisation of an explicit bound E(X) <= (22/5) X^(1/2) (log X)^3 for every integer
+  X >= 4*10^18 for the binary Goldbach exceptional set, under GRH and two cited zero-counting theorems stated as
+  hypotheses, together with the interval-arithmetic programs that evaluate the constant and the logs of the
+  recorded builds and kernel replays.
+keywords:
+  - Goldbach problem
+  - exceptional set
+  - generalized Riemann hypothesis
+  - circle method
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - interval arithmetic
+license: Apache-2.0
+version: "1.0.0"
+# date-released: "TBD"      # YYYY-MM-DD of the release
+# repository-code: "TBD"    # https://github.com/<account>/<repository>
+# doi: "TBD"                # Zenodo concept DOI, after the first release
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Ataş"
+      given-names: "Musa"
+      affiliation: "Siirt University, Department of Computer Engineering, Siirt, Türkiye"
+  title: "A Machine-Checked Explicit Bound for Goldbach Exceptions under GRH"
+  # journal / doi / year: "TBD", once the article has a DOI or an arXiv identifier

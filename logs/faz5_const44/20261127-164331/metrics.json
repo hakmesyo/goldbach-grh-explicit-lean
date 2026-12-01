@@ -1,0 +1,200 @@
+{
+ "experiment": "faz5_const44",
+ "seed": "0",
+ "params": {
+  "version": "1.3",
+  "C_A": "22/5",
+  "b": "207/50",
+  "lambda": "667/1250",
+  "kappa": "3773/10000",
+  "N_star": "64670000000000",
+  "X0": "4000000000000000000",
+  "a0_formula": "natural"
+ },
+ "result": {
+  "C_lean_proved_upper": "4353201093663/1000000000000",
+  "C_lean_proved_upper_decimal": 4.353201093663,
+  "C_lean_le_C_A": true,
+  "C_A": "22/5"
+ },
+ "budget": {
+  "reference_coarse_C_upper": "870261034683/200000000000",
+  "reference_coarse_C_upper_decimal": 4.351305173415,
+  "reference_full_C_upper": "2174143521563/500000000000",
+  "reference_full_C_upper_decimal": 4.348287043126,
+  "lean_budget_total": 0.048694826585,
+  "lean_proved_C_upper": "4353201093663/1000000000000",
+  "lean_proved_C_upper_decimal": 4.353201093663,
+  "margin_C_A_minus_lean": 0.046798906337,
+  "lean_minus_coarse": 0.001895920248,
+  "lean_minus_full": 0.004914050537,
+  "budget_used_fraction": 0.03893473662321289,
+  "dC_one_group_at_a_time_from_coarse (check_sharp; not additive)": {
+   "a1 (Lemma U sertifikasi; kaba tol 1e-3 -> parcali teget)": -0.001510328671383121,
+   "c_Lambda (cL11): 1.709 -> 16": 6.709751652067553e-07,
+   "c_e: 0.18 -> 1": 1.2434497875801753e-14,
+   "c_Theta (J=6 + geometrik kuyruk)": 2.6645352591003757e-15,
+   "c_8b": -2.6645352591003757e-15,
+   "c_1/2 (sqrt p tabani 1e-9)": 1.1321610315917496e-11,
+   "c_T": -2.398081733190338e-14,
+   "c_g": -1.4210854715202004e-14,
+   "C2m (F2, eta)": -1.0700773600547109e-11,
+   "2b: n0D1 -> 2b degeri (a1 sabit, kaba)": -2.444785703659136e-06,
+   "2b: a0 -> 2b siniri": 0.0033639417899227197,
+   "2b: z0 -> 2b siniri": 4.4680403459729234e-05,
+   "2b: J10 -> 2b siniri (c_L11 Lean ust ucunda)": 1.3416912025832062e-10
+  },
+  "dC_total_arb_coarse_to_lean_inputs": 0.0018959272739502708,
+  "lean_rounding_loss": 6.821370135412508e-10,
+  "transcription_ok": true,
+  "cert_box_C_budget": {
+   "settings": "P = M = 10^4 (lemma tail), quad n = 1000 (reference only), Lemma U tol 1e-9",
+   "C_ref_tight_upper": "722717490248790668078665604052376811/166153499473114484112975882535043072",
+   "C_ref_tight_upper_decimal": 4.349697674382925,
+   "C_with_step2b_certified_upper": "361649741631753914145294586674621397/83076749736557242056487941267521536",
+   "C_with_step2b_certified_upper_decimal": 4.353200417428138,
+   "dC_step2b_total": 0.003502743045212438,
+   "dC_a0_only": 0.003458042088743977,
+   "dC_quadrature_only": 4.4662618751421594e-05,
+   "a0_tight_upper": 7.429354747514619,
+   "a1_upper": 0.5253355832420251,
+   "cL11_used": 7.23979822094941,
+   "J10_certified_at_cL11": 8.39187479070555,
+   "z0_quad1000_upper": 10.99160031334724,
+   "J10_quad1000_upper": 5.412910274248128,
+   "params_version": "1.3",
+   "a0_formula": "natural",
+   "C_A": "22/5",
+   "le_C_A": true,
+   "margin_to_C_A": 0.04679958257186231
+  }
+ },
+ "regression_v11": {
+  "all_byte_identical": true,
+  "cert_python_equal": true,
+  "files": {
+   "BoxEstar.lean": true,
+   "BoxLemmaU.lean": true,
+   "Compose.lean": true,
+   "EstarForms.lean": true,
+   "EstarMono.lean": true,
+   "EulerProducts.lean": true,
+   "LemmaUa1.lean": true,
+   "Primes10k.lean": true,
+   "SharpBounds.lean": true,
+   "SharpDefs.lean": true
+  }
+ },
+ "build": {
+  "exit": 0,
+  "seconds_total_build": 586,
+  "per_module_seconds": {
+   "Goldbach.Cert.BoxLemmaU": 32,
+   "Goldbach.Cert.BoxEstar": 25,
+   "Goldbach.Cert.SharpDefs": 23,
+   "Goldbach.Cert.SharpBounds": 28,
+   "Goldbach.Cert.LemmaUa1": 36,
+   "Goldbach.TheoremA": 22,
+   "Goldbach.AxiomsFaz5": 22,
+   "Goldbach.Cert.Compose": 22,
+   "Goldbach.Cert.Close2cBasic": 23,
+   "Goldbach.Cert.EstarDefs": 23,
+   "Goldbach.Cert.EstarForms": 32,
+   "Goldbach.Cert.EstarMono": 38,
+   "Goldbach.Cert.Close2c": 22,
+   "Goldbach.Cert.Close2d": 22,
+   "Goldbach.Cert.BoxAxioms": 21,
+   "Goldbach.Cert.Step2aAxioms": 22,
+   "Goldbach.Cert.Step2cAxioms": 22,
+   "Goldbach.Cert.Step2dAxioms": 23,
+   "Goldbach.Elementary.Chebyshev": 28,
+   "Goldbach.Elementary.Step3Axioms": 23,
+   "Goldbach.Analytic.LemmaEK": 25,
+   "Goldbach.Cert.Const44Axioms": 23
+  },
+  "root_target_ok": true,
+  "root_jobs": "9099",
+  "built_lines": 23,
+  "error_lines": 0,
+  "sorry_warning_lines": 0
+ },
+ "total_seconds_record_run": 600,
+ "n_print_axioms_commands": 176,
+ "n_print_axioms_lines": 176,
+ "n_print_axioms_file_lines": 176,
+ "print_axioms_each_once": true,
+ "all_LemmaEK_BoxLemmaU_theorems_printed": true,
+ "n_theorems_LemmaEK": 17,
+ "n_theorems_BoxLemmaU": 92,
+ "all_standard_only": true,
+ "nonstandard": {},
+ "forbidden_token_lines_in_code_all_sources": [],
+ "root_imports": {
+  "Goldbach.Analytic.LemmaEK": true,
+  "Goldbach.Cert.Const44Axioms": true
+ },
+ "items": {
+  "LemmaE": {
+   "done": true,
+   "statement": "theorem lemmaE {σ : ℝ} (hσ : 0 < σ) : IntegrableOn (fun t => exp (-(σ * t)) / (t + exp 1)) (Ioi 0) ∧ ∫ t in Ioi 0, exp (-(σ * t)) / (t + exp 1) ≤ log (1 + 1 / (σ * exp 1))",
+   "statement_tonelli_step": "theorem triangle_swap {φ g : ℝ → ENNReal} (hφ : Measurable φ) (hg : Measurable g) : ∫⁻ t in Ioi 0, φ t * ∫⁻ y in Ioi t, g y = ∫⁻ y, g y * ∫⁻ t in Ioo 0 y, φ t"
+  },
+  "LemmaK": {
+   "done": true,
+   "statement": "theorem lemmaK {c : ℝ} (hc : 0 < c) : StrictMonoOn (mfun c) (Ioi 0)",
+   "statement_curve": "theorem lemmaK_curve {c n t : ℝ} (hc : 0 < c) (hn : 0 ≤ n) (ht0 : 0 < t) (ht1 : t ≤ 1) : kfun c t * Goldbach.Cert.Box.dN n (c / t) ≤ kfun c 1 * Goldbach.Cert.Box.dN n c",
+   "statement_H": "theorem H_nonneg {w : ℝ} (hw : 0 < w) : 0 ≤ w * log w - 2 * w + 2 * (1 + 1 / exp 1)",
+   "statement_e": "theorem e_lt_one_add_sqrt_three : exp 1 < 1 + Real.sqrt 3"
+  },
+  "a0_natural_box_certificate": {
+   "done": true,
+   "A0": "186/25",
+   "A0_decimal": 7.44,
+   "n_boxes": 32,
+   "n_anchors": 31,
+   "cbar_upper": "2943963208083/125000000000",
+   "diag_max_sqrt_kl_phi0_natural_mpmath": "7.42935474730841",
+   "diag_argmax_u": "0.34248810846",
+   "diag_A0_minus_max": 0.010645252691588798
+  },
+  "a1": {
+   "done": true,
+   "upper": "525335583659/1000000000000",
+   "upper_float": 0.525335583659,
+   "n_pieces": 13,
+   "cbar_upper": "58879264161654441/2500000000000000"
+  },
+  "Estar_46_monomials": {
+   "done": true,
+   "n_monomials_2b": 46,
+   "n_fail_2b": 0,
+   "n_monomials_2c": 46,
+   "per_Q": {
+    "s": 10,
+    "i": 13,
+    "JZn": 3,
+    "JHn": 15,
+    "B1n": 2,
+    "B2n": 3
+   },
+   "min_A7_margin_2c": 0.0,
+   "M10_c_lo": "-39/20"
+  },
+  "C_le_C_A": {
+   "done": true,
+   "statement": "theorem C_le_C_A : C_formula (F1 (207 / 50)) F2 eta (1 / m_b (207 / 50) (667 / 1250)) (Kp (inputsOf Box.n0D1 Box.n0Zeta a0Val Box.z0 (Box.J10 cL11))) Nterm ≤ Goldbach.C_A",
+   "C_A_in_Lean": "22/5"
+  },
+  "propKstar_numeric_full": {
+   "done": true
+  },
+  "theoremA_of_propKstar": {
+   "done": true,
+   "statement_TheoremA_final_has_22_5": true
+  },
+  "TheoremA_v11_lemmas_kept": {
+   "done": true
+  }
+ },
+ "all_success_criteria": true
+}

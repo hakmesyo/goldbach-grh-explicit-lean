@@ -1,0 +1,11 @@
+{
+  "old": "results/4d_C/20261126-221304/grid.csv",
+  "new": "results/4d_C_A6sharp/20261127-153308/grid.csv",
+  "n_new_points_with_a0": 7614,
+  "n_common": 6318,
+  "n_new_gt_old": 0,
+  "examples_new_gt_old": [],
+  "min_old_minus_new": 0.11378591723973619,
+  "max_old_minus_new": 3754.376921341842,
+  "note": "float (a0_upper sutunu, 12+ basamak); tani"
+}

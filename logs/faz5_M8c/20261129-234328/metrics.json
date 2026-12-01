@@ -1,0 +1,611 @@
+{
+ "experiment": "faz5_M8c",
+ "run_dir": "results/faz5_M8c/20261129-234328",
+ "criteria": {
+  "a_prereg_sha": true,
+  "b_old_olean_start": true,
+  "c_old_sources_unchanged": true,
+  "d_new_sources_forbidden_tokens": true,
+  "e_builds": true,
+  "f_statement_imports": true,
+  "g_statement_closure": true,
+  "h_statement_closure_negctrl": true,
+  "i_bridge_typeconst_axioms": true,
+  "j_bridge_negtest": true,
+  "k_dependency_closure_csv": true,
+  "l_paper_only_absent": true,
+  "m_proxy_absent": true,
+  "n_closure_negctrl": true,
+  "o_boxsharp": true,
+  "p_leanchecker_new": true,
+  "q_leanchecker_negctrl": true,
+  "r_provenance": true,
+  "s_old_olean_end": true,
+  "t_sources_start_eq_end": true
+ },
+ "all_success_criteria": true,
+ "criteria_keys_match_prereg_list": true,
+ "prereg_check": "ok 895d745b13d0a649cccc93f38fafd7e180948791767a10f270f58202a1e9d920",
+ "olean_compare_start": {
+  "n_old_olean": 128,
+  "n_old_olean_equal": 128,
+  "old_olean_missing": [],
+  "old_olean_differ": [],
+  "old_olean_all_equal": true,
+  "n_files_new": 1056,
+  "other_nonroot_files_differ_or_missing": [],
+  "root_files_changed": [],
+  "added_files_new_modules": [
+   "./ir/Goldbach/BoxSharpParams.c",
+   "./ir/Goldbach/BoxSharpParams.c.hash",
+   "./ir/Goldbach/BoxSharpParams.setup.json",
+   "./ir/Goldbach/Statement.c",
+   "./ir/Goldbach/Statement.c.hash",
+   "./ir/Goldbach/Statement.setup.json",
+   "./ir/Goldbach/StatementBridge.c",
+   "./ir/Goldbach/StatementBridge.c.hash",
+   "./ir/Goldbach/StatementBridge.setup.json",
+   "./lib/lean/Goldbach/BoxSharpParams.ilean",
+   "./lib/lean/Goldbach/BoxSharpParams.ilean.hash",
+   "./lib/lean/Goldbach/BoxSharpParams.olean",
+   "./lib/lean/Goldbach/BoxSharpParams.olean.hash",
+   "./lib/lean/Goldbach/BoxSharpParams.trace",
+   "./lib/lean/Goldbach/Statement.ilean",
+   "./lib/lean/Goldbach/Statement.ilean.hash",
+   "./lib/lean/Goldbach/Statement.olean",
+   "./lib/lean/Goldbach/Statement.olean.hash",
+   "./lib/lean/Goldbach/Statement.trace",
+   "./lib/lean/Goldbach/StatementBridge.ilean",
+   "./lib/lean/Goldbach/StatementBridge.ilean.hash",
+   "./lib/lean/Goldbach/StatementBridge.olean",
+   "./lib/lean/Goldbach/StatementBridge.olean.hash",
+   "./lib/lean/Goldbach/StatementBridge.trace"
+  ],
+  "added_files_other": []
+ },
+ "olean_compare_end": {
+  "n_old_olean": 128,
+  "n_old_olean_equal": 128,
+  "old_olean_missing": [],
+  "old_olean_differ": [],
+  "old_olean_all_equal": true,
+  "n_files_new": 1056,
+  "other_nonroot_files_differ_or_missing": [],
+  "root_files_changed": [
+   "./ir/Goldbach.c",
+   "./ir/Goldbach.c.hash",
+   "./ir/Goldbach.setup.json",
+   "./lib/lean/Goldbach.ilean",
+   "./lib/lean/Goldbach.ilean.hash",
+   "./lib/lean/Goldbach.olean",
+   "./lib/lean/Goldbach.olean.hash",
+   "./lib/lean/Goldbach.trace"
+  ],
+  "added_files_new_modules": [
+   "./ir/Goldbach/BoxSharpParams.c",
+   "./ir/Goldbach/BoxSharpParams.c.hash",
+   "./ir/Goldbach/BoxSharpParams.setup.json",
+   "./ir/Goldbach/Statement.c",
+   "./ir/Goldbach/Statement.c.hash",
+   "./ir/Goldbach/Statement.setup.json",
+   "./ir/Goldbach/StatementBridge.c",
+   "./ir/Goldbach/StatementBridge.c.hash",
+   "./ir/Goldbach/StatementBridge.setup.json",
+   "./lib/lean/Goldbach/BoxSharpParams.ilean",
+   "./lib/lean/Goldbach/BoxSharpParams.ilean.hash",
+   "./lib/lean/Goldbach/BoxSharpParams.olean",
+   "./lib/lean/Goldbach/BoxSharpParams.olean.hash",
+   "./lib/lean/Goldbach/BoxSharpParams.trace",
+   "./lib/lean/Goldbach/Statement.ilean",
+   "./lib/lean/Goldbach/Statement.ilean.hash",
+   "./lib/lean/Goldbach/Statement.olean",
+   "./lib/lean/Goldbach/Statement.olean.hash",
+   "./lib/lean/Goldbach/Statement.trace",
+   "./lib/lean/Goldbach/StatementBridge.ilean",
+   "./lib/lean/Goldbach/StatementBridge.ilean.hash",
+   "./lib/lean/Goldbach/StatementBridge.olean",
+   "./lib/lean/Goldbach/StatementBridge.olean.hash",
+   "./lib/lean/Goldbach/StatementBridge.trace"
+  ],
+  "added_files_other": []
+ },
+ "build_list_start_sha256": "f7a96ad7a298ec183886fbb2e4d0bbb2bfbbad537a4457f6ef678500d0e05610",
+ "build_list_start_identical_to_m8b_end": false,
+ "old_sources": {
+  "n_m8b_list": 141,
+  "differ_or_missing": [
+   "code/lean/Goldbach.lean"
+  ],
+  "root_first128_lines_sha_equals_m8b_root": true
+ },
+ "new_sources_forbidden_tokens": {
+  "code/lean/Goldbach/Statement.lean": 0,
+  "code/lean/Goldbach/StatementBridge.lean": 0,
+  "code/lean/Goldbach/BoxSharpParams.lean": 0
+ },
+ "builds": {
+  "build_Statement": {
+   "exit": 0,
+   "error_lines": 0,
+   "sorry_warnings": 0,
+   "built_lines": 0
+  },
+  "build_StatementBridge": {
+   "exit": 0,
+   "error_lines": 0,
+   "sorry_warnings": 0,
+   "built_lines": 0
+  },
+  "build_BoxSharpParams": {
+   "exit": 0,
+   "error_lines": 0,
+   "sorry_warnings": 0,
+   "built_lines": 0
+  },
+  "build_root": {
+   "exit": 0,
+   "error_lines": 0,
+   "sorry_warnings": 0,
+   "built_lines": 1
+  },
+  "elab_Statement": {
+   "exit": 0,
+   "error_lines": 0,
+   "sorry_warnings": 0,
+   "built_lines": 0
+  },
+  "elab_StatementBridge": {
+   "exit": 0,
+   "error_lines": 0,
+   "sorry_warnings": 0,
+   "built_lines": 0
+  },
+  "elab_BoxSharpParams": {
+   "exit": 0,
+   "error_lines": 0,
+   "sorry_warnings": 0,
+   "built_lines": 0
+  }
+ },
+ "checks_exit": 0,
+ "checks_error_lines": 0,
+ "statement_imports": {
+  "source_import_lines": [
+   "import Mathlib"
+  ],
+  "module_data_imports": "Init,Init,Mathlib"
+ },
+ "statement_consts": [
+  "Statement.BinaryGoldbachUpTo",
+  "Statement.D1_BMOR",
+  "Statement.D1_BMOR._proof_1",
+  "Statement.D1_BMOR._proof_2",
+  "Statement.D1_BMOR._proof_3",
+  "Statement.D1_BMOR._proof_4",
+  "Statement.D1_BMOR._proof_5",
+  "Statement.D1_BMOR._proof_6",
+  "Statement.D1_BMOR._proof_7",
+  "Statement.D2_BW",
+  "Statement.D2_BW._proof_1",
+  "Statement.D2_BW._proof_2",
+  "Statement.D2_BW._proof_3",
+  "Statement.D2_BW._proof_4",
+  "Statement.E",
+  "Statement.GRH",
+  "Statement.GRH._proof_1",
+  "Statement.IsSumOfTwoPrimes",
+  "Statement.bmorEll",
+  "Statement.bmorZeroSet",
+  "Statement.bwZeroSet",
+  "Statement.corollary",
+  "Statement.mainTheorem",
+  "Statement.mainTheorem._proof_1",
+  "Statement.zeroCountL",
+  "Statement.zeroCountZeta"
+ ],
+ "statement_closure": {
+  "statement": {
+   "size": 5561,
+   "goldbach_names": 0,
+   "goldbach_modules_other": 0
+  },
+  "full": {
+   "size": 53691,
+   "goldbach_names": 0,
+   "goldbach_modules_other": 0
+  }
+ },
+ "statement_closure_bad": [],
+ "statement_closure_negctrl": {
+  "size": 5606,
+  "goldbach_names": 27,
+  "goldbach_modules_other": 27
+ },
+ "bridge_axioms": {
+  "StatementBridge.mainTheorem_holds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "StatementBridge.corollary_holds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "bridge_print_axioms": {
+  "StatementBridge.mainTheorem_holds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "StatementBridge.corollary_holds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "bridge_typeconst": {
+  "StatementBridge.mainTheorem_holds": "ok=true",
+  "StatementBridge.corollary_holds": "ok=true"
+ },
+ "bridge_negtest": {
+  "P": {
+   "exit": 0,
+   "n_error_lines": 0,
+   "error_line_numbers": [],
+   "bridge_first_line": 126,
+   "all_errors_in_bridge_part": false,
+   "replacements": {},
+   "first_error_text": []
+  },
+  "N1": {
+   "exit": 1,
+   "n_error_lines": 2,
+   "error_line_numbers": [
+    170,
+    177
+   ],
+   "bridge_first_line": 126,
+   "all_errors_in_bridge_part": true,
+   "replacements": {
+    "22 / 5": 2
+   },
+   "first_error_text": [
+    "<data>/results_big/faz5_M8c/20261129-234328/out/neg/N1.lean:170:2: error: Type mismatch",
+    "<data>/results_big/faz5_M8c/20261129-234328/out/neg/N1.lean:177:2: error: Type mismatch"
+   ]
+  },
+  "N2": {
+   "exit": 1,
+   "n_error_lines": 2,
+   "error_line_numbers": [
+    171,
+    178
+   ],
+   "bridge_first_line": 126,
+   "all_errors_in_bridge_part": true,
+   "replacements": {
+    "4 * 10 ^ 18": 2
+   },
+   "first_error_text": [
+    "<data>/results_big/faz5_M8c/20261129-234328/out/neg/N2.lean:171:22: error: Application type mismatch: The argument",
+    "<data>/results_big/faz5_M8c/20261129-234328/out/neg/N2.lean:178:35: error: Application type mismatch: The argument"
+   ]
+  }
+ },
+ "closure_final_theoremA": {
+  "size": 81195,
+  "goldbach_module_consts": 3440,
+  "mathlib_consts": 69615,
+  "n_modules": 94,
+  "csv_rows": 3440
+ },
+ "closure_final_corollaryC": {
+  "size": 81202,
+  "goldbach_module_consts": 3447,
+  "mathlib_consts": 69615
+ },
+ "paper_only": {
+  "table_found_paper_only_block": true,
+  "n_rows_in_block_incl_header": 4,
+  "names_in_paper_only_or_script_rows": [],
+  "hits": {}
+ },
+ "s11_lean_rows_names_in_closure": {
+  "BinaryGoldbachUpTo": false,
+  "D1_used": true,
+  "D2_BW": true,
+  "GRHHyp": true,
+  "PropKstar_analytic": true
+ },
+ "proxy_absent": {
+  "Goldbach.D1_BMOR": false,
+  "Goldbach.D1_BMOR_imp_D1_used": false,
+  "Goldbach.TheoremA_final": false,
+  "Goldbach.CorollaryC_final": false,
+  "Goldbach.theoremA_final_of_used": false,
+  "Goldbach.corollaryC_final_of_used": false,
+  "Goldbach.Elementary.theoremA_of_propKstar": false,
+  "Goldbach.TheoremA_statement": false,
+  "Goldbach.C_A_v11": false
+ },
+ "known_present": {
+  "Goldbach.Analytic.LowOrder.theoremA_used_holds": true,
+  "Goldbach.Analytic.LowOrder.propKstar_analytic_holds": true,
+  "Goldbach.Elementary.theoremA_used_of_propKstar": true,
+  "Goldbach.D1_used": true
+ },
+ "s11_matcher_negctrl": {
+  "Goldbach.Analytic.LowOrder.theoremA_used_holds": true,
+  "Goldbach.Analytic.LowOrder.propKstar_analytic_holds": true,
+  "Goldbach.Elementary.theoremA_used_of_propKstar": true,
+  "Goldbach.D1_used": true
+ },
+ "info_related_names_in_closure": {
+  "Goldbach.Cert.ce_le": true,
+  "Goldbach.Cert.cLambda_le": true,
+  "Goldbach.Cert.cLambda_partial": true,
+  "Goldbach.Analytic.L11Hyp": true,
+  "Goldbach.Analytic.L11_statement_holds": true
+ },
+ "info_D1_BMOR_aux_proofs_in_closure": [
+  "Goldbach.D1_BMOR._proof_1",
+  "Goldbach.D1_BMOR._proof_2",
+  "Goldbach.D1_BMOR._proof_3",
+  "Goldbach.D1_BMOR._proof_4",
+  "Goldbach.D1_BMOR._proof_5",
+  "Goldbach.D1_BMOR._proof_6",
+  "Goldbach.D1_BMOR._proof_7"
+ ],
+ "boxsharp": {
+  "Goldbach.BoxSharpParams.kapU_eq_kap": {
+   "type": "Goldbach.Cert.Box.kapU = Goldbach.Cert.Sharp.kap",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ]
+  },
+  "Goldbach.BoxSharpParams.lamU_eq_lam": {
+   "type": "Goldbach.Cert.Box.lamU = Goldbach.Cert.Sharp.lam",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ]
+  },
+  "Goldbach.BoxSharpParams.NstarU_eq_Nst": {
+   "type": "Goldbach.Cert.Box.NstarU = Goldbach.Cert.Sharp.Nst",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ]
+  },
+  "Goldbach.BoxSharpParams.kapmU_eq_kapm": {
+   "type": "Goldbach.Cert.Box.kapmU = Goldbach.Cert.Sharp.kapm",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ]
+  },
+  "Goldbach.BoxSharpParams.cbarU_eq_cbar": {
+   "type": "Goldbach.Cert.Box.cbarU = Goldbach.Cert.Sharp.cbar",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ]
+  }
+ },
+ "leanchecker_new": {
+  "Goldbach.Statement": {
+   "exit": 0,
+   "stderr_bytes": 0,
+   "stdout": [
+    "replaying Goldbach.Statement"
+   ],
+   "seconds": 31
+  },
+  "Goldbach.StatementBridge": {
+   "exit": 0,
+   "stderr_bytes": 0,
+   "stdout": [
+    "replaying Goldbach.StatementBridge"
+   ],
+   "seconds": 32
+  },
+  "Goldbach.BoxSharpParams": {
+   "exit": 0,
+   "stderr_bytes": 0,
+   "stdout": [
+    "replaying Goldbach.BoxSharpParams"
+   ],
+   "seconds": 30
+  },
+  "Goldbach (root, m8b_root_replay)": {
+   "exit": 0,
+   "stderr_bytes": 0,
+   "stdout": [
+    "replaying Goldbach (m8b_root_replay: single module, no prefix expansion)",
+    "M8B_ROOT parts=1 imports=133 new_constants=0",
+    "M8B_ROOT_OK Goldbach"
+   ],
+   "seconds": 15
+  }
+ },
+ "leanchecker_negctrl": {
+  "toy_build": {
+   "exit": 0,
+   "stderr_bytes": 110,
+   "stderr": [
+    "info: M8cToy: no previous manifest, creating one from scratch",
+    "info: toolchain not updated; already up-to-date"
+   ],
+   "stdout_tail": [
+    "ℹ [3/5] Built M8cToy.Bad (12s)",
+    "info: M8cToy/Bad.lean:14:0: 'M8cToy.bad' does not depend on any axioms",
+    "✔ [4/5] Built M8cToy (1.8s)",
+    "Build completed successfully (5 jobs)."
+   ]
+  },
+  "toy_lc_Bad": {
+   "exit": 1,
+   "stderr_bytes": 209,
+   "stderr": [
+    "leanchecker found a problem in M8cToy.Bad",
+    "uncaught exception: while replaying declaration 'M8cToy.bad':",
+    "(kernel) declaration type mismatch, 'M8cToy.bad' has type",
+    "  True",
+    "but it is expected to have type",
+    "  False"
+   ],
+   "stdout_tail": [
+    "replaying M8cToy.Bad"
+   ]
+  },
+  "toy_rs_Bad": {
+   "exit": 1,
+   "stderr_bytes": 194,
+   "stderr": [
+    "m8b_root_replay found a problem in M8cToy.Bad: while replaying declaration 'M8cToy.bad':",
+    "(kernel) declaration type mismatch, 'M8cToy.bad' has type",
+    "  True",
+    "but it is expected to have type",
+    "  False"
+   ],
+   "stdout_tail": [
+    "replaying M8cToy.Bad (m8b_root_replay: single module, no prefix expansion)",
+    "M8B_ROOT parts=1 imports=3 new_constants=1"
+   ]
+  },
+  "toy_lc_Good": {
+   "exit": 0,
+   "stderr_bytes": 0,
+   "stderr": [],
+   "stdout_tail": [
+    "replaying M8cToy.Good"
+   ]
+  },
+  "toy_rs_Good": {
+   "exit": 0,
+   "stderr_bytes": 0,
+   "stderr": [],
+   "stdout_tail": [
+    "replaying M8cToy.Good (m8b_root_replay: single module, no prefix expansion)",
+    "M8B_ROOT parts=1 imports=2 new_constants=1",
+    "M8B_ROOT_OK M8cToy.Good"
+   ]
+  },
+  "toy_noskip": {
+   "exit": 1,
+   "stderr_bytes": 0,
+   "stderr": [],
+   "stdout_tail": [
+    "extra/BadNoSkip.lean:10:0: error: (kernel) declaration type mismatch, 'M8cToy.badNoSkip' has type",
+    "  True",
+    "but it is expected to have type",
+    "  False"
+   ]
+  }
+ },
+ "provenance": {
+  "mathlib": {
+   "n_olean": 8643,
+   "bytes": 1817687448,
+   "list_sha256": "4ff47481f84e7410951164f24507ff6dbfe7a3a183b6890b0210c454f80eb585",
+   "mtime_min": "2026-11-26 18:15:27",
+   "mtime_max": "2026-11-26 18:19:13"
+  },
+  "n_olean_all": 9049,
+  "all_packages_list_sha256": "9f57f8e7aee2b43b9672f171322df5fdfbf965331cf2cf010535397182c0cb54",
+  "packages": {
+   "LeanSearchClient": {
+    "n_olean": 4,
+    "list_sha256": "7e70fe9385d391b7bbf7f1890d3eb821f9af0fee573adacc0aaae20e93f20294"
+   },
+   "Qq": {
+    "n_olean": 14,
+    "list_sha256": "65b354a6cfcda7f4b4322abec890b90ead1662c6ef4d1c5f160e22fb7ab4cd20"
+   },
+   "aesop": {
+    "n_olean": 132,
+    "list_sha256": "feda601bf1ef1a90c9a2f0f2fbe711f446ce2654e20c1e970be8dcf389d81005"
+   },
+   "batteries": {
+    "n_olean": 195,
+    "list_sha256": "7d0856890d3c3a5c2ee62c4cb2e8583f7ddb132ac15f8bb2a16c486c70df102e"
+   },
+   "importGraph": {
+    "n_olean": 35,
+    "list_sha256": "54cf8e48346aa3e493a7f5d20daf7f588d4799507691f79f9c2468845c770612"
+   },
+   "mathlib": {
+    "n_olean": 8643,
+    "list_sha256": "4ff47481f84e7410951164f24507ff6dbfe7a3a183b6890b0210c454f80eb585"
+   },
+   "plausible": {
+    "n_olean": 13,
+    "list_sha256": "958e2796359e87d7b3cf6b08a72f6151cee242b3f01812086b1125db6c19c5df"
+   },
+   "proofwidgets": {
+    "n_olean": 13,
+    "list_sha256": "7de2523ec90c06fb98e7e16c6e00deea6088a2089f5d40643b3e42a479a66943"
+   }
+  },
+  "cache_evidence": {
+   "ltar_dir": "<user-home>/.cache/mathlib",
+   "ltar_dir_exists": true,
+   "n_ltar": 9031,
+   "ltar_mtime_min": "2026-11-26 18:17:05",
+   "ltar_mtime_max": "2026-11-26 18:19:04",
+   "n_mathlib_olean_mtime_in_ltar_window_minus60s_plus600s": 8625,
+   "fraction_in_window": 0.9979173897952099,
+   "status": "cache (inferred from timestamps): >= 99% of Mathlib .olean files have mtimes within the download window of the ~/.cache/mathlib *.ltar archives, as written by `lake exe cache get`; no log of the command itself"
+  },
+  "out_tsv": "<data>/results_big/faz5_M8c/20261129-234328/packages_olean_sha256.tsv",
+  "out_tsv_sha256": "4a5f86e8644724141befc71af80c63b007a605d7b8c8a4938b98bd4475134ed9"
+ },
+ "sources": {
+  "n_start": 157,
+  "n_end": 157,
+  "equal": true
+ },
+ "info_peak_memory": {
+  "max_ws_mb": 3916.078125,
+  "t_sum_ws": "2026-11-29 23:46:33",
+  "sum_ws_mb": 4358.4296875,
+  "min_sys_free_mb": 1237.140625,
+  "max_peak_ws_mb": 3925.7734375,
+  "sum_private_mb": 9475.75,
+  "n": 184,
+  "proc_at_max": "lake:19336:8 lake:21760:434 lean:8476:3916"
+ },
+ "info_seconds": {
+  "build_Statement": 28,
+  "build_StatementBridge": 6,
+  "build_BoxSharpParams": 6,
+  "build_root": 16,
+  "elab_Statement": 15,
+  "elab_StatementBridge": 15,
+  "elab_BoxSharpParams": 16,
+  "checks": 81,
+  "mkneg": 1,
+  "neg_P": 15,
+  "neg_N1": 16,
+  "neg_N2": 15,
+  "lc_Statement": 31,
+  "lc_StatementBridge": 32,
+  "lc_BoxSharpParams": 30,
+  "rs_root": 15,
+  "toy_build": 15,
+  "toy_lc_Bad": 3,
+  "toy_rs_Bad": 3,
+  "toy_lc_Good": 3,
+  "toy_rs_Good": 1,
+  "toy_noskip": 2,
+  "provenance": 9
+ }
+}

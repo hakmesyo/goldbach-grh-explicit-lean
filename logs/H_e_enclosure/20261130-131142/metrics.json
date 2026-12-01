@@ -1,0 +1,75 @@
+{
+  "seed": 0,
+  "deterministic": true,
+  "quantity": "H(e) = 2 + 2/e - e",
+  "prereg": {
+    "path": "results/H_e_enclosure/20261130-131142/prereg.md",
+    "sha256": "308ffac93bd8435bbe24e723474495d81391feb82ff12e234bb77600829c73d0",
+    "mtime": 1796033511.6220212
+  },
+  "arb": {
+    "prec_bits": 256,
+    "ball": "[0.017477053883839407830760068970259237134375168363576 +/- 9.41e-53]",
+    "lower_dec40_floor": "0.0174770538838394078307600689702592371343",
+    "upper_dec40_ceil": "0.0174770538838394078307600689702592371344",
+    "rad": 5.270267718277926e-77,
+    "lower_gt_0": true,
+    "sig4_lower": "0.01748",
+    "sig4_upper": "0.01748"
+  },
+  "mpmath_iv": {
+    "dps": 60,
+    "lower_dec40_floor": "0.0174770538838394078307600689702592371343",
+    "upper_dec40_ceil": "0.0174770538838394078307600689702592371344",
+    "width": 6.223015277861142e-61,
+    "lower_gt_0": true,
+    "sig4_lower": "0.01748",
+    "sig4_upper": "0.01748"
+  },
+  "exact_rational": {
+    "nterms": 40,
+    "e_lower_dec40": "2.7182818284590452353602874713526624977572",
+    "e_upper_dec40": "2.7182818284590452353602874713526624977573",
+    "lower_dec40_floor": "0.0174770538838394078307600689702592371343",
+    "upper_dec40_ceil": "0.0174770538838394078307600689702592371344",
+    "width": 3.893390014141825e-50,
+    "lower_gt_0": true,
+    "sig4_lower": "0.01748",
+    "sig4_upper": "0.01748"
+  },
+  "short_certificate": {
+    "e_upper": "2.7182818286 (Mathlib Real.exp_one_lt_d9)",
+    "H_at_e_upper_dec12_floor": "0.017477053704",
+    "positive": true
+  },
+  "intersection": {
+    "lower_dec30_floor": "0.017477053883839407830760068970",
+    "upper_dec30_ceil": "0.017477053883839407830760068971",
+    "nonempty": true
+  },
+  "value_dec20": "0.01747705388383940783 .. 0.01747705388383940784",
+  "value_sig4": "0.01748",
+  "value_sig3_check": true,
+  "value_sig3": "0.0175",
+  "value_sig3_note": "3 significant digits taken directly from the exact interval: it lies in [0.01745, 0.01755)",
+  "criteria": {
+    "c1_lower_gt_0_all": true,
+    "c2_sig4_fixed_and_agree": true
+  },
+  "all_success_criteria": true,
+  "lean": {
+    "name": "Goldbach.Analytic.LemmaEK.two_add_two_div_e_sub_e_pos",
+    "file": "code/lean/Goldbach/Analytic/LemmaEK.lean",
+    "line": [
+      40
+    ],
+    "statement": "theorem two_add_two_div_e_sub_e_pos : 0 < 2 + 2 / exp 1 - exp 1 := by",
+    "used_at_lines": [
+      91
+    ],
+    "file_sha256": "febcc81d6e0d5db5883badca53ad8a010950538083d37927b6c8702f816c6792",
+    "compiled_here": false,
+    "print_axioms_source": "results/faz5_const44/20261127-164331/print_axioms.txt",
+    "print_axioms_line": "info: Goldbach/Cert/Const44Axioms.lean:15:0: 'Goldbach.Analytic.LemmaEK.two_add_two_div_e_sub_e_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

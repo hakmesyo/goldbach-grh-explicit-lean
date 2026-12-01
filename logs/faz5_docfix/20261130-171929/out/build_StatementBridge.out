@@ -1,0 +1,2461 @@
+⚠ [9046/9142] Replayed Goldbach.Analytic.Farey
+warning: Goldbach\Analytic\Farey.lean: imports `Mathlib.Algebra.Order.Round` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Farey.lean: imports `Mathlib.Data.Rat.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Farey.lean: imports `Mathlib.Algebra.Order.Archimedean.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Farey.lean: imports `Mathlib.Data.Int.GCD` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Farey.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Analytic/Farey.lean:85:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/Farey.lean:94:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/Farey.lean:110:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Goldbach/Analytic/Farey.lean:127:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Goldbach/Analytic/Farey.lean:327:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/Farey.lean:338:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/Farey.lean:409:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Goldbach/Analytic/Farey.lean:456:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/Farey.lean:457:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/Farey.lean:497:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/Farey.lean:498:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9047/9142] Replayed Goldbach.Analytic.ZerosStrip
+warning: Goldbach\Analytic\ZerosStrip.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\ZerosStrip.lean: imports `Mathlib.NumberTheory.LSeries.DirichletContinuation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\ZerosStrip.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\ZerosStrip.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Deligne` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\ZerosStrip.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Beta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\ZerosStrip.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\ZerosStrip.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9048/9142] Replayed Goldbach.Analytic.LowerBoundL
+warning: Goldbach\Analytic\LowerBoundL.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\LowerBoundL.lean: imports `Mathlib.NumberTheory.LSeries.DirichletContinuation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\LowerBoundL.lean: imports `Mathlib.NumberTheory.ZetaValues` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9049/9142] Replayed Goldbach.Analytic.AbelContinuation
+warning: Goldbach\Analytic\AbelContinuation.lean: imports `Mathlib.NumberTheory.LSeries.SumCoeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\AbelContinuation.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\AbelContinuation.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\AbelContinuation.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\AbelContinuation.lean: imports `Mathlib.Analysis.Complex.RemovableSingularity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\AbelContinuation.lean: imports `Mathlib.Analysis.Complex.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\AbelContinuation.lean: imports `Mathlib.MeasureTheory.Function.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9050/9142] Replayed Goldbach.Analytic.RectResidue
+warning: Goldbach\Analytic\RectResidue.lean: imports `Mathlib.Analysis.Complex.RemovableSingularity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\RectResidue.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\RectResidue.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Arg` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\RectResidue.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\RectResidue.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Analytic/RectResidue.lean:172:55: This simp argument is unused:
+  right_mem_uIcc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [closedRect, mem_reProdIm, hx, left_mem_uIcc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Analytic/RectResidue.lean:174:40: This simp argument is unused:
+  left_mem_uIcc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [closedRect, mem_reProdIm, hx, right_mem_uIcc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Analytic/RectResidue.lean:176:40: This simp argument is unused:
+  left_mem_uIcc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [closedRect, mem_reProdIm, hy, right_mem_uIcc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Analytic/RectResidue.lean:178:55: This simp argument is unused:
+  right_mem_uIcc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [closedRect, mem_reProdIm, hy, left_mem_uIcc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Analytic/RectResidue.lean:227:21: This simp argument is unused:
+  Finset.mem_erase
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hvS, show v ≠ q from hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9052/9142] Replayed Goldbach.Analytic.GammaDecay
+warning: Goldbach\Analytic\GammaDecay.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Beta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\GammaDecay.lean: imports `Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\GammaDecay.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\GammaDecay.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\GammaDecay.lean: imports `Mathlib.Analysis.Analytic.IsolatedZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\GammaDecay.lean: imports `Mathlib.Analysis.Complex.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\GammaDecay.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\GammaDecay.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\GammaDecay.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\GammaDecay.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9053/9142] Replayed Goldbach.Analytic.Landau
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.Complex.BorelCaratheodory` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.Complex.HasPrimitives` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.Complex.AbsMax` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.Calculus.Deriv.Slope` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.Calculus.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.Analytic.Uniqueness` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Topology.MetricSpace.Thickening` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.Normed.Module.Ball.Pointwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Topology.DiscreteSubset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.Analytic.IsolatedZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.Calculus.Deriv.Shift` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.Complex.Poisson` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Landau.lean: imports `Mathlib.Analysis.Complex.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Analytic/Landau.lean:314:21: This simp argument is unused:
+  Finset.mem_erase
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hvS, show v ≠ q from hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Analytic/Landau.lean:385:10: This simp argument is unused:
+  this.deriv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9054/9142] Replayed Goldbach.Analytic.CahenMellin
+warning: Goldbach\Analytic\CahenMellin.lean: imports `Mathlib.Analysis.MellinInversion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\CahenMellin.lean: imports `Mathlib.MeasureTheory.Integral.ExpDecay` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\CahenMellin.lean: imports `Mathlib.MeasureTheory.Group.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9056/9142] Replayed Goldbach.Analytic.CurveSegment
+warning: Goldbach\Analytic\CurveSegment.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9057/9142] Replayed Goldbach.Analytic.DigammaBound
+warning: Goldbach\Analytic\DigammaBound.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Digamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\DigammaBound.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\DigammaBound.lean: imports `Mathlib.Analysis.Complex.LocallyUniformLimit` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\DigammaBound.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\DigammaBound.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\DigammaBound.lean: imports `Mathlib.Analysis.Analytic.IsolatedZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\DigammaBound.lean: imports `Mathlib.Analysis.Complex.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\DigammaBound.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\DigammaBound.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9058/9142] Replayed Goldbach.Analytic.Parseval
+warning: Goldbach\Analytic\Parseval.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Parseval.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9060/9142] Replayed Goldbach.Statement
+warning: Goldbach\Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9061/9142] Replayed Goldbach.Cert.ListProd
+warning: Goldbach\Cert\ListProd.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9063/9142] Replayed Goldbach.Cert.Enc
+warning: Goldbach\Cert\Enc.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9064/9142] Replayed Goldbach.Cert.EulerProducts
+warning: Goldbach/Cert/EulerProducts.lean:106:27: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EulerProducts.lean:867:58: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EulerProducts.lean:871:58: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EulerProducts.lean:875:58: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9065/9142] Replayed Goldbach.Elementary.SingularSeries
+warning: Goldbach\Elementary\SingularSeries.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9066/9142] Replayed Goldbach.Basic
+warning: Goldbach\Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9067/9142] Replayed Goldbach.Cert.Series
+warning: Goldbach\Cert\Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Cert/Series.lean:56:32: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/Series.lean:104:55: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/Series.lean:209:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9069/9142] Replayed Goldbach.Elementary.PrimePowers
+warning: Goldbach\Elementary\PrimePowers.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9070/9142] Replayed Goldbach.Hypotheses
+warning: Goldbach\Hypotheses.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9071/9142] Replayed Goldbach.Cert.Prototype
+warning: Goldbach\Cert\Prototype.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9072/9142] Replayed Goldbach.TheoremA
+warning: Goldbach\TheoremA.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9074/9142] Replayed Goldbach.Cert.LemmaUa1
+warning: Goldbach/Cert/LemmaUa1.lean:68:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Goldbach/Cert/LemmaUa1.lean:87:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9075/9142] Replayed Goldbach.Cert.BoxCore
+warning: Goldbach\Cert\BoxCore.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Cert/BoxCore.lean:74:44: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/BoxCore.lean:80:44: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9078/9142] Replayed Goldbach.Cert.Quadrature
+warning: Goldbach/Cert/Quadrature.lean:105:25: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9082/9142] Replayed Goldbach.Cert.EstarForms
+warning: Goldbach/Cert/EstarForms.lean:122:19: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [flB2, sB2, numB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:141:18: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fll, sB3, numB3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:158:18: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fLk, sB4, numB4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:175:23: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [flm, fll, sB5, numB5]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:194:18: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fln, sB6, numB6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:217:19: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fAsh, sB7, numB7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:239:19: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fEsh, sB8, numB8]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:262:19: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fPsh, sB9, numB9]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:282:19: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fLsh, sB10, numB10]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:305:18: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fPa, sB11, numB11]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:327:23: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fLk, sM1, numM1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:353:23: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM2, fLk, sM2, numM2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:408:23: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM4, fPa, sM4, numM4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:508:23: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM8, fLk, sM8, numM8]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:528:23: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarForms.lean:532:24: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM9, fEsh, sM9, numM9]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:599:29: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM12, fll, fLk, sM12, numM12]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:632:24: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM13, fLk, sM13, numM13]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:649:24: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarForms.lean:653:25: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM14, fLsh, sM14, numM14]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:784:25: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM17, fPsh, sM17, numM17]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:814:29: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM18, flm, fll, sM18, numM18]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarForms.lean:840:24: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM19, fln, sM19, numM19]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9083/9142] Replayed Goldbach.Cert.BoxEstar
+warning: Goldbach/Cert/BoxEstar.lean:154:40: This simp argument is unused:
+  List.map_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a7sum, monoData0, LstarLo, List.map_nil, List.sum_cons, List.sum_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/BoxEstar.lean:154:69: This simp argument is unused:
+  List.sum_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a7sum, monoData0, LstarLo, List.map_cons, List.map_nil, List.sum_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/BoxEstar.lean:161:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/BoxEstar.lean:161:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/BoxEstar.lean:243:41: This simp argument is unused:
+  List.map_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a7sum, monoData10, LstarLo, List.map_nil, List.sum_cons, List.sum_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/BoxEstar.lean:243:70: This simp argument is unused:
+  List.sum_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a7sum, monoData10, LstarLo, List.map_cons, List.map_nil, List.sum_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/BoxEstar.lean:250:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/BoxEstar.lean:250:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/BoxEstar.lean:277:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/BoxEstar.lean:277:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/BoxEstar.lean:286:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/BoxEstar.lean:286:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9084/9142] Replayed Goldbach.Cert.EstarMono
+warning: Goldbach/Cert/EstarMono.lean:56:27: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:101:35: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:101:37: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:105:35: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:107:24: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:111:24: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:115:24: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:119:24: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:123:24: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:127:24: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:131:24: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:135:24: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:144:38: This simp argument is unused:
+  fM6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:43: This simp argument is unused:
+  fM7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:48: This simp argument is unused:
+  fM8
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:53: This simp argument is unused:
+  fM9
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:58: This simp argument is unused:
+  fM10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:64: This simp argument is unused:
+  fM11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:70: This simp argument is unused:
+  fM12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:76: This simp argument is unused:
+  fM13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:82: This simp argument is unused:
+  fM14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:88: This simp argument is unused:
+  fM15
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:94: This simp argument is unused:
+  fM16
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:100: This simp argument is unused:
+  fM17
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:106: This simp argument is unused:
+  fM18
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:144:112: This simp argument is unused:
+  fM19
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:145:17: This simp argument is unused:
+  h5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h6, h7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:145:21: This simp argument is unused:
+  h6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h5, h7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:145:25: This simp argument is unused:
+  h7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:162:26: This simp argument is unused:
+  List.map_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a7sum, bcl0, List.map_nil, List.sum_cons, List.sum_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:162:55: This simp argument is unused:
+  List.sum_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a7sum, bcl0, List.map_cons, List.map_nil, List.sum_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:174:6: Unused tactic linter: `simp only [Real.rpow_natCast]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:189:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/EstarMono.lean:189:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/EstarMono.lean:189:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:189:36: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:193:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/EstarMono.lean:193:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:208:6: Unused tactic linter: `simp only [Real.rpow_natCast]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:538:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:540:36: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:540:38: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:542:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:544:36: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:546:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:550:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:558:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:566:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:570:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:574:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:578:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:582:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:586:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:595:13: This simp argument is unused:
+  fM1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:595:18: This simp argument is unused:
+  fM2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:595:23: This simp argument is unused:
+  fM3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:595:28: This simp argument is unused:
+  fM4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:595:33: This simp argument is unused:
+  fM5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:595:76: This simp argument is unused:
+  fM13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:595:82: This simp argument is unused:
+  fM14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:595:88: This simp argument is unused:
+  fM15
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:595:94: This simp argument is unused:
+  fM16
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:595:100: This simp argument is unused:
+  fM17
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:595:106: This simp argument is unused:
+  fM18
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:595:112: This simp argument is unused:
+  fM19
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:613:27: This simp argument is unused:
+  List.map_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a7sum, bcl10, List.map_nil, List.sum_cons, List.sum_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:613:56: This simp argument is unused:
+  List.sum_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [a7sum, bcl10, List.map_cons, List.map_nil, List.sum_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:625:6: Unused tactic linter: `simp only [Real.rpow_natCast]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:640:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/EstarMono.lean:640:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/EstarMono.lean:640:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:640:36: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:644:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/EstarMono.lean:644:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:659:6: Unused tactic linter: `simp only [Real.rpow_natCast]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:749:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/EstarMono.lean:749:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/EstarMono.lean:749:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:749:36: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:753:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/EstarMono.lean:753:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:768:6: Unused tactic linter: `simp only [Real.rpow_natCast]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:784:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/EstarMono.lean:784:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/EstarMono.lean:784:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:784:36: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:788:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Goldbach/Cert/EstarMono.lean:788:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:803:6: Unused tactic linter: `simp only [Real.rpow_natCast]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:1106:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1110:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1114:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1123:13: This simp argument is unused:
+  fM1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:18: This simp argument is unused:
+  fM2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:23: This simp argument is unused:
+  fM3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:28: This simp argument is unused:
+  fM4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:33: This simp argument is unused:
+  fM5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:38: This simp argument is unused:
+  fM6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:43: This simp argument is unused:
+  fM7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:53: This simp argument is unused:
+  fM9
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:58: This simp argument is unused:
+  fM10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:64: This simp argument is unused:
+  fM11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:70: This simp argument is unused:
+  fM12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:88: This simp argument is unused:
+  fM15
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:94: This simp argument is unused:
+  fM16
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:100: This simp argument is unused:
+  fM17
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:106: This simp argument is unused:
+  fM18
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:112: This simp argument is unused:
+  fM19
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1123:118: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18,
+    fM19]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1124:17: This simp argument is unused:
+  h5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h6, h7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1124:21: This simp argument is unused:
+  h6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h5, h7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1124:25: This simp argument is unused:
+  h7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1265:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1269:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1273:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1277:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1281:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1285:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1289:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1293:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1297:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1301:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1305:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1309:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1313:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1317:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1321:25: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Cert/EstarMono.lean:1330:13: This simp argument is unused:
+  fM1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:23: This simp argument is unused:
+  fM3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:28: This simp argument is unused:
+  fM4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:33: This simp argument is unused:
+  fM5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:38: This simp argument is unused:
+  fM6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:43: This simp argument is unused:
+  fM7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:53: This simp argument is unused:
+  fM9
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:58: This simp argument is unused:
+  fM10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:64: This simp argument is unused:
+  fM11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:70: This simp argument is unused:
+  fM12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:76: This simp argument is unused:
+  fM13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:82: This simp argument is unused:
+  fM14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:106: This simp argument is unused:
+  fM18
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1330:112: This simp argument is unused:
+  fM19
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1331:17: This simp argument is unused:
+  h5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h6, h7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1331:21: This simp argument is unused:
+  h6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h5, h7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1331:25: This simp argument is unused:
+  h7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:13: This simp argument is unused:
+  fM1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:18: This simp argument is unused:
+  fM2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:23: This simp argument is unused:
+  fM3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:28: This simp argument is unused:
+  fM4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:33: This simp argument is unused:
+  fM5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:38: This simp argument is unused:
+  fM6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:43: This simp argument is unused:
+  fM7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:48: This simp argument is unused:
+  fM8
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:53: This simp argument is unused:
+  fM9
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:58: This simp argument is unused:
+  fM10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:64: This simp argument is unused:
+  fM11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:70: This simp argument is unused:
+  fM12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:76: This simp argument is unused:
+  fM13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:82: This simp argument is unused:
+  fM14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:88: This simp argument is unused:
+  fM15
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:94: This simp argument is unused:
+  fM16
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:100: This simp argument is unused:
+  fM17
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:112: This simp argument is unused:
+  fM19
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1969:118: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18,
+    fM19]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1970:17: This simp argument is unused:
+  h5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h6, h7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1970:21: This simp argument is unused:
+  h6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h5, h7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1970:25: This simp argument is unused:
+  h7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:1978:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Cert/EstarMono.lean:2084:13: This simp argument is unused:
+  fM1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:18: This simp argument is unused:
+  fM2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:23: This simp argument is unused:
+  fM3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:28: This simp argument is unused:
+  fM4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:33: This simp argument is unused:
+  fM5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:38: This simp argument is unused:
+  fM6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:43: This simp argument is unused:
+  fM7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:48: This simp argument is unused:
+  fM8
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:53: This simp argument is unused:
+  fM9
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:58: This simp argument is unused:
+  fM10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:64: This simp argument is unused:
+  fM11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM12, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:70: This simp argument is unused:
+  fM12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM13, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:76: This simp argument is unused:
+  fM13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM14, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:82: This simp argument is unused:
+  fM14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM15, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:88: This simp argument is unused:
+  fM15
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM16, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:94: This simp argument is unused:
+  fM16
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM17, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:100: This simp argument is unused:
+  fM17
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM18, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:106: This simp argument is unused:
+  fM18
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM19,
+    f42]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2084:118: This simp argument is unused:
+  f42
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fM1, fM2, fM3, fM4, fM5, fM6, fM7, fM8, fM9, fM10, fM11, fM12, fM13, fM14, fM15, fM16, fM17, fM18,
+    fM19]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2085:17: This simp argument is unused:
+  h5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h6, h7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2085:21: This simp argument is unused:
+  h6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h5, h7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Cert/EstarMono.lean:2085:25: This simp argument is unused:
+  h7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9087/9142] Replayed Goldbach.Elementary.Chebyshev
+warning: Goldbach\Elementary\Chebyshev.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9088/9142] Replayed Goldbach.Analytic.ZeroSets
+warning: Goldbach\Analytic\ZeroSets.lean: imports `Mathlib.NumberTheory.LSeries.ZetaZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\ZeroSets.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\ZeroSets.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9092/9142] Replayed Goldbach.Analytic.GoodHeights
+warning: Goldbach\Analytic\GoodHeights.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Beta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9100/9142] Replayed Goldbach.Analytic.GaussSums
+warning: Goldbach\Analytic\GaussSums.lean: imports `Mathlib.Analysis.Fourier.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\GaussSums.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Orthogonality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\GaussSums.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Moebius` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Analytic/GaussSums.lean:240:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/GaussSums.lean:240:45: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/GaussSums.lean:241:65: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/GaussSums.lean:278:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/GaussSums.lean:278:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/GaussSums.lean:279:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/GaussSums.lean:279:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/GaussSums.lean:282:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/GaussSums.lean:291:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Goldbach/Analytic/GaussSums.lean:298:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9102/9142] Replayed Goldbach.Analytic.LemmaEK
+warning: Goldbach\Analytic\LemmaEK.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Analytic/LemmaEK.lean:61:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9105/9142] Replayed Goldbach.Analytic.A8Jsharp
+warning: Goldbach/Analytic/A8Jsharp.lean:100:8: syntax 'Lean.Parser.Tactic.rwaAtLegacyLocation' has been deprecated: use `rw [...] at ... <;> assumption` instead
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9106/9142] Replayed Goldbach.Analytic.LemmaA9
+warning: Goldbach\Analytic\LemmaA9.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9109/9142] Replayed Goldbach.Analytic.MajorArcs
+warning: Goldbach\Analytic\MajorArcs.lean: imports `Mathlib.MeasureTheory.Function.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\MajorArcs.lean: imports `Mathlib.Topology.Instances.AddCircle.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\MajorArcs.lean: imports `Mathlib.Analysis.Normed.Group.FunctionSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Analytic/MajorArcs.lean:116:13: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/MajorArcs.lean:118:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/MajorArcs.lean:133:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/MajorArcs.lean:148:39: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/MajorArcs.lean:190:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9110/9142] Replayed Goldbach.Analytic.ZeroSumsConj
+warning: Goldbach/Analytic/ZeroSumsConj.lean:124:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/ZeroSumsConj.lean:124:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9113/9142] Replayed Goldbach.Analytic.ArcBound
+warning: Goldbach/Analytic/ArcBound.lean:181:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Goldbach/Analytic/ArcBound.lean:221:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Goldbach/Analytic/ArcBound.lean:275:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/ArcBound.lean:335:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/ArcBound.lean:369:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9114/9142] Replayed Goldbach.Analytic.FourierBridge
+warning: Goldbach\Analytic\FourierBridge.lean: imports `Mathlib.Analysis.Fourier.AddCircle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9115/9142] Replayed Goldbach.Analytic.ParsevalP1
+warning: Goldbach/Analytic/ParsevalP1.lean:76:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/ParsevalP1.lean:78:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/ParsevalP1.lean:80:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/ParsevalP1.lean:125:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/ParsevalP1.lean:127:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/ParsevalP1.lean:191:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/ParsevalP1.lean:191:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/ParsevalP1.lean:192:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9116/9142] Replayed Goldbach.Analytic.Laplace
+warning: Goldbach\Analytic\Laplace.lean: imports `Mathlib.Analysis.Fourier.Inversion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Laplace.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Laplace.lean: imports `Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach\Analytic\Laplace.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9117/9142] Replayed Goldbach.Analytic.CoreIntegrals
+warning: Goldbach/Analytic/CoreIntegrals.lean:166:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Goldbach/Analytic/CoreIntegrals.lean:172:25: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  intervalIntegral.integral_finset_̵s̵S̲um
+warning: Goldbach/Analytic/CoreIntegrals.lean:259:26: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  intervalIntegral.integral_finset_̵s̵S̲um
+warning: Goldbach/Analytic/CoreIntegrals.lean:307:26: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  intervalIntegral.integral_finset_̵s̵S̲um
+⚠ [9119/9142] Replayed Goldbach.Elementary.EulerMajorants
+warning: Goldbach\Elementary\EulerMajorants.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9120/9142] Replayed Goldbach.Elementary.ArithSums
+warning: Goldbach\Elementary\ArithSums.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Elementary/ArithSums.lean:175:44: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Elementary/ArithSums.lean:176:6: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Elementary/ArithSums.lean:214:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/ArithSums.lean:214:33: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/ArithSums.lean:215:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/ArithSums.lean:215:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/ArithSums.lean:239:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/ArithSums.lean:239:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/ArithSums.lean:241:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/ArithSums.lean:328:34: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9121/9142] Replayed Goldbach.Elementary.RamanujanSums
+warning: Goldbach\Elementary\RamanujanSums.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Elementary/RamanujanSums.lean:121:16: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Elementary/RamanujanSums.lean:135:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RamanujanSums.lean:135:50: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RamanujanSums.lean:135:61: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RamanujanSums.lean:136:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RamanujanSums.lean:136:63: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RamanujanSums.lean:137:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RamanujanSums.lean:137:64: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RamanujanSums.lean:138:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RamanujanSums.lean:138:64: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RamanujanSums.lean:282:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RamanujanSums.lean:302:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RamanujanSums.lean:303:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RamanujanSums.lean:303:42: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9122/9142] Replayed Goldbach.Analytic.CoresA1
+warning: Goldbach/Analytic/CoresA1.lean:33:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/CoresA1.lean:41:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/CoresA1.lean:128:13: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/CoresA1.lean:139:67: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/CoresA1.lean:167:18: This simp argument is unused:
+  hΛc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hΛ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9123/9142] Replayed Goldbach.Analytic.VarBridges
+warning: Goldbach/Analytic/VarBridges.lean:74:51: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarBridges.lean:76:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarBridges.lean:79:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarBridges.lean:133:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Goldbach/Analytic/VarBridges.lean:145:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9124/9142] Replayed Goldbach.Analytic.VarP4c
+warning: Goldbach/Analytic/VarP4c.lean:94:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4c.lean:215:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4c.lean:217:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarP4c.lean:226:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4c.lean:227:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarP4c.lean:237:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9126/9142] Replayed Goldbach.Analytic.VarP4b
+warning: Goldbach/Analytic/VarP4b.lean:32:45: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Goldbach/Analytic/VarP4b.lean:128:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4b.lean:130:52: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarP4b.lean:139:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4b.lean:139:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarP4b.lean:141:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarP4b.lean:141:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4b.lean:153:13: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4b.lean:342:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9127/9142] Replayed Goldbach.Elementary.RhoMoments
+warning: Goldbach\Elementary\RhoMoments.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Elementary/RhoMoments.lean:58:36: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Goldbach/Elementary/RhoMoments.lean:146:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:151:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:155:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:160:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:167:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:177:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:177:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:178:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:178:51: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:189:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:194:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:243:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:256:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:295:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:298:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:299:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RhoMoments.lean:304:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9128/9142] Replayed Goldbach.Analytic.VarP4bArith
+warning: Goldbach/Analytic/VarP4bArith.lean:46:28: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Analytic/VarP4bArith.lean:49:22: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Analytic/VarP4bArith.lean:52:22: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Goldbach/Analytic/VarP4bArith.lean:71:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4bArith.lean:75:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarP4bArith.lean:125:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9129/9142] Replayed Goldbach.Analytic.VarP4bTcal
+warning: Goldbach/Analytic/VarP4bTcal.lean:168:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: Goldbach/Analytic/VarP4bTcal.lean:173:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9130/9142] Replayed Goldbach.Elementary.RhoMomentsAbel
+warning: Goldbach\Elementary\RhoMomentsAbel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Elementary/RhoMomentsAbel.lean:106:19: This simp argument is unused:
+  Pi.neg_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [id]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Goldbach/Elementary/RhoMomentsAbel.lean:254:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Elementary/RhoMomentsAbel.lean:370:17: This simp argument is unused:
+  Finset.Ioc_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.Ioc_succ_singleton, zero_add, Finset.sum_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9131/9142] Replayed Goldbach.Analytic.VarP4b4
+warning: Goldbach/Analytic/VarP4b4.lean:84:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4b4.lean:95:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarP4b4.lean:130:72: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarP4b4.lean:132:63: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4b4.lean:138:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4b4.lean:150:52: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarP4b4.lean:151:89: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4b4.lean:168:74: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4b4.lean:169:52: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarP4b4.lean:171:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarP4b4.lean:175:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Goldbach/Analytic/VarP4b4.lean:212:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Goldbach/Analytic/VarP4b4.lean:225:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4b4.lean:232:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9133/9142] Replayed Goldbach.Analytic.VarP4e
+warning: Goldbach/Analytic/VarP4e.lean:93:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Goldbach/Analytic/VarP4e.lean:174:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Goldbach/Analytic/VarP4e.lean:250:11: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4e.lean:294:74: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [9134/9142] Replayed Goldbach.Analytic.VarP4e3
+warning: Goldbach/Analytic/VarP4e3.lean:313:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Goldbach/Analytic/VarP4e3.lean:431:49: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Goldbach/Analytic/VarP4e3.lean:431:45: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Analytic/VarP4e3.lean:431:49: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Analytic/VarP4e3.lean:559:23: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Goldbach/Analytic/VarP4e3.lean:559:19: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Analytic/VarP4e3.lean:559:23: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Goldbach/Analytic/VarP4e3.lean:573:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9135/9142] Replayed Goldbach.Analytic.VarP4a2
+warning: Goldbach/Analytic/VarP4a2.lean:66:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Goldbach/Analytic/VarP4a2.lean:384:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9136/9142] Replayed Goldbach.Elementary.MuPhiLower
+warning: Goldbach\Elementary\MuPhiLower.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Elementary/MuPhiLower.lean:349:54: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Goldbach/Elementary/MuPhiLower.lean:381:8: `Finset.prod_le_prod_of_subset_of_one_le'` has been deprecated: Use `Finset.prod_le_prod_of_subset_of_one_le` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵s̵e̵t̵.̵prod_le_prod_of_subset_of_one_le'̵
+warning: Goldbach/Elementary/MuPhiLower.lean:450:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9139/9142] Replayed Goldbach.Analytic.VarP4a3
+warning: Goldbach\Analytic\VarP4a3.lean: imports `Mathlib.NumberTheory.Harmonic.GammaDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Goldbach/Analytic/VarP4a3.lean:301:18: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9142/9142] Built Goldbach.StatementBridge (8.9s)
+Build completed successfully (9142 jobs).

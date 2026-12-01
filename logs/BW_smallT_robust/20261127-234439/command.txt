@@ -1,0 +1,2 @@
+cwd: <project>
+command: <data>\venv\Scripts\python.exe -B code/numerics/bw_smallT_robust.py --seed 0

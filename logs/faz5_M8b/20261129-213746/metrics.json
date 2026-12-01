@@ -1,0 +1,995 @@
+{
+ "experiment": "faz5_M8b",
+ "run_dir": "<project>/results/faz5_M8b/20261129-213746",
+ "seed": 0,
+ "range": [
+  1,
+  129
+ ],
+ "n_modules_total_list": 129,
+ "n_expected_this_run": 129,
+ "n_checked": 129,
+ "n_passed": 129,
+ "problems": [],
+ "named": {
+  "Goldbach.Final": {
+   "k": 96,
+   "exit": 0,
+   "seconds": 38,
+   "stdout": [
+    "replaying Goldbach.Final"
+   ],
+   "passed": true
+  },
+  "Goldbach.Analytic.Montage": {
+   "k": 95,
+   "exit": 0,
+   "seconds": 36,
+   "stdout": [
+    "replaying Goldbach.Analytic.Montage"
+   ],
+   "passed": true
+  },
+  "Goldbach": {
+   "k": 129,
+   "exit": 0,
+   "seconds": 16,
+   "stdout": [
+    "replaying Goldbach (m8b_root_replay: single module, no prefix expansion)",
+    "M8B_ROOT parts=1 imports=130 new_constants=0",
+    "M8B_ROOT_OK Goldbach"
+   ],
+   "passed": true
+  }
+ },
+ "root_replay_line": "M8B_ROOT parts=1 imports=130 new_constants=0",
+ "loop_rc": 0,
+ "loop_seconds": 4427,
+ "total_seconds": 4929,
+ "seconds_sum_per_module": 4385,
+ "seconds_min_max_mean": [
+  16,
+  42,
+  34.0
+ ],
+ "per_module": {
+  "Goldbach.Analytic.CurveSegment": {
+   "k": 1,
+   "exit": 0,
+   "seconds": 23,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.DigammaBound": {
+   "k": 2,
+   "exit": 0,
+   "seconds": 24,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.Farey": {
+   "k": 3,
+   "exit": 0,
+   "seconds": 24,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.GammaDecay": {
+   "k": 4,
+   "exit": 0,
+   "seconds": 24,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.CahenMellin": {
+   "k": 5,
+   "exit": 0,
+   "seconds": 24,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.GammaParts": {
+   "k": 6,
+   "exit": 0,
+   "seconds": 23,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.Landau": {
+   "k": 7,
+   "exit": 0,
+   "seconds": 23,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.LemmaA9": {
+   "k": 8,
+   "exit": 0,
+   "seconds": 29,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.LowerBoundL": {
+   "k": 9,
+   "exit": 0,
+   "seconds": 24,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.AbelContinuation": {
+   "k": 10,
+   "exit": 0,
+   "seconds": 24,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.Parseval": {
+   "k": 11,
+   "exit": 0,
+   "seconds": 24,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.RectResidue": {
+   "k": 12,
+   "exit": 0,
+   "seconds": 26,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ResiduePoles2": {
+   "k": 13,
+   "exit": 0,
+   "seconds": 26,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ZerosStrip": {
+   "k": 14,
+   "exit": 0,
+   "seconds": 27,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Basic": {
+   "k": 15,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.BoxCore": {
+   "k": 16,
+   "exit": 0,
+   "seconds": 32,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.BoxEstar": {
+   "k": 17,
+   "exit": 0,
+   "seconds": 30,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.BoxN0": {
+   "k": 18,
+   "exit": 0,
+   "seconds": 30,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.BoxLemmaU": {
+   "k": 19,
+   "exit": 0,
+   "seconds": 31,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.LemmaEK": {
+   "k": 20,
+   "exit": 0,
+   "seconds": 30,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Enc": {
+   "k": 21,
+   "exit": 0,
+   "seconds": 30,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.ListProd": {
+   "k": 22,
+   "exit": 0,
+   "seconds": 30,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Primes10k": {
+   "k": 23,
+   "exit": 0,
+   "seconds": 34,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.EulerProducts": {
+   "k": 24,
+   "exit": 0,
+   "seconds": 34,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Prototype": {
+   "k": 25,
+   "exit": 0,
+   "seconds": 30,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Quadrature": {
+   "k": 26,
+   "exit": 0,
+   "seconds": 31,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Series": {
+   "k": 27,
+   "exit": 0,
+   "seconds": 31,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.SharpDefs": {
+   "k": 28,
+   "exit": 0,
+   "seconds": 30,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.SharpBounds": {
+   "k": 29,
+   "exit": 0,
+   "seconds": 31,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.LemmaUa1": {
+   "k": 30,
+   "exit": 0,
+   "seconds": 31,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.EulerMajorants": {
+   "k": 31,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.ArithSums": {
+   "k": 32,
+   "exit": 0,
+   "seconds": 39,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.MuPhiLower": {
+   "k": 33,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.PrimePowers": {
+   "k": 34,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.RhoMoments": {
+   "k": 35,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.RhoMomentsAbel": {
+   "k": 36,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.SingularSeries": {
+   "k": 37,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Hypotheses": {
+   "k": 38,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ZeroSets": {
+   "k": 39,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ExplicitPrereq": {
+   "k": 40,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.RightEdge": {
+   "k": 41,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.WindowCount": {
+   "k": 42,
+   "exit": 0,
+   "seconds": 39,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.GoodHeights": {
+   "k": 43,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ExplicitFormula": {
+   "k": 44,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ExplicitFormulaGRH": {
+   "k": 45,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.LeftEdge": {
+   "k": 46,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.LeftEdgeExtra": {
+   "k": 47,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.SmallCheck": {
+   "k": 48,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.TheoremA": {
+   "k": 49,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Compose": {
+   "k": 50,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Close2cBasic": {
+   "k": 51,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ZeroMajorants": {
+   "k": 52,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.EstarDefs": {
+   "k": 53,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.EstarForms": {
+   "k": 54,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.EstarMono": {
+   "k": 55,
+   "exit": 0,
+   "seconds": 42,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Close2c": {
+   "k": 56,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Close2d": {
+   "k": 57,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.CertBridges": {
+   "k": 58,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.L11": {
+   "k": 59,
+   "exit": 0,
+   "seconds": 40,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ZeroSums": {
+   "k": 60,
+   "exit": 0,
+   "seconds": 40,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.Certified": {
+   "k": 61,
+   "exit": 0,
+   "seconds": 39,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.GaussSums": {
+   "k": 62,
+   "exit": 0,
+   "seconds": 39,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.GaussOrth": {
+   "k": 63,
+   "exit": 0,
+   "seconds": 39,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M3bExtra": {
+   "k": 64,
+   "exit": 0,
+   "seconds": 35,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ZetaConj": {
+   "k": 65,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ZeroMajorantsA6": {
+   "k": 66,
+   "exit": 0,
+   "seconds": 40,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.LemmaUAnalytic": {
+   "k": 67,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.A8Jsharp": {
+   "k": 68,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.LowOrder": {
+   "k": 69,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ThetaBound": {
+   "k": 70,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.MajorArcs": {
+   "k": 71,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.FourierBridge": {
+   "k": 72,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.Laplace": {
+   "k": 73,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ParsevalP1": {
+   "k": 74,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.CoreIntegrals": {
+   "k": 75,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ZeroSumsConj": {
+   "k": 76,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.ArcBound": {
+   "k": 77,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.CoreIntegralsA3": {
+   "k": 78,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.Chebyshev": {
+   "k": 79,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.RamanujanSums": {
+   "k": 80,
+   "exit": 0,
+   "seconds": 35,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.CoresA1": {
+   "k": 81,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarBridges": {
+   "k": 82,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarP4c": {
+   "k": 83,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarAssembly": {
+   "k": 84,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarP4b": {
+   "k": 85,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarP4bArith": {
+   "k": 86,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarP4bTcal": {
+   "k": 87,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarP4b4": {
+   "k": 88,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarP4e": {
+   "k": 89,
+   "exit": 0,
+   "seconds": 34,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarP4e3": {
+   "k": 90,
+   "exit": 0,
+   "seconds": 34,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarP4a2": {
+   "k": 91,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarP4a45": {
+   "k": 92,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarImaj": {
+   "k": 93,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.VarP4a3": {
+   "k": 94,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.Montage": {
+   "k": 95,
+   "exit": 0,
+   "seconds": 36,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Final": {
+   "k": 96,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.D1UsedAxioms": {
+   "k": 97,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.Faz14aAxioms": {
+   "k": 98,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M1Axioms": {
+   "k": 99,
+   "exit": 0,
+   "seconds": 31,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M2Axioms": {
+   "k": 100,
+   "exit": 0,
+   "seconds": 38,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M3Axioms": {
+   "k": 101,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M3bAxioms": {
+   "k": 102,
+   "exit": 0,
+   "seconds": 37,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M4Axioms": {
+   "k": 103,
+   "exit": 0,
+   "seconds": 35,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M5aAxioms": {
+   "k": 104,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M5bAxioms": {
+   "k": 105,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M5cAxioms": {
+   "k": 106,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M5dAxioms": {
+   "k": 107,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M5eAxioms": {
+   "k": 108,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M7aAxioms": {
+   "k": 109,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M7b2Axioms": {
+   "k": 110,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M7b3Axioms": {
+   "k": 111,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M7b4Axioms": {
+   "k": 112,
+   "exit": 0,
+   "seconds": 32,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M7bAxioms": {
+   "k": 113,
+   "exit": 0,
+   "seconds": 32,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M7cAxioms": {
+   "k": 114,
+   "exit": 0,
+   "seconds": 32,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M7dAxioms": {
+   "k": 115,
+   "exit": 0,
+   "seconds": 32,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.SmallAxioms": {
+   "k": 116,
+   "exit": 0,
+   "seconds": 32,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Axioms": {
+   "k": 117,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.AxiomsFaz5": {
+   "k": 118,
+   "exit": 0,
+   "seconds": 32,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.BoxAxioms": {
+   "k": 119,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Const44Axioms": {
+   "k": 120,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Step2aAxioms": {
+   "k": 121,
+   "exit": 0,
+   "seconds": 32,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Step2cAxioms": {
+   "k": 122,
+   "exit": 0,
+   "seconds": 32,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Cert.Step2dAxioms": {
+   "k": 123,
+   "exit": 0,
+   "seconds": 32,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.M6aAxioms": {
+   "k": 124,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.M6bAxioms": {
+   "k": 125,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.M6cAxioms": {
+   "k": 126,
+   "exit": 0,
+   "seconds": 34,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Elementary.Step3Axioms": {
+   "k": 127,
+   "exit": 0,
+   "seconds": 32,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach.Analytic.M7eAxioms": {
+   "k": 128,
+   "exit": 0,
+   "seconds": 33,
+   "stderr_bytes": 0,
+   "passed": true
+  },
+  "Goldbach": {
+   "k": 129,
+   "exit": 0,
+   "seconds": 16,
+   "stderr_bytes": 0,
+   "passed": true
+  }
+ },
+ "hashes": {
+  "n_source_files": 141,
+  "sources_start_eq_end": true,
+  "sources_changed": [],
+  "n_build_files": 1032,
+  "build_start_eq_end": true,
+  "build_changed": [],
+  "n_goldbach_olean": 129,
+  "goldbach_olean_start_eq_end": true,
+  "build_sha256_start_file_sha256": "869df27a5da7a86d0a244210020b026b07902d51e91fe669c13f3b59fc52c39a",
+  "build_newer_entries": 0,
+  "packages_newer_files": 0
+ },
+ "peak_memory_mb": {
+  "max_ws_mb": 3066.51953125,
+  "t_sum_ws": "2026-11-29 21:51:06",
+  "sum_ws_mb": 3508.8984375,
+  "min_sys_free_mb": 1579.03515625,
+  "max_peak_ws_mb": 3066.5234375,
+  "sum_private_mb": 9455.17578125,
+  "n": 2134,
+  "proc_at_max": "lake:3024:8 lake:16328:434 leanchecker:18180:3067"
+ },
+ "prereg_sha256": "90d8ff0e02a7d678cde834b2516dbb1d88869f2300cd580c2b0311fbb5befefc",
+ "criteria": {
+  "a_all_expected_checked": true,
+  "b_all_passed": true,
+  "c_final_montage_named": true,
+  "d_sources_unchanged": true,
+  "e_build_unchanged": true,
+  "f_packages_untouched": true,
+  "g_loop_rc0": true
+ },
+ "all_criteria_this_run": true,
+ "complete_129": true
+}

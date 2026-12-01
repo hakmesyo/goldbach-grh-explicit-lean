@@ -1,0 +1,9 @@
+[    0.06s] kaynak: 140 dosya (137 .lean); manifest sha256 4c867d898faaf596bc6171e759b46d9e7bacd75aa33f0b27de8e5e0074e63213
+[    0.06s] kaynak karsilastirma (M8c-mini sources_sha256_end, code/lean/ kismi): esit 138/140, farkli ['code/lean/Goldbach/Statement.lean', 'code/lean/Goldbach/StatementBridge.lean'], yalniz simdi 0, yalniz referans []
+[    1.37s] build: 1056 dosya, 132 .olean; liste sha256 24b1c9cf2fee8a9e5c5f634b81bfb3fa1400ff60034f2855e37008eeb3e6ee36; en yeni dosya ./ir/Goldbach.c.hash (2026-11-30 17:26:16)
+[    1.37s] [M8b] .olean: esit 128/129 ortak; farkli ['./lib/lean/Goldbach.olean']; yalniz simdi ['./lib/lean/Goldbach/BoxSharpParams.olean', './lib/lean/Goldbach/Statement.olean', './lib/lean/Goldbach/StatementBridge.olean']; yalniz ref [] | tum build: esit 1024/1032, farkli 8, yalniz simdi 24, yalniz ref 0; ayni kume: False
+[    1.37s] [M8c] .olean: esit 130/132 ortak; farkli ['./lib/lean/Goldbach/Statement.olean', './lib/lean/Goldbach/StatementBridge.olean']; yalniz simdi []; yalniz ref [] | tum build: esit 1047/1056, farkli 9, yalniz simdi 0, yalniz ref 0; ayni kume: False
+[    1.37s] [M8c_mini] .olean: esit 130/132 ortak; farkli ['./lib/lean/Goldbach/Statement.olean', './lib/lean/Goldbach/StatementBridge.olean']; yalniz simdi []; yalniz ref [] | tum build: esit 1049/1056, farkli 7, yalniz simdi 0, yalniz ref 0; ayni kume: False
+[    1.37s] M8b referans liste sha256 = 869df27a5da7a86d0a244210020b026b07902d51e91fe669c13f3b59fc52c39a (beklenen 869df27a...: True)
+[    1.54s] arsiv <data>\frozen\lean_v8_1\lean_v8_1_src_20261130-172855.tar.gz boyut 510390 sha256 3138abc78849aa5efa284ded17cd8848c1cdea0e782b89f36bae5ee64703a2e0; uyeler 140; dogrulama True (hatali [])
+[    1.64s] bitti; <project>\results\freeze_lean_v8_1\20261130-172855

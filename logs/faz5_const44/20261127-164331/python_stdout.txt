@@ -1,0 +1,200 @@
+-- code/numerics/cert_box_2b.py --params 1.3 --lean-dir code/lean/Goldbach/Cert --out <project>/results/faz5_const44/20261127-164331/cert_box --progress results/_progress/faz5_const44_py.txt --seed 0
+cert_box_2b basladi 2026-11-27T17:06:38.668735 args={'out': '<project>/results/faz5_const44/20261127-164331/cert_box', 'lean_dir': 'code/lean/Goldbach/Cert', 'a0': None, 'params': '1.3', 'estar_slack': '1/100', 'progress': 'results/_progress/faz5_const44_py.txt', 'seed': 0}
+{
+ "N07": {
+  "n0D1": "372453/500000",
+  "route": "tangent-line (no boxes): t<5/7 plateau + crude bound for t>=5/7",
+  "tangent_k": "1378497/200000",
+  "log_k_upper": "482607921909/250000000000",
+  "log_5_over_14pi_upper": "-2174349303029/1000000000000",
+  "log_19_over_14pi_upper": "-839348236297/1000000000000",
+  "margin_coef": 6.889356944093338e-07,
+  "margin_const": 2.1369811327512274e-06,
+  "t_ge_5_7_branch_const": -0.2794035768,
+  "exact_sup_plateau_mpmath": "0.74490512378035929043",
+  "argmax_log_q": "6.73183768489",
+  "margin_to_exact_sup": 8.76219640709566e-07
+ },
+ "N08": {
+  "n0zeta": "3091053/500000",
+  "route": "closed form: plateau 2N+(e) exact; t>=e crude",
+  "log_2pi_lower": "229734633301/125000000000",
+  "plateau_lower_bound_used": 1.590234121170952,
+  "needed": 1.590234,
+  "margin": 1.2117095214382623e-07,
+  "two_N_zeta_e_mpmath": "6.1821058788278836685",
+  "margin_to_exact": 1.2117211633153448e-07,
+  "t_ge_e_branch_value_at_e": 5.374511627377505
+ }
+}
+a0: A0=186/25 (7.44), kutu=32, capa=31, 1.0s
+a0♮ tani: max sqrt(kl) phi0♮ ~ 7.42935474730841 at u ~ 0.34248811; A0 - max = 0.0106453
+{
+ "Z0U": "77/4",
+ "JA_u": "1029/1000",
+ "JB_u": "1017/1000",
+ "z0_rational_chain": 19.244302065017923,
+ "JA_rational_chain": 1.0275615200578962,
+ "JB_rational_chain": 1.01592191895376,
+ "z0_majorant_exact_mpmath": "19.2437132877601",
+ "JA_majorant_exact_mpmath": "1.02753738814307",
+ "JB_majorant_exact_mpmath": "1.01589817494786"
+}
+elek: 1229 asal <= 10000 (0.0 s)
+euler_and_clambda(10000,10000) 0.0s, pi(X) = 1229
+z0 in [11.0 +/- 0.0742]; Delta_K4(0;14) in [11.0 +/- 0.0742]; J1(0) in [5e+0 +/- 0.413]; kuyruklar z:[4.271049245975271026725796175213714e-24 +/- 4.11e-58] j:[3.094148477810696068674798458054799e-28 +/- 3.31e-62]
+quad n=1000 0.0s
+{
+ "settings": "P = M = 10^4 (lemma tail), quad n = 1000 (reference only), Lemma U tol 1e-9",
+ "C_ref_tight_upper": "722717490248790668078665604052376811/166153499473114484112975882535043072",
+ "C_ref_tight_upper_decimal": 4.349697674382925,
+ "C_with_step2b_certified_upper": "361649741631753914145294586674621397/83076749736557242056487941267521536",
+ "C_with_step2b_certified_upper_decimal": 4.353200417428138,
+ "dC_step2b_total": 0.003502743045212438,
+ "dC_a0_only": 0.003458042088743977,
+ "dC_quadrature_only": 4.4662618751421594e-05,
+ "a0_tight_upper": 7.429354747514619,
+ "a1_upper": 0.5253355832420251,
+ "cL11_used": 7.23979822094941,
+ "J10_certified_at_cL11": 8.39187479070555,
+ "z0_quad1000_upper": 10.99160031334724,
+ "J10_quad1000_upper": 5.412910274248128,
+ "params_version": "1.3",
+ "a0_formula": "natural",
+ "C_A": "22/5",
+ "le_C_A": true,
+ "margin_to_C_A": 0.04679958257186231
+}
+L*_lo = 30 (e^30 <= N_*)
+(E*) monom: 46, basarisiz: 0, Q basina: {'s': 10, 'i': 13, 'JZn': 3, 'JHn': 15, 'B1n': 2, 'B2n': 3}, min pay: 0.0000
+bitti 4.7s
+-- code/numerics/lean_certs/gen_all.py --params 1.3 --out <project>/results/faz5_const44/20261127-164331/gen_all --seed 0
+{
+ "Primes10k.lean": {
+  "sha256": "892e9f62baa98596564721059b76e8e8359842192c0330e10ad536d62a3932d1",
+  "bytes": 30332
+ },
+ "EulerProducts.lean": {
+  "sha256": "422f49e7efa741bc75dd804d00e938f830da54a96d8dd45cb581d93d53295622",
+  "bytes": 69747
+ },
+ "SharpDefs.lean": {
+  "sha256": "3c73cb3510e819489ee5fa3e3c8109eed4b7dd281b79db8aba8135d5135fa81e",
+  "bytes": 10835
+ },
+ "SharpBounds.lean": {
+  "sha256": "37785a0f56a91e961958389dc89f40bc8dc1f4096c7f2a3c72df64027b7125be",
+  "bytes": 114026
+ },
+ "LemmaUa1.lean": {
+  "sha256": "51befb190e811bb6e91a5ee6746afd1e2d9dfe0b1bd8e135f740f946eb21ace6",
+  "bytes": 14739
+ },
+ "Compose.lean": {
+  "sha256": "917721a18c3f20d47ee03e311ed168758fbab29c76651f0b8d5f1827790b25e7",
+  "bytes": 10140
+ }
+}
+-- code/numerics/lean_certs/gen_estar_2c.py --params 1.3 --lean-dir code/lean/Goldbach/Cert --ref <project>/results/faz5_const44/20261127-164331/cert_box/cert_python.json --bounds <project>/results/faz5_const44/20261127-164331/gen_all/bounds.json --out <project>/results/faz5_const44/20261127-164331/gen_estar --seed 0
+forms: {'B1': ('-1/100', 'BoxEstar (step 2b)'), 'B2': ('-67/50', 'own (floor2 - 0.01)'), 'B3': ('-16/25', 'BoxEstar (step 2b)'), 'B4': ('-49/25', 'BoxEstar (step 2b)'), 'B5': ('9/25', 'BoxEstar (step 2b)'), 'B6': ('-71/50', 'BoxEstar (step 2b)'), 'B7': ('87/20', 'BoxEstar (step 2b)'), 'B8': ('297/100', 'own (floor2 - 0.01)'), 'B9': ('297/100', 'BoxEstar (step 2b)'), 'B10': ('88/25', 'own (floor2 - 0.01)'), 'B11': ('87/20', 'BoxEstar (step 2b)'), 'M1': ('-29/50', 'BoxEstar (step 2b)'), 'M2': ('1129/100', 'own (floor2 - 0.01)'), 'M3': ('1383/100', 'BoxEstar (step 2b)'), 'M4': ('167/20', 'BoxEstar (step 2b)'), 'M5': ('843/100', 'own (floor2 - 0.01)'), 'M8': ('1/25', 'BoxEstar (step 2b)'), 'M9': ('963/50', 'BoxEstar (step 2b)'), 'M11': ('369/100', 'own (floor2 - 0.01)'), 'M12': ('-23/25', 'BoxEstar (step 2b)'), 'M13': ('1497/100', 'BoxEstar (step 2b)'), 'M14': ('1981/100', 'BoxEstar (step 2b)'), 'M15': ('763/100', 'own (floor2 - 0.01)'), 'M16': ('311/25', 'BoxEstar (step 2b)'), 'M17': ('697/100', 'BoxEstar (step 2b)'), 'M18': ('84/25', 'BoxEstar (step 2b)'), 'M19': ('-21/50', 'BoxEstar (step 2b)'), 'M6': ('-6/5', 'by hand (weaker than step 2b)'), 'M7': ('-6/5', 'by hand (weaker than step 2b)'), 'M10': ('-39/20', 'by hand (weaker than step 2b)')}
+monomials: 46 {'s': 10, 'i': 13, 'JZn': 3, 'JHn': 15, 'B1n': 2, 'B2n': 3} min A7 margin: 0.0
+-- code/scripts/faz5_const44_axioms_gen.py
+176 17 92
+-- code/numerics/cert_box_2b.py --params 1.1 --lean-dir <data>/results_big/faz5_const44/20261127-164331/regress_v11/lean --out <data>/results_big/faz5_const44/20261127-164331/regress_v11/box --seed 0
+cert_box_2b basladi 2026-11-27T17:06:44.833793 args={'out': '<data>/results_big/faz5_const44/20261127-164331/regress_v11/box', 'lean_dir': '<data>/results_big/faz5_const44/20261127-164331/regress_v11/lean', 'a0': None, 'params': '1.1', 'estar_slack': '1/100', 'progress': None, 'seed': 0}
+{
+ "N07": {
+  "n0D1": "372453/500000",
+  "route": "tangent-line (no boxes): t<5/7 plateau + crude bound for t>=5/7",
+  "tangent_k": "1378497/200000",
+  "log_k_upper": "482607921909/250000000000",
+  "log_5_over_14pi_upper": "-2174349303029/1000000000000",
+  "log_19_over_14pi_upper": "-839348236297/1000000000000",
+  "margin_coef": 6.889356944093338e-07,
+  "margin_const": 2.1369811327512274e-06,
+  "t_ge_5_7_branch_const": -0.2794035768,
+  "exact_sup_plateau_mpmath": "0.74490512378035929043",
+  "argmax_log_q": "6.73183768489",
+  "margin_to_exact_sup": 8.76219640709566e-07
+ },
+ "N08": {
+  "n0zeta": "3091053/500000",
+  "route": "closed form: plateau 2N+(e) exact; t>=e crude",
+  "log_2pi_lower": "229734633301/125000000000",
+  "plateau_lower_bound_used": 1.590234121170952,
+  "needed": 1.590234,
+  "margin": 1.2117095214382623e-07,
+  "two_N_zeta_e_mpmath": "6.1821058788278836685",
+  "margin_to_exact": 1.2117211633153448e-07,
+  "t_ge_e_branch_value_at_e": 5.374511627377505
+ }
+}
+a0: A0=102757/10000 (10.2757), kutu=25, capa=24, 0.4s
+{
+ "Z0U": "77/4",
+ "JA_u": "1029/1000",
+ "JB_u": "1017/1000",
+ "z0_rational_chain": 19.244302065017923,
+ "JA_rational_chain": 1.0275615200578962,
+ "JB_rational_chain": 1.01592191895376,
+ "z0_majorant_exact_mpmath": "19.2437132877601",
+ "JA_majorant_exact_mpmath": "1.02753738814307",
+ "JB_majorant_exact_mpmath": "1.01589817494786"
+}
+elek: 1229 asal <= 10000 (0.0 s)
+euler_and_clambda(10000,10000) 0.0s, pi(X) = 1229
+z0 in [11.0 +/- 0.0742]; Delta_K4(0;14) in [11.0 +/- 0.0742]; J1(0) in [5e+0 +/- 0.413]; kuyruklar z:[4.271049245975271026725796175213714e-24 +/- 4.11e-58] j:[3.094148477810696068674798458054799e-28 +/- 3.31e-62]
+quad n=1000 0.0s
+{
+ "settings": "P = M = 10^4 (lemma tail), quad n = 1000 (reference only), Lemma U tol 1e-9",
+ "C_ref_tight_upper": "106416435361852483993427184889679801/20769187434139310514121985316880384",
+ "C_ref_tight_upper_decimal": 5.123764985958511,
+ "C_with_step2b_certified_upper": "851345093743121485098068564600996463/166153499473114484112975882535043072",
+ "C_with_step2b_certified_upper_decimal": 5.123846903271987,
+ "dC_step2b_total": 8.191731347684037e-05,
+ "dC_a0_only": 2.8135004883602167e-05,
+ "dC_quadrature_only": 5.378199432515332e-05,
+ "a0_tight_upper": 10.275620448392566,
+ "a1_upper": 0.5154570992095021,
+ "cL11_used": 7.23979822094941,
+ "J10_certified_at_cL11": 8.39187479070555,
+ "z0_quad1000_upper": 10.99160031334724,
+ "J10_quad1000_upper": 5.412910274248128,
+ "le_5.13": true,
+ "le_coarse_5.126956813229": true,
+ "margin_to_5.13": 0.006153096728012326
+}
+L*_lo = 30 (e^30 <= N_*)
+(E*) monom: 46, basarisiz: 0, Q basina: {'s': 10, 'i': 13, 'JZn': 3, 'JHn': 15, 'B1n': 2, 'B2n': 3}, min pay: 0.0000
+bitti 0.5s
+-- code/numerics/lean_certs/gen_all.py --params 1.1 --lean-dir <data>/results_big/faz5_const44/20261127-164331/regress_v11/lean --out <data>/results_big/faz5_const44/20261127-164331/regress_v11/gen --seed 0
+{
+ "Primes10k.lean": {
+  "sha256": "892e9f62baa98596564721059b76e8e8359842192c0330e10ad536d62a3932d1",
+  "bytes": 30332
+ },
+ "EulerProducts.lean": {
+  "sha256": "422f49e7efa741bc75dd804d00e938f830da54a96d8dd45cb581d93d53295622",
+  "bytes": 69747
+ },
+ "SharpDefs.lean": {
+  "sha256": "cb3aa748be616bce5841209f45368f507faaf41703ce3af9cad5222813ebc3d8",
+  "bytes": 10831
+ },
+ "SharpBounds.lean": {
+  "sha256": "67cdccd28b68b79cb93001e30a9ee83fcc1c81e4d71632ebabd0f8287559704e",
+  "bytes": 113876
+ },
+ "LemmaUa1.lean": {
+  "sha256": "35ce31c64bf923558bc2c8d7ce91a078e8e135adb6f10c0652c5350cb430c454",
+  "bytes": 16749
+ },
+ "Compose.lean": {
+  "sha256": "4ef4027a25046ec34dc256eb046be0b41e1e1702ba69821eaace6d78b3e9704d",
+  "bytes": 10071
+ }
+}
+-- code/numerics/lean_certs/gen_estar_2c.py --params 1.1 --lean-dir <data>/results_big/faz5_const44/20261127-164331/regress_v11/lean --ref <data>/results_big/faz5_const44/20261127-164331/regress_v11/box/cert_python.json --bounds <data>/results_big/faz5_const44/20261127-164331/regress_v11/gen/bounds.json --out <data>/results_big/faz5_const44/20261127-164331/regress_v11/box --seed 0
+forms: {'B1': ('-1/100', 'BoxEstar (step 2b)'), 'B2': ('-67/50', 'own (floor2 - 0.01)'), 'B3': ('-16/25', 'BoxEstar (step 2b)'), 'B4': ('-153/100', 'BoxEstar (step 2b)'), 'B5': ('9/25', 'BoxEstar (step 2b)'), 'B6': ('-49/50', 'BoxEstar (step 2b)'), 'B7': ('98/25', 'BoxEstar (step 2b)'), 'B8': ('253/100', 'own (floor2 - 0.01)'), 'B9': ('253/100', 'BoxEstar (step 2b)'), 'B10': ('333/100', 'own (floor2 - 0.01)'), 'B11': ('98/25', 'BoxEstar (step 2b)'), 'M1': ('-3/20', 'BoxEstar (step 2b)'), 'M2': ('1173/100', 'own (floor2 - 0.01)'), 'M3': ('1339/100', 'BoxEstar (step 2b)'), 'M4': ('198/25', 'BoxEstar (step 2b)'), 'M5': ('218/25', 'own (floor2 - 0.01)'), 'M8': ('47/100', 'BoxEstar (step 2b)'), 'M9': ('941/50', 'BoxEstar (step 2b)'), 'M11': ('71/20', 'own (floor2 - 0.01)'), 'M12': ('-83/100', 'BoxEstar (step 2b)'), 'M13': ('1541/100', 'BoxEstar (step 2b)'), 'M14': ('981/50', 'BoxEstar (step 2b)'), 'M15': ('793/100', 'own (floor2 - 0.01)'), 'M16': ('1201/100', 'BoxEstar (step 2b)'), 'M17': ('653/100', 'BoxEstar (step 2b)'), 'M18': ('84/25', 'BoxEstar (step 2b)'), 'M19': ('1/50', 'BoxEstar (step 2b)'), 'M6': ('-6/5', 'by hand (weaker than step 2b)'), 'M7': ('-6/5', 'by hand (weaker than step 2b)'), 'M10': ('-153/100', 'by hand (weaker than step 2b)')}
+monomials: 46 {'s': 10, 'i': 13, 'JZn': 3, 'JHn': 15, 'B1n': 2, 'B2n': 3} min A7 margin: 0.0
+regression all_byte_identical True cert_python_equal True

@@ -1,0 +1,76 @@
+{
+ "coarse_source": "results/4d_C_A6sharp/20261127-153308/metrics.json -> A6sharp_extra.scenarios.composite_coarse_lemma",
+ "coarse_recomputed_C_upper": 4.351305165706913,
+ "coarse_reported_C_upper": 4.351305173415,
+ "coarse_note": "yeniden hesap a1, a0 icin metrics.json ust uclarini (nokta) kullanir; senaryo kosusu arb araliklarini kullanmisti -> kucuk fark beklenir (aralik genisligi)",
+ "lean_inputs_arb_C": [
+  4.353201092980863,
+  "[4.353201092980862997952183799732177 +/- 5.46e-34]"
+ ],
+ "transcription_check": {
+  "Kp": {
+   "dsl": 0.08661231704663838,
+   "C_4d": 0.08661231704663838,
+   "abs_diff_upper": 4.161787057955141e-36,
+   "overlap": true
+  },
+  "s": {
+   "dsl": 0.7593275002669935,
+   "C_4d": 0.7593275002669935,
+   "abs_diff_upper": 5.626370823395949e-36,
+   "overlap": true
+  },
+  "i": {
+   "dsl": 0.1343868552401619,
+   "C_4d": 0.1343868552401619,
+   "abs_diff_upper": 8.00546219019457e-37,
+   "overlap": true
+  },
+  "j": {
+   "dsl": 0.0009200306548361984,
+   "C_4d": 0.0009200306548361984,
+   "abs_diff_upper": 5.682623365901576e-38,
+   "overlap": true
+  },
+  "b": {
+   "dsl": 0.015019229007565681,
+   "C_4d": 0.015019229007565681,
+   "abs_diff_upper": 9.744207702051047e-37,
+   "overlap": true
+  },
+  "eta": {
+   "dsl": 1.0206425541410386e-05,
+   "C_4d": 1.0206425541410386e-05,
+   "abs_diff_upper": 1.9739593793878255e-40,
+   "overlap": true
+  },
+  "F2": {
+   "dsl": 2.2949727585395037,
+   "C_4d": 2.2949727585395037,
+   "abs_diff_upper": 2.0443417874217005e-35,
+   "overlap": true
+  }
+ },
+ "transcription_ok": true,
+ "lean_rounding_loss": 6.821370135412508e-10,
+ "dC_one_group_at_a_time_from_coarse": {
+  "a1 (Lemma U sertifikasi; kaba tol 1e-3 -> parcali teget)": -0.001510328671383121,
+  "c_Lambda (cL11): 1.709 -> 16": 6.709751652067553e-07,
+  "c_e: 0.18 -> 1": 1.2434497875801753e-14,
+  "c_Theta (J=6 + geometrik kuyruk)": 2.6645352591003757e-15,
+  "c_8b": -2.6645352591003757e-15,
+  "c_1/2 (sqrt p tabani 1e-9)": 1.1321610315917496e-11,
+  "c_T": -2.398081733190338e-14,
+  "c_g": -1.4210854715202004e-14,
+  "C2m (F2, eta)": -1.0700773600547109e-11,
+  "2b: n0D1 -> 2b degeri (a1 sabit, kaba)": -2.444785703659136e-06,
+  "2b: a0 -> 2b siniri": 0.0033639417899227197,
+  "2b: z0 -> 2b siniri": 4.4680403459729234e-05,
+  "2b: J10 -> 2b siniri (c_L11 Lean ust ucunda)": 1.3416912025832062e-10
+ },
+ "dC_total_arb_coarse_to_lean_inputs": 0.0018959272739502708,
+ "lean_certified_C_upper": 4.353201093663,
+ "margin_C_A_minus_lean_upper": 0.046798906337,
+ "prereg_budget_total": 0.048694826585,
+ "lean_minus_coarse_reported": 0.001895920248000671
+}

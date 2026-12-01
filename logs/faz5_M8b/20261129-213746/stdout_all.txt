@@ -1,0 +1,260 @@
+### k=1 Goldbach.Analytic.CurveSegment exit=0 seconds=23
+replaying Goldbach.Analytic.CurveSegment
+### k=2 Goldbach.Analytic.DigammaBound exit=0 seconds=24
+replaying Goldbach.Analytic.DigammaBound
+### k=3 Goldbach.Analytic.Farey exit=0 seconds=24
+replaying Goldbach.Analytic.Farey
+### k=4 Goldbach.Analytic.GammaDecay exit=0 seconds=24
+replaying Goldbach.Analytic.GammaDecay
+### k=5 Goldbach.Analytic.CahenMellin exit=0 seconds=24
+replaying Goldbach.Analytic.CahenMellin
+### k=6 Goldbach.Analytic.GammaParts exit=0 seconds=23
+replaying Goldbach.Analytic.GammaParts
+### k=7 Goldbach.Analytic.Landau exit=0 seconds=23
+replaying Goldbach.Analytic.Landau
+### k=8 Goldbach.Analytic.LemmaA9 exit=0 seconds=29
+replaying Goldbach.Analytic.LemmaA9
+### k=9 Goldbach.Analytic.LowerBoundL exit=0 seconds=24
+replaying Goldbach.Analytic.LowerBoundL
+### k=10 Goldbach.Analytic.AbelContinuation exit=0 seconds=24
+replaying Goldbach.Analytic.AbelContinuation
+### k=11 Goldbach.Analytic.Parseval exit=0 seconds=24
+replaying Goldbach.Analytic.Parseval
+### k=12 Goldbach.Analytic.RectResidue exit=0 seconds=26
+replaying Goldbach.Analytic.RectResidue
+### k=13 Goldbach.Analytic.ResiduePoles2 exit=0 seconds=26
+replaying Goldbach.Analytic.ResiduePoles2
+### k=14 Goldbach.Analytic.ZerosStrip exit=0 seconds=27
+replaying Goldbach.Analytic.ZerosStrip
+### k=15 Goldbach.Basic exit=0 seconds=33
+replaying Goldbach.Basic
+### k=16 Goldbach.Cert.BoxCore exit=0 seconds=32
+replaying Goldbach.Cert.BoxCore
+### k=17 Goldbach.Cert.BoxEstar exit=0 seconds=30
+replaying Goldbach.Cert.BoxEstar
+### k=18 Goldbach.Cert.BoxN0 exit=0 seconds=30
+replaying Goldbach.Cert.BoxN0
+### k=19 Goldbach.Cert.BoxLemmaU exit=0 seconds=31
+replaying Goldbach.Cert.BoxLemmaU
+### k=20 Goldbach.Analytic.LemmaEK exit=0 seconds=30
+replaying Goldbach.Analytic.LemmaEK
+### k=21 Goldbach.Cert.Enc exit=0 seconds=30
+replaying Goldbach.Cert.Enc
+### k=22 Goldbach.Cert.ListProd exit=0 seconds=30
+replaying Goldbach.Cert.ListProd
+### k=23 Goldbach.Cert.Primes10k exit=0 seconds=34
+replaying Goldbach.Cert.Primes10k
+### k=24 Goldbach.Cert.EulerProducts exit=0 seconds=34
+replaying Goldbach.Cert.EulerProducts
+### k=25 Goldbach.Cert.Prototype exit=0 seconds=30
+replaying Goldbach.Cert.Prototype
+### k=26 Goldbach.Cert.Quadrature exit=0 seconds=31
+replaying Goldbach.Cert.Quadrature
+### k=27 Goldbach.Cert.Series exit=0 seconds=31
+replaying Goldbach.Cert.Series
+### k=28 Goldbach.Cert.SharpDefs exit=0 seconds=30
+replaying Goldbach.Cert.SharpDefs
+### k=29 Goldbach.Cert.SharpBounds exit=0 seconds=31
+replaying Goldbach.Cert.SharpBounds
+### k=30 Goldbach.Cert.LemmaUa1 exit=0 seconds=31
+replaying Goldbach.Cert.LemmaUa1
+### k=31 Goldbach.Elementary.EulerMajorants exit=0 seconds=37
+replaying Goldbach.Elementary.EulerMajorants
+### k=32 Goldbach.Elementary.ArithSums exit=0 seconds=39
+replaying Goldbach.Elementary.ArithSums
+### k=33 Goldbach.Elementary.MuPhiLower exit=0 seconds=37
+replaying Goldbach.Elementary.MuPhiLower
+### k=34 Goldbach.Elementary.PrimePowers exit=0 seconds=37
+replaying Goldbach.Elementary.PrimePowers
+### k=35 Goldbach.Elementary.RhoMoments exit=0 seconds=37
+replaying Goldbach.Elementary.RhoMoments
+### k=36 Goldbach.Elementary.RhoMomentsAbel exit=0 seconds=37
+replaying Goldbach.Elementary.RhoMomentsAbel
+### k=37 Goldbach.Elementary.SingularSeries exit=0 seconds=37
+replaying Goldbach.Elementary.SingularSeries
+### k=38 Goldbach.Hypotheses exit=0 seconds=37
+replaying Goldbach.Hypotheses
+### k=39 Goldbach.Analytic.ZeroSets exit=0 seconds=36
+replaying Goldbach.Analytic.ZeroSets
+### k=40 Goldbach.Analytic.ExplicitPrereq exit=0 seconds=37
+replaying Goldbach.Analytic.ExplicitPrereq
+### k=41 Goldbach.Analytic.RightEdge exit=0 seconds=38
+replaying Goldbach.Analytic.RightEdge
+### k=42 Goldbach.Analytic.WindowCount exit=0 seconds=39
+replaying Goldbach.Analytic.WindowCount
+### k=43 Goldbach.Analytic.GoodHeights exit=0 seconds=38
+replaying Goldbach.Analytic.GoodHeights
+### k=44 Goldbach.Analytic.ExplicitFormula exit=0 seconds=38
+replaying Goldbach.Analytic.ExplicitFormula
+### k=45 Goldbach.Analytic.ExplicitFormulaGRH exit=0 seconds=37
+replaying Goldbach.Analytic.ExplicitFormulaGRH
+### k=46 Goldbach.Analytic.LeftEdge exit=0 seconds=36
+replaying Goldbach.Analytic.LeftEdge
+### k=47 Goldbach.Analytic.LeftEdgeExtra exit=0 seconds=36
+replaying Goldbach.Analytic.LeftEdgeExtra
+### k=48 Goldbach.SmallCheck exit=0 seconds=37
+replaying Goldbach.SmallCheck
+### k=49 Goldbach.TheoremA exit=0 seconds=36
+replaying Goldbach.TheoremA
+### k=50 Goldbach.Cert.Compose exit=0 seconds=37
+replaying Goldbach.Cert.Compose
+### k=51 Goldbach.Cert.Close2cBasic exit=0 seconds=37
+replaying Goldbach.Cert.Close2cBasic
+### k=52 Goldbach.Analytic.ZeroMajorants exit=0 seconds=37
+replaying Goldbach.Analytic.ZeroMajorants
+### k=53 Goldbach.Cert.EstarDefs exit=0 seconds=36
+replaying Goldbach.Cert.EstarDefs
+### k=54 Goldbach.Cert.EstarForms exit=0 seconds=38
+replaying Goldbach.Cert.EstarForms
+### k=55 Goldbach.Cert.EstarMono exit=0 seconds=42
+replaying Goldbach.Cert.EstarMono
+### k=56 Goldbach.Cert.Close2c exit=0 seconds=37
+replaying Goldbach.Cert.Close2c
+### k=57 Goldbach.Cert.Close2d exit=0 seconds=37
+replaying Goldbach.Cert.Close2d
+### k=58 Goldbach.Analytic.CertBridges exit=0 seconds=38
+replaying Goldbach.Analytic.CertBridges
+### k=59 Goldbach.Analytic.L11 exit=0 seconds=40
+replaying Goldbach.Analytic.L11
+### k=60 Goldbach.Analytic.ZeroSums exit=0 seconds=40
+replaying Goldbach.Analytic.ZeroSums
+### k=61 Goldbach.Analytic.Certified exit=0 seconds=39
+replaying Goldbach.Analytic.Certified
+### k=62 Goldbach.Analytic.GaussSums exit=0 seconds=39
+replaying Goldbach.Analytic.GaussSums
+### k=63 Goldbach.Analytic.GaussOrth exit=0 seconds=39
+replaying Goldbach.Analytic.GaussOrth
+### k=64 Goldbach.Analytic.M3bExtra exit=0 seconds=35
+replaying Goldbach.Analytic.M3bExtra
+### k=65 Goldbach.Analytic.ZetaConj exit=0 seconds=36
+replaying Goldbach.Analytic.ZetaConj
+### k=66 Goldbach.Analytic.ZeroMajorantsA6 exit=0 seconds=40
+replaying Goldbach.Analytic.ZeroMajorantsA6
+### k=67 Goldbach.Analytic.LemmaUAnalytic exit=0 seconds=38
+replaying Goldbach.Analytic.LemmaUAnalytic
+### k=68 Goldbach.Analytic.A8Jsharp exit=0 seconds=37
+replaying Goldbach.Analytic.A8Jsharp
+### k=69 Goldbach.Analytic.LowOrder exit=0 seconds=37
+replaying Goldbach.Analytic.LowOrder
+### k=70 Goldbach.Analytic.ThetaBound exit=0 seconds=37
+replaying Goldbach.Analytic.ThetaBound
+### k=71 Goldbach.Analytic.MajorArcs exit=0 seconds=37
+replaying Goldbach.Analytic.MajorArcs
+### k=72 Goldbach.Analytic.FourierBridge exit=0 seconds=37
+replaying Goldbach.Analytic.FourierBridge
+### k=73 Goldbach.Analytic.Laplace exit=0 seconds=37
+replaying Goldbach.Analytic.Laplace
+### k=74 Goldbach.Analytic.ParsevalP1 exit=0 seconds=38
+replaying Goldbach.Analytic.ParsevalP1
+### k=75 Goldbach.Analytic.CoreIntegrals exit=0 seconds=37
+replaying Goldbach.Analytic.CoreIntegrals
+### k=76 Goldbach.Analytic.ZeroSumsConj exit=0 seconds=37
+replaying Goldbach.Analytic.ZeroSumsConj
+### k=77 Goldbach.Analytic.ArcBound exit=0 seconds=38
+replaying Goldbach.Analytic.ArcBound
+### k=78 Goldbach.Analytic.CoreIntegralsA3 exit=0 seconds=38
+replaying Goldbach.Analytic.CoreIntegralsA3
+### k=79 Goldbach.Elementary.Chebyshev exit=0 seconds=37
+replaying Goldbach.Elementary.Chebyshev
+### k=80 Goldbach.Elementary.RamanujanSums exit=0 seconds=35
+replaying Goldbach.Elementary.RamanujanSums
+### k=81 Goldbach.Analytic.CoresA1 exit=0 seconds=36
+replaying Goldbach.Analytic.CoresA1
+### k=82 Goldbach.Analytic.VarBridges exit=0 seconds=36
+replaying Goldbach.Analytic.VarBridges
+### k=83 Goldbach.Analytic.VarP4c exit=0 seconds=36
+replaying Goldbach.Analytic.VarP4c
+### k=84 Goldbach.Analytic.VarAssembly exit=0 seconds=38
+replaying Goldbach.Analytic.VarAssembly
+### k=85 Goldbach.Analytic.VarP4b exit=0 seconds=37
+replaying Goldbach.Analytic.VarP4b
+### k=86 Goldbach.Analytic.VarP4bArith exit=0 seconds=37
+replaying Goldbach.Analytic.VarP4bArith
+### k=87 Goldbach.Analytic.VarP4bTcal exit=0 seconds=38
+replaying Goldbach.Analytic.VarP4bTcal
+### k=88 Goldbach.Analytic.VarP4b4 exit=0 seconds=36
+replaying Goldbach.Analytic.VarP4b4
+### k=89 Goldbach.Analytic.VarP4e exit=0 seconds=34
+replaying Goldbach.Analytic.VarP4e
+### k=90 Goldbach.Analytic.VarP4e3 exit=0 seconds=34
+replaying Goldbach.Analytic.VarP4e3
+### k=91 Goldbach.Analytic.VarP4a2 exit=0 seconds=37
+replaying Goldbach.Analytic.VarP4a2
+### k=92 Goldbach.Analytic.VarP4a45 exit=0 seconds=38
+replaying Goldbach.Analytic.VarP4a45
+### k=93 Goldbach.Analytic.VarImaj exit=0 seconds=36
+replaying Goldbach.Analytic.VarImaj
+### k=94 Goldbach.Analytic.VarP4a3 exit=0 seconds=36
+replaying Goldbach.Analytic.VarP4a3
+### k=95 Goldbach.Analytic.Montage exit=0 seconds=36
+replaying Goldbach.Analytic.Montage
+### k=96 Goldbach.Final exit=0 seconds=38
+replaying Goldbach.Final
+### k=97 Goldbach.Analytic.D1UsedAxioms exit=0 seconds=38
+replaying Goldbach.Analytic.D1UsedAxioms
+### k=98 Goldbach.Analytic.Faz14aAxioms exit=0 seconds=38
+replaying Goldbach.Analytic.Faz14aAxioms
+### k=99 Goldbach.Analytic.M1Axioms exit=0 seconds=31
+replaying Goldbach.Analytic.M1Axioms
+### k=100 Goldbach.Analytic.M2Axioms exit=0 seconds=38
+replaying Goldbach.Analytic.M2Axioms
+### k=101 Goldbach.Analytic.M3Axioms exit=0 seconds=37
+replaying Goldbach.Analytic.M3Axioms
+### k=102 Goldbach.Analytic.M3bAxioms exit=0 seconds=37
+replaying Goldbach.Analytic.M3bAxioms
+### k=103 Goldbach.Analytic.M4Axioms exit=0 seconds=35
+replaying Goldbach.Analytic.M4Axioms
+### k=104 Goldbach.Analytic.M5aAxioms exit=0 seconds=33
+replaying Goldbach.Analytic.M5aAxioms
+### k=105 Goldbach.Analytic.M5bAxioms exit=0 seconds=33
+replaying Goldbach.Analytic.M5bAxioms
+### k=106 Goldbach.Analytic.M5cAxioms exit=0 seconds=33
+replaying Goldbach.Analytic.M5cAxioms
+### k=107 Goldbach.Analytic.M5dAxioms exit=0 seconds=33
+replaying Goldbach.Analytic.M5dAxioms
+### k=108 Goldbach.Analytic.M5eAxioms exit=0 seconds=33
+replaying Goldbach.Analytic.M5eAxioms
+### k=109 Goldbach.Analytic.M7aAxioms exit=0 seconds=33
+replaying Goldbach.Analytic.M7aAxioms
+### k=110 Goldbach.Analytic.M7b2Axioms exit=0 seconds=33
+replaying Goldbach.Analytic.M7b2Axioms
+### k=111 Goldbach.Analytic.M7b3Axioms exit=0 seconds=33
+replaying Goldbach.Analytic.M7b3Axioms
+### k=112 Goldbach.Analytic.M7b4Axioms exit=0 seconds=32
+replaying Goldbach.Analytic.M7b4Axioms
+### k=113 Goldbach.Analytic.M7bAxioms exit=0 seconds=32
+replaying Goldbach.Analytic.M7bAxioms
+### k=114 Goldbach.Analytic.M7cAxioms exit=0 seconds=32
+replaying Goldbach.Analytic.M7cAxioms
+### k=115 Goldbach.Analytic.M7dAxioms exit=0 seconds=32
+replaying Goldbach.Analytic.M7dAxioms
+### k=116 Goldbach.Analytic.SmallAxioms exit=0 seconds=32
+replaying Goldbach.Analytic.SmallAxioms
+### k=117 Goldbach.Axioms exit=0 seconds=33
+replaying Goldbach.Axioms
+### k=118 Goldbach.AxiomsFaz5 exit=0 seconds=32
+replaying Goldbach.AxiomsFaz5
+### k=119 Goldbach.Cert.BoxAxioms exit=0 seconds=33
+replaying Goldbach.Cert.BoxAxioms
+### k=120 Goldbach.Cert.Const44Axioms exit=0 seconds=33
+replaying Goldbach.Cert.Const44Axioms
+### k=121 Goldbach.Cert.Step2aAxioms exit=0 seconds=32
+replaying Goldbach.Cert.Step2aAxioms
+### k=122 Goldbach.Cert.Step2cAxioms exit=0 seconds=32
+replaying Goldbach.Cert.Step2cAxioms
+### k=123 Goldbach.Cert.Step2dAxioms exit=0 seconds=32
+replaying Goldbach.Cert.Step2dAxioms
+### k=124 Goldbach.Elementary.M6aAxioms exit=0 seconds=33
+replaying Goldbach.Elementary.M6aAxioms
+### k=125 Goldbach.Elementary.M6bAxioms exit=0 seconds=33
+replaying Goldbach.Elementary.M6bAxioms
+### k=126 Goldbach.Elementary.M6cAxioms exit=0 seconds=34
+replaying Goldbach.Elementary.M6cAxioms
+### k=127 Goldbach.Elementary.Step3Axioms exit=0 seconds=32
+replaying Goldbach.Elementary.Step3Axioms
+### k=128 Goldbach.Analytic.M7eAxioms exit=0 seconds=33
+replaying Goldbach.Analytic.M7eAxioms
+### k=129 Goldbach exit=0 seconds=16
+replaying Goldbach (m8b_root_replay: single module, no prefix expansion)
+M8B_ROOT parts=1 imports=130 new_constants=0
+M8B_ROOT_OK Goldbach

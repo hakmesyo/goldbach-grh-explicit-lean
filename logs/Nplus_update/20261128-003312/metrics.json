@@ -1,0 +1,226 @@
+{
+ "experiment": "Nplus_update",
+ "seed": 0,
+ "definition_new": "N+_q(t) = max(0, P_q(max(t,5/7))) for every ell (definitions.md Surum 1.4 D1_used; Lean Cert/BoxN0.lean NplusD1)",
+ "definition_old": "0 if ell_q(max(t,5/7)) <= 1.567, else max(0, P_q(max(t,5/7)))",
+ "files_changed": {
+  "code/numerics/constants_4d_pre.py": {
+   "old_sha256": "b074941dd80ccdd32fc84a000bf1cdbdb4d654333f06744c02b052dcb1c8573f",
+   "new_sha256": "bb46e694eebc309fe4179bfa4c299b7eafa0eb5e29a3c6585407806fb3e6e3bb",
+   "old_lines": "248-253 (Nq)"
+  },
+  "code/numerics/independent/C_recheck.py": {
+   "old_sha256": "361fb39ec3b3ea67b3e4b2d400f7e3d741b4d86f421122f3a2b81c6685411e4a",
+   "new_sha256": "d15df91441fd00853ae78649600c2840da6a0110dd2a667ee7c61f1713b49c13",
+   "old_lines": "264-265 (r1_box), 277-278 (r1_point)"
+  },
+  "code/numerics/independent/C_recheck_A6sharp.py": {
+   "old_sha256": "67f7ae210570ca13657f92151923f5c1a188d9abdc688cc220d8dfbd8915fcba",
+   "new_sha256": "cffcaf1d22b595c07e350e0922591ff5e0cf51863fe467d1f65a2a70c509f0c9",
+   "old_lines": "295-296 (r1_box), 308-309 (r1_point)"
+  },
+  "code/numerics/independent2/C_isolated.py": {
+   "old_sha256": "bc3aa6104885887a2ea7c4e6ed29e13cf06e610b8b1cbd90f33894f92cfa404a",
+   "new_sha256": "5cfac3a92e31fcaaa6c54a4cac7cf3dfc0ddd2d8cfdbbe4fa67689d6d15c356a",
+   "old_lines": "290 (y0)"
+  }
+ },
+ "runs": {
+  "official": {
+   "program": "code/numerics/C_4d_A6sharp.py",
+   "out": "results/Nplus_update/20261128-003312/official",
+   "reference": "results/4d_C_A6sharp/20261127-153308",
+   "key_values_new": {
+    "C_interval": [
+     "1087071760781/250000000000",
+     "2174143521563/500000000000"
+    ],
+    "C_rational_upper": "2174143521563/500000000000",
+    "n0_D1_used": "372453/500000",
+    "n0_zeta_used": "3091053/500000",
+    "n0_D1_interval": [
+     "372452351031/500000000000",
+     "186226367311/250000000000"
+    ],
+    "n0_D1_argmax_logq_t": [
+     6.731905892784409,
+     1.1920928955078125e-06
+    ],
+    "a0_natural": [
+     "1857338686827/250000000000",
+     "7429354747309/1000000000000"
+    ],
+    "a1": [
+     "525335583131/1000000000000",
+     "131333895783/250000000000"
+    ],
+    "K_plus_star": [
+     "86525300209/1000000000000",
+     "8652530021/100000000000"
+    ],
+    "selected_parameters": {
+     "b": "207/50",
+     "lambda": "667/1250",
+     "kappa": "3773/10000",
+     "N_star": "64670000000000",
+     "X0": "4000000000000000000",
+     "P": 100000000,
+     "t0": "x^{3/2}",
+     "q1_t1_xstar": [
+      10000000000000,
+      20,
+      1000
+     ],
+     "t1_zeta": 20,
+     "n1": "1/pi",
+     "n0_D1": "372453/500000",
+     "n0_zeta": "3091053/500000"
+    },
+    "all_conditions_ok": true
+   },
+   "key_values_all_identical": true,
+   "n_substantive_leaf_diffs": 2,
+   "substantive_leaf_diffs": [
+    {
+     "path": "n0/n0_D1_box_iter",
+     "old": 26902,
+     "new": 26906
+    },
+    {
+     "path": "n0/n0_D1_nonfinite_forced_splits",
+     "old": 432,
+     "new": 434
+    }
+   ],
+   "note": "Yalniz dal-sinir sayaclari degisti (n0_D1_box_iter, n0_D1_nonfinite_forced_splits); diger 1472 yaprak ayni."
+  },
+  "recheck_A6sharp": {
+   "program": "code/numerics/independent/C_recheck_A6sharp.py",
+   "out": "results/Nplus_update/20261128-003312/recheck_A6sharp",
+   "reference": "results/paper_numbers_v4/20261127-174739/recheck",
+   "key_values_new": {
+    "C_upper": 4.348286286094128,
+    "C": {
+     "mid": 4.348286286094127,
+     "lower": 4.348286286094126,
+     "upper": 4.348286286094128,
+     "arb": "[4.3482862860941265499 +/- 1.06e-20]"
+    },
+    "n0_D1": {
+     "mid": 0.7449051644110525,
+     "lower": 0.7449051644110524,
+     "upper": 0.7449051644110526,
+     "arb": "[0.74490516441105242285 +/- 4.08e-21]"
+    },
+    "n0K_D1_upper": {
+     "mid": 0.7449051644110525,
+     "lower": 0.7449051644110524,
+     "upper": 0.7449051644110526,
+     "arb": "[0.74490516441105242285 +/- 4.08e-21]"
+    },
+    "n0_zeta": {
+     "mid": 6.182105878827883,
+     "lower": 6.182105878827882,
+     "upper": 6.182105878827884,
+     "arb": "[6.1821058788278836685 +/- 3.45e-20]"
+    },
+    "a0": {
+     "mid": 7.429354613427334,
+     "lower": 7.429354613427333,
+     "upper": 7.429354613427335,
+     "arb": "[7.4293546134273337741 +/- 3.45e-20]"
+    },
+    "a1": {
+     "mid": 0.5253355146961267,
+     "lower": 0.5253355146961266,
+     "upper": 0.5253355146961268,
+     "arb": "[0.52533551469612668730 +/- 2.54e-21]"
+    },
+    "K_plus_star": {
+     "mid": 0.08652528439748573,
+     "lower": 0.08652528439748572,
+     "upper": 0.08652528439748575,
+     "arb": "[0.086525284397485732920 +/- 3.11e-22]"
+    },
+    "n0K_D1_argmax_logq_t": [
+     6.731836744120406,
+     1.1920928955078125e-07
+    ],
+    "n0K_bb_iterations": 77177
+   },
+   "key_values_all_identical": true,
+   "n_substantive_leaf_diffs": 0
+  },
+  "C_isolated": {
+   "program": "code/numerics/independent2/C_isolated.py",
+   "out": "results/C_isolated/20261128-004312",
+   "reference": "results/C_isolated/20261127-181248",
+   "C_upper_primary_table_n0": "4.3482870422423011034",
+   "C_upper_primary_identical": true,
+   "table_n0_identical": true,
+   "computed_n0_identical": false,
+   "computed_n0_n0D1_upper_old": "0.74490512378039580502",
+   "computed_n0_n0D1_upper_new": "0.74490512378039150582",
+   "computed_n0_C_upper_old": "4.3482862513252495513",
+   "computed_n0_C_upper_new": "4.3482862513252458861",
+   "n_substantive_leaf_diffs": 79,
+   "note": "Birincil sonuc (Tablo n0 rasyonelleri) ayni. Ikincil 'computed_n0' tanisi: arama alani log 3'ten basladigi icin dal-sinir baslangic izgarasi degisti; n0^D1 titiz ust ucu 4.30e-15 kucuk, C ust ucu 3.67e-15 kucuk. argmax ayni bolgede (y ~ 6.73). Eski deger eski N+ ile (q < 11.09 bolgesi atlanarak) hesaplanmisti."
+  },
+  "C_recheck_v11": {
+   "program": "code/numerics/independent/C_recheck.py",
+   "out": "results/4d_C_recheck/20261128-004436",
+   "reference": "results/4d_C_recheck/20261126-223550",
+   "key_values_new": {
+    "C_upper": 5.122194128351425,
+    "C": {
+     "mid": 5.122194128351424,
+     "lower": 5.122194128351423,
+     "upper": 5.122194128351425,
+     "arb": "[5.1221941283514242069 +/- 2.56e-20]"
+    },
+    "n0_D1": {
+     "mid": 0.7449051644110525,
+     "lower": 0.7449051644110524,
+     "upper": 0.7449051644110526,
+     "arb": "[0.74490516441105242285 +/- 4.08e-21]"
+    },
+    "n0K_D1_upper": {
+     "mid": 0.7449051644110525,
+     "lower": 0.7449051644110524,
+     "upper": 0.7449051644110526,
+     "arb": "[0.74490516441105242285 +/- 4.08e-21]"
+    },
+    "n0_zeta": {
+     "mid": 6.182105878827883,
+     "lower": 6.182105878827882,
+     "upper": 6.182105878827884,
+     "arb": "[6.1821058788278836685 +/- 3.45e-20]"
+    },
+    "a0": {
+     "mid": 10.275620300067663,
+     "lower": 10.275620300067661,
+     "upper": 10.275620300067665,
+     "arb": "[10.275620300067663860 +/- 4.94e-19]"
+    },
+    "a1": {
+     "mid": 0.5154570044707784,
+     "lower": 0.5154570044707782,
+     "upper": 0.5154570044707785,
+     "arb": "[0.51545700447077838568 +/- 3.85e-21]"
+    },
+    "n0K_D1_argmax_logq_t": [
+     6.731836744120406,
+     1.1920928955078125e-07
+    ],
+    "n0K_bb_iterations": 77177
+   },
+   "key_values_all_identical": true,
+   "n_substantive_leaf_diffs": 0,
+   "note": "Eski Surum 1.1 (kappa=937/2000) bagimsiz programi; yalniz regresyon."
+  }
+ },
+ "official_C_n0_a0_unchanged": true,
+ "all_C_values_unchanged_primary": true,
+ "compare_detail": "results/Nplus_update/20261128-003312/compare.json",
+ "status": "tam koşu"
+}

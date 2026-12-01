@@ -1,0 +1,107 @@
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.TheoremA_used found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.CorollaryC_used found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Elementary.theoremA_used_of_propKstar found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Elementary.corollaryC_used_of_propKstar found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Elementary.PropKstar_analytic found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Elementary.PropKstar_sharp found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Elementary.propKstar_of_sharp found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.summable_Zchi found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.corollaryC_used_of_theoremA_used found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.theoremA_used_iff found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.D1_two_sided found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.D1_upper found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.lemmaW3_gt_one found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.lemmaW3 found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.zeroCountL_le_NplusD1_branch found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.zeroCountL_le_NplusD1 found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.zeroCountL_le_growth found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_zeroSum_le found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.Zchi_le_Zplusq found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.Zchi_le_Zhat found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_one_le_Zhat found=true bmor=false used=true l11=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_one_le_Rcal found=true bmor=false used=true l11=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_one_le_R1 found=true bmor=false used=true l11=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_le_Zhat found=true bmor=false used=true l11=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_le_Rcal found=true bmor=false used=true l11=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.explicit_formula_of_L11_statement found=true bmor=false used=true l11=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.R0_one_eq_of_L11_statement found=true bmor=false used=true l11=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_one_le_cert found=true bmor=false used=true l11=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_one_le_cert_q1 found=true bmor=false used=true l11=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.explicit_formula_of_inputs found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.summable_zeroTerm found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.explicit_formula found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.R0_one_eq found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.signedWindow_count_le found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.bigWindow_count_le found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.lemmaHprime_sign found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.lemmaHprime found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.explicit_formula_of_L11 found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_one_le found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_le found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.R0_one_eq_of_L11 found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.explicit_formula_certified found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.R0_one_eq_certified found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_one_le_cert_certified found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_one_le_cert_q1_certified found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_one_le_Zhat_certified found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_one_le_Rcal_certified found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_le_Rcal_certified found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_one_le_R1_certified found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.norm_R0_le_Zhat_certified found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.TheoremA_final found=true bmor=true used=false l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.CorollaryC_final found=true bmor=true used=false l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Elementary.theoremA_of_propKstar found=true bmor=true used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Elementary.corollaryC_of_propKstar found=true bmor=true used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.D1_BMOR_imp_D1_used found=true bmor=true used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.theoremA_final_iff found=true bmor=true used=false l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.corollaryC_of_theoremA found=true bmor=true used=false l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.theoremA_final_of_used found=true bmor=true used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.corollaryC_final_of_used found=true bmor=true used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.zeroMult_one_conj found=true bmor=false used=false l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.achi_one_eq_Zchi found=true bmor=false used=false l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.LowOrder.propKstar_analytic_holds found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.LowOrder.theoremA_used_holds found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPCHECK Goldbach.Analytic.LowOrder.corollaryC_used_holds found=true bmor=false used=true l11=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.TheoremA_used found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.CorollaryC_used found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Elementary.theoremA_used_of_propKstar found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Elementary.corollaryC_used_of_propKstar found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.corollaryC_used_of_theoremA_used found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.summable_Zchi found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.explicit_formula_certified found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.R0_one_eq_certified found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.norm_R0_one_le_cert_certified found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.norm_R0_one_le_cert_q1_certified found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.norm_R0_one_le_Zhat_certified found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.norm_R0_one_le_Rcal_certified found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.norm_R0_le_Rcal_certified found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.norm_R0_one_le_R1_certified found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.norm_R0_le_Zhat_certified found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Elementary.theoremA_of_propKstar found=true bmor=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.LowOrder.propKstar_analytic_holds found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.LowOrder.theoremA_used_holds found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: DEEPCHECK Goldbach.Analytic.LowOrder.corollaryC_used_holds found=true bmor=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: ALLBMOR Goldbach.CorollaryC_final
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: ALLBMOR Goldbach.D1_BMOR_imp_D1_used
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: ALLBMOR Goldbach.Elementary.corollaryC_of_propKstar
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: ALLBMOR Goldbach.Elementary.theoremA_of_propKstar
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: ALLBMOR Goldbach.TheoremA_final
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: ALLBMOR Goldbach.corollaryC_final_of_used
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: ALLBMOR Goldbach.corollaryC_of_theoremA
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: ALLBMOR Goldbach.theoremA_final_iff
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: ALLBMOR Goldbach.theoremA_final_of_used
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: ALLBMOR_COUNT 9
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: COE instCoeD1BMORD1used found=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: STMTEQ Goldbach.TheoremA_used ok=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: STMTEQ Goldbach.CorollaryC_used ok=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: STMTEQ_NEG Goldbach.TheoremA_used~Goldbach.CorollaryC_final ok=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: BRIDGE_TYPE ok=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: BINDERS Goldbach.Cert.Sharp.C_le_C_A n=0
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: TYPECONST Goldbach.Analytic.LowOrder.propKstar_analytic_holds Goldbach.Elementary.PropKstar_analytic ok=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: TYPECONST Goldbach.Analytic.LowOrder.theoremA_used_holds Goldbach.TheoremA_used ok=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: TYPECONST Goldbach.Analytic.LowOrder.corollaryC_used_holds Goldbach.CorollaryC_used ok=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: PKCHECK Goldbach.Analytic.LowOrder.theoremA_used_holds found=true pk=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: PKCHECK Goldbach.Analytic.LowOrder.corollaryC_used_holds found=true pk=false
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: PKCHECK Goldbach.Elementary.theoremA_used_of_propKstar found=true pk=true
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPS Goldbach.Analytic.LowOrder.theoremA_used_holds [Goldbach.GRHHyp, Goldbach.D1_used, Goldbach.D2_BW]
+info: Goldbach/Analytic/M7eAxioms.lean:248:0: HYPS Goldbach.Analytic.LowOrder.corollaryC_used_holds [Goldbach.GRHHyp, Goldbach.D1_used, Goldbach.D2_BW, Goldbach.BinaryGoldbachUpTo]

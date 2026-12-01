@@ -1,0 +1,2 @@
+cwd: <project>
+command: <data>/venv/Scripts/python.exe -B code/scripts/m8c_prov_outside.py <data>/results_big/faz5_M8c/20261129-234328/packages_olean_sha256.tsv results/faz5_M8c/20261129-234328/provenance_summary.json results/faz5_M8c_prov_outside/20261130-124403   (2026-11-30 12:44:03)

@@ -1,0 +1,508 @@
+{
+ "experiment": "faz5_M8pre",
+ "run_dir": "<project>/results/faz5_M8pre/20261129-201936",
+ "inputs_dir": "<project>/results/faz5_M8pre/20261129-201936",
+ "seed": 0,
+ "build_exit_code": 0,
+ "build_seconds": 665,
+ "total_seconds": 722,
+ "build_error_lines": 0,
+ "forbidden_code_only": {
+  "n_files": 134,
+  "library_hits": [],
+  "pilot_hits_info": 0
+ },
+ "c_comment_only": {
+  "Goldbach/TheoremA.lean": {
+   "changed_bytes": true,
+   "diff_lines": 26,
+   "code_tokens_identical": true,
+   "sha256_before": "a6055ee9fcc459e9d12f7d12850cad5e2eec42a79066588dcf78473b04c2324e",
+   "sha256_after": "c6590728a772842cf27e06bb83e5b489b7be882e2bf556a41673b558a575aab4"
+  },
+  "Goldbach/Elementary/Chebyshev.lean": {
+   "changed_bytes": true,
+   "diff_lines": 14,
+   "code_tokens_identical": true,
+   "sha256_before": "f0b6855867992edfca3df8273318b521d89b7a3b853d2f4b7a46839c546882dc",
+   "sha256_after": "2c529ecdc78cfce45a0c1d5a9678326607b1bab732391c68b0e0de4c511f5b75"
+  },
+  "Goldbach/Analytic/GaussSums.lean": {
+   "changed_bytes": true,
+   "diff_lines": 2,
+   "code_tokens_identical": true,
+   "sha256_before": "96ba953bf95afa01d24d55eb035a0e43e478bc10ea246ba44eb568e45eb66512",
+   "sha256_after": "4a699a7e8f1aa377b6c75310f8c02589be21e2f17c68b860644f0682409d412a"
+  },
+  "Goldbach/Analytic/VarAssembly.lean": {
+   "changed_bytes": true,
+   "diff_lines": 36,
+   "code_tokens_identical": true,
+   "sha256_before": "4b4870ff832d5737c7909a101aae53b3c1b5c4269d7e23c869aff8421649d3af",
+   "sha256_after": "6a0ad6b56cc87a6ce402e6321654d2b38cdc50dbb4367da8f2bb0a035aed422c"
+  },
+  "Goldbach/Analytic/VarBridges.lean": {
+   "changed_bytes": true,
+   "diff_lines": 10,
+   "code_tokens_identical": true,
+   "sha256_before": "a32341a92c13d6c896e46bb3c5b9585bb0a25abc92793df08532776aaa1b0691",
+   "sha256_after": "a7c335c26eb12d613032e4a52a75de01d9e3fcb6bbf4e02ee616a03cb74de7a5"
+  },
+  "Goldbach/Analytic/VarP4c.lean": {
+   "changed_bytes": true,
+   "diff_lines": 20,
+   "code_tokens_identical": true,
+   "sha256_before": "bd4e2bcbd1e20f58cbd04a9d2831359410feef8c37c51a7788f2dad9191e239e",
+   "sha256_after": "aba5156cba85c27a427232808c3d0173bf48fe962844d4638cd6cf48ef9dad05"
+  },
+  "Goldbach/Analytic/VarP4b.lean": {
+   "changed_bytes": true,
+   "diff_lines": 20,
+   "code_tokens_identical": true,
+   "sha256_before": "f6cddb220cc9a746969f90a38329fe8f550546e46371d75b876ebcc00262e6e1",
+   "sha256_after": "02722e30c3e8afeb19785fbacfba3e7ef4e6106b9236ac198d2feefdf5cd0183"
+  },
+  "Goldbach/Analytic/VarP4bArith.lean": {
+   "changed_bytes": true,
+   "diff_lines": 10,
+   "code_tokens_identical": true,
+   "sha256_before": "70ad32c43056f8b25ea842321b62fb433f66b99d379289eb548982398d72338b",
+   "sha256_after": "bb6d0a7a9d837a5520656a22775c5773ee25a8f31df03f85b5f9d990f3303bd4"
+  },
+  "Goldbach/Analytic/VarP4e.lean": {
+   "changed_bytes": true,
+   "diff_lines": 24,
+   "code_tokens_identical": true,
+   "sha256_before": "d14556c2c1bf6eb5750ece4ad0bed7ebc2df8b7363258b5f169b8e9929dc7baa",
+   "sha256_after": "839309c38832194b8efb2a1e0dff0848adf2cbfb9627c9791da8ee9e67133a7f"
+  },
+  "Goldbach/Analytic/VarP4e3.lean": {
+   "changed_bytes": true,
+   "diff_lines": 24,
+   "code_tokens_identical": true,
+   "sha256_before": "f5ae0776d2ba222d0b89820feca2a4d443c5c4fe95437eecda0312e60335fdd2",
+   "sha256_after": "d06dd99057a0898e70fea2f0fbcbc8476c5c0f3bb93b04198608c00aa481f3ed"
+  },
+  "Goldbach/Analytic/VarP4a2.lean": {
+   "changed_bytes": true,
+   "diff_lines": 14,
+   "code_tokens_identical": true,
+   "sha256_before": "8720eaa534dc330fe08aabf87789f406202ce05da3de41095bb24d99a7d929ed",
+   "sha256_after": "e3a394f8363bf97efc3890ff405cce0adbd99b847ef5d30eb24e5d96bcbe288b"
+  },
+  "Goldbach/Analytic/VarP4a45.lean": {
+   "changed_bytes": true,
+   "diff_lines": 20,
+   "code_tokens_identical": true,
+   "sha256_before": "3f7eb87661d466ec65fc23835c01f71f4d0ad9d2f1252b7de552c9baa2f1106c",
+   "sha256_after": "488702ac911e67f9b9ef2eff7b2e6b9c29cf0e87e10c516b36aadecaec396aff"
+  },
+  "Goldbach/Analytic/VarImaj.lean": {
+   "changed_bytes": true,
+   "diff_lines": 24,
+   "code_tokens_identical": true,
+   "sha256_before": "8c71ba39f08b11c87c39d7650a557f71bf9302ab06c3be34ff4e42bee8ef74fe",
+   "sha256_after": "e0f54d41142e7cd742fb2faaa3d4e461989d08bce21990373e41154310453162"
+  },
+  "Goldbach/Analytic/VarP4a3.lean": {
+   "changed_bytes": true,
+   "diff_lines": 18,
+   "code_tokens_identical": true,
+   "sha256_before": "3cac1de1d18d323590f8bff5704af69ad21e005daeef422b3df4b16770bf2b4d",
+   "sha256_after": "4050fd6832cf5c782ae99c5bf78277776e182527d0a2846f3d6c7d02aea552f7"
+  },
+  "Goldbach/Analytic/Montage.lean": {
+   "changed_bytes": true,
+   "diff_lines": 8,
+   "code_tokens_identical": true,
+   "sha256_before": "1137a1eb7ca8d0721d3eff9139aa8f8103507e824c25738f68cc8d595d8eb3d3",
+   "sha256_after": "8870e1425f448b54fb4b1b224847214d8da705baff45550ba2b22f63c8885a63"
+  },
+  "Goldbach/Analytic/M7eAxioms.lean": {
+   "changed_bytes": true,
+   "diff_lines": 2,
+   "code_tokens_identical": true,
+   "sha256_before": "2aa48702abf78534f77420bc2dff975ee1559671a46803861d7264435ebad31d",
+   "sha256_after": "eec137abbf14659d400e0dfd4764636e2476fab937961d7952c1c81f2033b7f2"
+  },
+  "Goldbach/Analytic/CoreIntegrals.lean": {
+   "changed_bytes": true,
+   "diff_lines": 20,
+   "code_tokens_identical": true,
+   "sha256_before": "9d22e2f0348fed8478d989c93c194a4cade462be4f230d555f748561995d0cfd",
+   "sha256_after": "c8ecc3a308128d1b814a4e018475edd1b2775aeb86ceca959b4e34d9873c15eb"
+  },
+  "Goldbach/Analytic/ParsevalP1.lean": {
+   "changed_bytes": true,
+   "diff_lines": 4,
+   "code_tokens_identical": true,
+   "sha256_before": "e50e28db34a34946c93869698bb9a14e2831d0bd8bc64488449cbe23ac834c28",
+   "sha256_after": "7d083c816e2e0e176bfb58fdb57859f44746ff4818f5c0471e918bc0c1d43bd1"
+  },
+  "Goldbach/Cert/Close2c.lean": {
+   "changed_bytes": true,
+   "diff_lines": 6,
+   "code_tokens_identical": true,
+   "sha256_before": "f2fcd64a4a1d1417d9ac9aa6086a07e197b0d382d62b2c6bcc6d08618ce3a507",
+   "sha256_after": "c4d9f856e6c34f9b8df6cc0a303e1fd20a411a21ffa35696cc07c24d9da68b6c"
+  },
+  "Goldbach/Cert/Close2d.lean": {
+   "changed_bytes": true,
+   "diff_lines": 12,
+   "code_tokens_identical": true,
+   "sha256_before": "354143cda07c44374faf517b96850dd4d89243d26c4c8df6dcb620cd017046ca",
+   "sha256_after": "475f01faec1cf70d4672aceb3d74614f2e1bf54443e82ba1a5e668aa96465f36"
+  }
+ },
+ "c_code_changed_files_info": {
+  "Goldbach/Analytic/VarP4bTcal.lean": {
+   "changed_bytes": true,
+   "diff_lines": 26,
+   "code_tokens_identical": false,
+   "sha256_before": "0f66772b83690da15ea787d9ee2930d6d76667de041225997d69a542bf8f7371",
+   "sha256_after": "780c7e6dadb8e14f883617a627a39a9a2005f4454bc574ad80fdd67e9c75b41e"
+  },
+  "Goldbach/Analytic/VarP4b4.lean": {
+   "changed_bytes": true,
+   "diff_lines": 51,
+   "code_tokens_identical": false,
+   "sha256_before": "720bd88dee4ad1af1c401f2240be4e4b461968f251a6bc8354624354074afc68",
+   "sha256_after": "84864efbc7b74f02bf02f783fe3f5e02b553aa026dc8c102a0fce137d9bb4d59"
+  },
+  "Goldbach.lean": {
+   "changed_bytes": true,
+   "diff_lines": 1,
+   "code_tokens_identical": false,
+   "sha256_before": "55aaa7f5deae311cb63b96a17d08b47e26c346719d16e395adb15c79493b5eb3",
+   "sha256_after": "680049584f17f8a0133848240046f4a4a936d30f6dc295140a66180949c345f5"
+  }
+ },
+ "d_main_names": {
+  "Goldbach.TheoremA_used": {
+   "before": "def 3944470172 1759835419 Goldbach.TheoremA",
+   "after": "def 3944470172 1759835419 Goldbach.TheoremA",
+   "identical": true
+  },
+  "Goldbach.CorollaryC_used": {
+   "before": "def 3944470172 2042195079 Goldbach.TheoremA",
+   "after": "def 3944470172 2042195079 Goldbach.TheoremA",
+   "identical": true
+  },
+  "Goldbach.GRHHyp": {
+   "before": "def 3944470172 477688120 Goldbach.Basic",
+   "after": "def 3944470172 477688120 Goldbach.Basic",
+   "identical": true
+  },
+  "Goldbach.D1_used": {
+   "before": "def 3944470172 4182806689 Goldbach.Hypotheses",
+   "after": "def 3944470172 4182806689 Goldbach.Hypotheses",
+   "identical": true
+  },
+  "Goldbach.D2_BW": {
+   "before": "def 3944470172 653081802 Goldbach.Hypotheses",
+   "after": "def 3944470172 653081802 Goldbach.Hypotheses",
+   "identical": true
+  },
+  "Goldbach.D1_BMOR": {
+   "before": "def 3944470172 1154294736 Goldbach.Hypotheses",
+   "after": "def 3944470172 1154294736 Goldbach.Hypotheses",
+   "identical": true
+  },
+  "Goldbach.E": {
+   "before": "def 2546708756 2859222240 Goldbach.Basic",
+   "after": "def 2546708756 2859222240 Goldbach.Basic",
+   "identical": true
+  },
+  "Goldbach.Elementary.PropKstar_analytic": {
+   "before": "def 3944470172 3812206542 Goldbach.Elementary.Chebyshev",
+   "after": "def 3944470172 3812206542 Goldbach.Elementary.Chebyshev",
+   "identical": true
+  },
+  "Goldbach.C_A": {
+   "before": "def 4024430794 302283692 Goldbach.TheoremA",
+   "after": "def 4024430794 302283692 Goldbach.TheoremA",
+   "identical": true
+  },
+  "Goldbach.X0_A": {
+   "before": "def 421340980 3429807603 Goldbach.TheoremA",
+   "after": "def 421340980 3429807603 Goldbach.TheoremA",
+   "identical": true
+  },
+  "Goldbach.Analytic.LowOrder.theoremA_used_holds": {
+   "before": "thm 2790315782 277933636 Goldbach.Analytic.Montage",
+   "after": "thm 2790315782 277933636 Goldbach.Analytic.Montage",
+   "identical": true
+  },
+  "Goldbach.Analytic.LowOrder.corollaryC_used_holds": {
+   "before": "thm 1783191719 2668035673 Goldbach.Analytic.Montage",
+   "after": "thm 1783191719 2668035673 Goldbach.Analytic.Montage",
+   "identical": true
+  },
+  "Goldbach.Analytic.LowOrder.propKstar_analytic_holds": {
+   "before": "thm 1581447375 2659134543 Goldbach.Analytic.Montage",
+   "after": "thm 1581447375 2659134543 Goldbach.Analytic.Montage",
+   "identical": true
+  }
+ },
+ "d_signatures_identical": true,
+ "e_decl_dump": {
+  "n_before": 5491,
+  "n_after": 5493,
+  "changed": [
+   "Goldbach.Analytic.LowOrder.norm_Tcal_le_cert",
+   "Goldbach.Analytic.LowOrder.norm_Tcal_le_cert_nohyp",
+   "Goldbach.Analytic.LowOrder.varpi_nonneg"
+  ],
+  "added": [
+   "Goldbach.Final.final_corollaryC",
+   "Goldbach.Final.final_theoremA"
+  ],
+  "removed": [],
+  "outside_allowed_modules": [],
+  "norm_Tcal_le_cert_type_changed": true,
+  "norm_Tcal_le_cert_check_has_hvp": false,
+  "norm_Tcal_le_cert_check_found": true,
+  "norm_Tcal_le_cert_nohyp_type_same": true
+ },
+ "f_final": {
+  "Goldbach.Final.final_theoremA": {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "goldbach_consts_in_type": [
+    "Goldbach.D1_used",
+    "Goldbach.D2_BW",
+    "Goldbach.E",
+    "Goldbach.GRHHyp"
+   ],
+   "expected_consts": [
+    "Goldbach.D1_used",
+    "Goldbach.D2_BW",
+    "Goldbach.E",
+    "Goldbach.GRHHyp"
+   ],
+   "defeq_with_used_statement": "true",
+   "ok": true
+  },
+  "Goldbach.Final.final_corollaryC": {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "goldbach_consts_in_type": [
+    "Goldbach.BinaryGoldbachUpTo",
+    "Goldbach.D1_used",
+    "Goldbach.D2_BW",
+    "Goldbach.E",
+    "Goldbach.GRHHyp"
+   ],
+   "expected_consts": [
+    "Goldbach.BinaryGoldbachUpTo",
+    "Goldbach.D1_used",
+    "Goldbach.D2_BW",
+    "Goldbach.E",
+    "Goldbach.GRHHyp"
+   ],
+   "defeq_with_used_statement": "true",
+   "ok": true
+  }
+ },
+ "g_regression": {
+  "n_print_axioms_now": 1767,
+  "all_standard": true,
+  "nonstandard": {},
+  "n_compared_with_m7e": 12,
+  "differs_from_m7e": [],
+  "n_meta_now": 107,
+  "n_meta_m7e": 107,
+  "meta_identical_to_m7e": true,
+  "meta_only_now": [],
+  "meta_only_m7e": []
+ },
+ "h_protocol": {
+  "n_tree_start": 147,
+  "n_tree_end": 147,
+  "tree_identical": true,
+  "new_files": [],
+  "removed_files": [],
+  "changed_files": [],
+  "prereg_sha_ok": true,
+  "addendum_start": "absent",
+  "addendum_end": "absent"
+ },
+ "criteria": {
+  "a_build": true,
+  "b_forbidden": true,
+  "c_comment_only": true,
+  "d_main_names": true,
+  "e_decl_dump": true,
+  "f_final": true,
+  "g_regression": true,
+  "h_protocol": true,
+  "i_negative_test": true
+ },
+ "i_negative_test": {
+  "cases": {
+   "P": {
+    "target": null,
+    "criteria": {
+     "a_build": true,
+     "b_forbidden": true,
+     "c_comment_only": true,
+     "d_main_names": true,
+     "e_decl_dump": true,
+     "f_final": true,
+     "g_regression": true,
+     "h_protocol": true
+    },
+    "pass": true,
+    "source_dir": "<project>/code/lean"
+   },
+   "N1": {
+    "target": [
+     "d_main_names",
+     "e_decl_dump"
+    ],
+    "criteria": {
+     "a_build": true,
+     "b_forbidden": true,
+     "c_comment_only": true,
+     "d_main_names": false,
+     "e_decl_dump": false,
+     "f_final": true,
+     "g_regression": true,
+     "h_protocol": true
+    },
+    "pass": true,
+    "source_dir": "<project>/code/lean"
+   },
+   "N2": {
+    "target": "c_comment_only",
+    "criteria": {
+     "a_build": true,
+     "b_forbidden": true,
+     "c_comment_only": false,
+     "d_main_names": true,
+     "e_decl_dump": true,
+     "f_final": true,
+     "g_regression": true,
+     "h_protocol": true
+    },
+    "pass": true,
+    "source_dir": "<data>/results_big/faz5_M8pre/20261129-194657/negtest_src/20261129-201936_rerun_N2"
+   },
+   "N3": {
+    "target": "f_final",
+    "criteria": {
+     "a_build": true,
+     "b_forbidden": true,
+     "c_comment_only": true,
+     "d_main_names": true,
+     "e_decl_dump": true,
+     "f_final": false,
+     "g_regression": true,
+     "h_protocol": true
+    },
+    "pass": true,
+    "source_dir": "<project>/code/lean"
+   },
+   "N4": {
+    "target": "e_decl_dump",
+    "criteria": {
+     "a_build": true,
+     "b_forbidden": true,
+     "c_comment_only": true,
+     "d_main_names": true,
+     "e_decl_dump": false,
+     "f_final": true,
+     "g_regression": true,
+     "h_protocol": true
+    },
+    "pass": true,
+    "source_dir": "<project>/code/lean"
+   },
+   "N5": {
+    "target": "h_protocol",
+    "criteria": {
+     "a_build": true,
+     "b_forbidden": true,
+     "c_comment_only": true,
+     "d_main_names": true,
+     "e_decl_dump": true,
+     "f_final": true,
+     "g_regression": true,
+     "h_protocol": false
+    },
+    "pass": true,
+    "source_dir": "<project>/code/lean"
+   },
+   "N6": {
+    "target": "h_protocol",
+    "criteria": {
+     "a_build": true,
+     "b_forbidden": true,
+     "c_comment_only": true,
+     "d_main_names": true,
+     "e_decl_dump": true,
+     "f_final": true,
+     "g_regression": true,
+     "h_protocol": false
+    },
+    "pass": true,
+    "source_dir": "<project>/code/lean"
+   },
+   "N7": {
+    "target": "h_protocol",
+    "criteria": {
+     "a_build": true,
+     "b_forbidden": true,
+     "c_comment_only": true,
+     "d_main_names": true,
+     "e_decl_dump": true,
+     "f_final": true,
+     "g_regression": true,
+     "h_protocol": false
+    },
+    "pass": true,
+    "source_dir": "<project>/code/lean"
+   },
+   "N8": {
+    "target": "g_regression",
+    "criteria": {
+     "a_build": true,
+     "b_forbidden": true,
+     "c_comment_only": true,
+     "d_main_names": true,
+     "e_decl_dump": true,
+     "f_final": true,
+     "g_regression": false,
+     "h_protocol": true
+    },
+    "pass": true,
+    "source_dir": "<project>/code/lean"
+   },
+   "N9": {
+    "target": "f_final",
+    "criteria": {
+     "a_build": true,
+     "b_forbidden": true,
+     "c_comment_only": true,
+     "d_main_names": true,
+     "e_decl_dump": true,
+     "f_final": false,
+     "g_regression": true,
+     "h_protocol": true
+    },
+    "pass": true,
+    "source_dir": "<project>/code/lean"
+   }
+  },
+  "n_cases": 10,
+  "n_pass": 10,
+  "all_pass": true
+ },
+ "all_success_criteria": true
+}

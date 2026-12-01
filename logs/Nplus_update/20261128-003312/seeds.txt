@@ -1,0 +1,1 @@
+seed 0 (tum programlar; hesaplar deterministik, rastgelelik yok, seed yalniz kaydedilir)

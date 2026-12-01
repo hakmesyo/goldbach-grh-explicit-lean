@@ -1,0 +1,20 @@
+D1_weaken_impact basladi 2026-11-27T23:14:52.318653 prec=120 args={'out': 'results/D1_weaken_impact/20261127-231447', 'progress': 'results/_progress/D1_weaken.txt', 'seed': 0, 'smoke': False}
+full cfg {'P': 100000000, 'M': 100000000, 'route': 'lemma', 'n': 200000, 'tol0': 1e-06, 'tolU': 1e-12}; coarse cfg {'P': 10000, 'M': 10000, 'route': 'cheb', 'n': 1000, 'tolU': 0.001}
+elek: 5761455 asal <= 100000000 (0.7 s)
+euler_and_clambda(100000000,100000000) 24.3s, pi(X) = 5761455
+z0 in [10.956 +/- 2.04e-4]; Delta_K4(0;14) in [10.956 +/- 2.04e-4]; J1(0) in [5.08 +/- 5.58e-3]; kuyruklar z:[4.271049245975271026725796175213714e-24 +/- 4.11e-58] j:[3.081026605499752073245407328087212e-28 +/- 6.54e-62]
+quad n=200000 1.6s
+build_K full 25.9s
+elek: 1229 asal <= 10000 (0.0 s)
+euler_and_clambda(10000,10000) 0.0s, pi(X) = 1229
+psi(10000) in [10013.3966932631147837203245944702 +/- 2.22e-29]; prime powers 1280; 0.0s
+z0 in [11.0 +/- 0.0742]; Delta_K4(0;14) in [11.0 +/- 0.0742]; J1(0) in [5e+0 +/- 0.287]; kuyruklar z:[4.271049245975271026725796175213714e-24 +/- 4.11e-58] j:[3.081731990022308543391370095312433e-28 +/- 4.86e-62]
+quad n=1000 0.0s
+n0 tol=1e-06: D1 372453/500000 z 3091053/500000 boxes [{'sup': 'sup_box_2d', 'splits': 26902, 'leaves': 26903, 'boxes_evaluated': 53806}, {'sup': 'sup_1d', 'splits': 427, 'leaves': 428, 'boxes_evaluated': 855}, {'sup': 'sup_1d', 'splits': 3, 'leaves': 4, 'boxes_evaluated': 7}] (1.2s)
+[V0] n0D1 372453/500000 in [0.744905 +/- 4.70e-7] active box argmax (6.731905892784409, 1.1920928955078125e-06); C full 2174143521563/500000000000 (cond ok True)
+n0 tol=1e-06: D1 372453/500000 z 3091053/500000 boxes [{'sup': 'sup_box_2d', 'splits': 26906, 'leaves': 26907, 'boxes_evaluated': 53814}, {'sup': 'sup_1d', 'splits': 427, 'leaves': 428, 'boxes_evaluated': 855}, {'sup': 'sup_1d', 'splits': 3, 'leaves': 4, 'boxes_evaluated': 7}] (1.2s)
+[V1] n0D1 372453/500000 in [0.744905 +/- 4.70e-7] active box argmax (6.731905892784409, 1.1920928955078125e-06); C full 2174143521563/500000000000 (cond ok True)
+n0 tol=1e-06: D1 372453/500000 z 3091053/500000 boxes [{'sup': 'sup_box_2d', 'splits': 26906, 'leaves': 26907, 'boxes_evaluated': 53814}, {'sup': 'sup_1d', 'splits': 427, 'leaves': 428, 'boxes_evaluated': 855}, {'sup': 'sup_1d', 'splits': 3, 'leaves': 4, 'boxes_evaluated': 7}] (1.2s)
+[V2] n0D1 372453/500000 in [0.744905 +/- 4.70e-7] active box argmax (6.731905892784409, 1.1920928955078125e-06); C full 2174143521563/500000000000 (cond ok True)
+V0 regresyon: {'n0D1_matches': True, 'n0z_matches': True, 'C_full_matches': True, 'all': True}
+D1_weaken_impact bitti 2026-11-27T23:15:22.011711 (29.7s); durum: bitti

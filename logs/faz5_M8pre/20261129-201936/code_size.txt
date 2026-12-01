@@ -1,0 +1,6 @@
+M8pre: changed/new Lean source bytes / lines:
+  128  4406 Goldbach.lean
+   34  1788 Goldbach/Final.lean
+  260 14981 Goldbach/Analytic/VarP4bTcal.lean
+  362 18439 Goldbach/Analytic/VarP4b4.lean
+  784 39614 total

@@ -1,0 +1,5 @@
+cwd: <project>
+command: bash code/scripts/faz5_M8c_run.sh --run results/faz5_M8c/20261129-234328 --seed 0 --exp faz5_M8c    (2026-11-29 23:43:44)
+env: RUN_LIMIT_S=6900
+steps (each: separate process, sequential; raw outputs in <data>/results_big/faz5_M8c/20261129-234328/out): see log.txt and calls.txt
+memory: powershell -File code/scripts/mem_sampler.ps1 -IntervalMs 2000

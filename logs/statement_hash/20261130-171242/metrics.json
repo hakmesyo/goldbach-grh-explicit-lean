@@ -1,0 +1,19 @@
+{
+  "rule": "R1-R5 (code/scripts/statement_hash.py docstring)",
+  "statement_lean_path": "code/lean/Goldbach/Statement.lean",
+  "statement_lean_full_sha256": "caba0916420de82ee67f18004059e73b9a0c528ef90e4d7401c83c34ae6f7e1c",
+  "statement_lean_full_sha256_matches_appC_printed": true,
+  "appC_path": "paper/sections/appC_lean.tex",
+  "appC_verbatim_tex_lines": [
+    13,
+    73
+  ],
+  "sha256_i_statement_stripped": "04ccd73dbd8d27c5e5eb2bc771abeeea01f77a54adfb02371c289631fa1eeca0",
+  "sha256_ii_appC_block_normalised": "04ccd73dbd8d27c5e5eb2bc771abeeea01f77a54adfb02371c289631fa1eeca0",
+  "equal": true,
+  "first_diff": null,
+  "info_sha256_appC_block_raw": "04ccd73dbd8d27c5e5eb2bc771abeeea01f77a54adfb02371c289631fa1eeca0",
+  "info_lines_i": 61,
+  "info_lines_ii": 61,
+  "appC_printed_full_sha256": "caba0916420de82ee67f18004059e73b9a0c528ef90e4d7401c83c34ae6f7e1c"
+}

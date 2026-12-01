@@ -1,0 +1,2 @@
+cwd: <project>
+<data>/venv/Scripts/python.exe -B code/numerics/H_e_enclosure.py --out results/H_e_enclosure/20261130-131142 --seed 0 --prec 256 --dps 60 --nterms 40 --prereg results/H_e_enclosure/20261130-131142/prereg.md

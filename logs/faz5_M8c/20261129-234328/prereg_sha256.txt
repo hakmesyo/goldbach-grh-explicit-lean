@@ -1,0 +1,4 @@
+895d745b13d0a649cccc93f38fafd7e180948791767a10f270f58202a1e9d920 *results/faz5_M8c/20261129-234328/prereg.md
+written 2026-11-29 23:43:28
+65e67f8935bf9de7a61889defbe9e97e8b3c0b65425cdfe7ecbfc7c95bd6cba3 *results/faz5_M8c/20261129-234328/prereg_addendum.md
+addendum written 2026-11-29 23:43:39

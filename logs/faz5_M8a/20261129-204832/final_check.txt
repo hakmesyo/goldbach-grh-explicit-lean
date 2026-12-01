@@ -1,0 +1,23 @@
+Goldbach.Final.final_theoremA : Goldbach.GRHHyp →
+  Goldbach.D1_used → Goldbach.D2_BW → ∀ (X : ℕ), 4 * 10 ^ 18 ≤ X → ↑(Goldbach.E X) ≤ 22 / 5 * √↑X * Real.log ↑X ^ 3
+Goldbach.Final.final_corollaryC : Goldbach.GRHHyp →
+  Goldbach.D1_used →
+    Goldbach.D2_BW →
+      Goldbach.BinaryGoldbachUpTo (4 * 10 ^ 18) → ∀ (X : ℕ), 4 ≤ X → ↑(Goldbach.E X) ≤ 22 / 5 * √↑X * Real.log ↑X ^ 3
+FINALCONSTS Goldbach.Final.final_theoremA [Goldbach.D1_used, Goldbach.D2_BW, Goldbach.E, Goldbach.GRHHyp]
+FINALCONSTS Goldbach.Final.final_corollaryC [Goldbach.BinaryGoldbachUpTo, Goldbach.D1_used, Goldbach.D2_BW, Goldbach.E, Goldbach.GRHHyp]
+FINALDEFEQ Goldbach.Final.final_theoremA ok=true
+FINALDEFEQ Goldbach.Final.final_corollaryC ok=true
+'Goldbach.Final.final_theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach.Final.final_corollaryC' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Goldbach.Analytic.LowOrder.norm_Tcal_le_cert : ∀ {N : ℝ},
+  0 < Goldbach.Cert.Sharp.lam * N →
+    1 ≤ Goldbach.Analytic.LowOrder.Qn N →
+      ∀ {n : ℕ},
+        1 ≤ n →
+          ‖Goldbach.Analytic.LowOrder.Tcal N n‖ ≤
+            Goldbach.Cert.cTP 10000 * ↑(Goldbach.Analytic.LowOrder.Qn N) / Real.pi ^ 2 * Goldbach.Elementary.rho n *
+              Goldbach.Analytic.LowOrder.varpi N n
+'Goldbach.Analytic.LowOrder.norm_Tcal_le_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach.Analytic.LowOrder.norm_Tcal_le_cert_nohyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach.Analytic.LowOrder.varpi_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

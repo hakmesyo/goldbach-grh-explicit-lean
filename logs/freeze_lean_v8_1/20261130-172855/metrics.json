@@ -1,0 +1,183 @@
+{
+ "label": "Lean v8.1 dondurma (yalniz okuma; derleme yok)",
+ "stamp": "20261130-172855",
+ "sources": {
+  "n_files": 140,
+  "n_lean": 137,
+  "manifest": "sources_sha256.txt",
+  "manifest_sha256": "4c867d898faaf596bc6171e759b46d9e7bacd75aa33f0b27de8e5e0074e63213",
+  "vs_M8c_mini_sources_end": {
+   "n_equal": 138,
+   "n_common": 140,
+   "differ": [
+    "code/lean/Goldbach/Statement.lean",
+    "code/lean/Goldbach/StatementBridge.lean"
+   ],
+   "only_in_current": [],
+   "only_in_reference": []
+  },
+  "identical_to_M8c_mini_end": false
+ },
+ "build": {
+  "n_files": 1056,
+  "n_olean": 132,
+  "manifest": "build_sha256.txt",
+  "manifest_sha256": "24b1c9cf2fee8a9e5c5f634b81bfb3fa1400ff60034f2855e37008eeb3e6ee36",
+  "olean_manifest": "olean_sha256.txt",
+  "olean_manifest_sha256": "f1cf3a8e9f28ba5a55ee3dff1642c49087bffb10048705aa9358172400fc42fd",
+  "newest_file": "./ir/Goldbach.c.hash",
+  "newest_mtime": "2026-11-30 17:26:16"
+ },
+ "compare": {
+  "M8b": {
+   "reference_file": "results/faz5_M8b/20261129-213746/build_sha256_end.txt",
+   "reference_file_sha256": "869df27a5da7a86d0a244210020b026b07902d51e91fe669c13f3b59fc52c39a",
+   "olean": {
+    "n_current": 132,
+    "n_reference": 129,
+    "n_common": 129,
+    "n_equal": 128,
+    "differ": [
+     "./lib/lean/Goldbach.olean"
+    ],
+    "only_in_current": [
+     "./lib/lean/Goldbach/BoxSharpParams.olean",
+     "./lib/lean/Goldbach/Statement.olean",
+     "./lib/lean/Goldbach/StatementBridge.olean"
+    ],
+    "only_in_reference": [],
+    "identical_sets": false
+   },
+   "all_build_files": {
+    "n_current": 1056,
+    "n_reference": 1032,
+    "n_common": 1032,
+    "n_equal": 1024,
+    "differ": [
+     "./ir/Goldbach.c",
+     "./ir/Goldbach.c.hash",
+     "./ir/Goldbach.setup.json",
+     "./lib/lean/Goldbach.ilean",
+     "./lib/lean/Goldbach.ilean.hash",
+     "./lib/lean/Goldbach.olean",
+     "./lib/lean/Goldbach.olean.hash",
+     "./lib/lean/Goldbach.trace"
+    ],
+    "only_in_current": [
+     "./ir/Goldbach/BoxSharpParams.c",
+     "./ir/Goldbach/BoxSharpParams.c.hash",
+     "./ir/Goldbach/BoxSharpParams.setup.json",
+     "./ir/Goldbach/Statement.c",
+     "./ir/Goldbach/Statement.c.hash",
+     "./ir/Goldbach/Statement.setup.json",
+     "./ir/Goldbach/StatementBridge.c",
+     "./ir/Goldbach/StatementBridge.c.hash",
+     "./ir/Goldbach/StatementBridge.setup.json",
+     "./lib/lean/Goldbach/BoxSharpParams.ilean",
+     "./lib/lean/Goldbach/BoxSharpParams.ilean.hash",
+     "./lib/lean/Goldbach/BoxSharpParams.olean",
+     "./lib/lean/Goldbach/BoxSharpParams.olean.hash",
+     "./lib/lean/Goldbach/BoxSharpParams.trace",
+     "./lib/lean/Goldbach/Statement.ilean",
+     "./lib/lean/Goldbach/Statement.ilean.hash",
+     "./lib/lean/Goldbach/Statement.olean",
+     "./lib/lean/Goldbach/Statement.olean.hash",
+     "./lib/lean/Goldbach/Statement.trace",
+     "./lib/lean/Goldbach/StatementBridge.ilean",
+     "./lib/lean/Goldbach/StatementBridge.ilean.hash",
+     "./lib/lean/Goldbach/StatementBridge.olean",
+     "./lib/lean/Goldbach/StatementBridge.olean.hash",
+     "./lib/lean/Goldbach/StatementBridge.trace"
+    ],
+    "only_in_reference": [],
+    "identical_sets": false
+   }
+  },
+  "M8c": {
+   "reference_file": "results/faz5_M8c/20261129-234328/build_sha256_end.txt",
+   "reference_file_sha256": "98a34d56d6c6f61f5934e70c27c24dd611821c8511cd6e81d6fc654be8d22105",
+   "olean": {
+    "n_current": 132,
+    "n_reference": 132,
+    "n_common": 132,
+    "n_equal": 130,
+    "differ": [
+     "./lib/lean/Goldbach/Statement.olean",
+     "./lib/lean/Goldbach/StatementBridge.olean"
+    ],
+    "only_in_current": [],
+    "only_in_reference": [],
+    "identical_sets": false
+   },
+   "all_build_files": {
+    "n_current": 1056,
+    "n_reference": 1056,
+    "n_common": 1056,
+    "n_equal": 1047,
+    "differ": [
+     "./lib/lean/Goldbach.trace",
+     "./lib/lean/Goldbach/Statement.ilean",
+     "./lib/lean/Goldbach/Statement.ilean.hash",
+     "./lib/lean/Goldbach/Statement.olean",
+     "./lib/lean/Goldbach/Statement.olean.hash",
+     "./lib/lean/Goldbach/Statement.trace",
+     "./lib/lean/Goldbach/StatementBridge.olean",
+     "./lib/lean/Goldbach/StatementBridge.olean.hash",
+     "./lib/lean/Goldbach/StatementBridge.trace"
+    ],
+    "only_in_current": [],
+    "only_in_reference": [],
+    "identical_sets": false
+   }
+  },
+  "M8c_mini": {
+   "reference_file": "results/faz5_M8c_mini/20261130-125444/build_sha256_end.txt",
+   "reference_file_sha256": "ab70556b211640f9ce4878f4c55331f643431a409331e2c607805a1912043c9e",
+   "olean": {
+    "n_current": 132,
+    "n_reference": 132,
+    "n_common": 132,
+    "n_equal": 130,
+    "differ": [
+     "./lib/lean/Goldbach/Statement.olean",
+     "./lib/lean/Goldbach/StatementBridge.olean"
+    ],
+    "only_in_current": [],
+    "only_in_reference": [],
+    "identical_sets": false
+   },
+   "all_build_files": {
+    "n_current": 1056,
+    "n_reference": 1056,
+    "n_common": 1056,
+    "n_equal": 1049,
+    "differ": [
+     "./lib/lean/Goldbach.trace",
+     "./lib/lean/Goldbach/Statement.olean",
+     "./lib/lean/Goldbach/Statement.olean.hash",
+     "./lib/lean/Goldbach/Statement.trace",
+     "./lib/lean/Goldbach/StatementBridge.olean",
+     "./lib/lean/Goldbach/StatementBridge.olean.hash",
+     "./lib/lean/Goldbach/StatementBridge.trace"
+    ],
+    "only_in_current": [],
+    "only_in_reference": [],
+    "identical_sets": false
+   }
+  }
+ },
+ "M8b_reference_list_sha256_matches_869df27a": true,
+ "olean_identical_to_M8b_on_common_paths": false,
+ "olean_identical_to_M8c": false,
+ "olean_identical_to_M8c_mini": false,
+ "build_identical_to_M8c_mini": false,
+ "archive": {
+  "path": "<data>\\frozen\\lean_v8_1\\lean_v8_1_src_20261130-172855.tar.gz",
+  "size_bytes": 510390,
+  "sha256": "3138abc78849aa5efa284ded17cd8848c1cdea0e782b89f36bae5ee64703a2e0",
+  "n_members": 140,
+  "roundtrip_ok": true,
+  "bad_members": []
+ },
+ "seconds": 1.6
+}

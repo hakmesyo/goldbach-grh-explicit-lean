@@ -1,0 +1,55 @@
+== record start 2026-11-29 23:43:44 (smoke=0)
+M8C_OLEAN n_old=128 equal=128 missing=0 differ=0 other_differ=0 root_changed=0 added_new=24 added_other=0
+2026-11-29 23:43:50 start hashes written (sources, build); olean compare start exit=0
+2026-11-29 23:43:50 == step build_Statement start: (cd <project>/code/lean && lake build Goldbach.Statement)
+2026-11-29 23:44:18 == step build_Statement exit=0 seconds=28 stderr_bytes=0
+2026-11-29 23:44:18 == step build_StatementBridge start: (cd <project>/code/lean && lake build Goldbach.StatementBridge)
+2026-11-29 23:44:24 == step build_StatementBridge exit=0 seconds=6 stderr_bytes=0
+2026-11-29 23:44:24 == step build_BoxSharpParams start: (cd <project>/code/lean && lake build Goldbach.BoxSharpParams)
+2026-11-29 23:44:30 == step build_BoxSharpParams exit=0 seconds=6 stderr_bytes=0
+2026-11-29 23:44:30 == step build_root start: (cd <project>/code/lean && lake build Goldbach)
+2026-11-29 23:44:46 == step build_root exit=0 seconds=16 stderr_bytes=0
+2026-11-29 23:44:46 == step elab_Statement start: (cd <project>/code/lean && lake env lean Goldbach/Statement.lean)
+2026-11-29 23:45:01 == step elab_Statement exit=0 seconds=15 stderr_bytes=0
+2026-11-29 23:45:02 == step elab_StatementBridge start: (cd <project>/code/lean && lake env lean Goldbach/StatementBridge.lean)
+2026-11-29 23:45:17 == step elab_StatementBridge exit=0 seconds=15 stderr_bytes=0
+2026-11-29 23:45:17 == step elab_BoxSharpParams start: (cd <project>/code/lean && lake env lean Goldbach/BoxSharpParams.lean)
+2026-11-29 23:45:33 == step elab_BoxSharpParams exit=0 seconds=16 stderr_bytes=0
+2026-11-29 23:45:33 == step checks start: (cd <project>/code/lean && lake env lean ../scripts/m8c_checks.lean)
+2026-11-29 23:46:54 == step checks exit=0 seconds=81 stderr_bytes=0
+2026-11-29 23:46:54 == step mkneg start: (cd <project> && <data>/venv/Scripts/python.exe -B code/scripts/m8c_util.py mkneg code/lean/Goldbach/Statement.lean code/lean/Goldbach/StatementBridge.lean <data>/results_big/faz5_M8c/20261129-234328/out/neg)
+2026-11-29 23:46:55 == step mkneg exit=0 seconds=1 stderr_bytes=0
+2026-11-29 23:46:55 == step neg_P start: (cd <project>/code/lean && lake env lean <data>/results_big/faz5_M8c/20261129-234328/out/neg/P.lean)
+2026-11-29 23:47:10 == step neg_P exit=0 seconds=15 stderr_bytes=0
+2026-11-29 23:47:10 == step neg_N1 start: (cd <project>/code/lean && lake env lean <data>/results_big/faz5_M8c/20261129-234328/out/neg/N1.lean)
+2026-11-29 23:47:26 == step neg_N1 exit=1 seconds=16 stderr_bytes=0
+2026-11-29 23:47:26 == step neg_N2 start: (cd <project>/code/lean && lake env lean <data>/results_big/faz5_M8c/20261129-234328/out/neg/N2.lean)
+2026-11-29 23:47:41 == step neg_N2 exit=1 seconds=15 stderr_bytes=0
+2026-11-29 23:47:41 == step lc_Statement start: (cd <project>/code/lean && lake env <user-home>/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanchecker.exe -v Goldbach.Statement)
+2026-11-29 23:48:12 == step lc_Statement exit=0 seconds=31 stderr_bytes=0
+2026-11-29 23:48:12 == step lc_StatementBridge start: (cd <project>/code/lean && lake env <user-home>/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanchecker.exe -v Goldbach.StatementBridge)
+2026-11-29 23:48:44 == step lc_StatementBridge exit=0 seconds=32 stderr_bytes=0
+2026-11-29 23:48:44 == step lc_BoxSharpParams start: (cd <project>/code/lean && lake env <user-home>/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanchecker.exe -v Goldbach.BoxSharpParams)
+2026-11-29 23:49:15 == step lc_BoxSharpParams exit=0 seconds=30 stderr_bytes=0
+2026-11-29 23:49:15 == step rs_root start: (cd <project>/code/lean && lake env lean --run ../scripts/m8b_root_replay.lean Goldbach)
+2026-11-29 23:49:30 == step rs_root exit=0 seconds=15 stderr_bytes=0
+2026-11-29 23:49:30 toy copied to <data>/cache/m8c_toy/faz5_M8c-20261129-234328
+2026-11-29 23:49:30 == step toy_build start: (cd <data>/cache/m8c_toy/faz5_M8c-20261129-234328 && lake build)
+2026-11-29 23:49:45 == step toy_build exit=0 seconds=15 stderr_bytes=110
+2026-11-29 23:49:45 == step toy_lc_Bad start: (cd <data>/cache/m8c_toy/faz5_M8c-20261129-234328 && lake env <user-home>/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanchecker.exe -v M8cToy.Bad)
+2026-11-29 23:49:48 == step toy_lc_Bad exit=1 seconds=3 stderr_bytes=209
+2026-11-29 23:49:48 == step toy_rs_Bad start: (cd <data>/cache/m8c_toy/faz5_M8c-20261129-234328 && lake env lean --run <project>/code/scripts/m8b_root_replay.lean M8cToy.Bad)
+2026-11-29 23:49:51 == step toy_rs_Bad exit=1 seconds=3 stderr_bytes=194
+2026-11-29 23:49:51 == step toy_lc_Good start: (cd <data>/cache/m8c_toy/faz5_M8c-20261129-234328 && lake env <user-home>/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanchecker.exe -v M8cToy.Good)
+2026-11-29 23:49:54 == step toy_lc_Good exit=0 seconds=3 stderr_bytes=0
+2026-11-29 23:49:54 == step toy_rs_Good start: (cd <data>/cache/m8c_toy/faz5_M8c-20261129-234328 && lake env lean --run <project>/code/scripts/m8b_root_replay.lean M8cToy.Good)
+2026-11-29 23:49:55 == step toy_rs_Good exit=0 seconds=1 stderr_bytes=0
+2026-11-29 23:49:55 == step toy_noskip start: (cd <data>/cache/m8c_toy/faz5_M8c-20261129-234328 && lake env lean extra/BadNoSkip.lean)
+2026-11-29 23:49:58 == step toy_noskip exit=1 seconds=2 stderr_bytes=0
+2026-11-29 23:49:58 == step provenance start: (cd <project> && <data>/venv/Scripts/python.exe -B code/scripts/m8c_util.py provenance <data>/cache/lean/.lake/packages <user-home>/.cache/mathlib <data>/results_big/faz5_M8c/20261129-234328/packages_olean_sha256.tsv results/faz5_M8c/20261129-234328/provenance_summary.json)
+2026-11-29 23:50:07 == step provenance exit=0 seconds=9 stderr_bytes=0
+2026-11-29 23:50:07 == steps end rc=0
+M8C_OLEAN n_old=128 equal=128 missing=0 differ=0 other_differ=0 root_changed=8 added_new=24 added_other=0
+2026-11-29 23:50:17 end hashes written; olean compare end exit=0
+M8C_METRICS all_success=True failed=[]
+2026-11-29 23:50:22 == metrics exit=0 (0 = all criteria true); record end

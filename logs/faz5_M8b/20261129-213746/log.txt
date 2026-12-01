@@ -1,0 +1,263 @@
+== record start 2026-11-29 21:40:28 (modules 1..129 of 129)
+2026-11-29 21:40:36 env + start hashes written; build files: 1032
+2026-11-29 21:40:36 == check k=1/129 Goldbach.Analytic.CurveSegment start
+2026-11-29 21:40:59 == check k=1 Goldbach.Analytic.CurveSegment exit=0 seconds=23 stderr_bytes=0 stdout: replaying Goldbach.Analytic.CurveSegment|
+2026-11-29 21:40:59 == check k=2/129 Goldbach.Analytic.DigammaBound start
+2026-11-29 21:41:23 == check k=2 Goldbach.Analytic.DigammaBound exit=0 seconds=24 stderr_bytes=0 stdout: replaying Goldbach.Analytic.DigammaBound|
+2026-11-29 21:41:23 == check k=3/129 Goldbach.Analytic.Farey start
+2026-11-29 21:41:48 == check k=3 Goldbach.Analytic.Farey exit=0 seconds=24 stderr_bytes=0 stdout: replaying Goldbach.Analytic.Farey|
+2026-11-29 21:41:48 == check k=4/129 Goldbach.Analytic.GammaDecay start
+2026-11-29 21:42:12 == check k=4 Goldbach.Analytic.GammaDecay exit=0 seconds=24 stderr_bytes=0 stdout: replaying Goldbach.Analytic.GammaDecay|
+2026-11-29 21:42:12 == check k=5/129 Goldbach.Analytic.CahenMellin start
+2026-11-29 21:42:36 == check k=5 Goldbach.Analytic.CahenMellin exit=0 seconds=24 stderr_bytes=0 stdout: replaying Goldbach.Analytic.CahenMellin|
+2026-11-29 21:42:36 == check k=6/129 Goldbach.Analytic.GammaParts start
+2026-11-29 21:42:59 == check k=6 Goldbach.Analytic.GammaParts exit=0 seconds=23 stderr_bytes=0 stdout: replaying Goldbach.Analytic.GammaParts|
+2026-11-29 21:42:59 == check k=7/129 Goldbach.Analytic.Landau start
+2026-11-29 21:43:23 == check k=7 Goldbach.Analytic.Landau exit=0 seconds=23 stderr_bytes=0 stdout: replaying Goldbach.Analytic.Landau|
+2026-11-29 21:43:23 == check k=8/129 Goldbach.Analytic.LemmaA9 start
+2026-11-29 21:43:53 == check k=8 Goldbach.Analytic.LemmaA9 exit=0 seconds=29 stderr_bytes=0 stdout: replaying Goldbach.Analytic.LemmaA9|
+2026-11-29 21:43:53 == check k=9/129 Goldbach.Analytic.LowerBoundL start
+2026-11-29 21:44:17 == check k=9 Goldbach.Analytic.LowerBoundL exit=0 seconds=24 stderr_bytes=0 stdout: replaying Goldbach.Analytic.LowerBoundL|
+2026-11-29 21:44:17 == check k=10/129 Goldbach.Analytic.AbelContinuation start
+2026-11-29 21:44:41 == check k=10 Goldbach.Analytic.AbelContinuation exit=0 seconds=24 stderr_bytes=0 stdout: replaying Goldbach.Analytic.AbelContinuation|
+2026-11-29 21:44:42 == check k=11/129 Goldbach.Analytic.Parseval start
+2026-11-29 21:45:06 == check k=11 Goldbach.Analytic.Parseval exit=0 seconds=24 stderr_bytes=0 stdout: replaying Goldbach.Analytic.Parseval|
+2026-11-29 21:45:06 == check k=12/129 Goldbach.Analytic.RectResidue start
+2026-11-29 21:45:32 == check k=12 Goldbach.Analytic.RectResidue exit=0 seconds=26 stderr_bytes=0 stdout: replaying Goldbach.Analytic.RectResidue|
+2026-11-29 21:45:32 == check k=13/129 Goldbach.Analytic.ResiduePoles2 start
+2026-11-29 21:45:58 == check k=13 Goldbach.Analytic.ResiduePoles2 exit=0 seconds=26 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ResiduePoles2|
+2026-11-29 21:45:58 == check k=14/129 Goldbach.Analytic.ZerosStrip start
+2026-11-29 21:46:25 == check k=14 Goldbach.Analytic.ZerosStrip exit=0 seconds=27 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ZerosStrip|
+2026-11-29 21:46:26 == check k=15/129 Goldbach.Basic start
+2026-11-29 21:46:59 == check k=15 Goldbach.Basic exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Basic|
+2026-11-29 21:46:59 == check k=16/129 Goldbach.Cert.BoxCore start
+2026-11-29 21:47:32 == check k=16 Goldbach.Cert.BoxCore exit=0 seconds=32 stderr_bytes=0 stdout: replaying Goldbach.Cert.BoxCore|
+2026-11-29 21:47:32 == check k=17/129 Goldbach.Cert.BoxEstar start
+2026-11-29 21:48:02 == check k=17 Goldbach.Cert.BoxEstar exit=0 seconds=30 stderr_bytes=0 stdout: replaying Goldbach.Cert.BoxEstar|
+2026-11-29 21:48:02 == check k=18/129 Goldbach.Cert.BoxN0 start
+2026-11-29 21:48:32 == check k=18 Goldbach.Cert.BoxN0 exit=0 seconds=30 stderr_bytes=0 stdout: replaying Goldbach.Cert.BoxN0|
+2026-11-29 21:48:32 == check k=19/129 Goldbach.Cert.BoxLemmaU start
+2026-11-29 21:49:03 == check k=19 Goldbach.Cert.BoxLemmaU exit=0 seconds=31 stderr_bytes=0 stdout: replaying Goldbach.Cert.BoxLemmaU|
+2026-11-29 21:49:03 == check k=20/129 Goldbach.Analytic.LemmaEK start
+2026-11-29 21:49:33 == check k=20 Goldbach.Analytic.LemmaEK exit=0 seconds=30 stderr_bytes=0 stdout: replaying Goldbach.Analytic.LemmaEK|
+2026-11-29 21:49:33 == check k=21/129 Goldbach.Cert.Enc start
+2026-11-29 21:50:03 == check k=21 Goldbach.Cert.Enc exit=0 seconds=30 stderr_bytes=0 stdout: replaying Goldbach.Cert.Enc|
+2026-11-29 21:50:03 == check k=22/129 Goldbach.Cert.ListProd start
+2026-11-29 21:50:33 == check k=22 Goldbach.Cert.ListProd exit=0 seconds=30 stderr_bytes=0 stdout: replaying Goldbach.Cert.ListProd|
+2026-11-29 21:50:33 == check k=23/129 Goldbach.Cert.Primes10k start
+2026-11-29 21:51:07 == check k=23 Goldbach.Cert.Primes10k exit=0 seconds=34 stderr_bytes=0 stdout: replaying Goldbach.Cert.Primes10k|
+2026-11-29 21:51:08 == check k=24/129 Goldbach.Cert.EulerProducts start
+2026-11-29 21:51:42 == check k=24 Goldbach.Cert.EulerProducts exit=0 seconds=34 stderr_bytes=0 stdout: replaying Goldbach.Cert.EulerProducts|
+2026-11-29 21:51:42 == check k=25/129 Goldbach.Cert.Prototype start
+2026-11-29 21:52:12 == check k=25 Goldbach.Cert.Prototype exit=0 seconds=30 stderr_bytes=0 stdout: replaying Goldbach.Cert.Prototype|
+2026-11-29 21:52:12 == check k=26/129 Goldbach.Cert.Quadrature start
+2026-11-29 21:52:43 == check k=26 Goldbach.Cert.Quadrature exit=0 seconds=31 stderr_bytes=0 stdout: replaying Goldbach.Cert.Quadrature|
+2026-11-29 21:52:43 == check k=27/129 Goldbach.Cert.Series start
+2026-11-29 21:53:14 == check k=27 Goldbach.Cert.Series exit=0 seconds=31 stderr_bytes=0 stdout: replaying Goldbach.Cert.Series|
+2026-11-29 21:53:14 == check k=28/129 Goldbach.Cert.SharpDefs start
+2026-11-29 21:53:44 == check k=28 Goldbach.Cert.SharpDefs exit=0 seconds=30 stderr_bytes=0 stdout: replaying Goldbach.Cert.SharpDefs|
+2026-11-29 21:53:44 == check k=29/129 Goldbach.Cert.SharpBounds start
+2026-11-29 21:54:15 == check k=29 Goldbach.Cert.SharpBounds exit=0 seconds=31 stderr_bytes=0 stdout: replaying Goldbach.Cert.SharpBounds|
+2026-11-29 21:54:15 == check k=30/129 Goldbach.Cert.LemmaUa1 start
+2026-11-29 21:54:47 == check k=30 Goldbach.Cert.LemmaUa1 exit=0 seconds=31 stderr_bytes=0 stdout: replaying Goldbach.Cert.LemmaUa1|
+2026-11-29 21:54:47 == check k=31/129 Goldbach.Elementary.EulerMajorants start
+2026-11-29 21:55:24 == check k=31 Goldbach.Elementary.EulerMajorants exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Elementary.EulerMajorants|
+2026-11-29 21:55:24 == check k=32/129 Goldbach.Elementary.ArithSums start
+2026-11-29 21:56:03 == check k=32 Goldbach.Elementary.ArithSums exit=0 seconds=39 stderr_bytes=0 stdout: replaying Goldbach.Elementary.ArithSums|
+2026-11-29 21:56:03 == check k=33/129 Goldbach.Elementary.MuPhiLower start
+2026-11-29 21:56:41 == check k=33 Goldbach.Elementary.MuPhiLower exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Elementary.MuPhiLower|
+2026-11-29 21:56:41 == check k=34/129 Goldbach.Elementary.PrimePowers start
+2026-11-29 21:57:18 == check k=34 Goldbach.Elementary.PrimePowers exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Elementary.PrimePowers|
+2026-11-29 21:57:18 == check k=35/129 Goldbach.Elementary.RhoMoments start
+2026-11-29 21:57:55 == check k=35 Goldbach.Elementary.RhoMoments exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Elementary.RhoMoments|
+2026-11-29 21:57:56 == check k=36/129 Goldbach.Elementary.RhoMomentsAbel start
+2026-11-29 21:58:34 == check k=36 Goldbach.Elementary.RhoMomentsAbel exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Elementary.RhoMomentsAbel|
+2026-11-29 21:58:34 == check k=37/129 Goldbach.Elementary.SingularSeries start
+2026-11-29 21:59:11 == check k=37 Goldbach.Elementary.SingularSeries exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Elementary.SingularSeries|
+2026-11-29 21:59:11 == check k=38/129 Goldbach.Hypotheses start
+2026-11-29 21:59:48 == check k=38 Goldbach.Hypotheses exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Hypotheses|
+2026-11-29 21:59:48 == check k=39/129 Goldbach.Analytic.ZeroSets start
+2026-11-29 22:00:25 == check k=39 Goldbach.Analytic.ZeroSets exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ZeroSets|
+2026-11-29 22:00:25 == check k=40/129 Goldbach.Analytic.ExplicitPrereq start
+2026-11-29 22:01:02 == check k=40 Goldbach.Analytic.ExplicitPrereq exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ExplicitPrereq|
+2026-11-29 22:01:02 == check k=41/129 Goldbach.Analytic.RightEdge start
+2026-11-29 22:01:40 == check k=41 Goldbach.Analytic.RightEdge exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.RightEdge|
+2026-11-29 22:01:40 == check k=42/129 Goldbach.Analytic.WindowCount start
+2026-11-29 22:02:19 == check k=42 Goldbach.Analytic.WindowCount exit=0 seconds=39 stderr_bytes=0 stdout: replaying Goldbach.Analytic.WindowCount|
+2026-11-29 22:02:19 == check k=43/129 Goldbach.Analytic.GoodHeights start
+2026-11-29 22:02:57 == check k=43 Goldbach.Analytic.GoodHeights exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.GoodHeights|
+2026-11-29 22:02:57 == check k=44/129 Goldbach.Analytic.ExplicitFormula start
+2026-11-29 22:03:35 == check k=44 Goldbach.Analytic.ExplicitFormula exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ExplicitFormula|
+2026-11-29 22:03:35 == check k=45/129 Goldbach.Analytic.ExplicitFormulaGRH start
+2026-11-29 22:04:12 == check k=45 Goldbach.Analytic.ExplicitFormulaGRH exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ExplicitFormulaGRH|
+2026-11-29 22:04:13 == check k=46/129 Goldbach.Analytic.LeftEdge start
+2026-11-29 22:04:49 == check k=46 Goldbach.Analytic.LeftEdge exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.Analytic.LeftEdge|
+2026-11-29 22:04:49 == check k=47/129 Goldbach.Analytic.LeftEdgeExtra start
+2026-11-29 22:05:25 == check k=47 Goldbach.Analytic.LeftEdgeExtra exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.Analytic.LeftEdgeExtra|
+2026-11-29 22:05:26 == check k=48/129 Goldbach.SmallCheck start
+2026-11-29 22:06:04 == check k=48 Goldbach.SmallCheck exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.SmallCheck|
+2026-11-29 22:06:04 == check k=49/129 Goldbach.TheoremA start
+2026-11-29 22:06:40 == check k=49 Goldbach.TheoremA exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.TheoremA|
+2026-11-29 22:06:40 == check k=50/129 Goldbach.Cert.Compose start
+2026-11-29 22:07:17 == check k=50 Goldbach.Cert.Compose exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Cert.Compose|
+2026-11-29 22:07:17 == check k=51/129 Goldbach.Cert.Close2cBasic start
+2026-11-29 22:07:54 == check k=51 Goldbach.Cert.Close2cBasic exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Cert.Close2cBasic|
+2026-11-29 22:07:54 == check k=52/129 Goldbach.Analytic.ZeroMajorants start
+2026-11-29 22:08:31 == check k=52 Goldbach.Analytic.ZeroMajorants exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ZeroMajorants|
+2026-11-29 22:08:31 == check k=53/129 Goldbach.Cert.EstarDefs start
+2026-11-29 22:09:07 == check k=53 Goldbach.Cert.EstarDefs exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.Cert.EstarDefs|
+2026-11-29 22:09:07 == check k=54/129 Goldbach.Cert.EstarForms start
+2026-11-29 22:09:46 == check k=54 Goldbach.Cert.EstarForms exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Cert.EstarForms|
+2026-11-29 22:09:46 == check k=55/129 Goldbach.Cert.EstarMono start
+2026-11-29 22:10:28 == check k=55 Goldbach.Cert.EstarMono exit=0 seconds=42 stderr_bytes=0 stdout: replaying Goldbach.Cert.EstarMono|
+2026-11-29 22:10:29 == check k=56/129 Goldbach.Cert.Close2c start
+2026-11-29 22:11:07 == check k=56 Goldbach.Cert.Close2c exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Cert.Close2c|
+2026-11-29 22:11:07 == check k=57/129 Goldbach.Cert.Close2d start
+2026-11-29 22:11:44 == check k=57 Goldbach.Cert.Close2d exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Cert.Close2d|
+2026-11-29 22:11:44 == check k=58/129 Goldbach.Analytic.CertBridges start
+2026-11-29 22:12:22 == check k=58 Goldbach.Analytic.CertBridges exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.CertBridges|
+2026-11-29 22:12:22 == check k=59/129 Goldbach.Analytic.L11 start
+2026-11-29 22:13:02 == check k=59 Goldbach.Analytic.L11 exit=0 seconds=40 stderr_bytes=0 stdout: replaying Goldbach.Analytic.L11|
+2026-11-29 22:13:02 == check k=60/129 Goldbach.Analytic.ZeroSums start
+2026-11-29 22:13:43 == check k=60 Goldbach.Analytic.ZeroSums exit=0 seconds=40 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ZeroSums|
+2026-11-29 22:13:43 == check k=61/129 Goldbach.Analytic.Certified start
+2026-11-29 22:14:23 == check k=61 Goldbach.Analytic.Certified exit=0 seconds=39 stderr_bytes=0 stdout: replaying Goldbach.Analytic.Certified|
+2026-11-29 22:14:23 == check k=62/129 Goldbach.Analytic.GaussSums start
+2026-11-29 22:15:02 == check k=62 Goldbach.Analytic.GaussSums exit=0 seconds=39 stderr_bytes=0 stdout: replaying Goldbach.Analytic.GaussSums|
+2026-11-29 22:15:02 == check k=63/129 Goldbach.Analytic.GaussOrth start
+2026-11-29 22:15:41 == check k=63 Goldbach.Analytic.GaussOrth exit=0 seconds=39 stderr_bytes=0 stdout: replaying Goldbach.Analytic.GaussOrth|
+2026-11-29 22:15:42 == check k=64/129 Goldbach.Analytic.M3bExtra start
+2026-11-29 22:16:17 == check k=64 Goldbach.Analytic.M3bExtra exit=0 seconds=35 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M3bExtra|
+2026-11-29 22:16:17 == check k=65/129 Goldbach.Analytic.ZetaConj start
+2026-11-29 22:16:54 == check k=65 Goldbach.Analytic.ZetaConj exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ZetaConj|
+2026-11-29 22:16:54 == check k=66/129 Goldbach.Analytic.ZeroMajorantsA6 start
+2026-11-29 22:17:34 == check k=66 Goldbach.Analytic.ZeroMajorantsA6 exit=0 seconds=40 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ZeroMajorantsA6|
+2026-11-29 22:17:34 == check k=67/129 Goldbach.Analytic.LemmaUAnalytic start
+2026-11-29 22:18:12 == check k=67 Goldbach.Analytic.LemmaUAnalytic exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.LemmaUAnalytic|
+2026-11-29 22:18:13 == check k=68/129 Goldbach.Analytic.A8Jsharp start
+2026-11-29 22:18:50 == check k=68 Goldbach.Analytic.A8Jsharp exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.A8Jsharp|
+2026-11-29 22:18:51 == check k=69/129 Goldbach.Analytic.LowOrder start
+2026-11-29 22:19:29 == check k=69 Goldbach.Analytic.LowOrder exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.LowOrder|
+2026-11-29 22:19:29 == check k=70/129 Goldbach.Analytic.ThetaBound start
+2026-11-29 22:20:07 == check k=70 Goldbach.Analytic.ThetaBound exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ThetaBound|
+2026-11-29 22:20:07 == check k=71/129 Goldbach.Analytic.MajorArcs start
+2026-11-29 22:20:45 == check k=71 Goldbach.Analytic.MajorArcs exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.MajorArcs|
+2026-11-29 22:20:45 == check k=72/129 Goldbach.Analytic.FourierBridge start
+2026-11-29 22:21:22 == check k=72 Goldbach.Analytic.FourierBridge exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.FourierBridge|
+2026-11-29 22:21:22 == check k=73/129 Goldbach.Analytic.Laplace start
+2026-11-29 22:21:59 == check k=73 Goldbach.Analytic.Laplace exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.Laplace|
+2026-11-29 22:21:59 == check k=74/129 Goldbach.Analytic.ParsevalP1 start
+2026-11-29 22:22:37 == check k=74 Goldbach.Analytic.ParsevalP1 exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ParsevalP1|
+2026-11-29 22:22:38 == check k=75/129 Goldbach.Analytic.CoreIntegrals start
+2026-11-29 22:23:15 == check k=75 Goldbach.Analytic.CoreIntegrals exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.CoreIntegrals|
+2026-11-29 22:23:16 == check k=76/129 Goldbach.Analytic.ZeroSumsConj start
+2026-11-29 22:23:53 == check k=76 Goldbach.Analytic.ZeroSumsConj exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ZeroSumsConj|
+2026-11-29 22:23:53 == check k=77/129 Goldbach.Analytic.ArcBound start
+2026-11-29 22:24:31 == check k=77 Goldbach.Analytic.ArcBound exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.ArcBound|
+2026-11-29 22:24:31 == check k=78/129 Goldbach.Analytic.CoreIntegralsA3 start
+2026-11-29 22:25:09 == check k=78 Goldbach.Analytic.CoreIntegralsA3 exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.CoreIntegralsA3|
+2026-11-29 22:25:09 == check k=79/129 Goldbach.Elementary.Chebyshev start
+2026-11-29 22:25:47 == check k=79 Goldbach.Elementary.Chebyshev exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Elementary.Chebyshev|
+2026-11-29 22:25:47 == check k=80/129 Goldbach.Elementary.RamanujanSums start
+2026-11-29 22:26:22 == check k=80 Goldbach.Elementary.RamanujanSums exit=0 seconds=35 stderr_bytes=0 stdout: replaying Goldbach.Elementary.RamanujanSums|
+2026-11-29 22:26:22 == check k=81/129 Goldbach.Analytic.CoresA1 start
+2026-11-29 22:26:58 == check k=81 Goldbach.Analytic.CoresA1 exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.Analytic.CoresA1|
+2026-11-29 22:26:58 == check k=82/129 Goldbach.Analytic.VarBridges start
+2026-11-29 22:27:35 == check k=82 Goldbach.Analytic.VarBridges exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarBridges|
+2026-11-29 22:27:35 == check k=83/129 Goldbach.Analytic.VarP4c start
+2026-11-29 22:28:11 == check k=83 Goldbach.Analytic.VarP4c exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarP4c|
+2026-11-29 22:28:11 == check k=84/129 Goldbach.Analytic.VarAssembly start
+2026-11-29 22:28:49 == check k=84 Goldbach.Analytic.VarAssembly exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarAssembly|
+2026-11-29 22:28:49 == check k=85/129 Goldbach.Analytic.VarP4b start
+2026-11-29 22:29:26 == check k=85 Goldbach.Analytic.VarP4b exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarP4b|
+2026-11-29 22:29:26 == check k=86/129 Goldbach.Analytic.VarP4bArith start
+2026-11-29 22:30:03 == check k=86 Goldbach.Analytic.VarP4bArith exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarP4bArith|
+2026-11-29 22:30:03 == check k=87/129 Goldbach.Analytic.VarP4bTcal start
+2026-11-29 22:30:41 == check k=87 Goldbach.Analytic.VarP4bTcal exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarP4bTcal|
+2026-11-29 22:30:41 == check k=88/129 Goldbach.Analytic.VarP4b4 start
+2026-11-29 22:31:17 == check k=88 Goldbach.Analytic.VarP4b4 exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarP4b4|
+2026-11-29 22:31:17 == check k=89/129 Goldbach.Analytic.VarP4e start
+2026-11-29 22:31:51 == check k=89 Goldbach.Analytic.VarP4e exit=0 seconds=34 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarP4e|
+2026-11-29 22:31:51 == check k=90/129 Goldbach.Analytic.VarP4e3 start
+2026-11-29 22:32:25 == check k=90 Goldbach.Analytic.VarP4e3 exit=0 seconds=34 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarP4e3|
+2026-11-29 22:32:25 == check k=91/129 Goldbach.Analytic.VarP4a2 start
+2026-11-29 22:33:02 == check k=91 Goldbach.Analytic.VarP4a2 exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarP4a2|
+2026-11-29 22:33:02 == check k=92/129 Goldbach.Analytic.VarP4a45 start
+2026-11-29 22:33:41 == check k=92 Goldbach.Analytic.VarP4a45 exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarP4a45|
+2026-11-29 22:33:41 == check k=93/129 Goldbach.Analytic.VarImaj start
+2026-11-29 22:34:17 == check k=93 Goldbach.Analytic.VarImaj exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarImaj|
+2026-11-29 22:34:18 == check k=94/129 Goldbach.Analytic.VarP4a3 start
+2026-11-29 22:34:55 == check k=94 Goldbach.Analytic.VarP4a3 exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.Analytic.VarP4a3|
+2026-11-29 22:34:55 == check k=95/129 Goldbach.Analytic.Montage start
+2026-11-29 22:35:32 == check k=95 Goldbach.Analytic.Montage exit=0 seconds=36 stderr_bytes=0 stdout: replaying Goldbach.Analytic.Montage|
+2026-11-29 22:35:32 == check k=96/129 Goldbach.Final start
+2026-11-29 22:36:10 == check k=96 Goldbach.Final exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Final|
+2026-11-29 22:36:10 == check k=97/129 Goldbach.Analytic.D1UsedAxioms start
+2026-11-29 22:36:48 == check k=97 Goldbach.Analytic.D1UsedAxioms exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.D1UsedAxioms|
+2026-11-29 22:36:48 == check k=98/129 Goldbach.Analytic.Faz14aAxioms start
+2026-11-29 22:37:26 == check k=98 Goldbach.Analytic.Faz14aAxioms exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.Faz14aAxioms|
+2026-11-29 22:37:26 == check k=99/129 Goldbach.Analytic.M1Axioms start
+2026-11-29 22:37:57 == check k=99 Goldbach.Analytic.M1Axioms exit=0 seconds=31 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M1Axioms|
+2026-11-29 22:37:57 == check k=100/129 Goldbach.Analytic.M2Axioms start
+2026-11-29 22:38:35 == check k=100 Goldbach.Analytic.M2Axioms exit=0 seconds=38 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M2Axioms|
+2026-11-29 22:38:35 == check k=101/129 Goldbach.Analytic.M3Axioms start
+2026-11-29 22:39:12 == check k=101 Goldbach.Analytic.M3Axioms exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M3Axioms|
+2026-11-29 22:39:12 == check k=102/129 Goldbach.Analytic.M3bAxioms start
+2026-11-29 22:39:50 == check k=102 Goldbach.Analytic.M3bAxioms exit=0 seconds=37 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M3bAxioms|
+2026-11-29 22:39:50 == check k=103/129 Goldbach.Analytic.M4Axioms start
+2026-11-29 22:40:25 == check k=103 Goldbach.Analytic.M4Axioms exit=0 seconds=35 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M4Axioms|
+2026-11-29 22:40:25 == check k=104/129 Goldbach.Analytic.M5aAxioms start
+2026-11-29 22:40:58 == check k=104 Goldbach.Analytic.M5aAxioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M5aAxioms|
+2026-11-29 22:40:58 == check k=105/129 Goldbach.Analytic.M5bAxioms start
+2026-11-29 22:41:31 == check k=105 Goldbach.Analytic.M5bAxioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M5bAxioms|
+2026-11-29 22:41:31 == check k=106/129 Goldbach.Analytic.M5cAxioms start
+2026-11-29 22:42:04 == check k=106 Goldbach.Analytic.M5cAxioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M5cAxioms|
+2026-11-29 22:42:04 == check k=107/129 Goldbach.Analytic.M5dAxioms start
+2026-11-29 22:42:37 == check k=107 Goldbach.Analytic.M5dAxioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M5dAxioms|
+2026-11-29 22:42:37 == check k=108/129 Goldbach.Analytic.M5eAxioms start
+2026-11-29 22:43:10 == check k=108 Goldbach.Analytic.M5eAxioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M5eAxioms|
+2026-11-29 22:43:10 == check k=109/129 Goldbach.Analytic.M7aAxioms start
+2026-11-29 22:43:43 == check k=109 Goldbach.Analytic.M7aAxioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M7aAxioms|
+2026-11-29 22:43:43 == check k=110/129 Goldbach.Analytic.M7b2Axioms start
+2026-11-29 22:44:16 == check k=110 Goldbach.Analytic.M7b2Axioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M7b2Axioms|
+2026-11-29 22:44:16 == check k=111/129 Goldbach.Analytic.M7b3Axioms start
+2026-11-29 22:44:49 == check k=111 Goldbach.Analytic.M7b3Axioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M7b3Axioms|
+2026-11-29 22:44:49 == check k=112/129 Goldbach.Analytic.M7b4Axioms start
+2026-11-29 22:45:22 == check k=112 Goldbach.Analytic.M7b4Axioms exit=0 seconds=32 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M7b4Axioms|
+2026-11-29 22:45:22 == check k=113/129 Goldbach.Analytic.M7bAxioms start
+2026-11-29 22:45:55 == check k=113 Goldbach.Analytic.M7bAxioms exit=0 seconds=32 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M7bAxioms|
+2026-11-29 22:45:55 == check k=114/129 Goldbach.Analytic.M7cAxioms start
+2026-11-29 22:46:28 == check k=114 Goldbach.Analytic.M7cAxioms exit=0 seconds=32 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M7cAxioms|
+2026-11-29 22:46:28 == check k=115/129 Goldbach.Analytic.M7dAxioms start
+2026-11-29 22:47:00 == check k=115 Goldbach.Analytic.M7dAxioms exit=0 seconds=32 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M7dAxioms|
+2026-11-29 22:47:01 == check k=116/129 Goldbach.Analytic.SmallAxioms start
+2026-11-29 22:47:33 == check k=116 Goldbach.Analytic.SmallAxioms exit=0 seconds=32 stderr_bytes=0 stdout: replaying Goldbach.Analytic.SmallAxioms|
+2026-11-29 22:47:33 == check k=117/129 Goldbach.Axioms start
+2026-11-29 22:48:06 == check k=117 Goldbach.Axioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Axioms|
+2026-11-29 22:48:06 == check k=118/129 Goldbach.AxiomsFaz5 start
+2026-11-29 22:48:38 == check k=118 Goldbach.AxiomsFaz5 exit=0 seconds=32 stderr_bytes=0 stdout: replaying Goldbach.AxiomsFaz5|
+2026-11-29 22:48:38 == check k=119/129 Goldbach.Cert.BoxAxioms start
+2026-11-29 22:49:11 == check k=119 Goldbach.Cert.BoxAxioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Cert.BoxAxioms|
+2026-11-29 22:49:11 == check k=120/129 Goldbach.Cert.Const44Axioms start
+2026-11-29 22:49:44 == check k=120 Goldbach.Cert.Const44Axioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Cert.Const44Axioms|
+2026-11-29 22:49:44 == check k=121/129 Goldbach.Cert.Step2aAxioms start
+2026-11-29 22:50:17 == check k=121 Goldbach.Cert.Step2aAxioms exit=0 seconds=32 stderr_bytes=0 stdout: replaying Goldbach.Cert.Step2aAxioms|
+2026-11-29 22:50:17 == check k=122/129 Goldbach.Cert.Step2cAxioms start
+2026-11-29 22:50:49 == check k=122 Goldbach.Cert.Step2cAxioms exit=0 seconds=32 stderr_bytes=0 stdout: replaying Goldbach.Cert.Step2cAxioms|
+2026-11-29 22:50:50 == check k=123/129 Goldbach.Cert.Step2dAxioms start
+2026-11-29 22:51:22 == check k=123 Goldbach.Cert.Step2dAxioms exit=0 seconds=32 stderr_bytes=0 stdout: replaying Goldbach.Cert.Step2dAxioms|
+2026-11-29 22:51:22 == check k=124/129 Goldbach.Elementary.M6aAxioms start
+2026-11-29 22:51:55 == check k=124 Goldbach.Elementary.M6aAxioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Elementary.M6aAxioms|
+2026-11-29 22:51:55 == check k=125/129 Goldbach.Elementary.M6bAxioms start
+2026-11-29 22:52:28 == check k=125 Goldbach.Elementary.M6bAxioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Elementary.M6bAxioms|
+2026-11-29 22:52:28 == check k=126/129 Goldbach.Elementary.M6cAxioms start
+2026-11-29 22:53:02 == check k=126 Goldbach.Elementary.M6cAxioms exit=0 seconds=34 stderr_bytes=0 stdout: replaying Goldbach.Elementary.M6cAxioms|
+2026-11-29 22:53:02 == check k=127/129 Goldbach.Elementary.Step3Axioms start
+2026-11-29 22:53:34 == check k=127 Goldbach.Elementary.Step3Axioms exit=0 seconds=32 stderr_bytes=0 stdout: replaying Goldbach.Elementary.Step3Axioms|
+2026-11-29 22:53:34 == check k=128/129 Goldbach.Analytic.M7eAxioms start
+2026-11-29 22:54:07 == check k=128 Goldbach.Analytic.M7eAxioms exit=0 seconds=33 stderr_bytes=0 stdout: replaying Goldbach.Analytic.M7eAxioms|
+2026-11-29 22:54:07 == check k=129/129 Goldbach start
+2026-11-29 22:54:23 == check k=129 Goldbach exit=0 seconds=16 stderr_bytes=0 stdout: replaying Goldbach (m8b_root_replay: single module, no prefix expansion)|M8B_ROOT parts=1 imports=130 new_constants=0|M8B_ROOT_OK Goldbach|
+2026-11-29 22:54:24 == loop end rc=0 done=129 seconds=4427
+{"criteria": {"a_all_expected_checked": true, "b_all_passed": true, "c_final_montage_named": true, "d_sources_unchanged": true, "e_build_unchanged": true, "f_packages_untouched": true, "g_loop_rc0": true}, "n_checked": 129, "n_passed": 129, "loop_seconds": 4427}
+2026-11-29 23:02:37 == metrics exit=0 (0 = all criteria of this run true); record end

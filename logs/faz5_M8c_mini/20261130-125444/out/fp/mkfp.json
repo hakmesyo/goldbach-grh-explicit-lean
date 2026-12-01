@@ -1,0 +1,15 @@
+{
+ "old": "<data>/results_big/faz5_M8c_mini/20261130-125444/old_Statement.lean",
+ "new": "code/lean/Goldbach/Statement.lean",
+ "snippet": "code/scripts/m8c_mini_fp_snippet.lean",
+ "old_sha256": "ef96b933b9d447adf551f497c60d12b2e0a9fc0d779b67af9e97d968262e6fa5",
+ "new_sha256": "caba0916420de82ee67f18004059e73b9a0c528ef90e4d7401c83c34ae6f7e1c",
+ "snippet_sha256": "7be1756c55d58e359d9920950580d8ec79ffbdfdcc1486a13e194d89700909da",
+ "neg_replacements_22_5": 2,
+ "files_sha256": {
+  "fp_old.lean": "9617329647da566d5464e10dcc2e7f51ee591eeb157f216e25faaa4c05bba9f9",
+  "fp_new.lean": "189efcb180fa83523e0c7aed1f508f5d03843d1066e7b9cb02ef26c75c46ab96",
+  "fp_neg.lean": "30cbd912a3e026da7d2c9ec70b986c4cfa846e4f27833a9b99200279f59369c4",
+  "fp_mod.lean": "dde5f64c77d8a24f903930de24676b2a415e0391007b1dd99d49eb2f699226dc"
+ }
+}

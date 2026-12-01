@@ -1,0 +1,350 @@
+{
+ "experiment": "paper_numbers",
+ "seed": 0,
+ "arb_prec_bits": 200,
+ "inputs": {
+  "main": {
+   "path": "results/4d_C/20261126-221304/metrics.json",
+   "sha256": "0719344eb02cb8648625f94a451e08b395826532f71ba96ff9c3ef153f49393c"
+  },
+  "main_env": {
+   "path": "results/4d_C/20261126-221304/env.txt",
+   "sha256": "aa3d0983108452a853d72868002147ce35758824fbec4b3f25ea3dccef567f88"
+  },
+  "recheck": {
+   "path": "results/4d_C_recheck/20261126-223550/metrics.json",
+   "sha256": "43a5444d92cda9968cd53dc979ebe48f652f2eea575a28daaccf714cb0a056c9"
+  },
+  "recheck_env": {
+   "path": "results/4d_C_recheck/20261126-223550/env.txt",
+   "sha256": "302a9053df74189179174206d3b0103d7d1d971bc28ad0a13f58d394a58f67ea"
+  },
+  "clean_env": {
+   "path": "results/faz5_clean_check/20261127-133540/env.txt",
+   "sha256": "587b7ce2208aba453b0f002dda0ea4e641eb8885e3b75ad0325d40c9e5c50c9f"
+  },
+  "clean_metrics": {
+   "path": "results/faz5_clean_check/20261127-133540/metrics.json",
+   "sha256": "fa5fd674c73632bfa7fe017e66fc20a3f1b0ec88f2e2b027d707750adbe7746c"
+  },
+  "lc_env": {
+   "path": "results/faz5_clean_check_lc/20261127-135137/env.txt",
+   "sha256": "957eabc79928b14c34aff413433e17b48af6f7c42e60dbcbaa93a2b7c8bc486d"
+  },
+  "lc_metrics": {
+   "path": "results/faz5_clean_check_lc/20261127-135137/metrics.json",
+   "sha256": "9ddc07197a3fdd91fa340501be8550b66a48ab642a2f27079f0e70da671dbd47"
+  }
+ },
+ "1_recheck": {
+  "C_main_interval": [
+   "2561097626299/500000000000",
+   "25610976263/5000000000"
+  ],
+  "C_main_rational_upper": "25610976263/5000000000",
+  "C_main_upper_decimal": 5.122195252599895,
+  "C_recheck_arb": "[5.1221941283514242069 +/- 2.56e-20]",
+  "C_recheck_rigorous_upper_bound": 5.122194128351425,
+  "C_recheck_upper": 5.122194128351425,
+  "C_main_minus_C_recheck": {
+   "lower": "44969863/40000000000000",
+   "upper": "1097899/976562500000",
+   "lower_dec": "0.000001124246575",
+   "upper_dec": "0.000001124248576",
+   "arb": "[1.12425e-6 +/- 3.43e-12]"
+  },
+  "relative_difference_(main-recheck)/main": {
+   "lower": "219485301/1000000000000000",
+   "upper": "109742847/500000000000000",
+   "lower_dec": "0.000000219485301",
+   "upper_dec": "0.000000219485694",
+   "arb": "[2.19485e-7 +/- 6.94e-13]"
+  },
+  "relative_difference_of_upper_bounds": {
+   "lower": "219485693/1000000000000000",
+   "upper": "109742847/500000000000000",
+   "lower_dec": "0.000000219485693",
+   "upper_dec": "0.000000219485694",
+   "arb": "[2.1948569305891594001e-7 +/- 4.24e-27]"
+  },
+  "both_le_5.1222": true,
+  "recheck_le_main": true,
+  "recheck_settings_differ_from_main": {
+   "recheck": {
+    "q1": "10^12",
+    "t1": 20,
+    "x_star": 20,
+    "t1_zeta": 3,
+    "arb_prec_bits": 128,
+    "P": 100000000,
+    "M_cLambda": 100000000
+   },
+   "main": {
+    "q1_t1_xstar": [
+     10000000000000,
+     20,
+     1000
+    ],
+    "t1_zeta": 20,
+    "prec_bits": 120,
+    "P": 100000000
+   }
+  },
+  "recheck_z0_arb": "[10.955956820488502883 +/- 1.75e-19]",
+  "main_z0_interval": [
+   "1369514702137/125000000000",
+   "10956117617097/1000000000000"
+  ],
+  "recheck_J10_arb": "[5.0846526229092871850 +/- 4.08e-20]",
+  "main_J10_interval": [
+   "5085579383469/1000000000000",
+   "508557938347/100000000000"
+  ],
+  "recheck_env_python_flint": "0.9.0",
+  "recheck_env_arb_prec": 128,
+  "recheck_env_has_code_hash": false,
+  "recheck_code_sha256_now": "361fb39ec3b3ea67b3e4b2d400f7e3d741b4d86f421122f3a2b81c6685411e4a",
+  "note": "recheck env.txt records no code hash; recheck_code_sha256_now is the file at this run's time, not proven identical to the 20261126-223550 version"
+ },
+ "2_nonvacuity": {
+  "X0": "4*10^18",
+  "sqrtX0_logX0^3_over_X0/2": {
+   "lower": "78583286524541/1000000000000000000",
+   "upper": "39291643262271/500000000000000000",
+   "lower_dec": "0.000078583286524541",
+   "upper_dec": "0.000078583286524542",
+   "arb": "[7.8583286524541697219e-5 +/- 1.96e-25]"
+  },
+  "ratio_C_513/100": {
+   "lower": "40313225987/100000000000000",
+   "upper": "403132259871/1000000000000000",
+   "lower_dec": "0.000403132259870",
+   "upper_dec": "0.000403132259871",
+   "arb": "[0.00040313225987089890673 +/- 2.47e-24]"
+  },
+  "ratio_C_513/100_lt_1": true,
+  "bound_at_X0_C_513/100": {
+   "lower": "806264519741797813/1000",
+   "upper": "403132259870898907/500",
+   "lower_dec": "806264519741797.813",
+   "upper_dec": "806264519741797.814",
+   "arb": "[806264519741797.81346 +/- 4.94e-6]"
+  },
+  "X0/2": "2000000000000000000",
+  "ratio_C_main_rational_upper": {
+   "lower": "402518937169/1000000000000000",
+   "upper": "40251893717/100000000000000",
+   "lower_dec": "0.000402518937169",
+   "upper_dec": "0.000402518937170",
+   "arb": "[0.00040251893716971303488 +/- 4.91e-24]"
+  },
+  "check_vs_4d_C_key": [
+   "402518937/1000000000000",
+   "201259469/500000000000"
+  ]
+ },
+ "3_C_lead": {
+  "formula": "C_lead = F1*F2*(1-eta_*)^{-2}*F3*lambda*a1^2/4 (paper s3_outline.tex eq:Clead)",
+  "inputs": "4d_C enclosures: result.F1, result.F2, result.F3, result.eta_star, lemma_U.a1, result.selected_parameters.lambda, result.K_plus_star, result.N_star_term, result.C_interval",
+  "prefactor_F1F2F3_over_(1-eta)^2": {
+   "lower": "47876747044017/1000000000000",
+   "upper": "47876747044163/1000000000000",
+   "lower_dec": "47.876747044017",
+   "upper_dec": "47.876747044163",
+   "arb": "[47.8767470441 +/- 8.27e-11]"
+  },
+  "check_prefactor_vs_4d_C_key": [
+   "47876747044059/1000000000000",
+   "2393837352203/50000000000"
+  ],
+  "K_lead_lambda_a1^2/4": {
+   "lower": "35443849203/1000000000000",
+   "upper": "8860962301/250000000000",
+   "lower_dec": "0.035443849203",
+   "upper_dec": "0.035443849204",
+   "arb": "[0.0354438492037 +/- 7.08e-14]"
+  },
+  "check_K_lead_vs_4d_C_key": [
+   "35443849203/1000000000000",
+   "8860962301/250000000000"
+  ],
+  "C_lead": {
+   "lower": "424234050647/250000000000",
+   "upper": "1696936202601/1000000000000",
+   "lower_dec": "1.696936202588",
+   "upper_dec": "1.696936202601",
+   "arb": "[1.6969362026 +/- 1.16e-11]"
+  },
+  "C_minus_C_lead": {
+   "lower": "3425259049997/1000000000000",
+   "upper": "856314762503/250000000000",
+   "lower_dec": "3.425259049997",
+   "upper_dec": "3.425259050012",
+   "arb": "[3.4252590500 +/- 1.16e-11]"
+  },
+  "split.N_star_term": {
+   "lower": "205737132091/1000000000000",
+   "upper": "102868566047/500000000000",
+   "lower_dec": "0.205737132091",
+   "upper_dec": "0.205737132094",
+   "arb": "[0.20573713209 +/- 3.01e-12]"
+  },
+  "split.rest_prefactor_times_(K_plus_star-K_lead)": {
+   "lower": "3219521917881/1000000000000",
+   "upper": "1609760958973/500000000000",
+   "lower_dec": "3.219521917881",
+   "upper_dec": "3.219521917946",
+   "arb": "[3.2195219179 +/- 4.55e-11]"
+  },
+  "split.sum_minus_(C-C_lead)": {
+   "lower": "-39/1000000000000",
+   "upper": "41/1000000000000",
+   "lower_dec": "-0.000000000039",
+   "upper_dec": "0.000000000041",
+   "arb": "[+/- 4.07e-11]"
+  },
+  "C_over_C_lead": {
+   "lower": "3018496066469/1000000000000",
+   "upper": "754624016623/250000000000",
+   "lower_dec": "3.018496066469",
+   "upper_dec": "3.018496066492",
+   "arb": "[3.0184960665 +/- 3.08e-11]"
+  },
+  "share_C_lead_in_C": {
+   "lower": "33129080773/100000000000",
+   "upper": "165645403867/500000000000",
+   "lower_dec": "0.331290807730",
+   "upper_dec": "0.331290807734",
+   "arb": "[0.33129080773 +/- 3.17e-12]"
+  },
+  "share_N_star_term_in_C": {
+   "lower": "40165812107/1000000000000",
+   "upper": "10041453027/250000000000",
+   "lower_dec": "0.040165812107",
+   "upper_dec": "0.040165812108",
+   "arb": "[0.040165812107 +/- 3.48e-13]"
+  },
+  "share_rest_in_C": {
+   "lower": "314271690077/500000000000",
+   "upper": "78567922521/125000000000",
+   "lower_dec": "0.628543380154",
+   "upper_dec": "0.628543380168",
+   "arb": "[0.62854338016 +/- 7.42e-12]"
+  },
+  "K_plus_star_over_K_lead": {
+   "lower": "90539241269/31250000000",
+   "upper": "2897255720649/1000000000000",
+   "lower_dec": "2.897255720608",
+   "upper_dec": "2.897255720649",
+   "arb": "[2.8972557206 +/- 4.81e-11]"
+  },
+  "check_K_over_leading_vs_4d_C_key": [
+   "2897255720623/1000000000000",
+   "1448627860313/500000000000"
+  ],
+  "recheck_C_lead_from_recheck_metrics": {
+   "lower": "3393871159/2000000000",
+   "upper": "1696935579501/1000000000000",
+   "lower_dec": "1.696935579500",
+   "upper_dec": "1.696935579501",
+   "arb": "[1.696935579500832492 +/- 2.44e-19]"
+  },
+  "note": "diagnostic (full-precision parameters of 4d_C); not a bound used in Theorem A"
+ },
+ "4_method_params_4d_C": {
+  "python_flint_version": "0.9.0",
+  "python_version": "3.13.16",
+  "arb_precision_bits_env": 120,
+  "prec_bits_metrics": 120,
+  "quad_T": 40,
+  "quad_n": 200000,
+  "quad_split_point_gamma1m": 14,
+  "prime_cut_P": 100000000,
+  "z0_with_quad_n_half": [
+   "684727226547/62500000000",
+   "10956278545357/1000000000000"
+  ],
+  "J10_with_quad_n_half": [
+   "5082800013851/1000000000000",
+   "5086506183087/1000000000000"
+  ],
+  "z0_tail_[T,inf)": [
+   "0",
+   "1/1000000000000"
+  ],
+  "C_4d_py_sha256_recorded": "b769e2daf382840b06e9ff3c8b02794dc739420252be76b09e238a84f4afe82e",
+  "C_4d_py_sha256_now": "b769e2daf382840b06e9ff3c8b02794dc739420252be76b09e238a84f4afe82e",
+  "cpu": "AMD Ryzen 7 5800H"
+ },
+ "5_lean_versions_clean_build": {
+  "lean_version": "4.35.0",
+  "lean_target": "x86_64-w64-windows-gnu",
+  "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "lean_build": "Release",
+  "lake_version": "5.0.0-src+eb6cafb",
+  "lake_lean_version": "4.35.0",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "leanchecker_sha256": "9ef6baeb28d5e28897d5ed6dddd60ff81e511d97374013ece435dff38e9e0137",
+  "lakefile_toml_sha256": "fa0afb8656fa7332dd2b017641456d358bce3231c7186207c6e24f0920a6595d",
+  "lake_manifest_sha256": "7a7c386d40f4bb78a469e1820f3f50dc890713526815f535fe7bd95205c05cf6",
+  "manifest": {
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+   "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+   "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+   "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+   "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+   "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+   "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+   "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+  },
+  "lake_packages_git_head": {
+   "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+   "GRH": "72fead102f663d5c7a407964a13dc0cf9d977207",
+   "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+   "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+   "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+   "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+   "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+   "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+  },
+  "packages_in_lake_dir_not_in_manifest": [
+   "GRH"
+  ],
+  "manifest_revs_equal_git_heads": true,
+  "n_lean_sources_hashed": 36,
+  "lean_sources_sha256_of_list": "2dc078c722b7d0393dade56fa0e51db2d506104056f9ed08408b622f1ac3d58a"
+ },
+ "5_lean_versions_leanchecker_run_same_as_clean_build": {
+  "lean_version": true,
+  "lean_commit": true,
+  "lake_version": true,
+  "manifest": true,
+  "lake_manifest_sha256": true,
+  "lakefile_toml_sha256": true,
+  "lean_sources_sha256_of_list": true,
+  "leanchecker_sha256": true
+ },
+ "6_clean_build_and_leanchecker_keys": {
+  "clean_build.exit": 0,
+  "clean_build.passed": true,
+  "clean_build.seconds_total": 719,
+  "clean_build.n_modules_built_lines": 36,
+  "clean_build.n_error_lines": 0,
+  "clean_build.n_sorry_warning_lines": 0,
+  "clean_build.n_print_axioms": 402,
+  "leanchecker.passed": true,
+  "leanchecker.n_modules_checked": 35,
+  "leanchecker.n_modules_exit0": 35,
+  "leanchecker.n_problem_lines": 0
+ },
+ "env": {
+  "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+  "python_flint": "0.9.0",
+  "code_sha256": {
+   "code/numerics/paper_numbers.py": "b4eab2890a48bfb75d85c8a69faecea44a8be1cdf911378a6f7c8ad004472602"
+  }
+ }
+}

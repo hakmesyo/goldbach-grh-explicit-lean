@@ -1,0 +1,2 @@
+cwd: <project>
+<data>/venv/Scripts/python.exe -B code/numerics/n0_split_4d_pre.py --combined 3:10:100 --d1 10000000000000:20:1000 --zeta-t1 20 --tol 1e-6 --seed 0 --out results/4d_pre_n0split/20261126-211804 --progress results/_progress/4d_pre_n0split.txt

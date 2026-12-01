@@ -1,0 +1,18 @@
+{
+ "Statement.lean": {
+  "old_full_sha256": "caba0916420de82ee67f18004059e73b9a0c528ef90e4d7401c83c34ae6f7e1c",
+  "new_full_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+  "old_stripped_sha256": "04ccd73dbd8d27c5e5eb2bc771abeeea01f77a54adfb02371c289631fa1eeca0",
+  "new_stripped_sha256": "04ccd73dbd8d27c5e5eb2bc771abeeea01f77a54adfb02371c289631fa1eeca0",
+  "old_stripped_lines": 61,
+  "new_stripped_lines": 61
+ },
+ "StatementBridge.lean": {
+  "old_full_sha256": "a4b62fd857ff77e7d33b33405eadb855c5a9f1bd84dd6a0d73689659a4eb7952",
+  "new_full_sha256": "64642332cb73c28360dc88ec0bbe97271a7a27f5a6769b484ef938d65352605d",
+  "old_stripped_sha256": "08edf4ad3dc9ab12efe3c142d70908425afd50caa8488354ed0ae072ae3dca90",
+  "new_stripped_sha256": "08edf4ad3dc9ab12efe3c142d70908425afd50caa8488354ed0ae072ae3dca90",
+  "old_stripped_lines": 35,
+  "new_stripped_lines": 35
+ }
+}

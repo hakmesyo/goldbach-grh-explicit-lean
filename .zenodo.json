@@ -1,0 +1,25 @@
+{
+  "title": "A Machine-Checked Explicit Bound for Goldbach Exceptions under GRH: Lean 4 development and interval-arithmetic programs",
+  "upload_type": "software",
+  "description": "Lean 4 (Mathlib) formalisation of an explicit bound E(X) <= (22/5) X^(1/2) (log X)^3 for every integer X >= 4*10^18 for the binary Goldbach exceptional set, under GRH and two cited zero-counting theorems stated as hypotheses; the interval-arithmetic programs (python-flint/Arb) that evaluate the constant; and the logs of the recorded builds, kernel replays and negative tests. See README.md.",
+  "creators": [
+    {
+      "name": "Ataş, Musa",
+      "affiliation": "Siirt University, Department of Computer Engineering, Siirt, Türkiye"
+    }
+  ],
+  "keywords": [
+    "Goldbach problem",
+    "exceptional set",
+    "generalized Riemann hypothesis",
+    "circle method",
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "interval arithmetic"
+  ],
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "related_identifiers": []
+}

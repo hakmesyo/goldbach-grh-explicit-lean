@@ -1,0 +1,4 @@
+cwd: <project>
+<data>/venv/Scripts/python.exe -B code/numerics/D1_weaken_impact.py --out results/D1_weaken_impact/20261127-231447 --progress results/_progress/D1_weaken.txt --seed 0 > results/D1_weaken_impact/20261127-231447/stdout.txt 2> results/D1_weaken_impact/20261127-231447/stderr.txt
+(duman testi önce: aynı komut --smoke, çıktı geçici dizinde; claims için kullanılmadı)
+exit: 0

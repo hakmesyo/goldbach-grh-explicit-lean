@@ -1,0 +1,2 @@
+cwd: <project>
+<data>\venv\Scripts\python.exe -B code/numerics/independent/C_recheck_A6sharp.py --out results/Nplus_update/20261128-003312/recheck_A6sharp --seed 0 --progress results/_progress/Nplus_update_recheck_A6sharp.txt

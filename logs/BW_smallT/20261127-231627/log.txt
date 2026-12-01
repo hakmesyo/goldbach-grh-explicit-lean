@@ -1,0 +1,32 @@
+== BW main.tex lines 197-201 (verbatim) ==
+ A sharper bound for $S(T)$, up to a certain given height, can be obtained by using the database of non-trivial zeros of $\zeta(s)$ computed by Platt and made available at \cite{LMFDB}. Indeed, one has
+\begin{equation}\label{plattbound}
+ |S(T)| \leq 2.5167   
+\end{equation}
+for $0 \leq T \leq 30610046000.$ Hence, by Theorem \ref{th2} (with $T_0=30610046000$ and Table \ref{table1}) and \eqref{plattbound}, we deduce the following explicit estimate for $S(T)$.
+== BW main.tex lines 974-991 (verbatim) ==
+  Finally, for $e\le T\le 30610046000$, in order to estimate $|S(T)|$, we use the known bound \eqref{plattbound} computed by Platt, which is in particular sharper than
+  \[0.10076\log T+\min\{0.24460\log\log T+7.20844, 1.68845\log\log T+1.50956\}\]
+  for every $e\le T\le 30610046000$. Hence, Corollary \ref{corst} follows by combining the two cases.
+  
+  Finally, it remains to prove Theorem \ref{th1} for $e\le T\le 30610046000$. As in \cite{HASANALIZADE2022219}, since
+\begin{equation}\label{NT-exp}
+N(T)=S(T)+\frac{T}{2\pi} \log \left(\frac{T}{2 \pi e}\right)+\frac{7}{8}+\frac{g(T)}{2},
+\end{equation}
+for $e\le T\le 30610046000$, we have
+  \begin{equation*}
+\left|N(T)-\frac{T}{2 \pi} \log \left(\frac{T}{2 \pi e}\right)\right| \leq|S(T)|+\frac{1}{2}|g(T)|+\frac{7}{8}\leq 2.5167+\frac{1}{50 e}+\frac{7}{8},
+\end{equation*}
+which is always smaller than 
+\[
+0.10076\log T+0.24460\log\log T+8.08344
+\]
+for every $e\le T\le 30610046000$. Therefore, by combining the two cases, Theorem \ref{th1} follows.
+
+== 1. 2.5167 + 1/(50e) + 7/8 == [3.39905758882342884643191047540 +/- 3.23e-30] upper = [3.399057588823428846431910 +/- 4.76e-25]
+upper <= 3.3991 : True
+== 2. f(e) = 0.11200 log e + 0.12567 log log e + 3.77417 == [3.88617000000000000000000000000 +/- 3e-34] lower = [3.886170000000000000000000 +/- 3e-29]
+f(e) >= 3.8862 : False ; f(e) >= 3.8861 : True
+f(30610046000) = [6.87850542241380853749966006107 +/- 2.73e-30]
+== monotonicity: f'(T) = 0.11200/T + 0.12567/(T log T) > 0 for T > 1 (a1>0, b1>0, logT>0): True
+== 3. margin f(e) - mid == [0.487112411176571153568089524597 +/- 2.30e-31] lower = [0.4871124111765711535680895 +/- 2.46e-26] positive: True

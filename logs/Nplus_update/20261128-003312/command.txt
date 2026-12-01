@@ -1,0 +1,14 @@
+cwd: <project>
+PY=<data>/venv/Scripts/python.exe
+
+# 0. duman testleri (cikti: scratchpad/pyNplus/, claims icin kullanilmadi)
+$PY -B code/numerics/C_4d_A6sharp.py --out scratchpad/pyNplus/smoke_official --progress scratchpad/pyNplus/smoke_official_progress.txt --smoke --seed 0
+$PY -B code/numerics/independent/C_recheck_A6sharp.py --out scratchpad/pyNplus/smoke_recheckA6 --progress scratchpad/pyNplus/smoke_recheckA6_progress.txt --smoke --seed 0
+$PY -B code/numerics/independent2/C_isolated.py --smoke --outroot scratchpad/pyNplus/smoke_isolated --seed 0
+CRECHECK_SMOKE_DIR=scratchpad/pyNplus/smoke_recheck $PY -B code/numerics/independent/C_recheck.py
+
+# 1. tam kosular (sirayla)
+$PY -B code/numerics/C_4d_A6sharp.py --out results/Nplus_update/20261128-003312/official --progress results/_progress/Nplus_update_official.txt --seed 0 > results/Nplus_update/20261128-003312/official/stdout.txt 2> results/Nplus_update/20261128-003312/official/stderr.txt
+$PY -B code/numerics/independent/C_recheck_A6sharp.py --out results/Nplus_update/20261128-003312/recheck_A6sharp --seed 0 --progress results/_progress/Nplus_update_recheck_A6sharp.txt > results/Nplus_update/20261128-003312/recheck_A6sharp/stdout.txt 2> results/Nplus_update/20261128-003312/recheck_A6sharp/stderr.txt
+$PY -B code/numerics/independent2/C_isolated.py --seed 0 > results/Nplus_update/20261128-003312/C_isolated_stdout.txt 2> results/Nplus_update/20261128-003312/C_isolated_stderr.txt     # cikti: results/C_isolated/<damga>/
+$PY -B code/numerics/independent/C_recheck.py > results/Nplus_update/20261128-003312/C_recheck_stdout.txt 2> results/Nplus_update/20261128-003312/C_recheck_stderr.txt            # cikti: results/4d_C_recheck/<damga>/

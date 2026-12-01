@@ -1,0 +1,4 @@
+cwd: <project>
+<data>/venv/Scripts/python.exe -B code/numerics/C_4d_A6sharp.py --out results/4d_C_A6sharp/20261127-153308 --progress results/_progress/4d_C_A6sharp.txt --seed 0 > results/4d_C_A6sharp/20261127-153308/stdout.txt 2> results/4d_C_A6sharp/20261127-153308/stderr.txt
+exit: 0
+ek: <data>/venv/Scripts/python.exe -B code/numerics/compare_a0_grid.py results/4d_C/20261126-221304/grid.csv results/4d_C_A6sharp/20261127-153308/grid.csv results/4d_C_A6sharp/20261127-153308/a0_grid_compare.json  (sha256 86614c01c5b1901061010c24f955e542b0fcb873cb708267451b959770f5f951)

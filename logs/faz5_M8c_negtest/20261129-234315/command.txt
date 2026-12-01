@@ -1,0 +1,2 @@
+cwd: <project>
+command: <data>/venv/Scripts/python.exe -B code/scripts/m8c_negtest.py <data>/cache/m8c_negtest/20261129-234315 results/faz5_M8c_negtest/20261129-234315   (2026-11-29 23:43:15)

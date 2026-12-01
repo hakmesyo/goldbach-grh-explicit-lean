@@ -1,0 +1,3 @@
+cwd: <project>
+<data>/venv/Scripts/python.exe -B code/numerics/C_4d.py --out results/4d_C/20261126-221304 --progress results/_progress/4d_C.txt --seed 0 
+exit: 0

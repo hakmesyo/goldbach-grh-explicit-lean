@@ -1,0 +1,15 @@
+Lean source bytes / lines (new and regenerated modules):
+   446  23238 Analytic/LemmaEK.lean
+   794  46729 Cert/BoxLemmaU.lean
+   611  38389 Cert/BoxEstar.lean
+   338  10835 Cert/SharpDefs.lean
+   791 114026 Cert/SharpBounds.lean
+   182  14739 Cert/LemmaUa1.lean
+   194  10140 Cert/Compose.lean
+   940 114021 Cert/EstarForms.lean
+  2217 128537 Cert/EstarMono.lean
+   189   8031 Cert/Const44Axioms.lean
+   217  13310 TheoremA.lean
+   525  29730 Elementary/Chebyshev.lean
+   125   5943 Cert/Close2cBasic.lean
+  7569 557668 total

@@ -1,0 +1,1 @@
+d32cd8580b7ab85ad1393e57b8359db9384ce6fa4d0d5424c3febc052fd178bc *prereg.md  (copied byte-identical from 20261129-203831/prereg.md; original written 2026-11-29 20:39:16; copy 2026-11-29 20:48:55)

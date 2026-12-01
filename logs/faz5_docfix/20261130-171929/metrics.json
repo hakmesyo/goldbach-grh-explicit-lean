@@ -1,0 +1,241 @@
+{
+ "experiment": "faz5_docfix (docfix2: critic 20261130-1810 C1)",
+ "prereg_check": "ok 8336691ee3356bfaa44eed5a6348b13504f52d2767a5fae75685a331a4419a3d",
+ "strip": {
+  "Statement.lean": {
+   "old_full_sha256": "caba0916420de82ee67f18004059e73b9a0c528ef90e4d7401c83c34ae6f7e1c",
+   "new_full_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+   "old_stripped_sha256": "04ccd73dbd8d27c5e5eb2bc771abeeea01f77a54adfb02371c289631fa1eeca0",
+   "new_stripped_sha256": "04ccd73dbd8d27c5e5eb2bc771abeeea01f77a54adfb02371c289631fa1eeca0",
+   "old_stripped_lines": 61,
+   "new_stripped_lines": 61
+  },
+  "StatementBridge.lean": {
+   "old_full_sha256": "a4b62fd857ff77e7d33b33405eadb855c5a9f1bd84dd6a0d73689659a4eb7952",
+   "new_full_sha256": "64642332cb73c28360dc88ec0bbe97271a7a27f5a6769b484ef938d65352605d",
+   "old_stripped_sha256": "08edf4ad3dc9ab12efe3c142d70908425afd50caa8488354ed0ae072ae3dca90",
+   "new_stripped_sha256": "08edf4ad3dc9ab12efe3c142d70908425afd50caa8488354ed0ae072ae3dca90",
+   "old_stripped_lines": 35,
+   "new_stripped_lines": 35
+  }
+ },
+ "sources": {
+  "n_freeze_code_lean": 140,
+  "other_code_lean_files_changed_vs_freeze": [],
+  "only_in_start": [],
+  "start_eq_end": true
+ },
+ "build": {
+  "built_lines": {
+   "build_Statement": [
+    "Goldbach.Statement"
+   ],
+   "build_StatementBridge": [
+    "Goldbach.StatementBridge"
+   ],
+   "build_root": [
+    "Goldbach"
+   ]
+  },
+  "built_modules": [
+   "Goldbach",
+   "Goldbach.Statement",
+   "Goldbach.StatementBridge"
+  ],
+  "n_olean_freeze": 132,
+  "n_olean_end": 132,
+  "n_other_olean": 129,
+  "start_all_build_files_eq_freeze": true,
+  "end_other_olean_equal": 129,
+  "end_other_olean_differ_or_missing": [],
+  "olean_only_in_end": [],
+  "changed_olean": [
+   "./lib/lean/Goldbach/Statement.olean",
+   "./lib/lean/Goldbach/StatementBridge.olean"
+  ],
+  "all_build_files_changed_vs_freeze": [
+   "./lib/lean/Goldbach.trace",
+   "./lib/lean/Goldbach/Statement.olean",
+   "./lib/lean/Goldbach/Statement.olean.hash",
+   "./lib/lean/Goldbach/Statement.trace",
+   "./lib/lean/Goldbach/StatementBridge.olean",
+   "./lib/lean/Goldbach/StatementBridge.olean.hash",
+   "./lib/lean/Goldbach/StatementBridge.trace"
+  ],
+  "all_build_files_changed_outside_allowed": [],
+  "new_sha256": {
+   "./lib/lean/Goldbach.olean": "07cc6452f941f0d7b3792b75b81a47a0f24981c81d0bdd30d860885776f19028",
+   "./lib/lean/Goldbach/Statement.olean": "ee62aa5751519e1d04e90fbc19996e2042b1de8e4f3d519f9f636468a2fbeccc",
+   "./lib/lean/Goldbach/StatementBridge.olean": "e7148880d2336f865b735053ad7c6f29414eb4f4455bfa06f37cec4efc2e83f8"
+  }
+ },
+ "leanchecker": {
+  "lc_Statement": {
+   "exit": 0,
+   "stdout": [
+    "replaying Goldbach.Statement"
+   ],
+   "stderr_bytes": 0,
+   "ok": true
+  },
+  "lc_StatementBridge": {
+   "exit": 0,
+   "stdout": [
+    "replaying Goldbach.StatementBridge"
+   ],
+   "stderr_bytes": 0,
+   "ok": true
+  },
+  "rs_root": {
+   "exit": 0,
+   "stdout": [
+    "replaying Goldbach (m8b_root_replay: single module, no prefix expansion)",
+    "M8B_ROOT parts=1 imports=133 new_constants=0",
+    "M8B_ROOT_OK Goldbach"
+   ],
+   "stderr_bytes": 0,
+   "ok": true
+  }
+ },
+ "print_axioms": {
+  "Goldbach.Final.final_theoremA": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "StatementBridge.mainTheorem_holds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "StatementBridge.corollary_holds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "negative_tests": {
+  "P": {
+   "exit": 0,
+   "n_error_lines": 0,
+   "error_line_numbers": [],
+   "bridge_first_line": 140,
+   "all_errors_in_bridge_part": false,
+   "replacements": {},
+   "first_error_text": []
+  },
+  "N1": {
+   "exit": 1,
+   "n_error_lines": 2,
+   "error_line_numbers": [
+    184,
+    191
+   ],
+   "bridge_first_line": 140,
+   "all_errors_in_bridge_part": true,
+   "replacements": {
+    "22 / 5": 2
+   },
+   "first_error_text": [
+    "<data>/results_big/faz5_docfix/20261130-171929/out/neg/N1.lean:184:2: error: Type mismatch",
+    "<data>/results_big/faz5_docfix/20261130-171929/out/neg/N1.lean:191:2: error: Type mismatch"
+   ]
+  },
+  "N2": {
+   "exit": 1,
+   "n_error_lines": 2,
+   "error_line_numbers": [
+    185,
+    192
+   ],
+   "bridge_first_line": 140,
+   "all_errors_in_bridge_part": true,
+   "replacements": {
+    "4 * 10 ^ 18": 2
+   },
+   "first_error_text": [
+    "<data>/results_big/faz5_docfix/20261130-171929/out/neg/N2.lean:185:22: error: Application type mismatch: The argument",
+    "<data>/results_big/faz5_docfix/20261130-171929/out/neg/N2.lean:192:35: error: Application type mismatch: The argument"
+   ]
+  }
+ },
+ "criteria": {
+  "a_comment_only": true,
+  "b_incremental_build": true,
+  "c_leanchecker": true,
+  "d_print_axioms": true,
+  "e_negative_tests": true
+ },
+ "all_success_criteria": true,
+ "calls": {
+  "strip": {
+   "exit": 0,
+   "seconds": 0,
+   "stderr_bytes": 0
+  },
+  "build_Statement": {
+   "exit": 0,
+   "seconds": 344,
+   "stderr_bytes": 0
+  },
+  "build_StatementBridge": {
+   "exit": 0,
+   "seconds": 14,
+   "stderr_bytes": 0
+  },
+  "build_root": {
+   "exit": 0,
+   "seconds": 14,
+   "stderr_bytes": 0
+  },
+  "axioms": {
+   "exit": 0,
+   "seconds": 15,
+   "stderr_bytes": 0
+  },
+  "mkneg": {
+   "exit": 0,
+   "seconds": 0,
+   "stderr_bytes": 0
+  },
+  "neg_P": {
+   "exit": 0,
+   "seconds": 15,
+   "stderr_bytes": 0
+  },
+  "neg_N1": {
+   "exit": 1,
+   "seconds": 15,
+   "stderr_bytes": 0
+  },
+  "neg_N2": {
+   "exit": 1,
+   "seconds": 15,
+   "stderr_bytes": 0
+  },
+  "lc_Statement": {
+   "exit": 0,
+   "seconds": 30,
+   "stderr_bytes": 0
+  },
+  "lc_StatementBridge": {
+   "exit": 0,
+   "seconds": 30,
+   "stderr_bytes": 0
+  },
+  "rs_root": {
+   "exit": 0,
+   "seconds": 15,
+   "stderr_bytes": 0
+  }
+ },
+ "new_full_sha256": {
+  "code/lean/Goldbach/Statement.lean": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+  "code/lean/Goldbach/StatementBridge.lean": "64642332cb73c28360dc88ec0bbe97271a7a27f5a6769b484ef938d65352605d"
+ },
+ "stripped_sha256_rule_R1_R5": {
+  "code/lean/Goldbach/Statement.lean": "04ccd73dbd8d27c5e5eb2bc771abeeea01f77a54adfb02371c289631fa1eeca0",
+  "code/lean/Goldbach/StatementBridge.lean": "08edf4ad3dc9ab12efe3c142d70908425afd50caa8488354ed0ae072ae3dca90"
+ },
+ "freeze_reference": "results/freeze_lean_v8_1/20261130-164827"
+}

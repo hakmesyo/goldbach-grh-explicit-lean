@@ -1,0 +1,7 @@
+cwd: <project>
+command: bash code/scripts/faz5_M8b_check.sh --run <project>/results/faz5_M8b/20261129-213746 --m8a <project>/results/faz5_M8a/20261129-204832 --seed 0 --start 1  --exp faz5_M8b   (2026-11-29 21:40:28)
+env: RUN_LIMIT_S=6900
+per module k=1..128 (module_list.txt order = M8a build_order.txt): (cd code/lean && lake env <user-home>/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanchecker.exe -v <Module>)
+root k=129: (cd code/lean && lake env lean --run ../scripts/m8b_root_replay.lean Goldbach)
+this run: modules 1..129 of 129, sequential, one process per module, no build
+memory: powershell -File code/scripts/mem_sampler.ps1 -IntervalMs 2000

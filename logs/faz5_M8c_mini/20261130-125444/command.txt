@@ -1,0 +1,4 @@
+cwd: <project>
+command: bash code/scripts/faz5_M8c_mini_run.sh --run results/faz5_M8c_mini/20261130-125444 --seed 0 --exp faz5_M8c_mini    (2026-11-30 12:54:50)
+env: RUN_LIMIT_S=6900
+steps (each: separate process, sequential; raw outputs in <data>/results_big/faz5_M8c_mini/20261130-125444/out): see log.txt and calls.txt

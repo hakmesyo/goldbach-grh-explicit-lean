@@ -1,0 +1,2 @@
+cwd: <project>
+<data>\venv\Scripts\python.exe -B code/numerics/paper_numbers_v4.py --out results/paper_numbers_v4/20261127-175110 --seed 0

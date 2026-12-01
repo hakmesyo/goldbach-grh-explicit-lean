@@ -1,0 +1,17 @@
+{
+ "m8b_list": "<project>/results/faz5_M8b/20261129-213746/build_sha256_end.txt",
+ "new_list": "results/faz5_M8c_predev/20261129-231950/build_sha256_predev.txt",
+ "new_modules": [],
+ "n_files_m8b": 1032,
+ "n_files_new": 1032,
+ "n_old_olean": 128,
+ "n_old_olean_equal": 128,
+ "old_olean_missing": [],
+ "old_olean_differ": [],
+ "old_olean_all_equal": true,
+ "n_other_nonroot_files_m8b": 896,
+ "other_nonroot_files_differ_or_missing": [],
+ "root_files_changed": [],
+ "added_files_new_modules": [],
+ "added_files_other": []
+}
