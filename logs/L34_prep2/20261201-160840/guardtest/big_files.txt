@@ -1,0 +1,17 @@
+<data>/results_big/L34_prep2/20261201-160840/guardtest/build_snapshot_0_before.txt 144026 7657ae7f33a8c093123fd0fd5e5e04a6cc6ba64b408e4622974d0a582502b462
+<data>/results_big/L34_prep2/20261201-160840/guardtest/build_snapshot_1_after_i.txt 144026 7657ae7f33a8c093123fd0fd5e5e04a6cc6ba64b408e4622974d0a582502b462
+<data>/results_big/L34_prep2/20261201-160840/guardtest/build_snapshot_2_after_ii.txt 144026 7657ae7f33a8c093123fd0fd5e5e04a6cc6ba64b408e4622974d0a582502b462
+<data>/results_big/L34_prep2/20261201-160840/guardtest/build_snapshot_3_after_iii.txt 144026 7657ae7f33a8c093123fd0fd5e5e04a6cc6ba64b408e4622974d0a582502b462
+<data>/results_big/L34_prep2/20261201-160840/guardtest/nopilot_check.err 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+<data>/results_big/L34_prep2/20261201-160840/guardtest/nopilot_check.lean 7060 2a002b677bfb421c9245a53609b8378789b42737c773bf9db1218a27ef4dfb28
+<data>/results_big/L34_prep2/20261201-160840/guardtest/nopilot_check.out 52 06e4229b25c9faafa85efe4c06173e7425fefb42e41d514526e5707224c8a188
+<data>/results_big/L34_prep2/20261201-160840/guardtest/runsh_i_noprereg.err 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+<data>/results_big/L34_prep2/20261201-160840/guardtest/runsh_i_noprereg.out 172 bf1ebe0e08ee64310ac06222484104955b9a3e7b0437ac8e662d4c183cb2526d
+<data>/results_big/L34_prep2/20261201-160840/guardtest/runsh_ii_badsha.err 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+<data>/results_big/L34_prep2/20261201-160840/guardtest/runsh_ii_badsha.out 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+<data>/results_big/L34_prep2/20261201-160840/guardtest/runsh_iii_repeat.err 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+<data>/results_big/L34_prep2/20261201-160840/guardtest/runsh_iii_repeat.out 345 dfecafc03ee5a215c27bd0d0b795e48b6029b8e98bf1f912f8683afa500d4d9e
+<data>/results_big/L34_prep2/20261201-160840/guardtest/btrees (directory: 6 synthetic source trees + b_*.json + mkcheck_*) files=851 bytes=15409865 sorted-sha256sum-list sha256=efa6513d5e80a0398d9e22cb6e5225e9128048411fa9b7ca5a8589fd0a00ae32
+<data>/results_big/L34_prep2/20261201-160840/guardtest/run_badsha/mem_stop_build 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+<data>/results_big/L34_prep2/20261201-160840/guardtest/run_badsha/progress_stop_build 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+(run.sh guard calls also created the empty directories .../guardtest/run_noprereg/out and .../guardtest/run_badsha/out)

@@ -1,0 +1,12 @@
+--- phase build: cwd: <project>
+command: bash code/scripts/faz5_L34_run.sh --run <project>/results/faz5_L34/20261201-1751 --phase build --seed 0   (2026-12-01 17:54:24)
+env: RUN_LIMIT_S=6900; raw outputs in <data>/results_big/faz5_L34/20261201-1751; see log.txt and build_calls.txt
+--- phase lc: cwd: <project>
+command: bash code/scripts/faz5_L34_run.sh --run <project>/results/faz5_L34/20261201-1751 --phase lc --seed 0   (2026-12-01 18:42:43)
+env: RUN_LIMIT_S=6900; raw outputs in <data>/results_big/faz5_L34/20261201-1751; see log.txt and lc_calls.txt
+--- phase check: cwd: <project>
+command: bash code/scripts/faz5_L34_run.sh --run <project>/results/faz5_L34/20261201-1751 --phase check --seed 0   (2026-12-01 19:54:41)
+env: RUN_LIMIT_S=6900; raw outputs in <data>/results_big/faz5_L34/20261201-1751; see log.txt and check_calls.txt
+--- phase final: cwd: <project>
+command: bash code/scripts/faz5_L34_run.sh --run <project>/results/faz5_L34/20261201-1751 --phase final --seed 0   (2026-12-01 19:57:01)
+env: RUN_LIMIT_S=6900; raw outputs in <data>/results_big/faz5_L34/20261201-1751; see log.txt and final_calls.txt

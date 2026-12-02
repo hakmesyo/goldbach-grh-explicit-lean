@@ -1,0 +1,37 @@
+{
+ "input": "<data>/results_big/L34_prep2/20261201-160840/guardtest/nopilot_check.lean",
+ "input_sha256": "2a002b677bfb421c9245a53609b8378789b42737c773bf9db1218a27ef4dfb28",
+ "header": "import Goldbach (no Goldbach.Pilot.* imports)",
+ "body_sha256": "e76b1042e14dd1e7282bf5cbcaa0ff335e4fe397e1068db51ab9601ee75ceb35",
+ "lean_exit": 0,
+ "seconds": 17.1,
+ "stderr_bytes": 0,
+ "errors": 0,
+ "axscan_line": [
+  "L34_AXSCAN\t5681\t0\t0\tinclude_this_file=false\tpilot=0"
+ ],
+ "axscan": {
+  "scanned": 5681,
+  "bad": 0,
+  "axiom_decls": 0,
+  "pilot": 0
+ },
+ "axscan_ok_need_pilot": false,
+ "axscan_ok_without_pilot_requirement": true,
+ "expected": false,
+ "ok": true,
+ "control_attempt2_dry_pilot": {
+  "file": "<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_pilot.out",
+  "sha256": "67282fc342cb49aed3c929f239c262217fdef826aeb70baee3726bd2d243951c",
+  "axscan": {
+   "scanned": 5784,
+   "bad": 0,
+   "axiom_decls": 0,
+   "pilot": 103
+  },
+  "axscan_ok_need_pilot": true,
+  "expected": true
+ },
+ "control_ok": true,
+ "all_ok": true
+}

@@ -2,7 +2,7 @@ import Goldbach.Analytic.LemmaEK
 import Goldbach.Elementary.Chebyshev
 
 /-!
-# Axiom audit — constant renewal C = 22/5 (definitions.md Sürüm 1.3)
+# Axiom audit — constant renewal C = 22/5 (definitions.md Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)
 
 **Generated file** — produced by `code/scripts/faz5_const44_axioms_gen.py` (do not edit by hand).
 

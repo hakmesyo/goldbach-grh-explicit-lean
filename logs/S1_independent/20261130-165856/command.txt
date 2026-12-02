@@ -1,0 +1,2 @@
+cwd: <project>
+<data>\venv\Scripts\python.exe -B code/numerics/independent3/S1_isolated.py --seed 0

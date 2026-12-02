@@ -1,0 +1,10 @@
+{
+    "max_ws_mb":  2947.921875,
+    "t_sum_ws":  "2026-12-01 18:53:06",
+    "sum_ws_mb":  3390.30078125,
+    "min_sys_free_mb":  1738.53125,
+    "max_peak_ws_mb":  3108.9765625,
+    "sum_private_mb":  9462.97265625,
+    "n":  2066,
+    "proc_at_max":  "lake:7848:8 lake:9424:434 leanchecker:14332:2948"
+}

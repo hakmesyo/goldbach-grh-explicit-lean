@@ -1,0 +1,828 @@
+K5 taramasi: ic surec atiflari (yalniz okuma)
+{"n_files_scanned": 137, "n_files_with_hits": 117, "n_files_with_comment_hits": 116, "n_comment_hit_lines": 431, "n_hits_comment": 824, "n_hits_code": 1, "n_hits_string": 0, "by_category_class": {"faz/c": 1, "faz/m": 150, "milestone/m": 214, "state_file/m": 68, "round/m": 9, "reviews_path/m": 13, "critic/m": 27, "surum/m": 221, "results_path/m": 37, "orchestrator/m": 1, "prereg/m": 21, "turkish_misc/m": 56, "state_path/m": 4, "tur/m": 3}, "files_with_comment_hits": ["code/lean/Goldbach/Analytic/A8Jsharp.lean", "code/lean/Goldbach/Analytic/AbelContinuation.lean", "code/lean/Goldbach/Analytic/ArcBound.lean", "code/lean/Goldbach/Analytic/CahenMellin.lean", "code/lean/Goldbach/Analytic/CertBridges.lean", "code/lean/Goldbach/Analytic/Certified.lean", "code/lean/Goldbach/Analytic/CoreIntegrals.lean", "code/lean/Goldbach/Analytic/CoreIntegralsA3.lean", "code/lean/Goldbach/Analytic/CoresA1.lean", "code/lean/Goldbach/Analytic/CurveSegment.lean", "code/lean/Goldbach/Analytic/D1UsedAxioms.lean", "code/lean/Goldbach/Analytic/DigammaBound.lean", "code/lean/Goldbach/Analytic/ExplicitFormula.lean", "code/lean/Goldbach/Analytic/ExplicitFormulaGRH.lean", "code/lean/Goldbach/Analytic/ExplicitPrereq.lean", "code/lean/Goldbach/Analytic/Farey.lean", "code/lean/Goldbach/Analytic/Faz14aAxioms.lean", "code/lean/Goldbach/Analytic/FourierBridge.lean", "code/lean/Goldbach/Analytic/GammaDecay.lean", "code/lean/Goldbach/Analytic/GammaParts.lean", "code/lean/Goldbach/Analytic/GaussOrth.lean", "code/lean/Goldbach/Analytic/GaussSums.lean", "code/lean/Goldbach/Analytic/GoodHeights.lean", "code/lean/Goldbach/Analytic/L11.lean", "code/lean/Goldbach/Analytic/Landau.lean", "code/lean/Goldbach/Analytic/Laplace.lean", "code/lean/Goldbach/Analytic/LeftEdge.lean", "code/lean/Goldbach/Analytic/LeftEdgeExtra.lean", "code/lean/Goldbach/Analytic/LemmaA9.lean", "code/lean/Goldbach/Analytic/LemmaEK.lean", "code/lean/Goldbach/Analytic/LemmaUAnalytic.lean", "code/lean/Goldbach/Analytic/LowOrder.lean", "code/lean/Goldbach/Analytic/LowerBoundL.lean", "code/lean/Goldbach/Analytic/M1Axioms.lean", "code/lean/Goldbach/Analytic/M2Axioms.lean", "code/lean/Goldbach/Analytic/M3Axioms.lean", "code/lean/Goldbach/Analytic/M3bAxioms.lean", "code/lean/Goldbach/Analytic/M3bExtra.lean", "code/lean/Goldbach/Analytic/M4Axioms.lean", "code/lean/Goldbach/Analytic/M5aAxioms.lean", "code/lean/Goldbach/Analytic/M5bAxioms.lean", "code/lean/Goldbach/Analytic/M5cAxioms.lean", "code/lean/Goldbach/Analytic/M5dAxioms.lean", "code/lean/Goldbach/Analytic/M5eAxioms.lean", "code/lean/Goldbach/Analytic/M7aAxioms.lean", "code/lean/Goldbach/Analytic/M7b2Axioms.lean", "code/lean/Goldbach/Analytic/M7b3Axioms.lean", "code/lean/Goldbach/Analytic/M7b4Axioms.lean", "code/lean/Goldbach/Analytic/M7bAxioms.lean", "code/lean/Goldbach/Analytic/M7cAxioms.lean", "code/lean/Goldbach/Analytic/M7dAxioms.lean", "code/lean/Goldbach/Analytic/M7eAxioms.lean", "code/lean/Goldbach/Analytic/MajorArcs.lean", "code/lean/Goldbach/Analytic/Montage.lean", "code/lean/Goldbach/Analytic/Parseval.lean", "code/lean/Goldbach/Analytic/ParsevalP1.lean", "code/lean/Goldbach/Analytic/RectResidue.lean", "code/lean/Goldbach/Analytic/ResiduePoles2.lean", "code/lean/Goldbach/Analytic/RightEdge.lean", "code/lean/Goldbach/Analytic/SmallAxioms.lean", "code/lean/Goldbach/Analytic/ThetaBound.lean", "code/lean/Goldbach/Analytic/VarBridges.lean", "code/lean/Goldbach/Analytic/VarImaj.lean", "code/lean/Goldbach/Analytic/VarP4a2.lean", "code/lean/Goldbach/Analytic/VarP4a3.lean", "code/lean/Goldbach/Analytic/VarP4a45.lean", "code/lean/Goldbach/Analytic/VarP4b.lean", "code/lean/Goldbach/Analytic/VarP4b4.lean", "code/lean/Goldbach/Analytic/VarP4bArith.lean", "code/lean/Goldbach/Analytic/VarP4bTcal.lean", "code/lean/Goldbach/Analytic/VarP4c.lean", "code/lean/Goldbach/Analytic/VarP4e.lean", "code/lean/Goldbach/Analytic/VarP4e3.lean", "code/lean/Goldbach/Analytic/WindowCount.lean", "code/lean/Goldbach/Analytic/ZeroMajorants.lean", "code/lean/Goldbach/Analytic/ZeroMajorantsA6.lean", "code/lean/Goldbach/Analytic/ZeroSets.lean", "code/lean/Goldbach/Analytic/ZeroSums.lean", "code/lean/Goldbach/Analytic/ZeroSumsConj.lean", "code/lean/Goldbach/Analytic/ZerosStrip.lean", "code/lean/Goldbach/Analytic/ZetaConj.lean", "code/lean/Goldbach/AxiomsFaz5.lean", "code/lean/Goldbach/Basic.lean", "code/lean/Goldbach/Cert/BoxAxioms.lean", "code/lean/Goldbach/Cert/BoxEstar.lean", "code/lean/Goldbach/Cert/BoxLemmaU.lean", "code/lean/Goldbach/Cert/BoxN0.lean", "code/lean/Goldbach/Cert/Close2c.lean", "code/lean/Goldbach/Cert/Close2cBasic.lean", "code/lean/Goldbach/Cert/Close2d.lean", "code/lean/Goldbach/Cert/Compose.lean", "code/lean/Goldbach/Cert/Const44Axioms.lean", "code/lean/Goldbach/Cert/EstarForms.lean", "code/lean/Goldbach/Cert/EulerProducts.lean", "code/lean/Goldbach/Cert/Prototype.lean", "code/lean/Goldbach/Cert/Series.lean", "code/lean/Goldbach/Cert/Step2aAxioms.lean", "code/lean/Goldbach/Elementary/ArithSums.lean", "code/lean/Goldbach/Elementary/Chebyshev.lean", "code/lean/Goldbach/Elementary/EulerMajorants.lean", "code/lean/Goldbach/Elementary/M6aAxioms.lean", "code/lean/Goldbach/Elementary/M6bAxioms.lean", "code/lean/Goldbach/Elementary/M6cAxioms.lean", "code/lean/Goldbach/Elementary/MuPhiLower.lean", "code/lean/Goldbach/Elementary/RamanujanSums.lean", "code/lean/Goldbach/Elementary/RhoMoments.lean", "code/lean/Goldbach/Elementary/RhoMomentsAbel.lean", "code/lean/Goldbach/Elementary/SingularSeries.lean", "code/lean/Goldbach/Final.lean", "code/lean/Goldbach/Hypotheses.lean", "code/lean/Goldbach/Pilot/GammaDecay.lean", "code/lean/Goldbach/Pilot/Landau.lean", "code/lean/Goldbach/Pilot/LowerBoundL.lean", "code/lean/Goldbach/Pilot/Parseval.lean", "code/lean/Goldbach/Pilot/RectResidue.lean", "code/lean/Goldbach/TheoremA.lean"]}
+
+code/lean/Goldbach.lean:72:26	faz	c	import Goldbach.Analytic.Faz14aAxioms
+code/lean/Goldbach/Analytic/A8Jsharp.lean:2:1	faz	m	Faz 5 M5a. Paper Appendix A, Lemma A.1 (`lem:A8`) (1): `𝒥_q(arctan U) ≤ 𝒥^♯(A_q, P)`,
+code/lean/Goldbach/Analytic/A8Jsharp.lean:2:7	milestone	m	Faz 5 M5a. Paper Appendix A, Lemma A.1 (`lem:A8`) (1): `𝒥_q(arctan U) ≤ 𝒥^♯(A_q, P)`,
+code/lean/Goldbach/Analytic/AbelContinuation.lean:2:1	faz	m	Faz 5 M1. (AS) — Abel-summation continuation and growth bounds: paper Lemma B.1 (`lem:AS`),
+code/lean/Goldbach/Analytic/AbelContinuation.lean:2:7	milestone	m	Faz 5 M1. (AS) — Abel-summation continuation and growth bounds: paper Lemma B.1 (`lem:AS`),
+code/lean/Goldbach/Analytic/ArcBound.lean:2:1	faz	m	Faz 5 M5d (plan.md "M5p"). Paper §7: Lemma 7.1 (`lem:P3e`, "Bound on an arc", P3e*), the reduction
+code/lean/Goldbach/Analytic/ArcBound.lean:2:7	milestone	m	Faz 5 M5d (plan.md "M5p"). Paper §7: Lemma 7.1 (`lem:P3e`, "Bound on an arc", P3e*), the reduction
+code/lean/Goldbach/Analytic/ArcBound.lean:2:12	state_file	m	Faz 5 M5d (plan.md "M5p"). Paper §7: Lemma 7.1 (`lem:P3e`, "Bound on an arc", P3e*), the reduction
+code/lean/Goldbach/Analytic/ArcBound.lean:6:14	milestone	m	(ThetaBound, M5c); `Q = Qn`, `ν = nu`, `ℓ_λ = ell`, `u^a_q = ua`, `y_q = yq`, `Θ^+_q = ThetaPlus`, `H*_q = Hstar`,
+code/lean/Goldbach/Analytic/ArcBound.lean:7:44	milestone	m	`Λ*_low = LamLow`, `𝖲⁺ = Splus` (LowOrder, M5b); `τ`, `g(q)` (GaussSums); `f_χ`, `R₀`, `J`, the zero sum, `ℛ`, `𝒥`,
+code/lean/Goldbach/Analytic/ArcBound.lean:8:6	milestone	m	`Ẑ` (M3/M4); `𝔐 = Farey.Mfun`, `E = Efun`, `Y(β) = Farey.Yb` (MajorArcs, this round); `𝔰^♯(N) = Estar.sN Ifin N`,
+code/lean/Goldbach/Analytic/ArcBound.lean:8:9	milestone	m	`Ẑ` (M3/M4); `𝔐 = Farey.Mfun`, `E = Efun`, `Y(β) = Farey.Yb` (MajorArcs, this round); `𝔰^♯(N) = Estar.sN Ifin N`,
+code/lean/Goldbach/Analytic/CahenMellin.lean:2:1	faz	m	Faz 5 M1. Lemma G, part 4 (Cahen–Mellin) of the paper (Lemma 5.3(4), `lem:G`); notes
+code/lean/Goldbach/Analytic/CahenMellin.lean:2:7	milestone	m	Faz 5 M1. Lemma G, part 4 (Cahen–Mellin) of the paper (Lemma 5.3(4), `lem:G`); notes
+code/lean/Goldbach/Analytic/CertBridges.lean:2:1	faz	m	Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between
+code/lean/Goldbach/Analytic/CertBridges.lean:2:8	round	m	Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between
+code/lean/Goldbach/Analytic/CertBridges.lean:2:31	milestone	m	Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between
+code/lean/Goldbach/Analytic/CertBridges.lean:2:36	reviews_path	m	Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between
+code/lean/Goldbach/Analytic/CertBridges.lean:2:58	critic	m	Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between
+code/lean/Goldbach/Analytic/CertBridges.lean:3:25	milestone	m	the analytic objects of M3 (`Goldbach.Analytic`) and the certified constants (`Goldbach.Cert`).
+code/lean/Goldbach/Analytic/CertBridges.lean:9:30	critic	m	primitive χ of all moduli (critic M3 (d)); `L11_statement := L11Hyp Cert.Sharp.cL11` fixes the
+code/lean/Goldbach/Analytic/CertBridges.lean:9:37	milestone	m	primitive χ of all moduli (critic M3 (d)); `L11_statement := L11Hyp Cert.Sharp.cL11` fixes the
+code/lean/Goldbach/Analytic/CertBridges.lean:11:75	milestone	m	proved in `Analytic/L11.lean` (`Goldbach.Analytic.L11_statement_holds`, M3b); the corollaries below take it
+code/lean/Goldbach/Analytic/CertBridges.lean:14:74	state_file	m	`L11_statement_holds`. (D1) is assumed in the form `Goldbach.D1_used` (definitions.md Sürüm 1.4).
+code/lean/Goldbach/Analytic/CertBridges.lean:14:89	surum	m	`L11_statement_holds`. (D1) is assumed in the form `Goldbach.D1_used` (definitions.md Sürüm 1.4).
+code/lean/Goldbach/Analytic/CertBridges.lean:68:100	milestone	m	(`Cert.Sharp.cL11`). Proved in Lean: `Goldbach.Analytic.L11_statement_holds` (`Analytic/L11.lean`, M3b);
+code/lean/Goldbach/Analytic/CertBridges.lean:74:65	milestone	m	/-- `L11Hyp c` gives the per-character hypothesis `hL11` of the M3 lemmas. -/
+code/lean/Goldbach/Analytic/Certified.lean:2:1	faz	m	Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers.
+code/lean/Goldbach/Analytic/Certified.lean:2:8	round	m	Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers.
+code/lean/Goldbach/Analytic/Certified.lean:2:25	critic	m	Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers.
+code/lean/Goldbach/Analytic/Certified.lean:2:33	reviews_path	m	Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers.
+code/lean/Goldbach/Analytic/Certified.lean:2:55	critic	m	Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers.
+code/lean/Goldbach/Analytic/Certified.lean:3:13	milestone	m	Every final M3/M4 statement that takes `hL : L11_statement` (`Analytic/CertBridges.lean`,
+code/lean/Goldbach/Analytic/Certified.lean:3:16	milestone	m	Every final M3/M4 statement that takes `hL : L11_statement` (`Analytic/CertBridges.lean`,
+code/lean/Goldbach/Analytic/Certified.lean:5:63	milestone	m	`Goldbach.Analytic.L11_statement_holds` (`Analytic/L11.lean`, M3b). The `…_certified` statements have
+code/lean/Goldbach/Analytic/CoreIntegrals.lean:2:1	faz	m	Faz 5 M5e. Paper §4, Lemma 4.3(5) (`lem:P2`(5)) and its three uses in §8 (s4:82-84: Lemmas `lem:P4a`, `lem:P4e`,
+code/lean/Goldbach/Analytic/CoreIntegrals.lean:2:7	milestone	m	Faz 5 M5e. Paper §4, Lemma 4.3(5) (`lem:P2`(5)) and its three uses in §8 (s4:82-84: Lemmas `lem:P4a`, `lem:P4e`,
+code/lean/Goldbach/Analytic/CoreIntegrals.lean:5:11	milestone	m	Notation (M5d): `Q = Qn N`, Farey points of `𝕋` = `Fpt Q` (`x = a/q`, `q = x.den`, `a ∈ 𝒜_q`), `δ_q = delta Q q`,
+code/lean/Goldbach/Analytic/CoreIntegralsA3.lean:2:1	faz	m	Faz 5 M6b (Y1). Paper: Lemma `lem:A1`, "Moreover" sentence (`paper/sections/s8_variance.tex`; notes
+code/lean/Goldbach/Analytic/CoreIntegralsA3.lean:2:7	milestone	m	Faz 5 M6b (Y1). Paper: Lemma `lem:A1`, "Moreover" sentence (`paper/sections/s8_variance.tex`; notes
+code/lean/Goldbach/Analytic/CoreIntegralsA3.lean:12:51	milestone	m	(`s = 2`, `Ψ = 1` is `integral_core_normYb_sq`, M5e.)
+code/lean/Goldbach/Analytic/CoresA1.lean:2:1	faz	m	Faz 5 M6c (W1). Paper §8, Lemma `lem:A1` ("Cores"; notes `lemmas_4c_part2.md` §1.1, Lemma A1 (2), (3)):
+code/lean/Goldbach/Analytic/CoresA1.lean:2:7	milestone	m	Faz 5 M6c (W1). Paper §8, Lemma `lem:A1` ("Cores"; notes `lemmas_4c_part2.md` §1.1, Lemma A1 (2), (3)):
+code/lean/Goldbach/Analytic/CoresA1.lean:7:99	milestone	m	`S_p = Sp`, `ℓ_λ = ell`, `c_Θ = cTheta`, `Y = Farey.Yb`, `δ_q = Farey.delta`, `c_q(n) = cqZ q n` (M6b, Kluyver form,
+code/lean/Goldbach/Analytic/CurveSegment.lean:2:1	faz	m	Faz 5 M5a. Paper Lemma 7.2 (`lem:P3eprime`, "Curve and segment"); notes `lemmas_4c_part1.md` P3e′.
+code/lean/Goldbach/Analytic/CurveSegment.lean:2:7	milestone	m	Faz 5 M5a. Paper Lemma 7.2 (`lem:P3eprime`, "Curve and segment"); notes `lemmas_4c_part1.md` P3e′.
+code/lean/Goldbach/Analytic/D1UsedAxioms.lean:2:1	faz	m	Faz 5 D1_used round (definitions.md Sürüm 1.4): `#print axioms` for every declaration of the Lean files changed
+code/lean/Goldbach/Analytic/D1UsedAxioms.lean:2:22	state_file	m	Faz 5 D1_used round (definitions.md Sürüm 1.4): `#print axioms` for every declaration of the Lean files changed
+code/lean/Goldbach/Analytic/D1UsedAxioms.lean:2:37	surum	m	Faz 5 D1_used round (definitions.md Sürüm 1.4): `#print axioms` for every declaration of the Lean files changed
+code/lean/Goldbach/Analytic/D1UsedAxioms.lean:4:14	faz	m	code/scripts/faz5_D1used_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/D1UsedAxioms.lean:120:5	round	m	-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)
+code/lean/Goldbach/Analytic/D1UsedAxioms.lean:120:62	critic	m	-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)
+code/lean/Goldbach/Analytic/D1UsedAxioms.lean:120:95	faz	m	-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)
+code/lean/Goldbach/Analytic/D1UsedAxioms.lean:120:123	results_path	m	-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)
+code/lean/Goldbach/Analytic/D1UsedAxioms.lean:120:131	faz	m	-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)
+code/lean/Goldbach/Analytic/DigammaBound.lean:2:1	faz	m	Faz 5 M3b. An explicit bound for the digamma function `ψ = Γ'/Γ` (Mathlib `Complex.digamma`) on the
+code/lean/Goldbach/Analytic/DigammaBound.lean:2:7	milestone	m	Faz 5 M3b. An explicit bound for the digamma function `ψ = Γ'/Γ` (Mathlib `Complex.digamma`) on the
+code/lean/Goldbach/Analytic/ExplicitFormula.lean:2:1	faz	m	Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`, explicit formula in Laplace form), proof steps
+code/lean/Goldbach/Analytic/ExplicitFormula.lean:2:7	milestone	m	Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`, explicit formula in Laplace form), proof steps
+code/lean/Goldbach/Analytic/ExplicitFormula.lean:358:2	milestone	m	(M3b): integrability on the right edge `Re s = 2` and on the left edge `Re s = -1/2`, and
+code/lean/Goldbach/Analytic/ExplicitFormulaGRH.lean:2:1	faz	m	Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`), proof step "Zero sum" (notes `lemmas_4c_part1.md` P3c
+code/lean/Goldbach/Analytic/ExplicitFormulaGRH.lean:2:7	milestone	m	Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`), proof step "Zero sum" (notes `lemmas_4c_part1.md` P3c
+code/lean/Goldbach/Analytic/ExplicitFormulaGRH.lean:10:37	milestone	m	paper, which is not yet in Lean — M3b);
+code/lean/Goldbach/Analytic/ExplicitFormulaGRH.lean:238:57	milestone	m	`Re s = -1/2` (left-edge input; Lemma L11 of the paper, M3b): for χ primitive of conductor
+code/lean/Goldbach/Analytic/ExplicitPrereq.lean:2:1	faz	m	Faz 5 M3, prerequisites of the explicit formula (paper Lemma 5.8 = `lem:P3c`, Lemma 5.9 =
+code/lean/Goldbach/Analytic/ExplicitPrereq.lean:2:7	milestone	m	Faz 5 M3, prerequisites of the explicit formula (paper Lemma 5.8 = `lem:P3c`, Lemma 5.9 =
+code/lean/Goldbach/Analytic/ExplicitPrereq.lean:4:11	reviews_path	m	Items of `reviews/2026-11-27_critic_M1.md`:
+code/lean/Goldbach/Analytic/Farey.lean:2:1	faz	m	Faz 5 M5d (plan.md "M5p"). Paper §4, Lemma 4.3 (`lem:P2`, "Farey dissection"), parts (1)–(3) and the gap statement
+code/lean/Goldbach/Analytic/Farey.lean:2:7	milestone	m	Faz 5 M5d (plan.md "M5p"). Paper §4, Lemma 4.3 (`lem:P2`, "Farey dissection"), parts (1)–(3) and the gap statement
+code/lean/Goldbach/Analytic/Farey.lean:2:12	state_file	m	Faz 5 M5d (plan.md "M5p"). Paper §4, Lemma 4.3 (`lem:P2`, "Farey dissection"), parts (1)–(3) and the gap statement
+code/lean/Goldbach/Analytic/Faz14aAxioms.lean:2:1	faz	m	Faz 5 Lean round 1.4a (definitions.md Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or
+code/lean/Goldbach/Analytic/Faz14aAxioms.lean:2:7	round	m	Faz 5 Lean round 1.4a (definitions.md Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or
+code/lean/Goldbach/Analytic/Faz14aAxioms.lean:2:24	state_file	m	Faz 5 Lean round 1.4a (definitions.md Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or
+code/lean/Goldbach/Analytic/Faz14aAxioms.lean:2:39	surum	m	Faz 5 Lean round 1.4a (definitions.md Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or
+code/lean/Goldbach/Analytic/Faz14aAxioms.lean:5:19	faz	m	(see code/scripts/faz5_14a_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/FourierBridge.lean:2:1	faz	m	Faz 5 M5e. Bridges between the three forms of `e(x) = exp(2πix)` used in the project (critic 20261129-1530 K2), and
+code/lean/Goldbach/Analytic/FourierBridge.lean:2:7	milestone	m	Faz 5 M5e. Bridges between the three forms of `e(x) = exp(2πix)` used in the project (critic 20261129-1530 K2), and
+code/lean/Goldbach/Analytic/FourierBridge.lean:2:87	critic	m	Faz 5 M5e. Bridges between the three forms of `e(x) = exp(2πix)` used in the project (critic 20261129-1530 K2), and
+code/lean/Goldbach/Analytic/FourierBridge.lean:5:65	milestone	m	**The forms of `e(·)`.** `eAdd x = exp(2πix)` (`Parseval.lean`, M1; real argument); `eM q b = exp(2πib/q)`
+code/lean/Goldbach/Analytic/FourierBridge.lean:6:20	milestone	m	(`GaussSums.lean`, M5c); the factor `cexp (2πi n α)` inside `fGen` (`ThetaBound.lean`, M5c); Mathlib's
+code/lean/Goldbach/Analytic/FourierBridge.lean:6:88	milestone	m	(`GaussSums.lean`, M5c); the factor `cexp (2πi n α)` inside `fGen` (`ThetaBound.lean`, M5c); Mathlib's
+code/lean/Goldbach/Analytic/FourierBridge.lean:10:69	milestone	m	**`f`, `𝔐`, `E`.** `continuous_fGen` (from `fGen_tendstoUniformly`, M5d: a uniform limit of continuous partial sums),
+code/lean/Goldbach/Analytic/FourierBridge.lean:13:96	milestone	m	(Haar probability measure). Nothing is redefined (`fGen`, `Farey.Mfun`, `Efun`, `EonT` are the M5c/M5d definitions).
+code/lean/Goldbach/Analytic/FourierBridge.lean:13:100	milestone	m	(Haar probability measure). Nothing is redefined (`fGen`, `Farey.Mfun`, `Efun`, `EonT` are the M5c/M5d definitions).
+code/lean/Goldbach/Analytic/FourierBridge.lean:32:29	critic	m	/-! ## The forms of `e(x)` (critic 1530 K2) -/
+code/lean/Goldbach/Analytic/GammaDecay.lean:2:1	faz	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/GammaDecay.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/GammaDecay.lean:2:7	milestone	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/GammaDecay.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/GammaDecay.lean:2:75	results_path	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/GammaDecay.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/GammaDecay.lean:2:83	faz	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/GammaDecay.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/GammaParts.lean:2:1	faz	m	Faz 5 M1. Lemma G (paper Lemma 5.3, `lem:G`; notes `lemmas_4c_part1.md` Lemma G): the forms of
+code/lean/Goldbach/Analytic/GammaParts.lean:2:7	milestone	m	Faz 5 M1. Lemma G (paper Lemma 5.3, `lem:G`; notes `lemmas_4c_part1.md` Lemma G): the forms of
+code/lean/Goldbach/Analytic/GaussOrth.lean:2:1	faz	m	Faz 5 M5d. Paper §5, Lemma 5.2(5) (`lem:P3b`(5)) and the remaining part of 5.2(4) (`inv_apply_neg_one`: χ̄(−1) = χ(−1)):
+code/lean/Goldbach/Analytic/GaussOrth.lean:2:7	milestone	m	Faz 5 M5d. Paper §5, Lemma 5.2(5) (`lem:P3b`(5)) and the remaining part of 5.2(4) (`inv_apply_neg_one`: χ̄(−1) = χ(−1)):
+code/lean/Goldbach/Analytic/GaussOrth.lean:6:69	milestone	m	orthogonality step `∑_χ χ̄(m)τ(χ) = φ(q)e(m/q)` (`sum_inv_mul_tau`, M5c) for units `m`.
+code/lean/Goldbach/Analytic/GaussSums.lean:2:1	faz	m	Faz 5 M5c. Paper §5, Lemma 5.2 (`lem:P3b`, "Imprimitive characters and Gauss sums") and the character identity of
+code/lean/Goldbach/Analytic/GaussSums.lean:2:7	milestone	m	Faz 5 M5c. Paper §5, Lemma 5.2 (`lem:P3b`, "Imprimitive characters and Gauss sums") and the character identity of
+code/lean/Goldbach/Analytic/GaussSums.lean:12:91	milestone	m	* (4) `norm_tau_inv`: `|τ(χ̄)| = |τ(χ)|` for every χ (`isPrimitive_inv`, ZerosStrip.lean, M1: χ̄ primitive).
+code/lean/Goldbach/Analytic/GaussSums.lean:18:100	milestone	m	* (5) `∑_χ |τ(χ)|² = φ(q)²`: not proved in this file; it is `sum_norm_tau_sq` in `GaussOrth.lean` (M5d).
+code/lean/Goldbach/Analytic/GoodHeights.lean:2:1	faz	m	Faz 5 M2. **Lemma H′ (good heights, Hadamard-free)** — paper Lemma 5.7 (`lem:Hprime`),
+code/lean/Goldbach/Analytic/GoodHeights.lean:2:7	milestone	m	Faz 5 M2. **Lemma H′ (good heights, Hadamard-free)** — paper Lemma 5.7 (`lem:Hprime`),
+code/lean/Goldbach/Analytic/GoodHeights.lean:7:81	milestone	m	`|L(s,χ)| ≤ C_χ e^{π|t|/2} (1 + |s| + |1-s|)`. For `σ ≥ 1/2` this is (AS)(c) (M1 `AS_c`); for
+code/lean/Goldbach/Analytic/GoodHeights.lean:18:20	milestone	m	* **Landau step**: M1 `landau_L_general` (paper Lemma B.4) with `r = 10`, `s₀ = 2 ± iT`, `R' = 11`.
+code/lean/Goldbach/Analytic/L11.lean:2:1	faz	m	Faz 5 M3b. Paper Lemma 5.5 (`lem:L11`): for χ primitive of conductor `q ≥ 1` and every real `t`,
+code/lean/Goldbach/Analytic/L11.lean:2:7	milestone	m	Faz 5 M3b. Paper Lemma 5.5 (`lem:L11`): for χ primitive of conductor `q ≥ 1` and every real `t`,
+code/lean/Goldbach/Analytic/L11.lean:134:41	critic	m	/-! ### Non-vanishing on `Re s = -1/2` (critic 1850 K1) -/
+code/lean/Goldbach/Analytic/Landau.lean:2:1	faz	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Landau.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/Landau.lean:2:7	milestone	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Landau.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/Landau.lean:2:71	results_path	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Landau.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/Landau.lean:2:79	faz	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Landau.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/Landau.lean:12:3	milestone	m	M1 (2026-11-27): `landau_L`, `landau_L_general` hold for `M ≥ 0` as in the notes and the paper
+code/lean/Goldbach/Analytic/Laplace.lean:2:1	faz	m	Faz 5 M5e. Paper §4, Lemma 4.2 (`lem:P1b`, "Laplace identities"), with `Y(β) = ν − 2πiβ` = `Farey.Yb N β`
+code/lean/Goldbach/Analytic/Laplace.lean:2:7	milestone	m	Faz 5 M5e. Paper §4, Lemma 4.2 (`lem:P1b`, "Laplace identities"), with `Y(β) = ν − 2πiβ` = `Farey.Yb N β`
+code/lean/Goldbach/Analytic/Laplace.lean:3:2	milestone	m	(M5d), `ν = 1/(λN)` = `LowOrder.nu N`, `e(x)` = `eAdd x`.
+code/lean/Goldbach/Analytic/LeftEdge.lean:2:1	faz	m	Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`) part (3) and proof step "Vertical edges", left edge
+code/lean/Goldbach/Analytic/LeftEdge.lean:2:7	milestone	m	Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`) part (3) and proof step "Vertical edges", left edge
+code/lean/Goldbach/Analytic/LeftEdge.lean:5:22	milestone	m	is not yet in Lean — M3b), the function `t ↦ F(-1/2+it)` is integrable and
+code/lean/Goldbach/Analytic/LeftEdge.lean:354:69	milestone	m	P3d; in Lean `Goldbach.Analytic.Zchi_le_Zhat` with `Zchi0_eq_Zchi`, M4). -/
+code/lean/Goldbach/Analytic/LeftEdge.lean:360:18	milestone	m	`ZeroSums.lean`, M4; the L11 bound is `Goldbach.Analytic.L11_statement_holds`, M3b.) -/
+code/lean/Goldbach/Analytic/LeftEdge.lean:360:80	milestone	m	`ZeroSums.lean`, M4; the L11 bound is `Goldbach.Analytic.L11_statement_holds`, M3b.) -/
+code/lean/Goldbach/Analytic/LeftEdgeExtra.lean:2:1	faz	m	Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2).
+code/lean/Goldbach/Analytic/LeftEdgeExtra.lean:2:8	round	m	Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2).
+code/lean/Goldbach/Analytic/LeftEdgeExtra.lean:2:31	milestone	m	Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2).
+code/lean/Goldbach/Analytic/LeftEdgeExtra.lean:2:36	reviews_path	m	Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2).
+code/lean/Goldbach/Analytic/LeftEdgeExtra.lean:2:58	critic	m	Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2).
+code/lean/Goldbach/Analytic/LeftEdgeExtra.lean:25:53	critic	m	/-- **Lemma 5.9(2) (P3c*(2)), conditional on L11** (critic M3, T1): under GRH, (D1), (D2) and the
+code/lean/Goldbach/Analytic/LeftEdgeExtra.lean:25:60	milestone	m	/-- **Lemma 5.9(2) (P3c*(2)), conditional on L11** (critic M3, T1): under GRH, (D1), (D2) and the
+code/lean/Goldbach/Analytic/LeftEdgeExtra.lean:80:47	critic	m	/-- **Lemma 5.8(3), finiteness of `𝒥_q(ϑ)`** (critic M3, T2): for every real `c` and `|ϑ| < π/2`,
+code/lean/Goldbach/Analytic/LeftEdgeExtra.lean:80:54	milestone	m	/-- **Lemma 5.8(3), finiteness of `𝒥_q(ϑ)`** (critic M3, T2): for every real `c` and `|ϑ| < π/2`,
+code/lean/Goldbach/Analytic/LemmaA9.lean:2:1	faz	m	Faz 5 M5b. Paper §7, Lemma 7.5 (`lem:A9`): for every integer `q ≥ 1`,
+code/lean/Goldbach/Analytic/LemmaA9.lean:2:7	milestone	m	Faz 5 M5b. Paper §7, Lemma 7.5 (`lem:A9`): for every integer `q ≥ 1`,
+code/lean/Goldbach/Analytic/LemmaEK.lean:5:59	surum	m	# Lemma E and Lemma K of the sharp zero-sum majorant A6♮ (Sürüm 1.3)
+code/lean/Goldbach/Analytic/LemmaEK.lean:9:44	milestone	m	integration by parts) belongs to milestone M5. The constant certificate (`Cert/BoxLemmaU.lean`,
+code/lean/Goldbach/Analytic/LemmaUAnalytic.lean:2:1	faz	m	Faz 5 M5a. Paper §7 Lemma 7.4 (`lem:U`, "Uniform bound for the main term"), analytic part: `Φ̄_N ≤ a₁ log N + a₀`,
+code/lean/Goldbach/Analytic/LemmaUAnalytic.lean:2:7	milestone	m	Faz 5 M5a. Paper §7 Lemma 7.4 (`lem:U`, "Uniform bound for the main term"), analytic part: `Φ̄_N ≤ a₁ log N + a₀`,
+code/lean/Goldbach/Analytic/LemmaUAnalytic.lean:5:90	surum	m	`a₀ = a₀' ≤ 3.26443` are the certificate's (`enc_a1Val`; `Cert.Sharp.enc_a0Val_I`, (i+); Sürüm 1.3 (replaced by (i+)):
+code/lean/Goldbach/Analytic/LemmaUAnalytic.lean:12:63	surum	m	(`Cert.Sharp.phi1`) and, since (i+), `φ₀'` (`Cert.Box.phi0I`; Sürüm 1.3: `φ₀♮`, `Cert.Box.phi0`). On the curve the (i+)
+code/lean/Goldbach/Analytic/LemmaUAnalytic.lean:15:7	state_file	m	(i+) (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §2, §3, §9; faz5_iplus): `lemmaU_main` now uses the
+code/lean/Goldbach/Analytic/LemmaUAnalytic.lean:15:22	surum	m	(i+) (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §2, §3, §9; faz5_iplus): `lemmaU_main` now uses the
+code/lean/Goldbach/Analytic/LemmaUAnalytic.lean:15:81	faz	m	(i+) (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §2, §3, §9; faz5_iplus): `lemmaU_main` now uses the
+code/lean/Goldbach/Analytic/LemmaUAnalytic.lean:19:80	surum	m	statement held for every `N ≥ 1`). The general splitting step `Zhat_le_split` (Sürüm 1.3) is kept.
+code/lean/Goldbach/Analytic/LemmaUAnalytic.lean:326:97	critic	m	`Φ̄_N = sup_{𝓡̄_N} Ḡ_N ≤ a₁ log N + a₀'`. The hypothesis `N ≥ N_*` (Lemma S′) replaces `N ≥ 1` (critic A1). -/
+code/lean/Goldbach/Analytic/LowOrder.lean:2:1	faz	m	Faz 5 M5b. Paper §7, Lemma 7.6 (`lem:Sigma`, "Lower-order part"): for `N ≥ N_*`,
+code/lean/Goldbach/Analytic/LowOrder.lean:2:7	milestone	m	Faz 5 M5b. Paper §7, Lemma 7.6 (`lem:Sigma`, "Lower-order part"): for `N ≥ N_*`,
+code/lean/Goldbach/Analytic/LowOrder.lean:6:16	orchestrator	m	**Definitions (orchestrator decision Σ, plan.md 2026-11-29).** The paper's `N`-dependent quantities are formalised
+code/lean/Goldbach/Analytic/LowOrder.lean:6:41	state_file	m	**Definitions (orchestrator decision Σ, plan.md 2026-11-29).** The paper's `N`-dependent quantities are formalised
+code/lean/Goldbach/Analytic/LowerBoundL.lean:2:1	faz	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/LowerBoundL.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/LowerBoundL.lean:2:7	milestone	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/LowerBoundL.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/LowerBoundL.lean:2:76	results_path	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/LowerBoundL.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/LowerBoundL.lean:2:84	faz	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/LowerBoundL.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/M1Axioms.lean:2:1	faz	m	Faz 5 M1: `#print axioms` for every theorem and lemma of the `Goldbach.Analytic` modules
+code/lean/Goldbach/Analytic/M1Axioms.lean:2:7	milestone	m	Faz 5 M1: `#print axioms` for every theorem and lemma of the `Goldbach.Analytic` modules
+code/lean/Goldbach/Analytic/M2Axioms.lean:2:1	faz	m	Faz 5 M2: `#print axioms` for every theorem and lemma of the M2 modules (ZeroSets, WindowCount,
+code/lean/Goldbach/Analytic/M2Axioms.lean:2:7	milestone	m	Faz 5 M2: `#print axioms` for every theorem and lemma of the M2 modules (ZeroSets, WindowCount,
+code/lean/Goldbach/Analytic/M2Axioms.lean:2:62	milestone	m	Faz 5 M2: `#print axioms` for every theorem and lemma of the M2 modules (ZeroSets, WindowCount,
+code/lean/Goldbach/Analytic/M3Axioms.lean:2:1	faz	m	Faz 5 M3: `#print axioms` for every theorem/lemma of the M3 modules (each once).
+code/lean/Goldbach/Analytic/M3Axioms.lean:2:7	milestone	m	Faz 5 M3: `#print axioms` for every theorem/lemma of the M3 modules (each once).
+code/lean/Goldbach/Analytic/M3Axioms.lean:2:58	milestone	m	Faz 5 M3: `#print axioms` for every theorem/lemma of the M3 modules (each once).
+code/lean/Goldbach/Analytic/M3Axioms.lean:3:27	faz	m	Generated by code/scripts/faz5_M3_axioms_gen.py; do not edit by hand.
+code/lean/Goldbach/Analytic/M3bAxioms.lean:2:1	faz	m	Faz 5 M3b: `#print axioms` for every theorem/lemma/def of the M3b modules (each once), and the main-chain
+code/lean/Goldbach/Analytic/M3bAxioms.lean:2:7	milestone	m	Faz 5 M3b: `#print axioms` for every theorem/lemma/def of the M3b modules (each once), and the main-chain
+code/lean/Goldbach/Analytic/M3bAxioms.lean:2:63	milestone	m	Faz 5 M3b: `#print axioms` for every theorem/lemma/def of the M3b modules (each once), and the main-chain
+code/lean/Goldbach/Analytic/M3bAxioms.lean:3:40	faz	m	regressions. Generated by code/scripts/faz5_M3b_axioms_gen.py; do not edit by hand.
+code/lean/Goldbach/Analytic/M3bExtra.lean:2:1	faz	m	Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the
+code/lean/Goldbach/Analytic/M3bExtra.lean:2:7	milestone	m	Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the
+code/lean/Goldbach/Analytic/M3bExtra.lean:2:19	critic	m	Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the
+code/lean/Goldbach/Analytic/M3bExtra.lean:2:27	reviews_path	m	Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the
+code/lean/Goldbach/Analytic/M3bExtra.lean:2:49	critic	m	Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the
+code/lean/Goldbach/Analytic/M3bExtra.lean:4:92	state_file	m	(D1) (`q > 1`) and (D2) (`q = 1`). No GRH. (D1) is assumed in the form `Goldbach.D1_used` (definitions.md Sürüm 1.4,
+code/lean/Goldbach/Analytic/M3bExtra.lean:4:107	surum	m	(D1) (`q > 1`) and (D2) (`q = 1`). No GRH. (D1) is assumed in the form `Goldbach.D1_used` (definitions.md Sürüm 1.4,
+code/lean/Goldbach/Analytic/M3bExtra.lean:5:1	round	m	Lean round 1.4a; before: `D1_BMOR`). The proof is the first component of `Zchi_le_of_count`, used in
+code/lean/Goldbach/Analytic/M4Axioms.lean:2:1	faz	m	Faz 5 M4: `#print axioms` for every theorem/lemma/def of the M4 modules (each once), and the main-chain
+code/lean/Goldbach/Analytic/M4Axioms.lean:2:7	milestone	m	Faz 5 M4: `#print axioms` for every theorem/lemma/def of the M4 modules (each once), and the main-chain
+code/lean/Goldbach/Analytic/M4Axioms.lean:2:62	milestone	m	Faz 5 M4: `#print axioms` for every theorem/lemma/def of the M4 modules (each once), and the main-chain
+code/lean/Goldbach/Analytic/M4Axioms.lean:3:40	faz	m	regressions. Generated by code/scripts/faz5_M4_axioms_gen.py; do not edit by hand.
+code/lean/Goldbach/Analytic/M5aAxioms.lean:2:1	faz	m	Faz 5 Lean M5a (results/faz5_M5a/20261129-120212/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5aAxioms.lean:2:12	milestone	m	Faz 5 Lean M5a (results/faz5_M5a/20261129-120212/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5aAxioms.lean:2:17	results_path	m	Faz 5 Lean M5a (results/faz5_M5a/20261129-120212/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5aAxioms.lean:2:25	faz	m	Faz 5 Lean M5a (results/faz5_M5a/20261129-120212/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5aAxioms.lean:2:50	prereg	m	Faz 5 Lean M5a (results/faz5_M5a/20261129-120212/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5aAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M5a_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/M5bAxioms.lean:2:1	faz	m	Faz 5 Lean M5b (results/faz5_M5b/20261129-125056/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5bAxioms.lean:2:12	milestone	m	Faz 5 Lean M5b (results/faz5_M5b/20261129-125056/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5bAxioms.lean:2:17	results_path	m	Faz 5 Lean M5b (results/faz5_M5b/20261129-125056/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5bAxioms.lean:2:25	faz	m	Faz 5 Lean M5b (results/faz5_M5b/20261129-125056/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5bAxioms.lean:2:50	prereg	m	Faz 5 Lean M5b (results/faz5_M5b/20261129-125056/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5bAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M5b_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/M5cAxioms.lean:2:1	faz	m	Faz 5 Lean M5c (results/faz5_M5c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5cAxioms.lean:2:12	milestone	m	Faz 5 Lean M5c (results/faz5_M5c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5cAxioms.lean:2:17	results_path	m	Faz 5 Lean M5c (results/faz5_M5c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5cAxioms.lean:2:25	faz	m	Faz 5 Lean M5c (results/faz5_M5c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5cAxioms.lean:2:42	prereg	m	Faz 5 Lean M5c (results/faz5_M5c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5cAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M5c_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/M5dAxioms.lean:2:1	faz	m	Faz 5 Lean M5d (results/faz5_M5d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5dAxioms.lean:2:12	milestone	m	Faz 5 Lean M5d (results/faz5_M5d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5dAxioms.lean:2:17	results_path	m	Faz 5 Lean M5d (results/faz5_M5d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5dAxioms.lean:2:25	faz	m	Faz 5 Lean M5d (results/faz5_M5d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5dAxioms.lean:2:42	prereg	m	Faz 5 Lean M5d (results/faz5_M5d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5dAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M5d_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/M5eAxioms.lean:2:1	faz	m	Faz 5 Lean M5e (results/faz5_M5e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5eAxioms.lean:2:12	milestone	m	Faz 5 Lean M5e (results/faz5_M5e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5eAxioms.lean:2:17	results_path	m	Faz 5 Lean M5e (results/faz5_M5e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5eAxioms.lean:2:25	faz	m	Faz 5 Lean M5e (results/faz5_M5e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5eAxioms.lean:2:42	prereg	m	Faz 5 Lean M5e (results/faz5_M5e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M5eAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M5e_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/M7aAxioms.lean:2:1	faz	m	Faz 5 Lean M7a (results/faz5_M7a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7aAxioms.lean:2:12	milestone	m	Faz 5 Lean M7a (results/faz5_M7a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7aAxioms.lean:2:17	results_path	m	Faz 5 Lean M7a (results/faz5_M7a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7aAxioms.lean:2:25	faz	m	Faz 5 Lean M7a (results/faz5_M7a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7aAxioms.lean:2:42	prereg	m	Faz 5 Lean M7a (results/faz5_M7a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7aAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M7a_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/M7b2Axioms.lean:2:1	faz	m	Faz 5 Lean M7b2 (results/faz5_M7b2/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b2Axioms.lean:2:12	milestone	m	Faz 5 Lean M7b2 (results/faz5_M7b2/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b2Axioms.lean:2:18	results_path	m	Faz 5 Lean M7b2 (results/faz5_M7b2/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b2Axioms.lean:2:26	faz	m	Faz 5 Lean M7b2 (results/faz5_M7b2/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b2Axioms.lean:2:44	prereg	m	Faz 5 Lean M7b2 (results/faz5_M7b2/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b2Axioms.lean:5:19	faz	m	(see code/scripts/faz5_M7b2_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/M7b3Axioms.lean:2:1	faz	m	Faz 5 Lean M7b3 (results/faz5_M7b3/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b3Axioms.lean:2:12	milestone	m	Faz 5 Lean M7b3 (results/faz5_M7b3/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b3Axioms.lean:2:18	results_path	m	Faz 5 Lean M7b3 (results/faz5_M7b3/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b3Axioms.lean:2:26	faz	m	Faz 5 Lean M7b3 (results/faz5_M7b3/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b3Axioms.lean:2:44	prereg	m	Faz 5 Lean M7b3 (results/faz5_M7b3/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b3Axioms.lean:5:19	faz	m	(see code/scripts/faz5_M7b3_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/M7b4Axioms.lean:2:1	faz	m	Faz 5 Lean M7b4 (results/faz5_M7b4/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b4Axioms.lean:2:12	milestone	m	Faz 5 Lean M7b4 (results/faz5_M7b4/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b4Axioms.lean:2:18	results_path	m	Faz 5 Lean M7b4 (results/faz5_M7b4/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b4Axioms.lean:2:26	faz	m	Faz 5 Lean M7b4 (results/faz5_M7b4/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b4Axioms.lean:2:44	prereg	m	Faz 5 Lean M7b4 (results/faz5_M7b4/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7b4Axioms.lean:5:19	faz	m	(see code/scripts/faz5_M7b4_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/M7bAxioms.lean:2:1	faz	m	Faz 5 Lean M7b (results/faz5_M7b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7bAxioms.lean:2:12	milestone	m	Faz 5 Lean M7b (results/faz5_M7b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7bAxioms.lean:2:17	results_path	m	Faz 5 Lean M7b (results/faz5_M7b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7bAxioms.lean:2:25	faz	m	Faz 5 Lean M7b (results/faz5_M7b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7bAxioms.lean:2:42	prereg	m	Faz 5 Lean M7b (results/faz5_M7b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7bAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M7b_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/M7cAxioms.lean:2:1	faz	m	Faz 5 Lean M7c (results/faz5_M7c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7cAxioms.lean:2:12	milestone	m	Faz 5 Lean M7c (results/faz5_M7c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7cAxioms.lean:2:17	results_path	m	Faz 5 Lean M7c (results/faz5_M7c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7cAxioms.lean:2:25	faz	m	Faz 5 Lean M7c (results/faz5_M7c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7cAxioms.lean:2:42	prereg	m	Faz 5 Lean M7c (results/faz5_M7c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7cAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M7c_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/M7dAxioms.lean:2:1	faz	m	Faz 5 Lean M7d (results/faz5_M7d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7dAxioms.lean:2:12	milestone	m	Faz 5 Lean M7d (results/faz5_M7d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7dAxioms.lean:2:17	results_path	m	Faz 5 Lean M7d (results/faz5_M7d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7dAxioms.lean:2:25	faz	m	Faz 5 Lean M7d (results/faz5_M7d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7dAxioms.lean:2:42	prereg	m	Faz 5 Lean M7d (results/faz5_M7d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7dAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M7d_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Analytic/M7eAxioms.lean:2:1	faz	m	Faz 5 Lean M7e (results/faz5_M7e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7eAxioms.lean:2:12	milestone	m	Faz 5 Lean M7e (results/faz5_M7e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7eAxioms.lean:2:17	results_path	m	Faz 5 Lean M7e (results/faz5_M7e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7eAxioms.lean:2:25	faz	m	Faz 5 Lean M7e (results/faz5_M7e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7eAxioms.lean:2:42	prereg	m	Faz 5 Lean M7e (results/faz5_M7e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Analytic/M7eAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M7e_axioms_gen.py). Generated; do not edit by hand. M7e: montage checks TYPECONST, PKCHECK,
+code/lean/Goldbach/Analytic/M7eAxioms.lean:5:76	milestone	m	(see code/scripts/faz5_M7e_axioms_gen.py). Generated; do not edit by hand. M7e: montage checks TYPECONST, PKCHECK,
+code/lean/Goldbach/Analytic/M7eAxioms.lean:6:7	prereg	m	HYPS (prereg (m)).
+code/lean/Goldbach/Analytic/M7eAxioms.lean:214:5	milestone	m	/-- M7e (m2): the closure contains the hypothesis of Proposition K̄* or one of the three Lemma `lem:sharpmaj` statements. -/
+code/lean/Goldbach/Analytic/M7eAxioms.lean:220:5	milestone	m	/-- M7e (m3): unfold a head constant that is a definition (one step). -/
+code/lean/Goldbach/Analytic/M7eAxioms.lean:228:5	milestone	m	/-- M7e (m3): head constants `Goldbach.*` of the binder types of a ∀-telescope. -/
+code/lean/Goldbach/Analytic/M7eAxioms.lean:292:6	milestone	m	-- M7e (prereg (m1)): the type is exactly the named constant
+code/lean/Goldbach/Analytic/M7eAxioms.lean:292:11	prereg	m	-- M7e (prereg (m1)): the type is exactly the named constant
+code/lean/Goldbach/Analytic/M7eAxioms.lean:297:6	milestone	m	-- M7e (prereg (m2)): no PropKstar / Imaj / Jmaj / Bmaj in the transitive closure of the statement
+code/lean/Goldbach/Analytic/M7eAxioms.lean:297:11	prereg	m	-- M7e (prereg (m2)): no PropKstar / Imaj / Jmaj / Bmaj in the transitive closure of the statement
+code/lean/Goldbach/Analytic/M7eAxioms.lean:304:6	milestone	m	-- M7e (prereg (m3)): the `Goldbach.*`-headed hypotheses of the statement (the named constant unfolded)
+code/lean/Goldbach/Analytic/M7eAxioms.lean:304:11	prereg	m	-- M7e (prereg (m3)): the `Goldbach.*`-headed hypotheses of the statement (the named constant unfolded)
+code/lean/Goldbach/Analytic/MajorArcs.lean:2:1	faz	m	Faz 5 M5d (plan.md "M5p"). Paper §4, Lemma 4.3(4) (`lem:P2`: the function `𝔐`), the first sentence of Lemma 4.1
+code/lean/Goldbach/Analytic/MajorArcs.lean:2:7	milestone	m	Faz 5 M5d (plan.md "M5p"). Paper §4, Lemma 4.3(4) (`lem:P2`: the function `𝔐`), the first sentence of Lemma 4.1
+code/lean/Goldbach/Analytic/MajorArcs.lean:2:12	state_file	m	Faz 5 M5d (plan.md "M5p"). Paper §4, Lemma 4.3(4) (`lem:P2`: the function `𝔐`), the first sentence of Lemma 4.1
+code/lean/Goldbach/Analytic/MajorArcs.lean:10:71	milestone	m	**`𝔐`.** `f = fGen` is the canonical definition of `ThetaBound.lean` (M5c) and is not redefined. `𝔐` is written as a
+code/lean/Goldbach/Analytic/MajorArcs.lean:254:65	milestone	m	/-- **`E := f − 𝔐` on `𝕋`** (paper §7, first line), `f = fGen` (M5c), `𝔐 = Farey.Mfun`. -/
+code/lean/Goldbach/Analytic/Montage.lean:2:1	faz	m	Faz 5 M7e. Paper §8, Proposition `prop:Kstar` without hypothesis, and the main formal statements
+code/lean/Goldbach/Analytic/Montage.lean:2:7	milestone	m	Faz 5 M7e. Paper §8, Proposition `prop:Kstar` without hypothesis, and the main formal statements
+code/lean/Goldbach/Analytic/Montage.lean:5:89	milestone	m	* `propKstar_analytic_holds : PropKstar_analytic` — Lemma `lem:sharpmaj`: `Imaj_holds` (M7d), `Jmaj_holds` (M7c),
+code/lean/Goldbach/Analytic/Montage.lean:5:109	milestone	m	* `propKstar_analytic_holds : PropKstar_analytic` — Lemma `lem:sharpmaj`: `Imaj_holds` (M7d), `Jmaj_holds` (M7c),
+code/lean/Goldbach/Analytic/Montage.lean:6:17	milestone	m	`Bmaj_holds` (M7b4), assembled by `propKstar_analytic_of_maj` (VarAssembly, with (X6) `propKstar_of_sharp`).
+code/lean/Goldbach/Analytic/Montage.lean:9:49	state_file	m	`X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`).
+code/lean/Goldbach/Analytic/Montage.lean:9:64	surum	m	`X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`).
+code/lean/Goldbach/Analytic/Montage.lean:9:75	surum	m	`X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`).
+code/lean/Goldbach/Analytic/Montage.lean:9:86	turkish_misc	m	`X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`).
+code/lean/Goldbach/Analytic/Parseval.lean:2:1	faz	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Parseval.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/Parseval.lean:2:7	milestone	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Parseval.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/Parseval.lean:2:73	results_path	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Parseval.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/Parseval.lean:2:81	faz	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Parseval.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/ParsevalP1.lean:2:1	faz	m	Faz 5 M5e. Paper §4, Lemma 4.1 (`lem:P1`, "Generating function"), after its first sentence (M5d).
+code/lean/Goldbach/Analytic/ParsevalP1.lean:2:7	milestone	m	Faz 5 M5e. Paper §4, Lemma 4.1 (`lem:P1`, "Generating function"), after its first sentence (M5d).
+code/lean/Goldbach/Analytic/ParsevalP1.lean:2:93	milestone	m	Faz 5 M5e. Paper §4, Lemma 4.1 (`lem:P1`, "Generating function"), after its first sentence (M5d).
+code/lean/Goldbach/Analytic/RectResidue.lean:2:1	faz	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/RectResidue.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/RectResidue.lean:2:7	milestone	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/RectResidue.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/RectResidue.lean:2:76	results_path	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/RectResidue.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/RectResidue.lean:2:84	faz	m	Faz 5 M1 (library module; migrated from `Goldbach/Pilot/RectResidue.lean`, results/faz5_pilot/20261127-142242).
+code/lean/Goldbach/Analytic/ResiduePoles2.lean:2:1	faz	m	Faz 5 M3 (prerequisite Ö1 of `reviews/2026-11-27_critic_M1.md`). Residue theorem on rectangles for
+code/lean/Goldbach/Analytic/ResiduePoles2.lean:2:7	milestone	m	Faz 5 M3 (prerequisite Ö1 of `reviews/2026-11-27_critic_M1.md`). Residue theorem on rectangles for
+code/lean/Goldbach/Analytic/ResiduePoles2.lean:2:31	reviews_path	m	Faz 5 M3 (prerequisite Ö1 of `reviews/2026-11-27_critic_M1.md`). Residue theorem on rectangles for
+code/lean/Goldbach/Analytic/RightEdge.lean:2:1	faz	m	Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`), proof step "Starting integral" (notes
+code/lean/Goldbach/Analytic/RightEdge.lean:2:7	milestone	m	Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`), proof step "Starting integral" (notes
+code/lean/Goldbach/Analytic/RightEdge.lean:5:73	milestone	m	the integral converging absolutely. Inputs: Lemma G(4) (`cahen_mellin`, M1) with `W = nY`,
+code/lean/Goldbach/Analytic/SmallAxioms.lean:2:1	faz	m	Faz 5 small Lean round (after M3 and const44 critics): `#print axioms` for every new or changed
+code/lean/Goldbach/Analytic/SmallAxioms.lean:2:7	round	m	Faz 5 small Lean round (after M3 and const44 critics): `#print axioms` for every new or changed
+code/lean/Goldbach/Analytic/SmallAxioms.lean:2:31	milestone	m	Faz 5 small Lean round (after M3 and const44 critics): `#print axioms` for every new or changed
+code/lean/Goldbach/Analytic/SmallAxioms.lean:4:21	results_path	m	Written by hand for results/faz5_small/ (list mirrored in the run's prereg.md).
+code/lean/Goldbach/Analytic/SmallAxioms.lean:4:29	faz	m	Written by hand for results/faz5_small/ (list mirrored in the run's prereg.md).
+code/lean/Goldbach/Analytic/SmallAxioms.lean:4:69	prereg	m	Written by hand for results/faz5_small/ (list mirrored in the run's prereg.md).
+code/lean/Goldbach/Analytic/SmallAxioms.lean:10:8	milestone	m	-- A1 (M3 T1): Lemma 5.9(2) conditional on L11, without `hleft`
+code/lean/Goldbach/Analytic/SmallAxioms.lean:12:8	milestone	m	-- A2 (M3 T2): integrability / nonnegativity / monotonicity of 𝒥_q
+code/lean/Goldbach/Analytic/SmallAxioms.lean:22:8	milestone	m	-- A3 (M3 K2): bridges Analytic ↔ Cert
+code/lean/Goldbach/Analytic/SmallAxioms.lean:35:21	surum	m	-- A4 (const44 T4): Sürüm 1.1 lemmas renamed `_v11`
+code/lean/Goldbach/Analytic/ThetaBound.lean:2:1	faz	m	Faz 5 M5c. Paper §5, Lemma 5.1 (`lem:P3a`, "Character decomposition") and Lemma 5.2(1) (`lem:P3b`(1)).
+code/lean/Goldbach/Analytic/ThetaBound.lean:2:7	milestone	m	Faz 5 M5c. Paper §5, Lemma 5.1 (`lem:P3a`, "Character decomposition") and Lemma 5.2(1) (`lem:P3b`(1)).
+code/lean/Goldbach/Analytic/ThetaBound.lean:5:72	milestone	m	`LowOrder.ell`, `c_Θ = Cert.cTheta`, `Θ^+_q` = `LowOrder.ThetaPlus` of M5b):
+code/lean/Goldbach/Analytic/VarBridges.lean:2:1	faz	m	Faz 5 M7a. Paper §8 (`sec:variance`): bridges and the quantities of Lemmas `lem:P4a`, `lem:P4e`,
+code/lean/Goldbach/Analytic/VarBridges.lean:2:7	milestone	m	Faz 5 M7a. Paper §8 (`sec:variance`): bridges and the quantities of Lemmas `lem:P4a`, `lem:P4e`,
+code/lean/Goldbach/Analytic/VarBridges.lean:5:11	milestone	m	Notation (M5d/M5e): `f = fGen N`, `𝔐 = Farey.Mfun N`, `E = Efun N = f − 𝔐`, `Y(β) = Farey.Yb N β`, `ν = nu N`,
+code/lean/Goldbach/Analytic/VarBridges.lean:5:15	milestone	m	Notation (M5d/M5e): `f = fGen N`, `𝔐 = Farey.Mfun N`, `E = Efun N = f − 𝔐`, `Y(β) = Farey.Yb N β`, `ν = nu N`,
+code/lean/Goldbach/Analytic/VarBridges.lean:9:10	milestone	m	Bridges (M5e critic (c), K3):
+code/lean/Goldbach/Analytic/VarBridges.lean:9:14	critic	m	Bridges (M5e critic (c), K3):
+code/lean/Goldbach/Analytic/VarImaj.lean:2:1	faz	m	Faz 5 M7d (Z4). Appendix A, Lemma `lem:sharpmaj`, second inequality: `I ≤ N L 𝔦^♯(N)` (`Imaj`).
+code/lean/Goldbach/Analytic/VarImaj.lean:2:7	milestone	m	Faz 5 M7d (Z4). Appendix A, Lemma `lem:sharpmaj`, second inequality: `I ≤ N L 𝔦^♯(N)` (`Imaj`).
+code/lean/Goldbach/Analytic/VarP4a2.lean:2:1	faz	m	Faz 5 M7d (Z1). Paper §8, Lemma `lem:P4a`(2): `|𝒳| ≤ 𝒳_Z⁺ + 𝒳_h⁺ + 𝒳_Θ⁺`.
+code/lean/Goldbach/Analytic/VarP4a2.lean:2:7	milestone	m	Faz 5 M7d (Z1). Paper §8, Lemma `lem:P4a`(2): `|𝒳| ≤ 𝒳_Z⁺ + 𝒳_h⁺ + 𝒳_Θ⁺`.
+code/lean/Goldbach/Analytic/VarP4a2.lean:10:51	milestone	m	with the true Euler products `c_{8b}`, `c_{1/2}` (M6a).
+code/lean/Goldbach/Analytic/VarP4a2.lean:13:75	critic	m	character `(1 : DirichletCharacter ℂ q).primitiveCharacter` (conductor 1; critic 1730 (f)9: the type difference is
+code/lean/Goldbach/Analytic/VarP4a2.lean:17:63	critic	m	`s = 3/2` applied to the continuous pointwise A6(a) majorant (critic 1730 (d)); `∫₀^V(1+u²)^{−3/4} ≤ 3`,
+code/lean/Goldbach/Analytic/VarP4a3.lean:2:1	faz	m	Faz 5 M7d (Z3). Paper §8, Lemma `lem:P4a`(3): for `N ≥ N_*` and `0 < t₀ ≤ 1`,
+code/lean/Goldbach/Analytic/VarP4a3.lean:2:7	milestone	m	Faz 5 M7d (Z3). Paper §8, Lemma `lem:P4a`(3): for `N ≥ N_*` and `0 < t₀ ≤ 1`,
+code/lean/Goldbach/Analytic/VarP4a45.lean:2:1	faz	m	Faz 5 M7d (Z2). Paper §8, Lemma `lem:P4a`(4) and (5), with (3) as the named hypothesis `A1bound`
+code/lean/Goldbach/Analytic/VarP4a45.lean:2:7	milestone	m	Faz 5 M7d (Z2). Paper §8, Lemma `lem:P4a`(4) and (5), with (3) as the named hypothesis `A1bound`
+code/lean/Goldbach/Analytic/VarP4b.lean:2:1	faz	m	Faz 5 M7b. Paper §8, Lemma `lem:P4b` ("Main term"), parts (1) and (2).
+code/lean/Goldbach/Analytic/VarP4b.lean:2:7	milestone	m	Faz 5 M7b. Paper §8, Lemma `lem:P4b` ("Main term"), parts (1) and (2).
+code/lean/Goldbach/Analytic/VarP4b.lean:5:2	milestone	m	(M6b), `T_q(n) = Tq N q n`.
+code/lean/Goldbach/Analytic/VarP4b4.lean:2:1	faz	m	Faz 5 M7b4. Paper §8, Lemma `lem:P4b`(4) and the fourth inequality of Lemma `lem:sharpmaj`, `Bmaj`.
+code/lean/Goldbach/Analytic/VarP4b4.lean:2:7	milestone	m	Faz 5 M7b4. Paper §8, Lemma `lem:P4b`(4) and the fourth inequality of Lemma `lem:sharpmaj`, `Bmaj`.
+code/lean/Goldbach/Analytic/VarP4b4.lean:4:77	faz	m	* `norm_Tcal_le_cert_nohyp`: kept name for `norm_Tcal_le_cert`, which since faz5_M8pre has no hypothesis
+code/lean/Goldbach/Analytic/VarP4b4.lean:32:1	faz	m	faz5_M8pre `norm_Tcal_le_cert` itself has no `ϖ ≥ 0` hypothesis (`varpi_nonneg` is in `VarP4bTcal.lean`). -/
+code/lean/Goldbach/Analytic/VarP4bArith.lean:2:1	faz	m	Faz 5 M7b2. Paper §8, Lemma `lem:P4b`(3), first inequality: `|𝔗_Q(n)| ≤ (2c_T/Q) ϱ(n)`.
+code/lean/Goldbach/Analytic/VarP4bArith.lean:2:7	milestone	m	Faz 5 M7b2. Paper §8, Lemma `lem:P4b`(3), first inequality: `|𝔗_Q(n)| ≤ (2c_T/Q) ϱ(n)`.
+code/lean/Goldbach/Analytic/VarP4bArith.lean:230:44	milestone	m	`c_T ≤ Cert.cTP 10000` (Lemma `lem:A4`(e), M6a). -/
+code/lean/Goldbach/Analytic/VarP4bTcal.lean:2:1	faz	m	Faz 5 M7b3. Paper §8, Lemma `lem:P4b`(3), second inequality: `|𝒯(n)| ≤ (c_T Q/π²) ϱ(n) ϖ(n)`,
+code/lean/Goldbach/Analytic/VarP4bTcal.lean:2:7	milestone	m	Faz 5 M7b3. Paper §8, Lemma `lem:P4b`(3), second inequality: `|𝒯(n)| ≤ (c_T Q/π²) ϱ(n) ϖ(n)`,
+code/lean/Goldbach/Analytic/VarP4c.lean:2:1	faz	m	Faz 5 M7a. Paper §8: Lemma `lem:P4a`(1), first formula, and Lemma `lem:P4c` ("Variance").
+code/lean/Goldbach/Analytic/VarP4c.lean:2:7	milestone	m	Faz 5 M7a. Paper §8: Lemma `lem:P4a`(1), first formula, and Lemma `lem:P4c` ("Variance").
+code/lean/Goldbach/Analytic/VarP4e.lean:2:1	faz	m	Faz 5 M7c (Y1, Y2). Paper §8, Lemma `lem:P4e` (1) and (2).
+code/lean/Goldbach/Analytic/VarP4e.lean:2:7	milestone	m	Faz 5 M7c (Y1, Y2). Paper §8, Lemma `lem:P4e` (1) and (2).
+code/lean/Goldbach/Analytic/VarP4e.lean:4:45	critic	m	* `uOf_eq_div_nu`: `u = 2πλN|β| = 2π|β|/ν` (critic 1730 (d), (f)6, K1: the identity used by `lemmaA3`).
+code/lean/Goldbach/Analytic/VarP4e.lean:6:85	critic	m	quotient (`P2_5_weight_sq` with `G = |E|²` and the coercion bridge `ratCast_div`, critic (f)1).
+code/lean/Goldbach/Analytic/VarP4e3.lean:2:1	faz	m	Faz 5 M7c (Y3, Y4). Paper §8, Lemma `lem:P4e`(3) and the third inequality of Lemma `lem:sharpmaj`,
+code/lean/Goldbach/Analytic/VarP4e3.lean:2:7	milestone	m	Faz 5 M7c (Y3, Y4). Paper §8, Lemma `lem:P4e`(3) and the third inequality of Lemma `lem:sharpmaj`,
+code/lean/Goldbach/Analytic/VarP4e3.lean:7:84	milestone	m	(`J_H⁺ = (λN/2) c_{8b}(1+log Q) 𝔥_Q(N)²`), with the true Euler product `c_{8b}` (M6a `c8b`), `c_A = cAf n₀^{D1}`,
+code/lean/Goldbach/Analytic/VarP4e3.lean:11:39	critic	m	continuous `Ψ = (A6(c) majorant)²` (critic 1730 (d): A3 is applied to the pointwise A6 majorant, not to `Z⁺`);
+code/lean/Goldbach/Analytic/WindowCount.lean:2:1	faz	m	Faz 5 M2. **Lemma W (W3)** — paper Lemma 5.6 (`lem:W`, "Window counts"), s5_explicit.tex; notes
+code/lean/Goldbach/Analytic/WindowCount.lean:2:7	milestone	m	Faz 5 M2. **Lemma W (W3)** — paper Lemma 5.6 (`lem:W`, "Window counts"), s5_explicit.tex; notes
+code/lean/Goldbach/Analytic/WindowCount.lean:3:89	state_file	m	`code/notes/lemmas_4c_part3.md` §11 (Lemma W). Hypotheses: only `D1_used` (for `q > 1`; definitions.md
+code/lean/Goldbach/Analytic/WindowCount.lean:4:1	surum	m	Sürüm 1.4, implied by `D1_BMOR` via `Goldbach.D1_BMOR_imp_D1_used`) and `D2_BW` (for `q = 1`); GRH is not used.
+code/lean/Goldbach/Analytic/WindowCount.lean:253:56	reviews_path	m	terms `−χ(−1)/4` no longer cancel and `+1/2` appears (`reviews/20261127-2320-critic.md` (b)). -/
+code/lean/Goldbach/Analytic/WindowCount.lean:253:78	critic	m	terms `−χ(−1)/4` no longer cancel and `+1/2` appears (`reviews/20261127-2320-critic.md` (b)). -/
+code/lean/Goldbach/Analytic/WindowCount.lean:277:35	state_file	m	/-- (D1) in real form (`D1_used`, definitions.md Sürüm 1.4): for `ℓ > 1.567`,
+code/lean/Goldbach/Analytic/WindowCount.lean:277:50	surum	m	/-- (D1) in real form (`D1_used`, definitions.md Sürüm 1.4): for `ℓ > 1.567`,
+code/lean/Goldbach/Analytic/WindowCount.lean:278:71	surum	m	`M_q(T) − 1/4 − 𝓔(ℓ) ≤ N(T,χ) ≤ max(0, M_q(T) + 1/4 + 𝓔(ℓ))`. (Before Sürüm 1.4 this lemma stated
+code/lean/Goldbach/Analytic/WindowCount.lean:279:51	turkish_misc	m	`|N − (M_q − Re χ(−1)/4)| ≤ 𝓔(ℓ)` from `D1_BMOR`; geçersiz.) -/
+code/lean/Goldbach/Analytic/WindowCount.lean:492:91	state_file	m	/-- **Lemma W (W3)** — paper Lemma 5.6 (W3), `lem:W`: assume (D1) (in the form `D1_used`, definitions.md
+code/lean/Goldbach/Analytic/WindowCount.lean:493:1	surum	m	Sürüm 1.4) and (D2)
+code/lean/Goldbach/Analytic/ZeroMajorants.lean:2:1	faz	m	Faz 5 M4 (part 1). Paper §2 (`sec:zerocount`, the majorants `N⁺_q`, `N⁺_ζ`), Lemma 6.2(4)–(5) first sentences
+code/lean/Goldbach/Analytic/ZeroMajorants.lean:2:7	milestone	m	Faz 5 M4 (part 1). Paper §2 (`sec:zerocount`, the majorants `N⁺_q`, `N⁺_ζ`), Lemma 6.2(4)–(5) first sentences
+code/lean/Goldbach/Analytic/ZeroMajorants.lean:8:67	state_file	m	* `zeroCountL_le_NplusD1` : (D1) (in the form `Goldbach.D1_used`, definitions.md Sürüm 1.4; only its upper half
+code/lean/Goldbach/Analytic/ZeroMajorants.lean:8:82	surum	m	* `zeroCountL_le_NplusD1` : (D1) (in the form `Goldbach.D1_used`, definitions.md Sürüm 1.4; only its upper half
+code/lean/Goldbach/Analytic/ZeroMajorants.lean:13:99	surum	m	* `NplusD1_mono_q` : `q ↦ N⁺_q(t)` is nondecreasing on `[3,∞)` (as in the paper), every real `t` (Sürüm 1.4:
+code/lean/Goldbach/Analytic/ZeroMajorants.lean:72:37	surum	m	/-- The branch `t ≥ 5/7` of `N⁺_q` (Sürüm 1.4: `max(0, 𝒫_q(T))`, the upper half of `D1_used`). -/
+code/lean/Goldbach/Analytic/ZeroMajorants.lean:150:75	surum	m	/-- The branch of `N⁺_q` at `s ≥ 5/7` is nondecreasing in `q` on `[3,∞)` (Sürüm 1.4: `max(0, 𝒫_q(s))`;
+code/lean/Goldbach/Analytic/ZeroMajorants.lean:158:8	surum	m	paper; Sürüm 1.4 restricted the former `(0, ∞)` to `q₁ ≥ 3`). -/
+code/lean/Goldbach/Analytic/ZeroMajorantsA6.lean:2:1	faz	m	Faz 5 M5a. Paper §6 Lemma 6.5 (`lem:A6`, "Majorants of zero sums") (a), (b), (d), and the zero-sum bound used at
+code/lean/Goldbach/Analytic/ZeroMajorantsA6.lean:2:7	milestone	m	Faz 5 M5a. Paper §6 Lemma 6.5 (`lem:A6`, "Majorants of zero sums") (a), (b), (d), and the zero-sum bound used at
+code/lean/Goldbach/Analytic/ZeroSets.lean:2:1	faz	m	Faz 5 M2. Finiteness of the zero sets of `Goldbach.Hypotheses` and the window-count lemma's
+code/lean/Goldbach/Analytic/ZeroSets.lean:2:7	milestone	m	Faz 5 M2. Finiteness of the zero sets of `Goldbach.Hypotheses` and the window-count lemma's
+code/lean/Goldbach/Analytic/ZeroSets.lean:18:51	milestone	m	`ζ(σ) = σ/(σ-1) - σ ∫_1^∞ {x} x^{-σ-1} dx < 0` (M1 `AS_b`, i.e. paper Lemma B.1(b)).
+code/lean/Goldbach/Analytic/ZeroSets.lean:228:23	milestone	m	(paper proof of (W2); M1 `AS_b` = paper Lemma B.1(b)). -/
+code/lean/Goldbach/Analytic/ZeroSums.lean:2:1	faz	m	Faz 5 M4 (part 2). Paper §6 (`sec:zeros`): the weights `w_θ`, `W_ϑ`, the majorants `Z⁺_q`, `Z⁺_ζ`, `Ẑ_q`, Lemma 6.1
+code/lean/Goldbach/Analytic/ZeroSums.lean:2:7	milestone	m	Faz 5 M4 (part 2). Paper §6 (`sec:zeros`): the weights `w_θ`, `W_ϑ`, the majorants `Z⁺_q`, `Z⁺_ζ`, `Ẑ_q`, Lemma 6.1
+code/lean/Goldbach/Analytic/ZeroSums.lean:15:93	milestone	m	`ℛ₁ = Cert.Sharp.R1 Cert.Estar.Ifin` (`norm_R0_one_le_R1`), conditional on `L11_statement` (M3b).
+code/lean/Goldbach/Analytic/ZeroSums.lean:315:76	milestone	m	/-- At `Y = 1`, under GRH: `Z_χ(0)` of Lemma 5.9 (`Zchi0 = ∑_ρ m_ρ|Γ(ρ)|`, M3) is `Z_χ(0)` of Lemma 6.2. -/
+code/lean/Goldbach/Analytic/ZeroSums.lean:544:18	milestone	m	`L11_statement` (M3b); with the certificate's `𝖿₁ = Sharp.f1` and `c_{L11} = Sharp.cL11`. -/
+code/lean/Goldbach/Analytic/ZeroSums.lean:613:33	milestone	m	conditional on `L11_statement` (M3b). -/
+code/lean/Goldbach/Analytic/ZeroSums.lean:637:51	milestone	m	𝖿₁ + 𝗓₀ + 𝒥₁(0)`, conditional on `L11_statement` (M3b). -/
+code/lean/Goldbach/Analytic/ZeroSumsConj.lean:2:1	faz	m	Faz 5 M5c. Paper §6, Lemma 6.2 (`lem:P3d`) (2) for general `q*` and (6).
+code/lean/Goldbach/Analytic/ZeroSumsConj.lean:2:7	milestone	m	Faz 5 M5c. Paper §6, Lemma 6.2 (`lem:P3d`) (2) for general `q*` and (6).
+code/lean/Goldbach/Analytic/ZerosStrip.lean:2:1	faz	m	Faz 5 M1. Lemma Z of the paper (Lemma 5.4, `lem:Z`, "Poles in the strip"); notes
+code/lean/Goldbach/Analytic/ZerosStrip.lean:2:7	milestone	m	Faz 5 M1. Lemma Z of the paper (Lemma 5.4, `lem:Z`, "Poles in the strip"); notes
+code/lean/Goldbach/Analytic/ZetaConj.lean:2:1	faz	m	Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`.
+code/lean/Goldbach/Analytic/ZetaConj.lean:2:8	round	m	Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`.
+code/lean/Goldbach/Analytic/ZetaConj.lean:2:25	critic	m	Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`.
+code/lean/Goldbach/Analytic/ZetaConj.lean:2:33	reviews_path	m	Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`.
+code/lean/Goldbach/Analytic/ZetaConj.lean:2:55	critic	m	Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`.
+code/lean/Goldbach/Analytic/ZetaConj.lean:5:96	milestone	m	`ρ ↦ ρ̄` is `Goldbach.Analytic.analyticOrderNatAt_riemannZeta_conj` (`Analytic/ZeroSets.lean`, M2, used there for
+code/lean/Goldbach/Analytic/ZetaConj.lean:32:54	critic	m	/-- **`a_𝟏(θ) = Z_𝟏(θ)`** (Lemma 6.2(2) for `q = 1`; critic 2320 T3): for the character mod 1 and every real
+code/lean/Goldbach/AxiomsFaz5.lean:39:4	surum	m	-- Sürüm 1.1 (C_A = 513/100)
+code/lean/Goldbach/Basic.lean:7:6	state_path	m	See `state/definitions.md` (Version 0.1, G4; Version 0.4).
+code/lean/Goldbach/Basic.lean:7:12	state_file	m	See `state/definitions.md` (Version 0.1, G4; Version 0.4).
+code/lean/Goldbach/Basic.lean:47:91	surum	m	**Superseded by `TheoremA_final`** (`Goldbach/TheoremA.lean`), which fixes `C = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz): `513/100`),
+code/lean/Goldbach/Basic.lean:47:102	surum	m	**Superseded by `TheoremA_final`** (`Goldbach/TheoremA.lean`), which fixes `C = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz): `513/100`),
+code/lean/Goldbach/Basic.lean:47:113	turkish_misc	m	**Superseded by `TheoremA_final`** (`Goldbach/TheoremA.lean`), which fixes `C = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz): `513/100`),
+code/lean/Goldbach/Basic.lean:47:132	surum	m	**Superseded by `TheoremA_final`** (`Goldbach/TheoremA.lean`), which fixes `C = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz): `513/100`),
+code/lean/Goldbach/Basic.lean:47:143	turkish_misc	m	**Superseded by `TheoremA_final`** (`Goldbach/TheoremA.lean`), which fixes `C = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz): `513/100`),
+code/lean/Goldbach/Basic.lean:48:103	state_file	m	`k = 3`, `X₀ = 4·10^18` and adds the named hypotheses `D1_BMOR`, `D2_BW` (main formal statement since definitions.md
+code/lean/Goldbach/Basic.lean:49:1	surum	m	Sürüm 1.4a: `TheoremA_used`, with `D1_used`, `D2_BW`); kept only for the
+code/lean/Goldbach/Cert/BoxAxioms.lean:10:46	state_file	m	`propext`, `Classical.choice`, `Quot.sound` (definitions.md, iddia kuralı 1).
+code/lean/Goldbach/Cert/BoxEstar.lean:166:48	milestone	m	/-- Monomial 2 of `s`: `a = 1 / 2`, forms [B1, M5]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:184:44	milestone	m	/-- Monomial 4 of `s`: `a = 1`, forms [B1, M2, M3]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:184:48	milestone	m	/-- Monomial 4 of `s`: `a = 1`, forms [B1, M2, M3]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:202:44	milestone	m	/-- Monomial 6 of `s`: `a = 1`, forms [B1, M4]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:229:48	milestone	m	/-- Monomial 9 of `s`: `a = 1 / 4`, forms [B1, M1]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:255:49	milestone	m	/-- Monomial 12 of `i`: `a = 1 / 2`, forms [B1, M6]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:264:45	milestone	m	/-- Monomial 13 of `i`: `a = 1`, forms [B1, M7]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:291:49	milestone	m	/-- Monomial 16 of `i`: `a = 1 / 2`, forms [B1, M8]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:309:57	milestone	m	/-- Monomial 18 of `i`: `a = 1`, forms [B1, B3, B4, B7, M8]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:318:49	milestone	m	/-- Monomial 19 of `i`: `a = 1`, forms [B1, B7, M8, M10]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:327:53	milestone	m	/-- Monomial 20 of `i`: `a = 5 / 4`, forms [B1, B7, M8, M11]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:336:57	milestone	m	/-- Monomial 21 of `i`: `a = 5 / 4`, forms [B1, B7, B9, M8]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:354:51	milestone	m	/-- Monomial 23 of `JZn`: `a = 1 / 2`, forms [B1, M8, M13]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:363:55	milestone	m	/-- Monomial 24 of `JZn`: `a = 1 / 2`, forms [B1, B7, M8, M13, M14]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:372:55	milestone	m	/-- Monomial 25 of `JZn`: `a = 1 / 2`, forms [B1, B7, M8, M14]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:381:51	milestone	m	/-- Monomial 26 of `JHn`: `a = 3 / 2`, forms [B1, M8, M15]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:390:59	milestone	m	/-- Monomial 27 of `JHn`: `a = 3 / 2`, forms [B1, B3, B4, M8, M15]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:399:51	milestone	m	/-- Monomial 28 of `JHn`: `a = 7 / 4`, forms [B1, M2, M8, M15, M16]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:399:55	milestone	m	/-- Monomial 28 of `JHn`: `a = 7 / 4`, forms [B1, M2, M8, M15, M16]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:408:55	milestone	m	/-- Monomial 29 of `JHn`: `a = 7 / 4`, forms [B1, B9, M8, M15]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:417:51	milestone	m	/-- Monomial 30 of `JHn`: `a = 7 / 4`, forms [B1, M8, M15, M17]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:426:59	milestone	m	/-- Monomial 31 of `JHn`: `a = 3 / 2`, forms [B1, B3, B4, M8]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:435:59	milestone	m	/-- Monomial 32 of `JHn`: `a = 7 / 4`, forms [B1, B3, B4, M2, M8, M16]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:435:63	milestone	m	/-- Monomial 32 of `JHn`: `a = 7 / 4`, forms [B1, B3, B4, M2, M8, M16]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:444:63	milestone	m	/-- Monomial 33 of `JHn`: `a = 7 / 4`, forms [B1, B3, B4, B9, M8]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:453:59	milestone	m	/-- Monomial 34 of `JHn`: `a = 7 / 4`, forms [B1, B3, B4, M8, M17]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:462:47	milestone	m	/-- Monomial 35 of `JHn`: `a = 2`, forms [B1, M2, M8, M16]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:462:51	milestone	m	/-- Monomial 35 of `JHn`: `a = 2`, forms [B1, M2, M8, M16]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:471:51	milestone	m	/-- Monomial 36 of `JHn`: `a = 2`, forms [B1, B9, M2, M8, M16]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:471:55	milestone	m	/-- Monomial 36 of `JHn`: `a = 2`, forms [B1, B9, M2, M8, M16]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:480:47	milestone	m	/-- Monomial 37 of `JHn`: `a = 2`, forms [B1, M2, M8, M16, M17]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:480:51	milestone	m	/-- Monomial 37 of `JHn`: `a = 2`, forms [B1, M2, M8, M16, M17]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:489:51	milestone	m	/-- Monomial 38 of `JHn`: `a = 2`, forms [B1, B9, M8]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:498:51	milestone	m	/-- Monomial 39 of `JHn`: `a = 2`, forms [B1, B9, M8, M17]. -/
+code/lean/Goldbach/Cert/BoxEstar.lean:507:47	milestone	m	/-- Monomial 40 of `JHn`: `a = 2`, forms [B1, M8, M17]. -/
+code/lean/Goldbach/Cert/BoxLemmaU.lean:5:53	surum	m	# Certificate N26♮: the constant `a₀♮` of Lemma U♮ (Sürüm 1.3)
+code/lean/Goldbach/Cert/BoxLemmaU.lean:19:77	surum	m	The names `phi0`, `curve0`, `a0_segment_le`, `a0_curve_le` are those of the Sürüm 1.1 file (Lemma U (Rev. 1));
+code/lean/Goldbach/Cert/BoxLemmaU.lean:20:34	surum	m	their content is now the ♮ form. Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `φ₀` of `lemmas_4c_part3.md`
+code/lean/Goldbach/Cert/BoxLemmaU.lean:20:45	turkish_misc	m	their content is now the ♮ form. Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `φ₀` of `lemmas_4c_part3.md`
+code/lean/Goldbach/Cert/BoxLemmaU.lean:20:55	surum	m	their content is now the ♮ form. Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `φ₀` of `lemmas_4c_part3.md`
+code/lean/Goldbach/Cert/BoxLemmaU.lean:21:38	results_path	m	§5R, `A0 = 102757/10000` (archived; `results/faz5_step2b/20261127-001110`).
+code/lean/Goldbach/Cert/BoxLemmaU.lean:21:46	faz	m	§5R, `A0 = 102757/10000` (archived; `results/faz5_step2b/20261127-001110`).
+code/lean/Goldbach/Cert/BoxLemmaU.lean:796:36	state_file	m	/-! ## (i+) Lemma 7.4 — new proof (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §3, §5, §9)
+code/lean/Goldbach/Cert/BoxLemmaU.lean:796:51	surum	m	/-! ## (i+) Lemma 7.4 — new proof (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §3, §5, §9)
+code/lean/Goldbach/Cert/BoxLemmaU.lean:799:21	surum	m	this section is the Sürüm 1.3 file, unchanged. With `ℓ(t) = max(L_*/2, −log(tκ))` (Lemma S′, `N ≥ N_*`):
+code/lean/Goldbach/Cert/BoxN0.lean:13:4	surum	m	(Sürüm 1.4: for the majorant `max(0, 𝒫_q(max(t, 5/7)))` without the `ℓ ≤ 1.567 ⇒ 0` branch; same constant,
+code/lean/Goldbach/Cert/BoxN0.lean:14:4	results_path	m	`results/D1_weaken_impact/20261127-231447/metrics.json → variants.V1.n0D1_interval`)
+code/lean/Goldbach/Cert/BoxN0.lean:15:32	results_path	m	(= `0.744906`, the 4d value `results/4d_C/20261126-221304/metrics.json → n0.n0_D1_used`);
+code/lean/Goldbach/Cert/BoxN0.lean:52:48	state_file	m	/-- D1's majorant `N^{+,+1}_q(t)` (part 1 P3d; definitions.md Sürüm 1.4, `Goldbach.D1_used`): for `t ≥ 5/7` it is
+code/lean/Goldbach/Cert/BoxN0.lean:52:63	surum	m	/-- D1's majorant `N^{+,+1}_q(t)` (part 1 P3d; definitions.md Sürüm 1.4, `Goldbach.D1_used`): for `t ≥ 5/7` it is
+code/lean/Goldbach/Cert/BoxN0.lean:53:67	surum	m	`max(0, 𝒫_q(t))`; for `0 ≤ t < 5/7` it equals its value at `5/7`. Sürüm 1.4 removed the branch "`0` if
+code/lean/Goldbach/Cert/BoxN0.lean:141:85	state_file	m	`PD1_five_sevenths_le`, `PD1_ge_le`, which was used there only through `1 + ℓ > 0` (definitions.md Sürüm 1.4). -/
+code/lean/Goldbach/Cert/BoxN0.lean:141:100	surum	m	`PD1_five_sevenths_le`, `PD1_ge_le`, which was used there only through `1 + ℓ > 0` (definitions.md Sürüm 1.4). -/
+code/lean/Goldbach/Cert/BoxN0.lean:150:80	surum	m	/-- The plateau `0 ≤ t < 5/7`: `𝒫_q(5/7) ≤ n₀^{D1} log(qe)` for every `q ≥ 3` (Sürüm 1.4: no condition on
+code/lean/Goldbach/Cert/BoxN0.lean:188:84	surum	m	/-- The range `t ≥ 5/7`: `𝒫_q(t) ≤ (t/π + n₀^{D1}) log(q(t+e))` for every `q ≥ 3` (Sürüm 1.4: no condition on
+code/lean/Goldbach/Cert/Close2c.lean:18:99	state_file	m	* the boxed constant: `C ≤ C_A = 311/100` (`Sharp.C_le_C_A`, via the (i+) bound `Sharp.C_le_C_I`; definitions.md Sürüm 1.5;
+code/lean/Goldbach/Cert/Close2c.lean:18:114	surum	m	* the boxed constant: `C ≤ C_A = 311/100` (`Sharp.C_le_C_A`, via the (i+) bound `Sharp.C_le_C_I`; definitions.md Sürüm 1.5;
+code/lean/Goldbach/Cert/Close2c.lean:19:3	surum	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`).
+code/lean/Goldbach/Cert/Close2c.lean:19:14	turkish_misc	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`).
+code/lean/Goldbach/Cert/Close2c.lean:19:24	surum	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`).
+code/lean/Goldbach/Cert/Close2c.lean:19:44	surum	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`).
+code/lean/Goldbach/Cert/Close2c.lean:19:55	turkish_misc	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`).
+code/lean/Goldbach/Cert/Close2c.lean:19:65	surum	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`).
+code/lean/Goldbach/Cert/Close2c.lean:66:31	surum	m	constant `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`). The theorem itself has no hypothesis. Not included here: (C5) =
+code/lean/Goldbach/Cert/Close2c.lean:66:42	surum	m	constant `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`). The theorem itself has no hypothesis. Not included here: (C5) =
+code/lean/Goldbach/Cert/Close2c.lean:66:53	turkish_misc	m	constant `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`). The theorem itself has no hypothesis. Not included here: (C5) =
+code/lean/Goldbach/Cert/Close2c.lean:70:20	milestone	m	elsewhere in Lean, M6a): the `P = 10^4` majorant inequalities for `c_{8b}, c_{1/2}, c_T, c_g` (Lemma `lem:A4`(e);
+code/lean/Goldbach/Cert/Close2cBasic.lean:7:2	reviews_path	m	`reviews/2026-11-27_critic_faz5_step2b.md` items Ö-2, K-1 (first half), K-2:
+code/lean/Goldbach/Cert/Close2cBasic.lean:13:9	state_file	m	(i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,
+code/lean/Goldbach/Cert/Close2cBasic.lean:13:24	surum	m	(i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,
+code/lean/Goldbach/Cert/Close2cBasic.lean:13:40	faz	m	(i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,
+code/lean/Goldbach/Cert/Close2cBasic.lean:16:3	surum	m	Sürüm 1.3 (replaced by (i+)): `a₀ = a₀♮` of Lemma U♮ (`code/notes/lemmas_4c_part4.md` §4; `Box.phi0` = `φ₀♮`,
+code/lean/Goldbach/Cert/Close2cBasic.lean:18:3	surum	m	Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R, `κ = 937/2000`, `a₀ ≤ 102757/10000`;
+code/lean/Goldbach/Cert/Close2cBasic.lean:18:14	turkish_misc	m	Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R, `κ = 937/2000`, `a₀ ≤ 102757/10000`;
+code/lean/Goldbach/Cert/Close2cBasic.lean:18:24	surum	m	Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R, `κ = 937/2000`, `a₀ ≤ 102757/10000`;
+code/lean/Goldbach/Cert/Close2cBasic.lean:106:7	faz	m	(i+) (faz5_iplus): `a0Val = a₀'`, so `φ₀ = φ₀'` (`Box.phi0I`) and the curve entry is `max(E_lo, E_hi, c_d)`
+code/lean/Goldbach/Cert/Close2cBasic.lean:107:17	surum	m	(`Box.curveI`). Sürüm 1.3 (replaced by (i+)): `a₀♮` of Lemma U♮ (`lemmas_4c_part4.md` §4; `φ₀ = φ₀♮`, curve entry
+code/lean/Goldbach/Cert/Close2cBasic.lean:108:23	surum	m	`(1+c̄²)^{−1/4}(…)`). Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R. The proof is the same in all versions. -/
+code/lean/Goldbach/Cert/Close2cBasic.lean:108:34	turkish_misc	m	`(1+c̄²)^{−1/4}(…)`). Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R. The proof is the same in all versions. -/
+code/lean/Goldbach/Cert/Close2cBasic.lean:108:44	surum	m	`(1+c̄²)^{−1/4}(…)`). Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R. The proof is the same in all versions. -/
+code/lean/Goldbach/Cert/Close2cBasic.lean:119:42	surum	m	/-- **K-2.** `a₀♮ ≤ A0 = 186/25 = 7.44` (Sürüm 1.3). Sürüm 1.1 (geçersiz, Sürüm 1.3): `a₀ ≤ 102757/10000`. -/
+code/lean/Goldbach/Cert/Close2cBasic.lean:119:54	surum	m	/-- **K-2.** `a₀♮ ≤ A0 = 186/25 = 7.44` (Sürüm 1.3). Sürüm 1.1 (geçersiz, Sürüm 1.3): `a₀ ≤ 102757/10000`. -/
+code/lean/Goldbach/Cert/Close2cBasic.lean:119:65	turkish_misc	m	/-- **K-2.** `a₀♮ ≤ A0 = 186/25 = 7.44` (Sürüm 1.3). Sürüm 1.1 (geçersiz, Sürüm 1.3): `a₀ ≤ 102757/10000`. -/
+code/lean/Goldbach/Cert/Close2cBasic.lean:119:75	surum	m	/-- **K-2.** `a₀♮ ≤ A0 = 186/25 = 7.44` (Sürüm 1.3). Sürüm 1.1 (geçersiz, Sürüm 1.3): `a₀ ≤ 102757/10000`. -/
+code/lean/Goldbach/Cert/Close2cBasic.lean:126:72	state_file	m	/-- **K-1 (first half).** The `ℓ` of hypotheses `D1_used` (main chain, definitions.md Sürüm 1.4) and `D1_BMOR`
+code/lean/Goldbach/Cert/Close2cBasic.lean:126:87	surum	m	/-- **K-1 (first half).** The `ℓ` of hypotheses `D1_used` (main chain, definitions.md Sürüm 1.4) and `D1_BMOR`
+code/lean/Goldbach/Cert/Close2d.lean:6:2	reviews_path	m	`reviews/2026-11-27_critic_faz5_step2c.md` T-3, K-2 and `reviews/2026-11-27_critic_faz5_step2a.md`
+code/lean/Goldbach/Cert/Close2d.lean:6:58	reviews_path	m	`reviews/2026-11-27_critic_faz5_step2c.md` T-3, K-2 and `reviews/2026-11-27_critic_faz5_step2a.md`
+code/lean/Goldbach/Cert/Close2d.lean:18:42	state_file	m	That D1 (in the form `Goldbach.D1_used`, definitions.md Sürüm 1.4), D2 give `N ≤ N⁺` for the majorants
+code/lean/Goldbach/Cert/Close2d.lean:18:57	surum	m	That D1 (in the form `Goldbach.D1_used`, definitions.md Sürüm 1.4), D2 give `N ≤ N⁺` for the majorants
+code/lean/Goldbach/Cert/Close2d.lean:20:80	milestone	m	`Goldbach.Analytic.zeroCountZeta_le_NplusZeta`, `Analytic/ZeroMajorants.lean`, M4); Proposition K̄* itself
+code/lean/Goldbach/Cert/Close2d.lean:23:97	milestone	m	Lean outside this file (`Goldbach.Elementary.c8b_le_c8bP`, …, `Elementary/EulerMajorants.lean`, M6a).
+code/lean/Goldbach/Cert/Close2d.lean:30:22	surum	m	/-- `κ` of Lemma U♮ (Sürüm 1.3; `BoxLemmaU.lean`) is the `κ` of `SharpDefs.lean`. -/
+code/lean/Goldbach/Cert/Close2d.lean:34:22	surum	m	/-- `λ` of Lemma U♮ (Sürüm 1.3; `BoxLemmaU.lean`) is the `λ` of `SharpDefs.lean`. -/
+code/lean/Goldbach/Cert/Close2d.lean:38:24	surum	m	/-- `N_*` of Lemma U♮ (Sürüm 1.3; `BoxLemmaU.lean`) is the `N_*` of `SharpDefs.lean`. -/
+code/lean/Goldbach/Cert/Close2d.lean:47:33	surum	m	/-- `c̄ = 2πλ/κ₋²` of Lemma U♮ (Sürüm 1.3; `BoxLemmaU.lean`) is the `c̄` of `SharpDefs.lean`. -/
+code/lean/Goldbach/Cert/Close2d.lean:70:55	surum	m	(C7), (E\*)(i), (E\*)(ii), (X6), `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz):
+code/lean/Goldbach/Cert/Close2d.lean:70:66	surum	m	(C7), (E\*)(i), (E\*)(ii), (X6), `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz):
+code/lean/Goldbach/Cert/Close2d.lean:70:77	turkish_misc	m	(C7), (E\*)(i), (E\*)(ii), (X6), `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz):
+code/lean/Goldbach/Cert/Close2d.lean:70:96	surum	m	(C7), (E\*)(i), (E\*)(ii), (X6), `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz):
+code/lean/Goldbach/Cert/Close2d.lean:70:107	turkish_misc	m	(C7), (E\*)(i), (E\*)(ii), (X6), `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz):
+code/lean/Goldbach/Cert/Close2d.lean:75:55	milestone	m	majorants is proved in `Analytic/ZeroMajorants.lean` (M4); Proposition K̄* is proved in `Analytic/Montage.lean`.
+code/lean/Goldbach/Cert/Close2d.lean:76:82	milestone	m	Not covered by this theorem (proved in Lean in `Elementary/EulerMajorants.lean`, M6a): the `P = 10^4` majorant
+code/lean/Goldbach/Cert/Compose.lean:11:1	faz	m	faz5_iplus, faz5_iplus2) — do not regenerate with `gen_sharp.py` (it would overwrite them).
+code/lean/Goldbach/Cert/Compose.lean:11:13	faz	m	faz5_iplus, faz5_iplus2) — do not regenerate with `gen_sharp.py` (it would overwrite them).
+code/lean/Goldbach/Cert/Compose.lean:22:16	state_file	m	value `a₀'` (definitions.md Sürüm 1.5/1.5a), with the sharper bound `a₀' ≤ A0I = 326443/100000` (`enc_a0Val_I`).
+code/lean/Goldbach/Cert/Compose.lean:22:31	surum	m	value `a₀'` (definitions.md Sürüm 1.5/1.5a), with the sharper bound `a₀' ≤ A0I = 326443/100000` (`enc_a0Val_I`).
+code/lean/Goldbach/Cert/Compose.lean:24:37	milestone	m	`Elementary/EulerMajorants.lean` (M6a). `C₂⁻ ≤ C₂` (P5(c)): in Lean, `Goldbach.Elementary.C2m_le_C2`.
+code/lean/Goldbach/Cert/Compose.lean:26:34	state_file	m	`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`
+code/lean/Goldbach/Cert/Compose.lean:26:49	surum	m	`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`
+code/lean/Goldbach/Cert/Compose.lean:26:61	surum	m	`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`
+code/lean/Goldbach/Cert/Compose.lean:26:72	turkish_misc	m	`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`
+code/lean/Goldbach/Cert/Compose.lean:26:82	surum	m	`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`
+code/lean/Goldbach/Cert/Compose.lean:45:31	surum	m	/-- The rational composition (Sürüm 1.3 step-2b bounds, `a₀ ≤ 186/25`): with the certified upper bounds the boxed
+code/lean/Goldbach/Cert/Compose.lean:54:36	surum	m	/-- **Main certificate of step 2a (Sürüm 1.3).** Under the explicit hypotheses on the step-2b quantities
+code/lean/Goldbach/Cert/Compose.lean:57:65	surum	m	with every other ingredient certified in Lean, is `≤ 22/5` (the Sürüm 1.3 constant `C_A_v13`; suffix `_v13`, the
+code/lean/Goldbach/Cert/Compose.lean:89:56	results_path	m	/-! ## Step 2b inputs (namespace `Goldbach.Cert.Box`, `results/faz5_const44, cert_box_2b.py --params 1.3`;
+code/lean/Goldbach/Cert/Compose.lean:89:64	faz	m	/-! ## Step 2b inputs (namespace `Goldbach.Cert.Box`, `results/faz5_const44, cert_box_2b.py --params 1.3`;
+code/lean/Goldbach/Cert/Compose.lean:90:70	results_path	m	`a₀` since (i+): `BoxLemmaU.lean` (i+) section, `cert_box_iplus.py`, results/faz5_iplus) -/
+code/lean/Goldbach/Cert/Compose.lean:90:78	faz	m	`a₀` since (i+): `BoxLemmaU.lean` (i+) section, `cert_box_iplus.py`, results/faz5_iplus) -/
+code/lean/Goldbach/Cert/Compose.lean:92:11	state_file	m	/-- (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus; hand edit, not produced by `gen_sharp.py`):
+code/lean/Goldbach/Cert/Compose.lean:92:26	surum	m	/-- (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus; hand edit, not produced by `gen_sharp.py`):
+code/lean/Goldbach/Cert/Compose.lean:92:42	faz	m	/-- (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus; hand edit, not produced by `gen_sharp.py`):
+code/lean/Goldbach/Cert/Compose.lean:95:11	surum	m	section). Sürüm 1.3 (replaced by (i+)): `a₀♮ = (κλ)^{1/2} max{ sup (φ₀♮)⁺, a₀^{♮,curve} }` with `Box.phi0`,
+code/lean/Goldbach/Cert/Compose.lean:147:14	state_file	m	/-! ## (i+) (definitions.md Sürüm 1.5/1.5a): `a₀ ≤ A0I` and the Lean-certified C bound
+code/lean/Goldbach/Cert/Compose.lean:147:29	surum	m	/-! ## (i+) (definitions.md Sürüm 1.5/1.5a): `a₀ ≤ A0I` and the Lean-certified C bound
+code/lean/Goldbach/Cert/Compose.lean:150:36	results_path	m	`code/numerics/cert_box_iplus.py` (results/faz5_iplus). `a0Val` above is now the (i+) value `a₀'`. -/
+code/lean/Goldbach/Cert/Compose.lean:150:44	faz	m	`code/numerics/cert_box_iplus.py` (results/faz5_iplus). `a0Val` above is now the (i+) value `a₀'`. -/
+code/lean/Goldbach/Cert/Compose.lean:184:44	state_file	m	hypothesis. `C_le_C_A` (`≤ C_A = 311/100`, definitions.md Sürüm 1.5) is proved from this bound. -/
+code/lean/Goldbach/Cert/Compose.lean:184:59	surum	m	hypothesis. `C_le_C_A` (`≤ C_A = 311/100`, definitions.md Sürüm 1.5) is proved from this bound. -/
+code/lean/Goldbach/Cert/Compose.lean:213:46	state_file	m	/-- **Main certificate (steps 2a + 2b, (i+); definitions.md Sürüm 1.5).** With `n₀^{D1} = 372453/500000`,
+code/lean/Goldbach/Cert/Compose.lean:213:61	surum	m	/-- **Main certificate (steps 2a + 2b, (i+); definitions.md Sürüm 1.5).** With `n₀^{D1} = 372453/500000`,
+code/lean/Goldbach/Cert/Compose.lean:220:69	milestone	m	(Lemmas A4(e), L8(b)): in Lean in `Elementary/EulerMajorants.lean` (M6a). `C₂⁻ ≤ C₂` (P5(c)): in Lean,
+code/lean/Goldbach/Cert/Compose.lean:221:34	surum	m	`Goldbach.Elementary.C2m_le_C2`. Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5`, proved by `C_le_C_A_v13_of_step2b`
+code/lean/Goldbach/Cert/Compose.lean:221:45	turkish_misc	m	`Goldbach.Elementary.C2m_le_C2`. Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5`, proved by `C_le_C_A_v13_of_step2b`
+code/lean/Goldbach/Cert/Compose.lean:221:55	surum	m	`Goldbach.Elementary.C2m_le_C2`. Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5`, proved by `C_le_C_A_v13_of_step2b`
+code/lean/Goldbach/Cert/Const44Axioms.lean:5:44	state_file	m	# Axiom audit — constant renewal C = 22/5 (definitions.md Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)
+code/lean/Goldbach/Cert/Const44Axioms.lean:5:59	surum	m	# Axiom audit — constant renewal C = 22/5 (definitions.md Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)
+code/lean/Goldbach/Cert/Const44Axioms.lean:5:107	surum	m	# Axiom audit — constant renewal C = 22/5 (definitions.md Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)
+code/lean/Goldbach/Cert/Const44Axioms.lean:7:48	faz	m	**Generated file** — produced by `code/scripts/faz5_const44_axioms_gen.py` (do not edit by hand).
+code/lean/Goldbach/Cert/EstarForms.lean:322:15	milestone	m	/-! ### Form `M1` -/
+code/lean/Goldbach/Cert/EstarForms.lean:348:15	milestone	m	/-! ### Form `M2` -/
+code/lean/Goldbach/Cert/EstarForms.lean:371:15	milestone	m	/-! ### Form `M3` -/
+code/lean/Goldbach/Cert/EstarForms.lean:403:15	milestone	m	/-! ### Form `M4` -/
+code/lean/Goldbach/Cert/EstarForms.lean:435:15	milestone	m	/-! ### Form `M5` -/
+code/lean/Goldbach/Cert/EstarForms.lean:503:15	milestone	m	/-! ### Form `M8` -/
+code/lean/Goldbach/Cert/EulerProducts.lean:45:59	state_file	m	constant `C₂ = ∏_{p≥3}(1 - (p-1)^{-2})`, normalisation of definitions.md Sürüm 0.1). -/
+code/lean/Goldbach/Cert/EulerProducts.lean:45:74	surum	m	constant `C₂ = ∏_{p≥3}(1 - (p-1)^{-2})`, normalisation of definitions.md Sürüm 0.1). -/
+code/lean/Goldbach/Cert/Prototype.lean:8:2	results_path	m	`results/4d_C/20261126-221304/metrics.json`). No `sorry`, no `native_decide`; only
+code/lean/Goldbach/Cert/Prototype.lean:21:5	surum	m	**Sürüm 1.0 (geçersiz, Sürüm 1.1):** Theorem A was stated with `C = 51222/10000 = 5.1222`.
+code/lean/Goldbach/Cert/Prototype.lean:21:16	turkish_misc	m	**Sürüm 1.0 (geçersiz, Sürüm 1.1):** Theorem A was stated with `C = 51222/10000 = 5.1222`.
+code/lean/Goldbach/Cert/Prototype.lean:21:26	surum	m	**Sürüm 1.0 (geçersiz, Sürüm 1.1):** Theorem A was stated with `C = 51222/10000 = 5.1222`.
+code/lean/Goldbach/Cert/Prototype.lean:22:9	state_file	m	Since definitions.md Sürüm 1.1 (user decision 2026-11-26) the constant of `TheoremA_final` is
+code/lean/Goldbach/Cert/Prototype.lean:22:24	surum	m	Since definitions.md Sürüm 1.1 (user decision 2026-11-26) the constant of `TheoremA_final` is
+code/lean/Goldbach/Cert/Prototype.lean:179:1	surum	m	Sürüm 1.0 (geçersiz, Sürüm 1.1): `5.1222` is no longer the constant of Theorem A (now `5.13`);
+code/lean/Goldbach/Cert/Prototype.lean:179:12	turkish_misc	m	Sürüm 1.0 (geçersiz, Sürüm 1.1): `5.1222` is no longer the constant of Theorem A (now `5.13`);
+code/lean/Goldbach/Cert/Prototype.lean:179:22	surum	m	Sürüm 1.0 (geçersiz, Sürüm 1.1): `5.1222` is no longer the constant of Theorem A (now `5.13`);
+code/lean/Goldbach/Cert/Prototype.lean:191:3	surum	m	**Sürüm 1.0 (geçersiz, Sürüm 1.1) — the note below explains the former choice
+code/lean/Goldbach/Cert/Prototype.lean:191:14	turkish_misc	m	**Sürüm 1.0 (geçersiz, Sürüm 1.1) — the note below explains the former choice
+code/lean/Goldbach/Cert/Prototype.lean:191:24	surum	m	**Sürüm 1.0 (geçersiz, Sürüm 1.1) — the note below explains the former choice
+code/lean/Goldbach/Cert/Prototype.lean:192:26	surum	m	`C = 51222/10000`; since Sürüm 1.1 `TheoremA_final` uses `C = 513/100`, because the Lean-feasible
+code/lean/Goldbach/Cert/Prototype.lean:193:26	results_path	m	coarse cuts measured in `results/4d_C_lean/20261126-231232` give at most `5.126956813229`.**
+code/lean/Goldbach/Cert/Prototype.lean:212:27	surum	m	Conclusion: `C ≤ 5.1222`. Sürüm 1.0 (geçersiz, Sürüm 1.1): Theorem A now uses `C = 5.13`;
+code/lean/Goldbach/Cert/Prototype.lean:212:38	turkish_misc	m	Conclusion: `C ≤ 5.1222`. Sürüm 1.0 (geçersiz, Sürüm 1.1): Theorem A now uses `C = 5.13`;
+code/lean/Goldbach/Cert/Prototype.lean:212:48	surum	m	Conclusion: `C ≤ 5.1222`. Sürüm 1.0 (geçersiz, Sürüm 1.1): Theorem A now uses `C = 5.13`;
+code/lean/Goldbach/Cert/Series.lean:14:37	results_path	m	its effect on `C` is measured in `results/faz5_step2a/<run>/` (it enters only through
+code/lean/Goldbach/Cert/Series.lean:14:45	faz	m	its effect on `C` is measured in `results/faz5_step2a/<run>/` (it enters only through
+code/lean/Goldbach/Cert/Step2aAxioms.lean:7:16	faz	m	(`code/scripts/faz5_step2a_build.sh`) keeps the output in `results/faz5_step2a/<run>/`.
+code/lean/Goldbach/Cert/Step2aAxioms.lean:7:60	results_path	m	(`code/scripts/faz5_step2a_build.sh`) keeps the output in `results/faz5_step2a/<run>/`.
+code/lean/Goldbach/Cert/Step2aAxioms.lean:7:68	faz	m	(`code/scripts/faz5_step2a_build.sh`) keeps the output in `results/faz5_step2a/<run>/`.
+code/lean/Goldbach/Elementary/ArithSums.lean:5:49	milestone	m	# Arithmetic sums of `μ²/φ` type (Phase 5, Lean M6a, Z2): Lemma A4(b), (c), (d) (and L8(b), L8(d))
+code/lean/Goldbach/Elementary/Chebyshev.lean:32:97	state_file	m	* **`theoremA_used_of_propKstar : PropKstar_analytic → TheoremA_used`** (main formal statement, definitions.md
+code/lean/Goldbach/Elementary/Chebyshev.lean:33:3	surum	m	Sürüm 1.4a; `theoremA_of_propKstar : PropKstar_analytic → TheoremA_final` follows by `D1_BMOR_imp_D1_used`)
+code/lean/Goldbach/Elementary/Chebyshev.lean:35:3	state_file	m	definitions.md Sürüm 1.5) from the analytic statement of Proposition K̄* (`lemmas_4c_part3.md` §9.1, with
+code/lean/Goldbach/Elementary/Chebyshev.lean:35:18	surum	m	definitions.md Sürüm 1.5) from the analytic statement of Proposition K̄* (`lemmas_4c_part3.md` §9.1, with
+code/lean/Goldbach/Elementary/Chebyshev.lean:39:40	surum	m	(`C_formula ≤ C_A = 311/100`, (C4)). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C = 22/5 = 4.4`, `a₀ = a₀♮` of Lemma U♮
+code/lean/Goldbach/Elementary/Chebyshev.lean:39:51	turkish_misc	m	(`C_formula ≤ C_A = 311/100`, (C4)). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C = 22/5 = 4.4`, `a₀ = a₀♮` of Lemma U♮
+code/lean/Goldbach/Elementary/Chebyshev.lean:39:61	surum	m	(`C_formula ≤ C_A = 311/100`, (C4)). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C = 22/5 = 4.4`, `a₀ = a₀♮` of Lemma U♮
+code/lean/Goldbach/Elementary/Chebyshev.lean:40:30	surum	m	(`lemmas_4c_part4.md` §4). Sürüm 1.1 (geçersiz, Sürüm 1.3): `C = 5.13`, `κ = 937/2000`, `a₀` of
+code/lean/Goldbach/Elementary/Chebyshev.lean:40:41	turkish_misc	m	(`lemmas_4c_part4.md` §4). Sürüm 1.1 (geçersiz, Sürüm 1.3): `C = 5.13`, `κ = 937/2000`, `a₀` of
+code/lean/Goldbach/Elementary/Chebyshev.lean:40:51	surum	m	(`lemmas_4c_part4.md` §4). Sürüm 1.1 (geçersiz, Sürüm 1.3): `C = 5.13`, `κ = 937/2000`, `a₀` of
+code/lean/Goldbach/Elementary/Chebyshev.lean:431:45	state_file	m	named hypotheses D1 (in the form `D1_used`, definitions.md Sürüm 1.4: upper half for every `ℓ`, lower half for
+code/lean/Goldbach/Elementary/Chebyshev.lean:431:60	surum	m	named hypotheses D1 (in the form `D1_used`, definitions.md Sürüm 1.4: upper half for every `ℓ`, lower half for
+code/lean/Goldbach/Elementary/Chebyshev.lean:435:49	state_file	m	Parameters: `κ = 3773/10000` (`Cert.Sharp.kap`, definitions.md Sürüm 1.3) and `a₀ = a₀'` of the (i+) form of
+code/lean/Goldbach/Elementary/Chebyshev.lean:435:64	surum	m	Parameters: `κ = 3773/10000` (`Cert.Sharp.kap`, definitions.md Sürüm 1.3) and `a₀ = a₀'` of the (i+) form of
+code/lean/Goldbach/Elementary/Chebyshev.lean:436:42	state_file	m	Lemma U (`code/notes/S1_iplus_lemma.md`, definitions.md Sürüm 1.5/1.5a; `Cert.Estar.Ifin.a0 = Cert.Sharp.a0Val`,
+code/lean/Goldbach/Elementary/Chebyshev.lean:436:57	surum	m	Lemma U (`code/notes/S1_iplus_lemma.md`, definitions.md Sürüm 1.5/1.5a; `Cert.Estar.Ifin.a0 = Cert.Sharp.a0Val`,
+code/lean/Goldbach/Elementary/Chebyshev.lean:439:1	surum	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): `a₀ = a₀♮` of Lemma U♮ (`lemmas_4c_part4.md` §4: Lemma U (Rev. 1) with the sharp
+code/lean/Goldbach/Elementary/Chebyshev.lean:439:12	turkish_misc	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): `a₀ = a₀♮` of Lemma U♮ (`lemmas_4c_part4.md` §4: Lemma U (Rev. 1) with the sharp
+code/lean/Goldbach/Elementary/Chebyshev.lean:439:22	surum	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): `a₀ = a₀♮` of Lemma U♮ (`lemmas_4c_part4.md` §4: Lemma U (Rev. 1) with the sharp
+code/lean/Goldbach/Elementary/Chebyshev.lean:441:1	surum	m	Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `a₀` of Lemma U (Rev. 1).
+code/lean/Goldbach/Elementary/Chebyshev.lean:441:12	turkish_misc	m	Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `a₀` of Lemma U (Rev. 1).
+code/lean/Goldbach/Elementary/Chebyshev.lean:441:22	surum	m	Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `a₀` of Lemma U (Rev. 1).
+code/lean/Goldbach/Elementary/Chebyshev.lean:494:92	state_file	m	/-- **Theorem A (main formal statement) from Proposition K̄\*** (fully proved, no `sorry`; definitions.md
+code/lean/Goldbach/Elementary/Chebyshev.lean:495:1	surum	m	Sürüm 1.4a): the analytic statement of Proposition K̄* (`PropKstar_analytic`) implies `TheoremA_used`: under
+code/lean/Goldbach/Elementary/Chebyshev.lean:496:86	state_file	m	GRH, `D1_used`, D2, for every integer `X ≥ 4·10^18`, `E(X) ≤ (311/100)·√X·(log X)³` (definitions.md Sürüm 1.5).
+code/lean/Goldbach/Elementary/Chebyshev.lean:496:101	surum	m	GRH, `D1_used`, D2, for every integer `X ≥ 4·10^18`, `E(X) ≤ (311/100)·√X·(log X)³` (definitions.md Sürüm 1.5).
+code/lean/Goldbach/Elementary/Chebyshev.lean:499:31	surum	m	`C_formula ≤ C_A = 311/100`). Sürüm 1.3 (geçersiz, Sürüm 1.5): the same proof with `22/5`. Sürüm 1.1 (geçersiz,
+code/lean/Goldbach/Elementary/Chebyshev.lean:499:42	turkish_misc	m	`C_formula ≤ C_A = 311/100`). Sürüm 1.3 (geçersiz, Sürüm 1.5): the same proof with `22/5`. Sürüm 1.1 (geçersiz,
+code/lean/Goldbach/Elementary/Chebyshev.lean:499:52	surum	m	`C_formula ≤ C_A = 311/100`). Sürüm 1.3 (geçersiz, Sürüm 1.5): the same proof with `22/5`. Sürüm 1.1 (geçersiz,
+code/lean/Goldbach/Elementary/Chebyshev.lean:499:92	surum	m	`C_formula ≤ C_A = 311/100`). Sürüm 1.3 (geçersiz, Sürüm 1.5): the same proof with `22/5`. Sürüm 1.1 (geçersiz,
+code/lean/Goldbach/Elementary/Chebyshev.lean:499:103	turkish_misc	m	`C_formula ≤ C_A = 311/100`). Sürüm 1.3 (geçersiz, Sürüm 1.5): the same proof with `22/5`. Sürüm 1.1 (geçersiz,
+code/lean/Goldbach/Elementary/Chebyshev.lean:500:1	surum	m	Sürüm 1.3): the same proof with `513/100`. -/
+code/lean/Goldbach/Elementary/Chebyshev.lean:532:82	state_file	m	/-- **Corollary C (main formal statement) from Proposition K̄\*** (fully proved; definitions.md Sürüm 1.4a): with
+code/lean/Goldbach/Elementary/Chebyshev.lean:532:97	surum	m	/-- **Corollary C (main formal statement) from Proposition K̄\*** (fully proved; definitions.md Sürüm 1.4a): with
+code/lean/Goldbach/Elementary/Chebyshev.lean:534:36	surum	m	`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):
+code/lean/Goldbach/Elementary/Chebyshev.lean:534:47	surum	m	`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):
+code/lean/Goldbach/Elementary/Chebyshev.lean:534:58	turkish_misc	m	`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):
+code/lean/Goldbach/Elementary/Chebyshev.lean:534:68	surum	m	`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):
+code/lean/Goldbach/Elementary/Chebyshev.lean:534:87	surum	m	`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):
+code/lean/Goldbach/Elementary/Chebyshev.lean:534:98	turkish_misc	m	`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):
+code/lean/Goldbach/Elementary/Chebyshev.lean:534:108	surum	m	`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):
+code/lean/Goldbach/Elementary/Chebyshev.lean:541:64	state_file	m	`D1_BMOR` of `TheoremA_final` enters only through this bridge (definitions.md Sürüm 1.4, 1.4a). -/
+code/lean/Goldbach/Elementary/Chebyshev.lean:541:79	surum	m	`D1_BMOR` of `TheoremA_final` enters only through this bridge (definitions.md Sürüm 1.4, 1.4a). -/
+code/lean/Goldbach/Elementary/Chebyshev.lean:546:68	surum	m	from `corollaryC_used_of_propKstar` by `corollaryC_final_of_used` (Sürüm 1.4a; before: via
+code/lean/Goldbach/Elementary/EulerMajorants.lean:5:89	milestone	m	# Euler products `c_{8b}, c_{1/2}, c_T, c_g` and their cut-`P` majorants (Phase 5, Lean M6a, Z1)
+code/lean/Goldbach/Elementary/M6aAxioms.lean:2:1	faz	m	Faz 5 Lean M6a (results/faz5_M6a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6aAxioms.lean:2:12	milestone	m	Faz 5 Lean M6a (results/faz5_M6a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6aAxioms.lean:2:17	results_path	m	Faz 5 Lean M6a (results/faz5_M6a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6aAxioms.lean:2:25	faz	m	Faz 5 Lean M6a (results/faz5_M6a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6aAxioms.lean:2:42	prereg	m	Faz 5 Lean M6a (results/faz5_M6a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6aAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M6a_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Elementary/M6bAxioms.lean:2:1	faz	m	Faz 5 Lean M6a (results/faz5_M6b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6bAxioms.lean:2:12	milestone	m	Faz 5 Lean M6a (results/faz5_M6b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6bAxioms.lean:2:17	results_path	m	Faz 5 Lean M6a (results/faz5_M6b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6bAxioms.lean:2:25	faz	m	Faz 5 Lean M6a (results/faz5_M6b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6bAxioms.lean:2:42	prereg	m	Faz 5 Lean M6a (results/faz5_M6b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6bAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M6b_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Elementary/M6cAxioms.lean:2:1	faz	m	Faz 5 Lean M6a (results/faz5_M6c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6cAxioms.lean:2:12	milestone	m	Faz 5 Lean M6a (results/faz5_M6c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6cAxioms.lean:2:17	results_path	m	Faz 5 Lean M6a (results/faz5_M6c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6cAxioms.lean:2:25	faz	m	Faz 5 Lean M6a (results/faz5_M6c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6cAxioms.lean:2:42	prereg	m	Faz 5 Lean M6a (results/faz5_M6c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files
+code/lean/Goldbach/Elementary/M6cAxioms.lean:5:19	faz	m	(see code/scripts/faz5_M6c_axioms_gen.py). Generated; do not edit by hand.
+code/lean/Goldbach/Elementary/MuPhiLower.lean:5:50	milestone	m	# Lower bounds for `Σ μ²(q)/φ(q)` (Phase 5, Lean M6b, Y3): Lemma A4(a) (= L8(c)) and L8(a)
+code/lean/Goldbach/Elementary/RamanujanSums.lean:8:57	milestone	m	# Ramanujan sums and the singular series (Phase 5, Lean M6b, Y2): Lemma P5(a), steps 1–4
+code/lean/Goldbach/Elementary/RamanujanSums.lean:20:3	milestone	m	* M7 bridge `sum_eAdd_neg_eq_cqZ`: `Σ_{a∈𝒜_q} e(−n·a/q) = c_q(|n|)` for `n ∈ ℤ`, in the form of
+code/lean/Goldbach/Elementary/RamanujanSums.lean:376:8	milestone	m	/-! ## M7 bridge -/
+code/lean/Goldbach/Elementary/RamanujanSums.lean:386:7	milestone	m	/-- **M7 bridge** (P4b(1)): for `q ≥ 1` and `n ∈ ℤ`, `Σ_{a∈𝒜_q} e(−n·a/q) = c_q(|n|)`, in the form of
+code/lean/Goldbach/Elementary/RhoMoments.lean:5:39	milestone	m	# Second moment of `ϱ` (Phase 5, Lean M6a, Z3): Lemma A5(1)
+code/lean/Goldbach/Elementary/RhoMomentsAbel.lean:5:62	milestone	m	# Second moments of `ϱ`, Abel-summation parts (Phase 5, Lean M6c, W2): Lemma A5(2)–(4)
+code/lean/Goldbach/Elementary/RhoMomentsAbel.lean:8:59	milestone	m	`G(x) = Σ_{n≤x} ϱ(n)² ≤ G⁺(x) = c_g x(1+log x)³` (`A5_1`, M6a), `P₃(v) = v³+3v²+6v+6`:
+code/lean/Goldbach/Elementary/SingularSeries.lean:29:2	state_file	m	(limits.md L4, `TheoremA.lean` docstring).
+code/lean/Goldbach/Final.lean:2:21	faz	m	# Final statements (faz5_M8pre)
+code/lean/Goldbach/Hypotheses.lean:8:50	state_file	m	statement, never axioms). Main formal statement (definitions.md Sürüm 1.4a): `Goldbach.TheoremA_used`, with
+code/lean/Goldbach/Hypotheses.lean:8:65	surum	m	statement, never axioms). Main formal statement (definitions.md Sürüm 1.4a): `Goldbach.TheoremA_used`, with
+code/lean/Goldbach/Hypotheses.lean:11:25	state_file	m	`D1_BMOR_imp_D1_used`. (definitions.md Versions 0.8 and 0.9: the original two named hypotheses were
+code/lean/Goldbach/Hypotheses.lean:12:21	surum	m	`D1_BMOR`, `D2_BW`; Sürüm 1.4 replaced `D1_BMOR` by `D1_used` in the proof chain.)
+code/lean/Goldbach/Hypotheses.lean:22:3	surum	m	**Sürüm 1.4 (definitions.md).** The main chain (Proposition K̄*, the explicit formula, the zero
+code/lean/Goldbach/Hypotheses.lean:22:14	state_file	m	**Sürüm 1.4 (definitions.md).** The main chain (Proposition K̄*, the explicit formula, the zero
+code/lean/Goldbach/Hypotheses.lean:26:92	surum	m	faithful to the source; it is the hypothesis of `TheoremA_final`, `CorollaryC_final` only (Sürüm 1.4a: the
+code/lean/Goldbach/Hypotheses.lean:31:17	state_file	m	by Corollary C (definitions.md Version 0.2).
+code/lean/Goldbach/Hypotheses.lean:103:34	state_path	m	Theorem 1.1 (TeX lines 170–176, `state/literature.md` Tur 15).
+code/lean/Goldbach/Hypotheses.lean:103:40	state_file	m	Theorem 1.1 (TeX lines 170–176, `state/literature.md` Tur 15).
+code/lean/Goldbach/Hypotheses.lean:103:55	tur	m	Theorem 1.1 (TeX lines 170–176, `state/literature.md` Tur 15).
+code/lean/Goldbach/Hypotheses.lean:105:7	state_file	m	Since definitions.md Sürüm 1.4 this is **not** a hypothesis of the main chain: the main chain
+code/lean/Goldbach/Hypotheses.lean:105:22	surum	m	Since definitions.md Sürüm 1.4 this is **not** a hypothesis of the main chain: the main chain
+code/lean/Goldbach/Hypotheses.lean:138:59	state_file	m	/-! ## D1_used: the weakest form of D1 used by the proof (definitions.md Sürüm 1.4) -/
+code/lean/Goldbach/Hypotheses.lean:138:74	surum	m	/-! ## D1_used: the weakest form of D1 used by the proof (definitions.md Sürüm 1.4) -/
+code/lean/Goldbach/Hypotheses.lean:140:67	state_file	m	/-- **`D1_used`** — the form of (D1) that the main chain assumes (definitions.md Sürüm 1.4;
+code/lean/Goldbach/Hypotheses.lean:140:82	surum	m	/-- **`D1_used`** — the form of (D1) that the main chain assumes (definitions.md Sürüm 1.4;
+code/lean/Goldbach/Hypotheses.lean:141:2	reviews_path	m	`reviews/20261127-2320-critic.md` C1, (b)). For χ primitive mod `q > 1` and `T ≥ 5/7`, with
+code/lean/Goldbach/Hypotheses.lean:141:24	critic	m	`reviews/20261127-2320-critic.md` C1, (b)). For χ primitive mod `q > 1` and `T ≥ 5/7`, with
+code/lean/Goldbach/Hypotheses.lean:160:30	state_file	m	/-- **`D1_BMOR → D1_used`** (definitions.md Sürüm 1.4, item 3). For `ℓ ≤ 1.567` the source gives
+code/lean/Goldbach/Hypotheses.lean:160:45	surum	m	/-- **`D1_BMOR → D1_used`** (definitions.md Sürüm 1.4, item 3). For `ℓ ≤ 1.567` the source gives
+code/lean/Goldbach/Hypotheses.lean:187:4	round	m	/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion
+code/lean/Goldbach/Hypotheses.lean:187:21	critic	m	/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion
+code/lean/Goldbach/Hypotheses.lean:187:29	reviews_path	m	/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion
+code/lean/Goldbach/Hypotheses.lean:187:51	critic	m	/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion
+code/lean/Goldbach/Hypotheses.lean:210:45	state_path	m	estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11; primary TeX check of v2: Tur 15). -/
+code/lean/Goldbach/Hypotheses.lean:210:51	state_file	m	estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11; primary TeX check of v2: Tur 15). -/
+code/lean/Goldbach/Hypotheses.lean:210:67	tur	m	estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11; primary TeX check of v2: Tur 15). -/
+code/lean/Goldbach/Hypotheses.lean:210:100	tur	m	estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11; primary TeX check of v2: Tur 15). -/
+code/lean/Goldbach/Hypotheses.lean:223:103	state_file	m	gaps up to 4·10^18*, Math. Comp. 83 (2014), 2033–2060, DOI 10.1090/S0025-5718-2013-02787-1. **Caveat (definitions.md Version 0.2,
+code/lean/Goldbach/Hypotheses.lean:224:1	state_file	m	limits.md L1):** the test was run up to `4·10^18`, but the independent double check covers
+code/lean/Goldbach/Pilot/GammaDecay.lean:2:1	faz	m	Faz 5 pilot, extension E1 (not imported by the root `Goldbach.lean`).
+code/lean/Goldbach/Pilot/Landau.lean:2:1	faz	m	Faz 5 pilot, extension E2 (not imported by the root `Goldbach.lean`).
+code/lean/Goldbach/Pilot/LowerBoundL.lean:2:1	faz	m	Faz 5 pilot, extension E4 (not imported by the root `Goldbach.lean`).
+code/lean/Goldbach/Pilot/Parseval.lean:2:1	faz	m	Faz 5 pilot, extension E5 (not imported by the root `Goldbach.lean`).
+code/lean/Goldbach/Pilot/RectResidue.lean:2:1	faz	m	Faz 5 pilot (not imported by the root `Goldbach.lean`).
+code/lean/Goldbach/TheoremA.lean:7:76	surum	m	# Theorem A and Corollary C — final statements (Phase 5, step 1; constant: Sürüm 1.5)
+code/lean/Goldbach/TheoremA.lean:10:26	state_file	m	**Main formal statement (definitions.md Sürüm 1.4a): `TheoremA_used`** (and `CorollaryC_used`), with the
+code/lean/Goldbach/TheoremA.lean:10:41	surum	m	**Main formal statement (definitions.md Sürüm 1.4a): `TheoremA_used`** (and `CorollaryC_used`), with the
+code/lean/Goldbach/TheoremA.lean:25:12	state_file	m	Constants (definitions.md Sürüm 1.5, user decision 2026-12-01):
+code/lean/Goldbach/TheoremA.lean:25:27	surum	m	Constants (definitions.md Sürüm 1.5, user decision 2026-12-01):
+code/lean/Goldbach/TheoremA.lean:26:98	state_file	m	* `C = 311 / 100 = 3.11`. Reason: with the (i+) form of Lemma U (`code/notes/S1_iplus_lemma.md`; definitions.md
+code/lean/Goldbach/TheoremA.lean:27:3	surum	m	Sürüm 1.5/1.5a), the boxed formula with every ingredient certified in Lean is
+code/lean/Goldbach/TheoremA.lean:30:5	surum	m	**Sürüm 1.3 (geçersiz, Sürüm 1.5):** `C = 22/5 = 4.4` (`C_A_v13`): with the sharp zero-sum majorant A6♮ and
+code/lean/Goldbach/TheoremA.lean:30:16	turkish_misc	m	**Sürüm 1.3 (geçersiz, Sürüm 1.5):** `C = 22/5 = 4.4` (`C_A_v13`): with the sharp zero-sum majorant A6♮ and
+code/lean/Goldbach/TheoremA.lean:30:26	surum	m	**Sürüm 1.3 (geçersiz, Sürüm 1.5):** `C = 22/5 = 4.4` (`C_A_v13`): with the sharp zero-sum majorant A6♮ and
+code/lean/Goldbach/TheoremA.lean:32:5	results_path	m	(`results/4d_C_A6sharp/20261127-153308/metrics.json`, `result.C_rational_upper`) gave
+code/lean/Goldbach/TheoremA.lean:36:5	surum	m	**Sürüm 1.1 (geçersiz, Sürüm 1.3):** `C = 513/100 = 5.13` (`C_A_v11`), with `κ = 937/2000` and `a₀` of
+code/lean/Goldbach/TheoremA.lean:36:16	turkish_misc	m	**Sürüm 1.1 (geçersiz, Sürüm 1.3):** `C = 513/100 = 5.13` (`C_A_v11`), with `κ = 937/2000` and `a₀` of
+code/lean/Goldbach/TheoremA.lean:36:26	surum	m	**Sürüm 1.1 (geçersiz, Sürüm 1.3):** `C = 513/100 = 5.13` (`C_A_v11`), with `κ = 937/2000` and `a₀` of
+code/lean/Goldbach/TheoremA.lean:37:23	surum	m	Lemma U (Rev. 1). **Sürüm 1.0 (geçersiz, Sürüm 1.1):** `C = 51222/10000 = 5.1222`.
+code/lean/Goldbach/TheoremA.lean:37:34	turkish_misc	m	Lemma U (Rev. 1). **Sürüm 1.0 (geçersiz, Sürüm 1.1):** `C = 51222/10000 = 5.1222`.
+code/lean/Goldbach/TheoremA.lean:37:44	surum	m	Lemma U (Rev. 1). **Sürüm 1.0 (geçersiz, Sürüm 1.1):** `C = 51222/10000 = 5.1222`.
+code/lean/Goldbach/TheoremA.lean:41:72	surum	m	Hypotheses — hypotheses of the statement, not axioms. `TheoremA_used` (Sürüm 1.4a): `GRHHyp`, `D1_used`
+code/lean/Goldbach/TheoremA.lean:42:56	surum	m	(the weaker form of [BMOR, Thm 1.1] used by the proof, Sürüm 1.4), `D2_BW`. `TheoremA_final` (Versions 0.8,
+code/lean/Goldbach/TheoremA.lean:48:92	surum	m	parameters `b = 207/50, λ = 667/1250, κ = 3773/10000, N_* = 64670000000000, X₀ = 4·10^18` (Sürüm 1.3;
+code/lean/Goldbach/TheoremA.lean:49:1	surum	m	Sürüm 1.1 (geçersiz): `κ = 937/2000`); they do
+code/lean/Goldbach/TheoremA.lean:49:12	turkish_misc	m	Sürüm 1.1 (geçersiz): `κ = 937/2000`); they do
+code/lean/Goldbach/TheoremA.lean:59:34	milestone	m	`Analytic/ZeroMajorants.lean`, M4); Proposition K̄* itself is proved in Lean (`propKstar_analytic_holds`,
+code/lean/Goldbach/TheoremA.lean:65:38	milestone	m	(`Elementary/EulerMajorants.lean`, M6a; bridges `c8b_le_cert`, … at `P = 10^4`).
+code/lean/Goldbach/TheoremA.lean:73:56	state_file	m	/-- The constant `C` of Theorem A: `311 / 100 = 3.11` (definitions.md Sürüm 1.5, user decision 2026-12-01). The
+code/lean/Goldbach/TheoremA.lean:73:71	surum	m	/-- The constant `C` of Theorem A: `311 / 100 = 3.11` (definitions.md Sürüm 1.5, user decision 2026-12-01). The
+code/lean/Goldbach/TheoremA.lean:76:1	surum	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5` (kept as `C_A_v13`).
+code/lean/Goldbach/TheoremA.lean:76:12	turkish_misc	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5` (kept as `C_A_v13`).
+code/lean/Goldbach/TheoremA.lean:76:22	surum	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5` (kept as `C_A_v13`).
+code/lean/Goldbach/TheoremA.lean:77:1	surum	m	Sürüm 1.1 (geçersiz, Sürüm 1.3): `C_A = 513/100` (kept as `C_A_v11`).
+code/lean/Goldbach/TheoremA.lean:77:12	turkish_misc	m	Sürüm 1.1 (geçersiz, Sürüm 1.3): `C_A = 513/100` (kept as `C_A_v11`).
+code/lean/Goldbach/TheoremA.lean:77:22	surum	m	Sürüm 1.1 (geçersiz, Sürüm 1.3): `C_A = 513/100` (kept as `C_A_v11`).
+code/lean/Goldbach/TheoremA.lean:78:1	surum	m	Sürüm 1.0 (geçersiz, Sürüm 1.1): `C_A = 51222/10000`. -/
+code/lean/Goldbach/TheoremA.lean:78:12	turkish_misc	m	Sürüm 1.0 (geçersiz, Sürüm 1.1): `C_A = 51222/10000`. -/
+code/lean/Goldbach/TheoremA.lean:78:22	surum	m	Sürüm 1.0 (geçersiz, Sürüm 1.1): `C_A = 51222/10000`. -/
+code/lean/Goldbach/TheoremA.lean:81:7	surum	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,
+code/lean/Goldbach/TheoremA.lean:81:18	turkish_misc	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,
+code/lean/Goldbach/TheoremA.lean:81:28	surum	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,
+code/lean/Goldbach/TheoremA.lean:81:90	state_file	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,
+code/lean/Goldbach/TheoremA.lean:81:105	surum	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,
+code/lean/Goldbach/TheoremA.lean:82:50	surum	m	user decision 2026-11-27). Kept only so that the Sürüm 1.3 measurement lemmas below stay true statements about the
+code/lean/Goldbach/TheoremA.lean:86:7	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md
+code/lean/Goldbach/TheoremA.lean:86:18	turkish_misc	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md
+code/lean/Goldbach/TheoremA.lean:86:28	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md
+code/lean/Goldbach/TheoremA.lean:86:94	state_file	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md
+code/lean/Goldbach/TheoremA.lean:87:1	surum	m	Sürüm 1.1, user decision 2026-11-26). Kept only so that the Sürüm 1.1 lemmas below stay true statements
+code/lean/Goldbach/TheoremA.lean:87:61	surum	m	Sürüm 1.1, user decision 2026-11-26). Kept only so that the Sürüm 1.1 lemmas below stay true statements
+code/lean/Goldbach/TheoremA.lean:101:17	state_file	m	`X₀ = 4·10^18` (definitions.md Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2).
+code/lean/Goldbach/TheoremA.lean:101:32	surum	m	`X₀ = 4·10^18` (definitions.md Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2).
+code/lean/Goldbach/TheoremA.lean:101:96	surum	m	`X₀ = 4·10^18` (definitions.md Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2).
+code/lean/Goldbach/TheoremA.lean:105:1	surum	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant was `22/5 = 4.4`.
+code/lean/Goldbach/TheoremA.lean:105:12	turkish_misc	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant was `22/5 = 4.4`.
+code/lean/Goldbach/TheoremA.lean:105:22	surum	m	Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant was `22/5 = 4.4`.
+code/lean/Goldbach/TheoremA.lean:106:1	surum	m	Sürüm 1.1 (geçersiz, Sürüm 1.3): the constant was `513/100 = 5.13`.
+code/lean/Goldbach/TheoremA.lean:106:12	turkish_misc	m	Sürüm 1.1 (geçersiz, Sürüm 1.3): the constant was `513/100 = 5.13`.
+code/lean/Goldbach/TheoremA.lean:106:22	surum	m	Sürüm 1.1 (geçersiz, Sürüm 1.3): the constant was `513/100 = 5.13`.
+code/lean/Goldbach/TheoremA.lean:107:1	surum	m	Sürüm 1.0 (geçersiz, Sürüm 1.1): the constant was `51222/10000 = 5.1222`.
+code/lean/Goldbach/TheoremA.lean:107:12	turkish_misc	m	Sürüm 1.0 (geçersiz, Sürüm 1.1): the constant was `51222/10000 = 5.1222`.
+code/lean/Goldbach/TheoremA.lean:107:22	surum	m	Sürüm 1.0 (geçersiz, Sürüm 1.1): the constant was `51222/10000 = 5.1222`.
+code/lean/Goldbach/TheoremA.lean:108:1	surum	m	Sürüm 1.4a: the main formal statement is `TheoremA_used` (hypothesis `D1_used` in place of `D1_BMOR`, same
+code/lean/Goldbach/TheoremA.lean:118:1	state_file	m	definitions.md Version 0.2, limits.md L1), the bound of Theorem A,
+code/lean/Goldbach/TheoremA.lean:118:29	state_file	m	definitions.md Version 0.2, limits.md L1), the bound of Theorem A,
+code/lean/Goldbach/TheoremA.lean:119:50	state_file	m	`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):
+code/lean/Goldbach/TheoremA.lean:119:65	surum	m	`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):
+code/lean/Goldbach/TheoremA.lean:119:76	surum	m	`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):
+code/lean/Goldbach/TheoremA.lean:119:87	turkish_misc	m	`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):
+code/lean/Goldbach/TheoremA.lean:119:97	surum	m	`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):
+code/lean/Goldbach/TheoremA.lean:120:8	surum	m	`4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `5.13`; Sürüm 1.0 (geçersiz): `5.1222`), holds for every `X ≥ 4`.
+code/lean/Goldbach/TheoremA.lean:120:19	turkish_misc	m	`4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `5.13`; Sürüm 1.0 (geçersiz): `5.1222`), holds for every `X ≥ 4`.
+code/lean/Goldbach/TheoremA.lean:120:29	surum	m	`4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `5.13`; Sürüm 1.0 (geçersiz): `5.1222`), holds for every `X ≥ 4`.
+code/lean/Goldbach/TheoremA.lean:120:49	surum	m	`4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `5.13`; Sürüm 1.0 (geçersiz): `5.1222`), holds for every `X ≥ 4`.
+code/lean/Goldbach/TheoremA.lean:120:60	turkish_misc	m	`4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `5.13`; Sürüm 1.0 (geçersiz): `5.1222`), holds for every `X ≥ 4`.
+code/lean/Goldbach/TheoremA.lean:158:8	surum	m	/-! ## Sürüm 1.4a: the main formal statements with `D1_used` -/
+code/lean/Goldbach/TheoremA.lean:160:41	state_file	m	/-- **Theorem A (main formal statement, definitions.md Sürüm 1.4a).** Assume GRH for all Dirichlet
+code/lean/Goldbach/TheoremA.lean:160:56	surum	m	/-- **Theorem A (main formal statement, definitions.md Sürüm 1.4a).** Assume GRH for all Dirichlet
+code/lean/Goldbach/TheoremA.lean:172:43	state_file	m	/-- **Corollary C (main formal statement, definitions.md Sürüm 1.4a).** Under the hypotheses of
+code/lean/Goldbach/TheoremA.lean:172:58	surum	m	/-- **Corollary C (main formal statement, definitions.md Sürüm 1.4a).** Under the hypotheses of
+code/lean/Goldbach/TheoremA.lean:208:8	surum	m	/-! ## Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant `C_A_v13 = 22/5` against the A6♮ measurements
+code/lean/Goldbach/TheoremA.lean:208:19	turkish_misc	m	/-! ## Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant `C_A_v13 = 22/5` against the A6♮ measurements
+code/lean/Goldbach/TheoremA.lean:208:29	surum	m	/-! ## Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant `C_A_v13 = 22/5` against the A6♮ measurements
+code/lean/Goldbach/TheoremA.lean:210:43	surum	m	The three lemmas below are stated for the Sürüm 1.3 constant `C_A_v13 = 22/5` they were made for and carry the
+code/lean/Goldbach/TheoremA.lean:215:7	surum	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The rigorous upper bound of the full-precision A6♮ run
+code/lean/Goldbach/TheoremA.lean:215:18	turkish_misc	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The rigorous upper bound of the full-precision A6♮ run
+code/lean/Goldbach/TheoremA.lean:215:28	surum	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The rigorous upper bound of the full-precision A6♮ run
+code/lean/Goldbach/TheoremA.lean:216:3	results_path	m	(`results/4d_C_A6sharp/20261127-153308/metrics.json` → `result.C_rational_upper`) is below the Sürüm 1.3 constant:
+code/lean/Goldbach/TheoremA.lean:216:96	surum	m	(`results/4d_C_A6sharp/20261127-153308/metrics.json` → `result.C_rational_upper`) is below the Sürüm 1.3 constant:
+code/lean/Goldbach/TheoremA.lean:221:7	surum	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Coarsest Lean-compatible A6♮ scenario is below the Sürüm 1.3 constant:
+code/lean/Goldbach/TheoremA.lean:221:18	turkish_misc	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Coarsest Lean-compatible A6♮ scenario is below the Sürüm 1.3 constant:
+code/lean/Goldbach/TheoremA.lean:221:28	surum	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Coarsest Lean-compatible A6♮ scenario is below the Sürüm 1.3 constant:
+code/lean/Goldbach/TheoremA.lean:221:93	surum	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Coarsest Lean-compatible A6♮ scenario is below the Sürüm 1.3 constant:
+code/lean/Goldbach/TheoremA.lean:223:3	results_path	m	(`results/4d_C_A6sharp/20261127-153308/metrics.json` →
+code/lean/Goldbach/TheoremA.lean:229:7	surum	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Lean loss budget of Sürüm 1.3:
+code/lean/Goldbach/TheoremA.lean:229:18	turkish_misc	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Lean loss budget of Sürüm 1.3:
+code/lean/Goldbach/TheoremA.lean:229:28	surum	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Lean loss budget of Sürüm 1.3:
+code/lean/Goldbach/TheoremA.lean:229:62	surum	m	/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Lean loss budget of Sürüm 1.3:
+code/lean/Goldbach/TheoremA.lean:235:23	surum	m	/-! Deprecated names (Sürüm 1.3 lemmas before the `_v13` renaming). -/
+code/lean/Goldbach/TheoremA.lean:240:39	surum	m	/-- The current constant is below the Sürüm 1.3 constant: `C_A = 311/100 ≤ C_A_v13 = 22/5`. -/
+code/lean/Goldbach/TheoremA.lean:244:39	surum	m	/-- The current constant is below the Sürüm 1.1 constant: `C_A = 311/100 ≤ C_A_v11 = 513/100`. -/
+code/lean/Goldbach/TheoremA.lean:248:8	surum	m	/-! ## Sürüm 1.1 (geçersiz, Sürüm 1.3)
+code/lean/Goldbach/TheoremA.lean:248:19	turkish_misc	m	/-! ## Sürüm 1.1 (geçersiz, Sürüm 1.3)
+code/lean/Goldbach/TheoremA.lean:248:29	surum	m	/-! ## Sürüm 1.1 (geçersiz, Sürüm 1.3)
+code/lean/Goldbach/TheoremA.lean:250:36	surum	m	The following lemmas belong to the Sürüm 1.1 constant `C_A_v11 = 513/100` (parameters `κ = 937/2000`, `a₀` of
+code/lean/Goldbach/TheoremA.lean:252:87	surum	m	constant they were proved for); they are not used for Theorem A with `C_A = 311/100` (Sürüm 1.5; Sürüm 1.3: `22/5`).
+code/lean/Goldbach/TheoremA.lean:252:98	surum	m	constant they were proved for); they are not used for Theorem A with `C_A = 311/100` (Sürüm 1.5; Sürüm 1.3: `22/5`).
+code/lean/Goldbach/TheoremA.lean:256:2	state_path	m	`state/claims.md` and earlier `#print axioms` files stay valid. Not to be confused with
+code/lean/Goldbach/TheoremA.lean:256:8	state_file	m	`state/claims.md` and earlier `#print axioms` files stay valid. Not to be confused with
+code/lean/Goldbach/TheoremA.lean:257:68	surum	m	`Goldbach.Cert.Sharp.C_le_C_A` (the certificate `≤ C_A = 311/100`, Sürüm 1.5; Sürüm 1.3: `≤ 22/5`). -/
+code/lean/Goldbach/TheoremA.lean:257:79	surum	m	`Goldbach.Cert.Sharp.C_le_C_A` (the certificate `≤ C_A = 311/100`, Sürüm 1.5; Sürüm 1.3: `≤ 22/5`). -/
+code/lean/Goldbach/TheoremA.lean:259:7	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The rigorous upper bound of the full-precision 4d run (metrics.json →
+code/lean/Goldbach/TheoremA.lean:259:18	turkish_misc	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The rigorous upper bound of the full-precision 4d run (metrics.json →
+code/lean/Goldbach/TheoremA.lean:259:28	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The rigorous upper bound of the full-precision 4d run (metrics.json →
+code/lean/Goldbach/TheoremA.lean:260:41	surum	m	`result.C_rational_upper`) is below the Sürüm 1.1 constant:
+code/lean/Goldbach/TheoremA.lean:262:2	surum	m	(Sürüm 1.0 (geçersiz, Sürüm 1.1): the same lemma with `C_A = 51222/10000`.) -/
+code/lean/Goldbach/TheoremA.lean:262:13	turkish_misc	m	(Sürüm 1.0 (geçersiz, Sürüm 1.1): the same lemma with `C_A = 51222/10000`.) -/
+code/lean/Goldbach/TheoremA.lean:262:23	surum	m	(Sürüm 1.0 (geçersiz, Sürüm 1.1): the same lemma with `C_A = 51222/10000`.) -/
+code/lean/Goldbach/TheoremA.lean:266:7	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** `51222/10000 = 5.1222 ≤ C_A_v11 = 5.13`.
+code/lean/Goldbach/TheoremA.lean:266:18	turkish_misc	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** `51222/10000 = 5.1222 ≤ C_A_v11 = 5.13`.
+code/lean/Goldbach/TheoremA.lean:266:28	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** `51222/10000 = 5.1222 ≤ C_A_v11 = 5.13`.
+code/lean/Goldbach/TheoremA.lean:267:67	surum	m	Used to transport the `≤ 5.1222` certificates of `Goldbach.Cert` (Sürüm 1.0 (geçersiz,
+code/lean/Goldbach/TheoremA.lean:267:78	turkish_misc	m	Used to transport the `≤ 5.1222` certificates of `Goldbach.Cert` (Sürüm 1.0 (geçersiz,
+code/lean/Goldbach/TheoremA.lean:268:1	surum	m	Sürüm 1.1)) to the Sürüm 1.1 constant. -/
+code/lean/Goldbach/TheoremA.lean:268:20	surum	m	Sürüm 1.1)) to the Sürüm 1.1 constant. -/
+code/lean/Goldbach/TheoremA.lean:272:7	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The coarsest Lean-compatible scenario of Sürüm 1.1 is below `C_A_v11`:
+code/lean/Goldbach/TheoremA.lean:272:18	turkish_misc	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The coarsest Lean-compatible scenario of Sürüm 1.1 is below `C_A_v11`:
+code/lean/Goldbach/TheoremA.lean:272:28	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The coarsest Lean-compatible scenario of Sürüm 1.1 is below `C_A_v11`:
+code/lean/Goldbach/TheoremA.lean:272:83	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The coarsest Lean-compatible scenario of Sürüm 1.1 is below `C_A_v11`:
+code/lean/Goldbach/TheoremA.lean:274:3	results_path	m	(`results/4d_C_lean/20261126-231232/metrics.json` →
+code/lean/Goldbach/TheoremA.lean:280:7	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Margin of the Sürüm 1.1 constant above its coarsest scenario:
+code/lean/Goldbach/TheoremA.lean:280:18	turkish_misc	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Margin of the Sürüm 1.1 constant above its coarsest scenario:
+code/lean/Goldbach/TheoremA.lean:280:28	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Margin of the Sürüm 1.1 constant above its coarsest scenario:
+code/lean/Goldbach/TheoremA.lean:280:56	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Margin of the Sürüm 1.1 constant above its coarsest scenario:
+code/lean/Goldbach/TheoremA.lean:286:7	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The composition certified in `Goldbach.Cert.C_formula_reported_le`
+code/lean/Goldbach/TheoremA.lean:286:18	turkish_misc	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The composition certified in `Goldbach.Cert.C_formula_reported_le`
+code/lean/Goldbach/TheoremA.lean:286:28	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The composition certified in `Goldbach.Cert.C_formula_reported_le`
+code/lean/Goldbach/TheoremA.lean:287:34	surum	m	(12-decimal factor bounds of the Sürüm 1.1 metrics.json, `F3` from the Lean-proved `m_b` bound) is `≤ C_A_v11`,
+code/lean/Goldbach/TheoremA.lean:288:27	surum	m	via `≤ 5.1222 ≤ 5.13` (in Sürüm 1.0 (geçersiz) `C_A` was `5.1222` itself). -/
+code/lean/Goldbach/TheoremA.lean:288:38	turkish_misc	m	via `≤ 5.1222 ≤ 5.13` (in Sürüm 1.0 (geçersiz) `C_A` was `5.1222` itself). -/
+code/lean/Goldbach/TheoremA.lean:295:7	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Link between the step-1 certificate and the Sürüm 1.1 constant: with
+code/lean/Goldbach/TheoremA.lean:295:18	turkish_misc	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Link between the step-1 certificate and the Sürüm 1.1 constant: with
+code/lean/Goldbach/TheoremA.lean:295:28	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Link between the step-1 certificate and the Sürüm 1.1 constant: with
+code/lean/Goldbach/TheoremA.lean:295:86	surum	m	/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Link between the step-1 certificate and the Sürüm 1.1 constant: with
+code/lean/Goldbach/TheoremA.lean:297:72	surum	m	step 1 (`F2`, `η_*`, `K⁺_*`, N-term) as explicit hypotheses with their Sürüm 1.1 metrics.json bounds, the boxed
+code/lean/Goldbach/TheoremA.lean:299:28	surum	m	**Superseded (steps 2a–2c; Sürüm 1.3):** the factors `F2`, `η_*`, `K⁺_*`, N-term are certified for their
+code/lean/Goldbach/TheoremA.lean:311:23	surum	m	/-! Deprecated names (Sürüm 1.1 lemmas before the `_v11` renaming). -/

@@ -1,0 +1,3 @@
+--- phase dry: cwd: <project>
+command: bash code/scripts/faz5_L34_run.sh --run <project>/results/L34_prep2/20261201-160840/attempt2 --phase dry --seed 0   (2026-12-01 17:30:29)
+env: RUN_LIMIT_S=6900; raw outputs in <data>/results_big/L34_prep2/20261201-160840/attempt2; see log.txt and dry_calls.txt

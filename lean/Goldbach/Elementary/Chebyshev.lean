@@ -31,14 +31,15 @@ Proved here (no `sorry`, no hypothesis beyond the stated ones):
 * P7(d) `P7_d`: for `X ≥ X₀ ≥ N_*`, `E(X) ≤ (𝒦 + N_*/(2X₀^{1/2}(log X₀)³)) X^{1/2}(log X)³`.
 * **`theoremA_used_of_propKstar : PropKstar_analytic → TheoremA_used`** (main formal statement, definitions.md
   Sürüm 1.4a; `theoremA_of_propKstar : PropKstar_analytic → TheoremA_final` follows by `D1_BMOR_imp_D1_used`)
-  — Theorem A (C = 22/5 = 4.4,
-  definitions.md Sürüm 1.3) from the analytic statement of Proposition K̄* (`lemmas_4c_part3.md` §9.1, with
-  `a₀ = a₀♮` of Lemma U♮, `lemmas_4c_part4.md` §4), with the parameters `b = 207/50`, `λ = 667/1250`,
-  `κ = 3773/10000`, `N_* = 64670000000000`, `X₀ = 4·10^18`, `c = C2mP 10000 ≤ C₂` (P5(c),
+  — Theorem A (C = 311/100 = 3.11,
+  definitions.md Sürüm 1.5) from the analytic statement of Proposition K̄* (`lemmas_4c_part3.md` §9.1, with
+  `a₀ = a₀'` of the (i+) form of Lemma U, `code/notes/S1_iplus_lemma.md`), with the parameters `b = 207/50`,
+  `λ = 667/1250`, `κ = 3773/10000`, `N_* = 64670000000000`, `X₀ = 4·10^18`, `c = C2mP 10000 ≤ C₂` (P5(c),
   `SingularSeries.lean`), and the numerical side from `Cert.Estar.propKstar_numeric_full`
-  (`C_formula ≤ 22/5`, (C4)). Sürüm 1.1 (geçersiz, Sürüm 1.3): `C = 5.13`, `κ = 937/2000`, `a₀` of
+  (`C_formula ≤ C_A = 311/100`, (C4)). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C = 22/5 = 4.4`, `a₀ = a₀♮` of Lemma U♮
+  (`lemmas_4c_part4.md` §4). Sürüm 1.1 (geçersiz, Sürüm 1.3): `C = 5.13`, `κ = 937/2000`, `a₀` of
   Lemma U (Rev. 1).
-  The premise `PropKstar_analytic` is proved later, in `Analytic/Montage.lean`
+  The premise `PropKstar_analytic` is proved in `Analytic/Montage.lean`
   (`Goldbach.Analytic.LowOrder.propKstar_analytic_holds`), which gives `theoremA_used_holds : TheoremA_used`.
 -/
 
@@ -431,10 +432,12 @@ named hypotheses D1 (in the form `D1_used`, definitions.md Sürüm 1.4: upper ha
 `ℓ > 1.567`; implied by [BMOR, Thm 1.1] via `Goldbach.D1_BMOR_imp_D1_used`) and D2 [BW, Thm 1.1], for every real `N ≥ N_* = 64670000000000`,
 `V(N) ≤ K⁺_* N^{5/2} (log N)³`, with `V` for `λ = 667/1250` and
 `K⁺_* = (𝔰^♯(N_*)√𝔦^♯(N_*) + 𝔧^♯(N_*) + 𝔟^♯(N_*))² = Cert.Sharp.Kp Cert.Estar.Ifin`.
-Sürüm 1.3 (definitions.md): `κ = 3773/10000` (`Cert.Sharp.kap`) and `a₀ = a₀♮` of Lemma U♮
-(`lemmas_4c_part4.md` §4: Lemma U (Rev. 1) with the sharp zero-sum majorant A6♮, i.e. Lemma E and Lemma K;
-`Cert.Estar.Ifin.a0 = Cert.Sharp.a0Val`, `Cert/BoxLemmaU.lean`); `a₁` is the Lemma U (Rev. 1) value at the new
-`κ`. Hence `K⁺_* = Kp Ifin` here is the Sürüm 1.3 value (`≈ 0.0866`, `Cert.Sharp.enc_Kp`).
+Parameters: `κ = 3773/10000` (`Cert.Sharp.kap`, definitions.md Sürüm 1.3) and `a₀ = a₀'` of the (i+) form of
+Lemma U (`code/notes/S1_iplus_lemma.md`, definitions.md Sürüm 1.5/1.5a; `Cert.Estar.Ifin.a0 = Cert.Sharp.a0Val`,
+`Cert/Compose.lean`, bounded via `Cert/BoxLemmaU.lean`); `a₁` is the Lemma U (Rev. 1) value at this `κ`. Hence
+`K⁺_* = Kp Ifin` is the (i+) value (`Cert.Sharp.enc_Kp_I`).
+Sürüm 1.3 (geçersiz, Sürüm 1.5): `a₀ = a₀♮` of Lemma U♮ (`lemmas_4c_part4.md` §4: Lemma U (Rev. 1) with the sharp
+zero-sum majorant A6♮, i.e. Lemma E and Lemma K), `K⁺_* ≈ 0.0866` (`Cert.Sharp.enc_Kp`).
 Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `a₀` of Lemma U (Rev. 1).
 `K⁺_*` is evaluated with the `P = 10⁴` majorants `Cert.c8bP`, `Cert.chalfP`, `Cert.cTP`, `Cert.cgP` in
 place of `c_{8b}, c_{1/2}, c_T, c_g`; this form follows from §9.1 together with Lemma `lem:A4`(e)
@@ -442,7 +445,8 @@ place of `c_{8b}, c_{1/2}, c_T, c_g`; this form follows from §9.1 together with
 Parameter conditions: (C1)–(C4), (C6), (C7) are proved in Lean (`Cert.Estar.propKstar_numeric_full`).
 (C5) is proved in Lean for the majorant functions `NplusD1`, `NplusZeta` (`Cert.Box.G_D1`,
 `Cert.Box.G_zeta`); that D1 (`D1_used`), D2 give `N ≤ N⁺` for these majorants (part 1 P3d) is proved in Lean
-(`Goldbach.Analytic.zeroCountL_le_NplusD1`, `Goldbach.Analytic.zeroCountZeta_le_NplusZeta`, M4).
+(`Goldbach.Analytic.zeroCountL_le_NplusD1`, `Goldbach.Analytic.zeroCountZeta_le_NplusZeta`,
+`Analytic/ZeroMajorants.lean`).
 **This statement is the hypothesis of `theoremA_used_of_propKstar` (and `theoremA_of_propKstar`), and it is
 proved in Lean: `Goldbach.Analytic.LowOrder.propKstar_analytic_holds : PropKstar_analytic`
 (`Analytic/Montage.lean`, from `lem:sharpmaj` (2)–(4) and `lem:P4c`); hence
@@ -489,10 +493,11 @@ theorem C_formula_eq :
 
 /-- **Theorem A (main formal statement) from Proposition K̄\*** (fully proved, no `sorry`; definitions.md
 Sürüm 1.4a): the analytic statement of Proposition K̄* (`PropKstar_analytic`) implies `TheoremA_used`: under
-GRH, `D1_used`, D2, for every integer `X ≥ 4·10^18`, `E(X) ≤ (22/5)·√X·(log X)³` (definitions.md Sürüm 1.3).
+GRH, `D1_used`, D2, for every integer `X ≥ 4·10^18`, `E(X) ≤ (311/100)·√X·(log X)³` (definitions.md Sürüm 1.5).
 `D1_BMOR` is not used. Ingredients: P7(a)–(d) (this file), P5(b), P5(c) at `P = 10^4` (`C2m_le_C2`), P6(c), and the
 numerical package `Cert.Estar.propKstar_numeric_full` ((C4): `N_* ≥ e³`, `η_* < 1`; (C7); boxed
-`C_formula ≤ 22/5`). Sürüm 1.1 (geçersiz, Sürüm 1.3): the same proof with `513/100`. -/
+`C_formula ≤ C_A = 311/100`). Sürüm 1.3 (geçersiz, Sürüm 1.5): the same proof with `22/5`. Sürüm 1.1 (geçersiz,
+Sürüm 1.3): the same proof with `513/100`. -/
 theorem theoremA_used_of_propKstar : PropKstar_analytic → TheoremA_used := by
   intro hK hG hD1 hD2 X hX
   obtain ⟨⟨⟨_, _, _, _, hC4a, hC4b, hC7⟩, _, _, _, _, hCle⟩, _, _, _⟩ :=
@@ -512,7 +517,7 @@ theorem theoremA_used_of_propKstar : PropKstar_analytic → TheoremA_used := by
     mul_nonneg (Real.sqrt_nonneg _) (pow_nonneg (Real.log_nonneg hX1) 3)
   have hCA : Cert.C_formula (Cert.F1 (207 / 50)) Cert.Sharp.F2 Cert.Sharp.eta
       (1 / Cert.m_b (207 / 50) (667 / 1250)) (Cert.Sharp.Kp Cert.Estar.Ifin) Cert.Sharp.Nterm ≤
-      22 / 5 := by
+      311 / 100 := by
     have := hCle; unfold Goldbach.C_A at this; exact this
   calc (E X : ℝ) ≤ Cert.C_formula (Cert.F1 (207 / 50)) Cert.Sharp.F2 Cert.Sharp.eta
         (1 / Cert.m_b (207 / 50) (667 / 1250)) (Cert.Sharp.Kp Cert.Estar.Ifin) Cert.Sharp.Nterm *
@@ -520,13 +525,14 @@ theorem theoremA_used_of_propKstar : PropKstar_analytic → TheoremA_used := by
     _ = Cert.C_formula (Cert.F1 (207 / 50)) Cert.Sharp.F2 Cert.Sharp.eta
         (1 / Cert.m_b (207 / 50) (667 / 1250)) (Cert.Sharp.Kp Cert.Estar.Ifin) Cert.Sharp.Nterm *
         (Real.sqrt X * Real.log X ^ 3) := by ring
-    _ ≤ 22 / 5 * (Real.sqrt X * Real.log X ^ 3) := mul_le_mul_of_nonneg_right hCA hp
-    _ = 22 / 5 * Real.sqrt X * Real.log X ^ 3 := by ring
+    _ ≤ 311 / 100 * (Real.sqrt X * Real.log X ^ 3) := mul_le_mul_of_nonneg_right hCA hp
+    _ = 311 / 100 * Real.sqrt X * Real.log X ^ 3 := by ring
 
 
 /-- **Corollary C (main formal statement) from Proposition K̄\*** (fully proved; definitions.md Sürüm 1.4a): with
-the named hypothesis `BinaryGoldbachUpTo (4·10^18)` (only for `X < 4·10^18`), `E(X) ≤ 4.4 √X (log X)³` for every
-`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.3; Sürüm 1.1 (geçersiz, Sürüm 1.3): `5.13`). -/
+the named hypothesis `BinaryGoldbachUpTo (4·10^18)` (only for `X < 4·10^18`), `E(X) ≤ 3.11 √X (log X)³` for every
+`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):
+`5.13`). -/
 theorem corollaryC_used_of_propKstar : PropKstar_analytic → CorollaryC_used :=
   fun h => corollaryC_used_of_theoremA_used (theoremA_used_of_propKstar h)
 

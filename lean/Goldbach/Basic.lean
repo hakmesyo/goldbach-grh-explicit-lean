@@ -44,7 +44,7 @@ def E (X : ℕ) : ℕ := (goldbachExceptions X).card
 /-- Statement of Theorem A (statement only, no proof): under `GRHHyp`, for every `X ≥ X₀`,
 `E X ≤ C · √X · (log X)^k`.
 
-**Superseded by `TheoremA_final`** (`Goldbach/TheoremA.lean`), which fixes `C = 22/5` (Sürüm 1.3; Sürüm 1.1 (geçersiz): `513/100`),
+**Superseded by `TheoremA_final`** (`Goldbach/TheoremA.lean`), which fixes `C = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz): `513/100`),
 `k = 3`, `X₀ = 4·10^18` and adds the named hypotheses `D1_BMOR`, `D2_BW` (main formal statement since definitions.md
 Sürüm 1.4a: `TheoremA_used`, with `D1_used`, `D2_BW`); kept only for the
 Phase 3 smoke test (`Goldbach/Axioms.lean`). -/

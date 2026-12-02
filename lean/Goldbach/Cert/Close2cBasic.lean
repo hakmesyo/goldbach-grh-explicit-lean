@@ -10,8 +10,11 @@ import Goldbach.Hypotheses
   `Box.mW0p` of `𝗓₀` is exactly `−W₀′`; hence `𝗓₀ = ∫₀^∞ (−W₀′(t)) · 2N⁺_ζ(t) dt` (`z0_eq_W0`);
 * `𝗓₀ > 0` (needed for the merged form `M₆` of §12.3 to be an affine form of positive slope);
 * `a₀` in the displayed form `(κλ)^{1/2} max{ max_{[0,c̄]} φ₀⁺, curve entry }` and its rational bound.
-  Sürüm 1.3 (definitions.md): `a₀ = a₀♮` of Lemma U♮ (`code/notes/lemmas_4c_part4.md` §4; `Box.phi0` = `φ₀♮`,
-  `Box.curve0` = `a₀^{♮,curve}`, `BoxLemmaU.lean`) and `a₀♮ ≤ 186/25 = 7.44`, `κ = 3773/10000`.
+  (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,
+  `Box.curveI` = `max(E_lo, E_hi, c_d)`, `BoxLemmaU.lean` (i+) section), `a₀' ≤ A0I = 326443/100000`
+  (`Sharp.enc_a0Val_I`), `κ = 3773/10000`.
+  Sürüm 1.3 (replaced by (i+)): `a₀ = a₀♮` of Lemma U♮ (`code/notes/lemmas_4c_part4.md` §4; `Box.phi0` = `φ₀♮`,
+  `Box.curve0` = `a₀^{♮,curve}`) and `a₀♮ ≤ 186/25 = 7.44`.
   Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R, `κ = 937/2000`, `a₀ ≤ 102757/10000`;
 * `bmorEll q T = ellD1 q T` (`rfl`): the `ℓ` of hypotheses `D1_used` and `D1_BMOR` is the `ℓ_q(t)` of the
   certificate N07 (`Box.ellD1`).
@@ -99,15 +102,16 @@ namespace Goldbach.Cert.Sharp
 open Goldbach.Cert Real
 open scoped Pointwise
 
-/-- **K-2.** `a₀` in the displayed form `(κλ)^{1/2} max{ max_{[0,c̄]} φ₀⁺, (1+c̄²)^{−1/4} (…) }` equals `a0Val`.
-Sürüm 1.3: `a₀♮` of Lemma U♮ (`lemmas_4c_part4.md` §4; `φ₀ = φ₀♮`). Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1),
-§5R. -/
+/-- **K-2.** `a₀` in the displayed form `(κλ)^{1/2} max{ max_{[0,c̄]} φ₀⁺, curve entry }` equals `a0Val`.
+(i+) (faz5_iplus): `a0Val = a₀'`, so `φ₀ = φ₀'` (`Box.phi0I`) and the curve entry is `max(E_lo, E_hi, c_d)`
+(`Box.curveI`). Sürüm 1.3 (replaced by (i+)): `a₀♮` of Lemma U♮ (`lemmas_4c_part4.md` §4; `φ₀ = φ₀♮`, curve entry
+`(1+c̄²)^{−1/4}(…)`). Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R. The proof is the same in all versions. -/
 theorem a0Val_eq_def : a0Val =
-    max (sSup ((fun u => Real.sqrt (Box.kapU * Box.lamU) * max 0 (Box.phi0 u)) ''
-      Set.Icc 0 Box.cbarU)) (Real.sqrt (Box.kapU * Box.lamU) * Box.curve0) := by
+    max (sSup ((fun u => Real.sqrt (Box.kapU * Box.lamU) * max 0 (Box.phi0I u)) ''
+      Set.Icc 0 Box.cbarU)) (Real.sqrt (Box.kapU * Box.lamU) * Box.curveI) := by
   have hs : 0 ≤ Real.sqrt (Box.kapU * Box.lamU) := Real.sqrt_nonneg _
-  have himg : (fun u => Real.sqrt (Box.kapU * Box.lamU) * max 0 (Box.phi0 u)) '' Set.Icc 0 Box.cbarU =
-      Real.sqrt (Box.kapU * Box.lamU) • ((fun u => max 0 (Box.phi0 u)) '' Set.Icc 0 Box.cbarU) := by
+  have himg : (fun u => Real.sqrt (Box.kapU * Box.lamU) * max 0 (Box.phi0I u)) '' Set.Icc 0 Box.cbarU =
+      Real.sqrt (Box.kapU * Box.lamU) • ((fun u => max 0 (Box.phi0I u)) '' Set.Icc 0 Box.cbarU) := by
     rw [← Set.image_smul, Set.image_image]; rfl
   unfold a0Val
   rw [himg, Real.sSup_smul_of_nonneg hs, smul_eq_mul, mul_max_of_nonneg _ _ hs]

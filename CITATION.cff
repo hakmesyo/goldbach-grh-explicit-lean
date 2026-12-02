@@ -8,10 +8,11 @@ authors:
     affiliation: "Siirt University, Department of Computer Engineering, Siirt, Türkiye"
     orcid: "https://orcid.org/0000-0002-9406-0076"
 abstract: >-
-  Lean 4 (Mathlib) formalisation of an explicit bound E(X) <= (22/5) X^(1/2) (log X)^3 for every integer
+  Lean 4 (Mathlib) formalisation of an explicit bound E(X) <= (311/100) X^(1/2) (log X)^3 for every integer
   X >= 4*10^18 for the binary Goldbach exceptional set, under GRH and two cited zero-counting theorems stated as
   hypotheses, together with the interval-arithmetic programs that evaluate the constant and the logs of the
-  recorded builds and kernel replays.
+  recorded builds and kernel replays. Version 1.1.0 belongs to the version of the article with C = 3.11;
+  version 1.0.1 (C = 22/5) belongs to the arXiv version.
 keywords:
   - Goldbach problem
   - exceptional set
@@ -22,7 +23,7 @@ keywords:
   - formal verification
   - interval arithmetic
 license: Apache-2.0
-version: "1.0.1"
+version: "1.1.0"
 date-released: "2026-12-01"
 repository-code: "https://github.com/hakmesyo/goldbach-grh-explicit-lean"
 doi: "10.5281/zenodo.24715111"
@@ -31,8 +32,11 @@ identifiers:
     value: "10.5281/zenodo.24715111"
     description: "Concept DOI: all versions of this archive"
   - type: doi
+    value: "10.5281/zenodo.24716898"
+    description: "Version v1.0.1 (commit bbe254ad826752eb2f8b9a32c0a771bab6e15fb7, C_A = 22/5), cited by the arXiv version of the article"
+  - type: doi
     value: "10.5281/zenodo.24715112"
-    description: "Version v1.0.0 (commit 7188e4a66227227b780be2394d67de5ee501ff25), the version cited by the article"
+    description: "Version v1.0.0 (commit 7188e4a66227227b780be2394d67de5ee501ff25, C_A = 22/5)"
 preferred-citation:
   type: article
   authors:
@@ -41,4 +45,4 @@ preferred-citation:
       affiliation: "Siirt University, Department of Computer Engineering, Siirt, Türkiye"
       orcid: "https://orcid.org/0000-0002-9406-0076"
   title: "A Machine-Checked Explicit Bound for Goldbach Exceptions under GRH"
-  # journal / doi / year: TBD; no arXiv identifier yet
+  # journal / doi / year: TBD

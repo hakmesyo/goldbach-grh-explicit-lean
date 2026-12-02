@@ -1,0 +1,10 @@
+{
+ "kind": "scripts",
+ "label": "build_end",
+ "freeze_list": "<project>/results/L34_prep2/20261201-160840/scripts_freeze_sha256.txt",
+ "freeze_list_sha256": "f56d6c2758e4901b066ad046b168a8839fc6423d9e2c0b65b418b620587a0fa7",
+ "n_frozen": 14,
+ "n_measured": 14,
+ "differ": [],
+ "equal": true
+}

@@ -1,0 +1,6981 @@
+{
+ "summary": {
+  "n_files_scanned": 137,
+  "n_files_with_hits": 117,
+  "n_files_with_comment_hits": 116,
+  "n_comment_hit_lines": 431,
+  "n_hits_comment": 824,
+  "n_hits_code": 1,
+  "n_hits_string": 0,
+  "by_category_class": {
+   "faz/c": 1,
+   "faz/m": 150,
+   "milestone/m": 214,
+   "state_file/m": 68,
+   "round/m": 9,
+   "reviews_path/m": 13,
+   "critic/m": 27,
+   "surum/m": 221,
+   "results_path/m": 37,
+   "orchestrator/m": 1,
+   "prereg/m": 21,
+   "turkish_misc/m": 56,
+   "state_path/m": 4,
+   "tur/m": 3
+  },
+  "files_with_comment_hits": [
+   "code/lean/Goldbach/Analytic/A8Jsharp.lean",
+   "code/lean/Goldbach/Analytic/AbelContinuation.lean",
+   "code/lean/Goldbach/Analytic/ArcBound.lean",
+   "code/lean/Goldbach/Analytic/CahenMellin.lean",
+   "code/lean/Goldbach/Analytic/CertBridges.lean",
+   "code/lean/Goldbach/Analytic/Certified.lean",
+   "code/lean/Goldbach/Analytic/CoreIntegrals.lean",
+   "code/lean/Goldbach/Analytic/CoreIntegralsA3.lean",
+   "code/lean/Goldbach/Analytic/CoresA1.lean",
+   "code/lean/Goldbach/Analytic/CurveSegment.lean",
+   "code/lean/Goldbach/Analytic/D1UsedAxioms.lean",
+   "code/lean/Goldbach/Analytic/DigammaBound.lean",
+   "code/lean/Goldbach/Analytic/ExplicitFormula.lean",
+   "code/lean/Goldbach/Analytic/ExplicitFormulaGRH.lean",
+   "code/lean/Goldbach/Analytic/ExplicitPrereq.lean",
+   "code/lean/Goldbach/Analytic/Farey.lean",
+   "code/lean/Goldbach/Analytic/Faz14aAxioms.lean",
+   "code/lean/Goldbach/Analytic/FourierBridge.lean",
+   "code/lean/Goldbach/Analytic/GammaDecay.lean",
+   "code/lean/Goldbach/Analytic/GammaParts.lean",
+   "code/lean/Goldbach/Analytic/GaussOrth.lean",
+   "code/lean/Goldbach/Analytic/GaussSums.lean",
+   "code/lean/Goldbach/Analytic/GoodHeights.lean",
+   "code/lean/Goldbach/Analytic/L11.lean",
+   "code/lean/Goldbach/Analytic/Landau.lean",
+   "code/lean/Goldbach/Analytic/Laplace.lean",
+   "code/lean/Goldbach/Analytic/LeftEdge.lean",
+   "code/lean/Goldbach/Analytic/LeftEdgeExtra.lean",
+   "code/lean/Goldbach/Analytic/LemmaA9.lean",
+   "code/lean/Goldbach/Analytic/LemmaEK.lean",
+   "code/lean/Goldbach/Analytic/LemmaUAnalytic.lean",
+   "code/lean/Goldbach/Analytic/LowOrder.lean",
+   "code/lean/Goldbach/Analytic/LowerBoundL.lean",
+   "code/lean/Goldbach/Analytic/M1Axioms.lean",
+   "code/lean/Goldbach/Analytic/M2Axioms.lean",
+   "code/lean/Goldbach/Analytic/M3Axioms.lean",
+   "code/lean/Goldbach/Analytic/M3bAxioms.lean",
+   "code/lean/Goldbach/Analytic/M3bExtra.lean",
+   "code/lean/Goldbach/Analytic/M4Axioms.lean",
+   "code/lean/Goldbach/Analytic/M5aAxioms.lean",
+   "code/lean/Goldbach/Analytic/M5bAxioms.lean",
+   "code/lean/Goldbach/Analytic/M5cAxioms.lean",
+   "code/lean/Goldbach/Analytic/M5dAxioms.lean",
+   "code/lean/Goldbach/Analytic/M5eAxioms.lean",
+   "code/lean/Goldbach/Analytic/M7aAxioms.lean",
+   "code/lean/Goldbach/Analytic/M7b2Axioms.lean",
+   "code/lean/Goldbach/Analytic/M7b3Axioms.lean",
+   "code/lean/Goldbach/Analytic/M7b4Axioms.lean",
+   "code/lean/Goldbach/Analytic/M7bAxioms.lean",
+   "code/lean/Goldbach/Analytic/M7cAxioms.lean",
+   "code/lean/Goldbach/Analytic/M7dAxioms.lean",
+   "code/lean/Goldbach/Analytic/M7eAxioms.lean",
+   "code/lean/Goldbach/Analytic/MajorArcs.lean",
+   "code/lean/Goldbach/Analytic/Montage.lean",
+   "code/lean/Goldbach/Analytic/Parseval.lean",
+   "code/lean/Goldbach/Analytic/ParsevalP1.lean",
+   "code/lean/Goldbach/Analytic/RectResidue.lean",
+   "code/lean/Goldbach/Analytic/ResiduePoles2.lean",
+   "code/lean/Goldbach/Analytic/RightEdge.lean",
+   "code/lean/Goldbach/Analytic/SmallAxioms.lean",
+   "code/lean/Goldbach/Analytic/ThetaBound.lean",
+   "code/lean/Goldbach/Analytic/VarBridges.lean",
+   "code/lean/Goldbach/Analytic/VarImaj.lean",
+   "code/lean/Goldbach/Analytic/VarP4a2.lean",
+   "code/lean/Goldbach/Analytic/VarP4a3.lean",
+   "code/lean/Goldbach/Analytic/VarP4a45.lean",
+   "code/lean/Goldbach/Analytic/VarP4b.lean",
+   "code/lean/Goldbach/Analytic/VarP4b4.lean",
+   "code/lean/Goldbach/Analytic/VarP4bArith.lean",
+   "code/lean/Goldbach/Analytic/VarP4bTcal.lean",
+   "code/lean/Goldbach/Analytic/VarP4c.lean",
+   "code/lean/Goldbach/Analytic/VarP4e.lean",
+   "code/lean/Goldbach/Analytic/VarP4e3.lean",
+   "code/lean/Goldbach/Analytic/WindowCount.lean",
+   "code/lean/Goldbach/Analytic/ZeroMajorants.lean",
+   "code/lean/Goldbach/Analytic/ZeroMajorantsA6.lean",
+   "code/lean/Goldbach/Analytic/ZeroSets.lean",
+   "code/lean/Goldbach/Analytic/ZeroSums.lean",
+   "code/lean/Goldbach/Analytic/ZeroSumsConj.lean",
+   "code/lean/Goldbach/Analytic/ZerosStrip.lean",
+   "code/lean/Goldbach/Analytic/ZetaConj.lean",
+   "code/lean/Goldbach/AxiomsFaz5.lean",
+   "code/lean/Goldbach/Basic.lean",
+   "code/lean/Goldbach/Cert/BoxAxioms.lean",
+   "code/lean/Goldbach/Cert/BoxEstar.lean",
+   "code/lean/Goldbach/Cert/BoxLemmaU.lean",
+   "code/lean/Goldbach/Cert/BoxN0.lean",
+   "code/lean/Goldbach/Cert/Close2c.lean",
+   "code/lean/Goldbach/Cert/Close2cBasic.lean",
+   "code/lean/Goldbach/Cert/Close2d.lean",
+   "code/lean/Goldbach/Cert/Compose.lean",
+   "code/lean/Goldbach/Cert/Const44Axioms.lean",
+   "code/lean/Goldbach/Cert/EstarForms.lean",
+   "code/lean/Goldbach/Cert/EulerProducts.lean",
+   "code/lean/Goldbach/Cert/Prototype.lean",
+   "code/lean/Goldbach/Cert/Series.lean",
+   "code/lean/Goldbach/Cert/Step2aAxioms.lean",
+   "code/lean/Goldbach/Elementary/ArithSums.lean",
+   "code/lean/Goldbach/Elementary/Chebyshev.lean",
+   "code/lean/Goldbach/Elementary/EulerMajorants.lean",
+   "code/lean/Goldbach/Elementary/M6aAxioms.lean",
+   "code/lean/Goldbach/Elementary/M6bAxioms.lean",
+   "code/lean/Goldbach/Elementary/M6cAxioms.lean",
+   "code/lean/Goldbach/Elementary/MuPhiLower.lean",
+   "code/lean/Goldbach/Elementary/RamanujanSums.lean",
+   "code/lean/Goldbach/Elementary/RhoMoments.lean",
+   "code/lean/Goldbach/Elementary/RhoMomentsAbel.lean",
+   "code/lean/Goldbach/Elementary/SingularSeries.lean",
+   "code/lean/Goldbach/Final.lean",
+   "code/lean/Goldbach/Hypotheses.lean",
+   "code/lean/Goldbach/Pilot/GammaDecay.lean",
+   "code/lean/Goldbach/Pilot/Landau.lean",
+   "code/lean/Goldbach/Pilot/LowerBoundL.lean",
+   "code/lean/Goldbach/Pilot/Parseval.lean",
+   "code/lean/Goldbach/Pilot/RectResidue.lean",
+   "code/lean/Goldbach/TheoremA.lean"
+  ]
+ },
+ "hits": {
+  "code/lean/Goldbach.lean": [
+   {
+    "line": 72,
+    "col": 26,
+    "cat": "faz",
+    "match": "Faz14a",
+    "class": "c",
+    "text": "import Goldbach.Analytic.Faz14aAxioms"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/A8Jsharp.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5a. Paper Appendix A, Lemma A.1 (`lem:A8`) (1): `𝒥_q(arctan U) ≤ 𝒥^♯(A_q, P)`,"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5a",
+    "class": "m",
+    "text": "Faz 5 M5a. Paper Appendix A, Lemma A.1 (`lem:A8`) (1): `𝒥_q(arctan U) ≤ 𝒥^♯(A_q, P)`,"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/AbelContinuation.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M1. (AS) — Abel-summation continuation and growth bounds: paper Lemma B.1 (`lem:AS`),"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "Faz 5 M1. (AS) — Abel-summation continuation and growth bounds: paper Lemma B.1 (`lem:AS`),"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ArcBound.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §7: Lemma 7.1 (`lem:P3e`, \"Bound on an arc\", P3e*), the reduction"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5d",
+    "class": "m",
+    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §7: Lemma 7.1 (`lem:P3e`, \"Bound on an arc\", P3e*), the reduction"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "state_file",
+    "match": "plan.md",
+    "class": "m",
+    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §7: Lemma 7.1 (`lem:P3e`, \"Bound on an arc\", P3e*), the reduction"
+   },
+   {
+    "line": 6,
+    "col": 14,
+    "cat": "milestone",
+    "match": "M5c",
+    "class": "m",
+    "text": "(ThetaBound, M5c); `Q = Qn`, `ν = nu`, `ℓ_λ = ell`, `u^a_q = ua`, `y_q = yq`, `Θ^+_q = ThetaPlus`, `H*_q = Hstar`,"
+   },
+   {
+    "line": 7,
+    "col": 44,
+    "cat": "milestone",
+    "match": "M5b",
+    "class": "m",
+    "text": "`Λ*_low = LamLow`, `𝖲⁺ = Splus` (LowOrder, M5b); `τ`, `g(q)` (GaussSums); `f_χ`, `R₀`, `J`, the zero sum, `ℛ`, `𝒥`,"
+   },
+   {
+    "line": 8,
+    "col": 6,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "`Ẑ` (M3/M4); `𝔐 = Farey.Mfun`, `E = Efun`, `Y(β) = Farey.Yb` (MajorArcs, this round); `𝔰^♯(N) = Estar.sN Ifin N`,"
+   },
+   {
+    "line": 8,
+    "col": 9,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "`Ẑ` (M3/M4); `𝔐 = Farey.Mfun`, `E = Efun`, `Y(β) = Farey.Yb` (MajorArcs, this round); `𝔰^♯(N) = Estar.sN Ifin N`,"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/CahenMellin.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M1. Lemma G, part 4 (Cahen–Mellin) of the paper (Lemma 5.3(4), `lem:G`); notes"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "Faz 5 M1. Lemma G, part 4 (Cahen–Mellin) of the paper (Lemma 5.3(4), `lem:G`); notes"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/CertBridges.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between"
+   },
+   {
+    "line": 2,
+    "col": 8,
+    "cat": "round",
+    "match": "small Lean round",
+    "class": "m",
+    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between"
+   },
+   {
+    "line": 2,
+    "col": 31,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between"
+   },
+   {
+    "line": 2,
+    "col": 36,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between"
+   },
+   {
+    "line": 2,
+    "col": 58,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between"
+   },
+   {
+    "line": 3,
+    "col": 25,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "the analytic objects of M3 (`Goldbach.Analytic`) and the certified constants (`Goldbach.Cert`)."
+   },
+   {
+    "line": 9,
+    "col": 30,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "  primitive χ of all moduli (critic M3 (d)); `L11_statement := L11Hyp Cert.Sharp.cL11` fixes the"
+   },
+   {
+    "line": 9,
+    "col": 37,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "  primitive χ of all moduli (critic M3 (d)); `L11_statement := L11Hyp Cert.Sharp.cL11` fixes the"
+   },
+   {
+    "line": 11,
+    "col": 75,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "  proved in `Analytic/L11.lean` (`Goldbach.Analytic.L11_statement_holds`, M3b); the corollaries below take it"
+   },
+   {
+    "line": 14,
+    "col": 74,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "  `L11_statement_holds`. (D1) is assumed in the form `Goldbach.D1_used` (definitions.md Sürüm 1.4)."
+   },
+   {
+    "line": 14,
+    "col": 89,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  `L11_statement_holds`. (D1) is assumed in the form `Goldbach.D1_used` (definitions.md Sürüm 1.4)."
+   },
+   {
+    "line": 68,
+    "col": 100,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "(`Cert.Sharp.cL11`). Proved in Lean: `Goldbach.Analytic.L11_statement_holds` (`Analytic/L11.lean`, M3b);"
+   },
+   {
+    "line": 74,
+    "col": 65,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "/-- `L11Hyp c` gives the per-character hypothesis `hL11` of the M3 lemmas. -/"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/Certified.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers."
+   },
+   {
+    "line": 2,
+    "col": 8,
+    "cat": "round",
+    "match": "Lean round",
+    "class": "m",
+    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers."
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers."
+   },
+   {
+    "line": 2,
+    "col": 33,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers."
+   },
+   {
+    "line": 2,
+    "col": 55,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers."
+   },
+   {
+    "line": 3,
+    "col": 13,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "Every final M3/M4 statement that takes `hL : L11_statement` (`Analytic/CertBridges.lean`,"
+   },
+   {
+    "line": 3,
+    "col": 16,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "Every final M3/M4 statement that takes `hL : L11_statement` (`Analytic/CertBridges.lean`,"
+   },
+   {
+    "line": 5,
+    "col": 63,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "`Goldbach.Analytic.L11_statement_holds` (`Analytic/L11.lean`, M3b). The `…_certified` statements have"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/CoreIntegrals.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5e. Paper §4, Lemma 4.3(5) (`lem:P2`(5)) and its three uses in §8 (s4:82-84: Lemmas `lem:P4a`, `lem:P4e`,"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5e",
+    "class": "m",
+    "text": "Faz 5 M5e. Paper §4, Lemma 4.3(5) (`lem:P2`(5)) and its three uses in §8 (s4:82-84: Lemmas `lem:P4a`, `lem:P4e`,"
+   },
+   {
+    "line": 5,
+    "col": 11,
+    "cat": "milestone",
+    "match": "M5d",
+    "class": "m",
+    "text": "Notation (M5d): `Q = Qn N`, Farey points of `𝕋` = `Fpt Q` (`x = a/q`, `q = x.den`, `a ∈ 𝒜_q`), `δ_q = delta Q q`,"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/CoreIntegralsA3.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M6b (Y1). Paper: Lemma `lem:A1`, \"Moreover\" sentence (`paper/sections/s8_variance.tex`; notes"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M6b",
+    "class": "m",
+    "text": "Faz 5 M6b (Y1). Paper: Lemma `lem:A1`, \"Moreover\" sentence (`paper/sections/s8_variance.tex`; notes"
+   },
+   {
+    "line": 12,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M5e",
+    "class": "m",
+    "text": "  (`s = 2`, `Ψ = 1` is `integral_core_normYb_sq`, M5e.)"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/CoresA1.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M6c (W1). Paper §8, Lemma `lem:A1` (\"Cores\"; notes `lemmas_4c_part2.md` §1.1, Lemma A1 (2), (3)):"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M6c",
+    "class": "m",
+    "text": "Faz 5 M6c (W1). Paper §8, Lemma `lem:A1` (\"Cores\"; notes `lemmas_4c_part2.md` §1.1, Lemma A1 (2), (3)):"
+   },
+   {
+    "line": 7,
+    "col": 99,
+    "cat": "milestone",
+    "match": "M6b",
+    "class": "m",
+    "text": "`S_p = Sp`, `ℓ_λ = ell`, `c_Θ = cTheta`, `Y = Farey.Yb`, `δ_q = Farey.delta`, `c_q(n) = cqZ q n` (M6b, Kluyver form,"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/CurveSegment.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5a. Paper Lemma 7.2 (`lem:P3eprime`, \"Curve and segment\"); notes `lemmas_4c_part1.md` P3e′."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5a",
+    "class": "m",
+    "text": "Faz 5 M5a. Paper Lemma 7.2 (`lem:P3eprime`, \"Curve and segment\"); notes `lemmas_4c_part1.md` P3e′."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/D1UsedAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 D1_used round (definitions.md Sürüm 1.4): `#print axioms` for every declaration of the Lean files changed"
+   },
+   {
+    "line": 2,
+    "col": 22,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "Faz 5 D1_used round (definitions.md Sürüm 1.4): `#print axioms` for every declaration of the Lean files changed"
+   },
+   {
+    "line": 2,
+    "col": 37,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Faz 5 D1_used round (definitions.md Sürüm 1.4): `#print axioms` for every declaration of the Lean files changed"
+   },
+   {
+    "line": 4,
+    "col": 14,
+    "cat": "faz",
+    "match": "faz5_D1used_axioms_gen",
+    "class": "m",
+    "text": "code/scripts/faz5_D1used_axioms_gen.py). Generated; do not edit by hand."
+   },
+   {
+    "line": 120,
+    "col": 5,
+    "cat": "round",
+    "match": "Lean round",
+    "class": "m",
+    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
+   },
+   {
+    "line": 120,
+    "col": 62,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
+   },
+   {
+    "line": 120,
+    "col": 95,
+    "cat": "faz",
+    "match": "faz5_D1used",
+    "class": "m",
+    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
+   },
+   {
+    "line": 120,
+    "col": 123,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
+   },
+   {
+    "line": 120,
+    "col": 131,
+    "cat": "faz",
+    "match": "faz5_D1used",
+    "class": "m",
+    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/DigammaBound.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M3b. An explicit bound for the digamma function `ψ = Γ'/Γ` (Mathlib `Complex.digamma`) on the"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "Faz 5 M3b. An explicit bound for the digamma function `ψ = Γ'/Γ` (Mathlib `Complex.digamma`) on the"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ExplicitFormula.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`, explicit formula in Laplace form), proof steps"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`, explicit formula in Laplace form), proof steps"
+   },
+   {
+    "line": 358,
+    "col": 2,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "(M3b): integrability on the right edge `Re s = 2` and on the left edge `Re s = -1/2`, and"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ExplicitFormulaGRH.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`), proof step \"Zero sum\" (notes `lemmas_4c_part1.md` P3c"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`), proof step \"Zero sum\" (notes `lemmas_4c_part1.md` P3c"
+   },
+   {
+    "line": 10,
+    "col": 37,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "  paper, which is not yet in Lean — M3b);"
+   },
+   {
+    "line": 238,
+    "col": 57,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "`Re s = -1/2` (left-edge input; Lemma L11 of the paper, M3b): for χ primitive of conductor"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ExplicitPrereq.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M3, prerequisites of the explicit formula (paper Lemma 5.8 = `lem:P3c`, Lemma 5.9 ="
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "Faz 5 M3, prerequisites of the explicit formula (paper Lemma 5.8 = `lem:P3c`, Lemma 5.9 ="
+   },
+   {
+    "line": 4,
+    "col": 11,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "Items of `reviews/2026-11-27_critic_M1.md`:"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/Farey.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §4, Lemma 4.3 (`lem:P2`, \"Farey dissection\"), parts (1)–(3) and the gap statement"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5d",
+    "class": "m",
+    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §4, Lemma 4.3 (`lem:P2`, \"Farey dissection\"), parts (1)–(3) and the gap statement"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "state_file",
+    "match": "plan.md",
+    "class": "m",
+    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §4, Lemma 4.3 (`lem:P2`, \"Farey dissection\"), parts (1)–(3) and the gap statement"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/Faz14aAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean round 1.4a (definitions.md Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "round",
+    "match": "Lean round",
+    "class": "m",
+    "text": "Faz 5 Lean round 1.4a (definitions.md Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or"
+   },
+   {
+    "line": 2,
+    "col": 24,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "Faz 5 Lean round 1.4a (definitions.md Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or"
+   },
+   {
+    "line": 2,
+    "col": 39,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Faz 5 Lean round 1.4a (definitions.md Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_14a_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_14a_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/FourierBridge.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5e. Bridges between the three forms of `e(x) = exp(2πix)` used in the project (critic 20261129-1530 K2), and"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5e",
+    "class": "m",
+    "text": "Faz 5 M5e. Bridges between the three forms of `e(x) = exp(2πix)` used in the project (critic 20261129-1530 K2), and"
+   },
+   {
+    "line": 2,
+    "col": 87,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "Faz 5 M5e. Bridges between the three forms of `e(x) = exp(2πix)` used in the project (critic 20261129-1530 K2), and"
+   },
+   {
+    "line": 5,
+    "col": 65,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "**The forms of `e(·)`.** `eAdd x = exp(2πix)` (`Parseval.lean`, M1; real argument); `eM q b = exp(2πib/q)`"
+   },
+   {
+    "line": 6,
+    "col": 20,
+    "cat": "milestone",
+    "match": "M5c",
+    "class": "m",
+    "text": "(`GaussSums.lean`, M5c); the factor `cexp (2πi n α)` inside `fGen` (`ThetaBound.lean`, M5c); Mathlib's"
+   },
+   {
+    "line": 6,
+    "col": 88,
+    "cat": "milestone",
+    "match": "M5c",
+    "class": "m",
+    "text": "(`GaussSums.lean`, M5c); the factor `cexp (2πi n α)` inside `fGen` (`ThetaBound.lean`, M5c); Mathlib's"
+   },
+   {
+    "line": 10,
+    "col": 69,
+    "cat": "milestone",
+    "match": "M5d",
+    "class": "m",
+    "text": "**`f`, `𝔐`, `E`.** `continuous_fGen` (from `fGen_tendstoUniformly`, M5d: a uniform limit of continuous partial sums),"
+   },
+   {
+    "line": 13,
+    "col": 96,
+    "cat": "milestone",
+    "match": "M5c",
+    "class": "m",
+    "text": "(Haar probability measure). Nothing is redefined (`fGen`, `Farey.Mfun`, `Efun`, `EonT` are the M5c/M5d definitions)."
+   },
+   {
+    "line": 13,
+    "col": 100,
+    "cat": "milestone",
+    "match": "M5d",
+    "class": "m",
+    "text": "(Haar probability measure). Nothing is redefined (`fGen`, `Farey.Mfun`, `Efun`, `EonT` are the M5c/M5d definitions)."
+   },
+   {
+    "line": 32,
+    "col": 29,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "/-! ## The forms of `e(x)` (critic 1530 K2) -/"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/GammaDecay.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/GammaDecay.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/GammaDecay.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 75,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/GammaDecay.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 83,
+    "cat": "faz",
+    "match": "faz5_pilot",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/GammaDecay.lean`, results/faz5_pilot/20261127-142242)."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/GammaParts.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M1. Lemma G (paper Lemma 5.3, `lem:G`; notes `lemmas_4c_part1.md` Lemma G): the forms of"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "Faz 5 M1. Lemma G (paper Lemma 5.3, `lem:G`; notes `lemmas_4c_part1.md` Lemma G): the forms of"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/GaussOrth.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5d. Paper §5, Lemma 5.2(5) (`lem:P3b`(5)) and the remaining part of 5.2(4) (`inv_apply_neg_one`: χ̄(−1) = χ(−1)):"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5d",
+    "class": "m",
+    "text": "Faz 5 M5d. Paper §5, Lemma 5.2(5) (`lem:P3b`(5)) and the remaining part of 5.2(4) (`inv_apply_neg_one`: χ̄(−1) = χ(−1)):"
+   },
+   {
+    "line": 6,
+    "col": 69,
+    "cat": "milestone",
+    "match": "M5c",
+    "class": "m",
+    "text": "orthogonality step `∑_χ χ̄(m)τ(χ) = φ(q)e(m/q)` (`sum_inv_mul_tau`, M5c) for units `m`."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/GaussSums.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5c. Paper §5, Lemma 5.2 (`lem:P3b`, \"Imprimitive characters and Gauss sums\") and the character identity of"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5c",
+    "class": "m",
+    "text": "Faz 5 M5c. Paper §5, Lemma 5.2 (`lem:P3b`, \"Imprimitive characters and Gauss sums\") and the character identity of"
+   },
+   {
+    "line": 12,
+    "col": 91,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "* (4) `norm_tau_inv`: `|τ(χ̄)| = |τ(χ)|` for every χ (`isPrimitive_inv`, ZerosStrip.lean, M1: χ̄ primitive)."
+   },
+   {
+    "line": 18,
+    "col": 100,
+    "cat": "milestone",
+    "match": "M5d",
+    "class": "m",
+    "text": "* (5) `∑_χ |τ(χ)|² = φ(q)²`: not proved in this file; it is `sum_norm_tau_sq` in `GaussOrth.lean` (M5d)."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/GoodHeights.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M2. **Lemma H′ (good heights, Hadamard-free)** — paper Lemma 5.7 (`lem:Hprime`),"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "Faz 5 M2. **Lemma H′ (good heights, Hadamard-free)** — paper Lemma 5.7 (`lem:Hprime`),"
+   },
+   {
+    "line": 7,
+    "col": 81,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "  `|L(s,χ)| ≤ C_χ e^{π|t|/2} (1 + |s| + |1-s|)`. For `σ ≥ 1/2` this is (AS)(c) (M1 `AS_c`); for"
+   },
+   {
+    "line": 18,
+    "col": 20,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "* **Landau step**: M1 `landau_L_general` (paper Lemma B.4) with `r = 10`, `s₀ = 2 ± iT`, `R' = 11`."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/L11.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M3b. Paper Lemma 5.5 (`lem:L11`): for χ primitive of conductor `q ≥ 1` and every real `t`,"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "Faz 5 M3b. Paper Lemma 5.5 (`lem:L11`): for χ primitive of conductor `q ≥ 1` and every real `t`,"
+   },
+   {
+    "line": 134,
+    "col": 41,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "/-! ### Non-vanishing on `Re s = -1/2` (critic 1850 K1) -/"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/Landau.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Landau.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Landau.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 71,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Landau.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 79,
+    "cat": "faz",
+    "match": "faz5_pilot",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Landau.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 12,
+    "col": 3,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "  M1 (2026-11-27): `landau_L`, `landau_L_general` hold for `M ≥ 0` as in the notes and the paper"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/Laplace.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5e. Paper §4, Lemma 4.2 (`lem:P1b`, \"Laplace identities\"), with `Y(β) = ν − 2πiβ` = `Farey.Yb N β`"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5e",
+    "class": "m",
+    "text": "Faz 5 M5e. Paper §4, Lemma 4.2 (`lem:P1b`, \"Laplace identities\"), with `Y(β) = ν − 2πiβ` = `Farey.Yb N β`"
+   },
+   {
+    "line": 3,
+    "col": 2,
+    "cat": "milestone",
+    "match": "M5d",
+    "class": "m",
+    "text": "(M5d), `ν = 1/(λN)` = `LowOrder.nu N`, `e(x)` = `eAdd x`."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/LeftEdge.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`) part (3) and proof step \"Vertical edges\", left edge"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`) part (3) and proof step \"Vertical edges\", left edge"
+   },
+   {
+    "line": 5,
+    "col": 22,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "is not yet in Lean — M3b), the function `t ↦ F(-1/2+it)` is integrable and"
+   },
+   {
+    "line": 354,
+    "col": 69,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "P3d; in Lean `Goldbach.Analytic.Zchi_le_Zhat` with `Zchi0_eq_Zchi`, M4). -/"
+   },
+   {
+    "line": 360,
+    "col": 18,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "`ZeroSums.lean`, M4; the L11 bound is `Goldbach.Analytic.L11_statement_holds`, M3b.) -/"
+   },
+   {
+    "line": 360,
+    "col": 80,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "`ZeroSums.lean`, M4; the L11 bound is `Goldbach.Analytic.L11_statement_holds`, M3b.) -/"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/LeftEdgeExtra.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2)."
+   },
+   {
+    "line": 2,
+    "col": 8,
+    "cat": "round",
+    "match": "small Lean round",
+    "class": "m",
+    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2)."
+   },
+   {
+    "line": 2,
+    "col": 31,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2)."
+   },
+   {
+    "line": 2,
+    "col": 36,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2)."
+   },
+   {
+    "line": 2,
+    "col": 58,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2)."
+   },
+   {
+    "line": 25,
+    "col": 53,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "/-- **Lemma 5.9(2) (P3c*(2)), conditional on L11** (critic M3, T1): under GRH, (D1), (D2) and the"
+   },
+   {
+    "line": 25,
+    "col": 60,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "/-- **Lemma 5.9(2) (P3c*(2)), conditional on L11** (critic M3, T1): under GRH, (D1), (D2) and the"
+   },
+   {
+    "line": 80,
+    "col": 47,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "/-- **Lemma 5.8(3), finiteness of `𝒥_q(ϑ)`** (critic M3, T2): for every real `c` and `|ϑ| < π/2`,"
+   },
+   {
+    "line": 80,
+    "col": 54,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "/-- **Lemma 5.8(3), finiteness of `𝒥_q(ϑ)`** (critic M3, T2): for every real `c` and `|ϑ| < π/2`,"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/LemmaA9.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5b. Paper §7, Lemma 7.5 (`lem:A9`): for every integer `q ≥ 1`,"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5b",
+    "class": "m",
+    "text": "Faz 5 M5b. Paper §7, Lemma 7.5 (`lem:A9`): for every integer `q ≥ 1`,"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/LemmaEK.lean": [
+   {
+    "line": 5,
+    "col": 59,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "# Lemma E and Lemma K of the sharp zero-sum majorant A6♮ (Sürüm 1.3)"
+   },
+   {
+    "line": 9,
+    "col": 44,
+    "cat": "milestone",
+    "match": "M5",
+    "class": "m",
+    "text": "integration by parts) belongs to milestone M5. The constant certificate (`Cert/BoxLemmaU.lean`,"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/LemmaUAnalytic.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5a. Paper §7 Lemma 7.4 (`lem:U`, \"Uniform bound for the main term\"), analytic part: `Φ̄_N ≤ a₁ log N + a₀`,"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5a",
+    "class": "m",
+    "text": "Faz 5 M5a. Paper §7 Lemma 7.4 (`lem:U`, \"Uniform bound for the main term\"), analytic part: `Φ̄_N ≤ a₁ log N + a₀`,"
+   },
+   {
+    "line": 5,
+    "col": 90,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`a₀ = a₀' ≤ 3.26443` are the certificate's (`enc_a1Val`; `Cert.Sharp.enc_a0Val_I`, (i+); Sürüm 1.3 (replaced by (i+)):"
+   },
+   {
+    "line": 12,
+    "col": 63,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "(`Cert.Sharp.phi1`) and, since (i+), `φ₀'` (`Cert.Box.phi0I`; Sürüm 1.3: `φ₀♮`, `Cert.Box.phi0`). On the curve the (i+)"
+   },
+   {
+    "line": 15,
+    "col": 7,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "(i+) (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §2, §3, §9; faz5_iplus): `lemmaU_main` now uses the"
+   },
+   {
+    "line": 15,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "(i+) (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §2, §3, §9; faz5_iplus): `lemmaU_main` now uses the"
+   },
+   {
+    "line": 15,
+    "col": 81,
+    "cat": "faz",
+    "match": "faz5_iplus",
+    "class": "m",
+    "text": "(i+) (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §2, §3, §9; faz5_iplus): `lemmaU_main` now uses the"
+   },
+   {
+    "line": 19,
+    "col": 80,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "statement held for every `N ≥ 1`). The general splitting step `Zhat_le_split` (Sürüm 1.3) is kept."
+   },
+   {
+    "line": 326,
+    "col": 97,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "`Φ̄_N = sup_{𝓡̄_N} Ḡ_N ≤ a₁ log N + a₀'`. The hypothesis `N ≥ N_*` (Lemma S′) replaces `N ≥ 1` (critic A1). -/"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/LowOrder.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5b. Paper §7, Lemma 7.6 (`lem:Sigma`, \"Lower-order part\"): for `N ≥ N_*`,"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5b",
+    "class": "m",
+    "text": "Faz 5 M5b. Paper §7, Lemma 7.6 (`lem:Sigma`, \"Lower-order part\"): for `N ≥ N_*`,"
+   },
+   {
+    "line": 6,
+    "col": 16,
+    "cat": "orchestrator",
+    "match": "orchestrator",
+    "class": "m",
+    "text": "**Definitions (orchestrator decision Σ, plan.md 2026-11-29).** The paper's `N`-dependent quantities are formalised"
+   },
+   {
+    "line": 6,
+    "col": 41,
+    "cat": "state_file",
+    "match": "plan.md",
+    "class": "m",
+    "text": "**Definitions (orchestrator decision Σ, plan.md 2026-11-29).** The paper's `N`-dependent quantities are formalised"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/LowerBoundL.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/LowerBoundL.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/LowerBoundL.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 76,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/LowerBoundL.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 84,
+    "cat": "faz",
+    "match": "faz5_pilot",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/LowerBoundL.lean`, results/faz5_pilot/20261127-142242)."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M1Axioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M1: `#print axioms` for every theorem and lemma of the `Goldbach.Analytic` modules"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "Faz 5 M1: `#print axioms` for every theorem and lemma of the `Goldbach.Analytic` modules"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M2Axioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M2: `#print axioms` for every theorem and lemma of the M2 modules (ZeroSets, WindowCount,"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "Faz 5 M2: `#print axioms` for every theorem and lemma of the M2 modules (ZeroSets, WindowCount,"
+   },
+   {
+    "line": 2,
+    "col": 62,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "Faz 5 M2: `#print axioms` for every theorem and lemma of the M2 modules (ZeroSets, WindowCount,"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M3Axioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M3: `#print axioms` for every theorem/lemma of the M3 modules (each once)."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "Faz 5 M3: `#print axioms` for every theorem/lemma of the M3 modules (each once)."
+   },
+   {
+    "line": 2,
+    "col": 58,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "Faz 5 M3: `#print axioms` for every theorem/lemma of the M3 modules (each once)."
+   },
+   {
+    "line": 3,
+    "col": 27,
+    "cat": "faz",
+    "match": "faz5_M3_axioms_gen",
+    "class": "m",
+    "text": "Generated by code/scripts/faz5_M3_axioms_gen.py; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M3bAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M3b: `#print axioms` for every theorem/lemma/def of the M3b modules (each once), and the main-chain"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "Faz 5 M3b: `#print axioms` for every theorem/lemma/def of the M3b modules (each once), and the main-chain"
+   },
+   {
+    "line": 2,
+    "col": 63,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "Faz 5 M3b: `#print axioms` for every theorem/lemma/def of the M3b modules (each once), and the main-chain"
+   },
+   {
+    "line": 3,
+    "col": 40,
+    "cat": "faz",
+    "match": "faz5_M3b_axioms_gen",
+    "class": "m",
+    "text": "regressions. Generated by code/scripts/faz5_M3b_axioms_gen.py; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M3bExtra.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the"
+   },
+   {
+    "line": 2,
+    "col": 19,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the"
+   },
+   {
+    "line": 2,
+    "col": 27,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the"
+   },
+   {
+    "line": 2,
+    "col": 49,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the"
+   },
+   {
+    "line": 4,
+    "col": 92,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "(D1) (`q > 1`) and (D2) (`q = 1`). No GRH. (D1) is assumed in the form `Goldbach.D1_used` (definitions.md Sürüm 1.4,"
+   },
+   {
+    "line": 4,
+    "col": 107,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "(D1) (`q > 1`) and (D2) (`q = 1`). No GRH. (D1) is assumed in the form `Goldbach.D1_used` (definitions.md Sürüm 1.4,"
+   },
+   {
+    "line": 5,
+    "col": 1,
+    "cat": "round",
+    "match": "Lean round",
+    "class": "m",
+    "text": "Lean round 1.4a; before: `D1_BMOR`). The proof is the first component of `Zchi_le_of_count`, used in"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M4Axioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M4: `#print axioms` for every theorem/lemma/def of the M4 modules (each once), and the main-chain"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "Faz 5 M4: `#print axioms` for every theorem/lemma/def of the M4 modules (each once), and the main-chain"
+   },
+   {
+    "line": 2,
+    "col": 62,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "Faz 5 M4: `#print axioms` for every theorem/lemma/def of the M4 modules (each once), and the main-chain"
+   },
+   {
+    "line": 3,
+    "col": 40,
+    "cat": "faz",
+    "match": "faz5_M4_axioms_gen",
+    "class": "m",
+    "text": "regressions. Generated by code/scripts/faz5_M4_axioms_gen.py; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M5aAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M5a (results/faz5_M5a/20261129-120212/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M5a",
+    "class": "m",
+    "text": "Faz 5 Lean M5a (results/faz5_M5a/20261129-120212/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M5a (results/faz5_M5a/20261129-120212/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M5a",
+    "class": "m",
+    "text": "Faz 5 Lean M5a (results/faz5_M5a/20261129-120212/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 50,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M5a (results/faz5_M5a/20261129-120212/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M5a_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M5a_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M5bAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M5b (results/faz5_M5b/20261129-125056/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M5b",
+    "class": "m",
+    "text": "Faz 5 Lean M5b (results/faz5_M5b/20261129-125056/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M5b (results/faz5_M5b/20261129-125056/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M5b",
+    "class": "m",
+    "text": "Faz 5 Lean M5b (results/faz5_M5b/20261129-125056/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 50,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M5b (results/faz5_M5b/20261129-125056/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M5b_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M5b_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M5cAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M5c (results/faz5_M5c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M5c",
+    "class": "m",
+    "text": "Faz 5 Lean M5c (results/faz5_M5c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M5c (results/faz5_M5c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M5c",
+    "class": "m",
+    "text": "Faz 5 Lean M5c (results/faz5_M5c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 42,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M5c (results/faz5_M5c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M5c_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M5c_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M5dAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M5d (results/faz5_M5d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M5d",
+    "class": "m",
+    "text": "Faz 5 Lean M5d (results/faz5_M5d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M5d (results/faz5_M5d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M5d",
+    "class": "m",
+    "text": "Faz 5 Lean M5d (results/faz5_M5d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 42,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M5d (results/faz5_M5d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M5d_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M5d_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M5eAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M5e (results/faz5_M5e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M5e",
+    "class": "m",
+    "text": "Faz 5 Lean M5e (results/faz5_M5e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M5e (results/faz5_M5e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M5e",
+    "class": "m",
+    "text": "Faz 5 Lean M5e (results/faz5_M5e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 42,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M5e (results/faz5_M5e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M5e_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M5e_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M7aAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M7a (results/faz5_M7a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M7a",
+    "class": "m",
+    "text": "Faz 5 Lean M7a (results/faz5_M7a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M7a (results/faz5_M7a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M7a",
+    "class": "m",
+    "text": "Faz 5 Lean M7a (results/faz5_M7a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 42,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M7a (results/faz5_M7a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M7a_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M7a_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M7b2Axioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M7b2 (results/faz5_M7b2/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M7b2",
+    "class": "m",
+    "text": "Faz 5 Lean M7b2 (results/faz5_M7b2/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 18,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M7b2 (results/faz5_M7b2/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 26,
+    "cat": "faz",
+    "match": "faz5_M7b2",
+    "class": "m",
+    "text": "Faz 5 Lean M7b2 (results/faz5_M7b2/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 44,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M7b2 (results/faz5_M7b2/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M7b2_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M7b2_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M7b3Axioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M7b3 (results/faz5_M7b3/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M7b3",
+    "class": "m",
+    "text": "Faz 5 Lean M7b3 (results/faz5_M7b3/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 18,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M7b3 (results/faz5_M7b3/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 26,
+    "cat": "faz",
+    "match": "faz5_M7b3",
+    "class": "m",
+    "text": "Faz 5 Lean M7b3 (results/faz5_M7b3/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 44,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M7b3 (results/faz5_M7b3/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M7b3_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M7b3_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M7b4Axioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M7b4 (results/faz5_M7b4/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M7b4",
+    "class": "m",
+    "text": "Faz 5 Lean M7b4 (results/faz5_M7b4/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 18,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M7b4 (results/faz5_M7b4/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 26,
+    "cat": "faz",
+    "match": "faz5_M7b4",
+    "class": "m",
+    "text": "Faz 5 Lean M7b4 (results/faz5_M7b4/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 44,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M7b4 (results/faz5_M7b4/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M7b4_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M7b4_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M7bAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M7b (results/faz5_M7b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M7b",
+    "class": "m",
+    "text": "Faz 5 Lean M7b (results/faz5_M7b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M7b (results/faz5_M7b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M7b",
+    "class": "m",
+    "text": "Faz 5 Lean M7b (results/faz5_M7b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 42,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M7b (results/faz5_M7b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M7b_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M7b_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M7cAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M7c (results/faz5_M7c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M7c",
+    "class": "m",
+    "text": "Faz 5 Lean M7c (results/faz5_M7c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M7c (results/faz5_M7c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M7c",
+    "class": "m",
+    "text": "Faz 5 Lean M7c (results/faz5_M7c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 42,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M7c (results/faz5_M7c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M7c_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M7c_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M7dAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M7d (results/faz5_M7d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M7d",
+    "class": "m",
+    "text": "Faz 5 Lean M7d (results/faz5_M7d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M7d (results/faz5_M7d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M7d",
+    "class": "m",
+    "text": "Faz 5 Lean M7d (results/faz5_M7d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 42,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M7d (results/faz5_M7d/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M7d_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M7d_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/M7eAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M7e (results/faz5_M7e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M7e",
+    "class": "m",
+    "text": "Faz 5 Lean M7e (results/faz5_M7e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M7e (results/faz5_M7e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M7e",
+    "class": "m",
+    "text": "Faz 5 Lean M7e (results/faz5_M7e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 42,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M7e (results/faz5_M7e/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M7e_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M7e_axioms_gen.py). Generated; do not edit by hand. M7e: montage checks TYPECONST, PKCHECK,"
+   },
+   {
+    "line": 5,
+    "col": 76,
+    "cat": "milestone",
+    "match": "M7e",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M7e_axioms_gen.py). Generated; do not edit by hand. M7e: montage checks TYPECONST, PKCHECK,"
+   },
+   {
+    "line": 6,
+    "col": 7,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "HYPS (prereg (m))."
+   },
+   {
+    "line": 214,
+    "col": 5,
+    "cat": "milestone",
+    "match": "M7e",
+    "class": "m",
+    "text": "/-- M7e (m2): the closure contains the hypothesis of Proposition K̄* or one of the three Lemma `lem:sharpmaj` statements. -/"
+   },
+   {
+    "line": 220,
+    "col": 5,
+    "cat": "milestone",
+    "match": "M7e",
+    "class": "m",
+    "text": "/-- M7e (m3): unfold a head constant that is a definition (one step). -/"
+   },
+   {
+    "line": 228,
+    "col": 5,
+    "cat": "milestone",
+    "match": "M7e",
+    "class": "m",
+    "text": "/-- M7e (m3): head constants `Goldbach.*` of the binder types of a ∀-telescope. -/"
+   },
+   {
+    "line": 292,
+    "col": 6,
+    "cat": "milestone",
+    "match": "M7e",
+    "class": "m",
+    "text": "  -- M7e (prereg (m1)): the type is exactly the named constant"
+   },
+   {
+    "line": 292,
+    "col": 11,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "  -- M7e (prereg (m1)): the type is exactly the named constant"
+   },
+   {
+    "line": 297,
+    "col": 6,
+    "cat": "milestone",
+    "match": "M7e",
+    "class": "m",
+    "text": "  -- M7e (prereg (m2)): no PropKstar / Imaj / Jmaj / Bmaj in the transitive closure of the statement"
+   },
+   {
+    "line": 297,
+    "col": 11,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "  -- M7e (prereg (m2)): no PropKstar / Imaj / Jmaj / Bmaj in the transitive closure of the statement"
+   },
+   {
+    "line": 304,
+    "col": 6,
+    "cat": "milestone",
+    "match": "M7e",
+    "class": "m",
+    "text": "  -- M7e (prereg (m3)): the `Goldbach.*`-headed hypotheses of the statement (the named constant unfolded)"
+   },
+   {
+    "line": 304,
+    "col": 11,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "  -- M7e (prereg (m3)): the `Goldbach.*`-headed hypotheses of the statement (the named constant unfolded)"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/MajorArcs.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §4, Lemma 4.3(4) (`lem:P2`: the function `𝔐`), the first sentence of Lemma 4.1"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5d",
+    "class": "m",
+    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §4, Lemma 4.3(4) (`lem:P2`: the function `𝔐`), the first sentence of Lemma 4.1"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "state_file",
+    "match": "plan.md",
+    "class": "m",
+    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §4, Lemma 4.3(4) (`lem:P2`: the function `𝔐`), the first sentence of Lemma 4.1"
+   },
+   {
+    "line": 10,
+    "col": 71,
+    "cat": "milestone",
+    "match": "M5c",
+    "class": "m",
+    "text": "**`𝔐`.** `f = fGen` is the canonical definition of `ThetaBound.lean` (M5c) and is not redefined. `𝔐` is written as a"
+   },
+   {
+    "line": 254,
+    "col": 65,
+    "cat": "milestone",
+    "match": "M5c",
+    "class": "m",
+    "text": "/-- **`E := f − 𝔐` on `𝕋`** (paper §7, first line), `f = fGen` (M5c), `𝔐 = Farey.Mfun`. -/"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/Montage.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7e. Paper §8, Proposition `prop:Kstar` without hypothesis, and the main formal statements"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7e",
+    "class": "m",
+    "text": "Faz 5 M7e. Paper §8, Proposition `prop:Kstar` without hypothesis, and the main formal statements"
+   },
+   {
+    "line": 5,
+    "col": 89,
+    "cat": "milestone",
+    "match": "M7d",
+    "class": "m",
+    "text": "* `propKstar_analytic_holds : PropKstar_analytic` — Lemma `lem:sharpmaj`: `Imaj_holds` (M7d), `Jmaj_holds` (M7c),"
+   },
+   {
+    "line": 5,
+    "col": 109,
+    "cat": "milestone",
+    "match": "M7c",
+    "class": "m",
+    "text": "* `propKstar_analytic_holds : PropKstar_analytic` — Lemma `lem:sharpmaj`: `Imaj_holds` (M7d), `Jmaj_holds` (M7c),"
+   },
+   {
+    "line": 6,
+    "col": 17,
+    "cat": "milestone",
+    "match": "M7b4",
+    "class": "m",
+    "text": "  `Bmaj_holds` (M7b4), assembled by `propKstar_analytic_of_maj` (VarAssembly, with (X6) `propKstar_of_sharp`)."
+   },
+   {
+    "line": 9,
+    "col": 49,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`)."
+   },
+   {
+    "line": 9,
+    "col": 64,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`)."
+   },
+   {
+    "line": 9,
+    "col": 75,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`)."
+   },
+   {
+    "line": 9,
+    "col": 86,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`)."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/Parseval.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Parseval.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Parseval.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 73,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Parseval.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 81,
+    "cat": "faz",
+    "match": "faz5_pilot",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/Parseval.lean`, results/faz5_pilot/20261127-142242)."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ParsevalP1.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5e. Paper §4, Lemma 4.1 (`lem:P1`, \"Generating function\"), after its first sentence (M5d)."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5e",
+    "class": "m",
+    "text": "Faz 5 M5e. Paper §4, Lemma 4.1 (`lem:P1`, \"Generating function\"), after its first sentence (M5d)."
+   },
+   {
+    "line": 2,
+    "col": 93,
+    "cat": "milestone",
+    "match": "M5d",
+    "class": "m",
+    "text": "Faz 5 M5e. Paper §4, Lemma 4.1 (`lem:P1`, \"Generating function\"), after its first sentence (M5d)."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/RectResidue.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/RectResidue.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/RectResidue.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 76,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/RectResidue.lean`, results/faz5_pilot/20261127-142242)."
+   },
+   {
+    "line": 2,
+    "col": 84,
+    "cat": "faz",
+    "match": "faz5_pilot",
+    "class": "m",
+    "text": "Faz 5 M1 (library module; migrated from `Goldbach/Pilot/RectResidue.lean`, results/faz5_pilot/20261127-142242)."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ResiduePoles2.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M3 (prerequisite Ö1 of `reviews/2026-11-27_critic_M1.md`). Residue theorem on rectangles for"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "Faz 5 M3 (prerequisite Ö1 of `reviews/2026-11-27_critic_M1.md`). Residue theorem on rectangles for"
+   },
+   {
+    "line": 2,
+    "col": 31,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "Faz 5 M3 (prerequisite Ö1 of `reviews/2026-11-27_critic_M1.md`). Residue theorem on rectangles for"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/RightEdge.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`), proof step \"Starting integral\" (notes"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "Faz 5 M3. Paper Lemma 5.8 (`lem:P3c`), proof step \"Starting integral\" (notes"
+   },
+   {
+    "line": 5,
+    "col": 73,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "the integral converging absolutely. Inputs: Lemma G(4) (`cahen_mellin`, M1) with `W = nY`,"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/SmallAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 small Lean round (after M3 and const44 critics): `#print axioms` for every new or changed"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "round",
+    "match": "small Lean round",
+    "class": "m",
+    "text": "Faz 5 small Lean round (after M3 and const44 critics): `#print axioms` for every new or changed"
+   },
+   {
+    "line": 2,
+    "col": 31,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "Faz 5 small Lean round (after M3 and const44 critics): `#print axioms` for every new or changed"
+   },
+   {
+    "line": 4,
+    "col": 21,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Written by hand for results/faz5_small/ (list mirrored in the run's prereg.md)."
+   },
+   {
+    "line": 4,
+    "col": 29,
+    "cat": "faz",
+    "match": "faz5_small",
+    "class": "m",
+    "text": "Written by hand for results/faz5_small/ (list mirrored in the run's prereg.md)."
+   },
+   {
+    "line": 4,
+    "col": 69,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Written by hand for results/faz5_small/ (list mirrored in the run's prereg.md)."
+   },
+   {
+    "line": 10,
+    "col": 8,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "-- A1 (M3 T1): Lemma 5.9(2) conditional on L11, without `hleft`"
+   },
+   {
+    "line": 12,
+    "col": 8,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "-- A2 (M3 T2): integrability / nonnegativity / monotonicity of 𝒥_q"
+   },
+   {
+    "line": 22,
+    "col": 8,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "-- A3 (M3 K2): bridges Analytic ↔ Cert"
+   },
+   {
+    "line": 35,
+    "col": 21,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "-- A4 (const44 T4): Sürüm 1.1 lemmas renamed `_v11`"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ThetaBound.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5c. Paper §5, Lemma 5.1 (`lem:P3a`, \"Character decomposition\") and Lemma 5.2(1) (`lem:P3b`(1))."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5c",
+    "class": "m",
+    "text": "Faz 5 M5c. Paper §5, Lemma 5.1 (`lem:P3a`, \"Character decomposition\") and Lemma 5.2(1) (`lem:P3b`(1))."
+   },
+   {
+    "line": 5,
+    "col": 72,
+    "cat": "milestone",
+    "match": "M5b",
+    "class": "m",
+    "text": "`LowOrder.ell`, `c_Θ = Cert.cTheta`, `Θ^+_q` = `LowOrder.ThetaPlus` of M5b):"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/VarBridges.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7a. Paper §8 (`sec:variance`): bridges and the quantities of Lemmas `lem:P4a`, `lem:P4e`,"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7a",
+    "class": "m",
+    "text": "Faz 5 M7a. Paper §8 (`sec:variance`): bridges and the quantities of Lemmas `lem:P4a`, `lem:P4e`,"
+   },
+   {
+    "line": 5,
+    "col": 11,
+    "cat": "milestone",
+    "match": "M5d",
+    "class": "m",
+    "text": "Notation (M5d/M5e): `f = fGen N`, `𝔐 = Farey.Mfun N`, `E = Efun N = f − 𝔐`, `Y(β) = Farey.Yb N β`, `ν = nu N`,"
+   },
+   {
+    "line": 5,
+    "col": 15,
+    "cat": "milestone",
+    "match": "M5e",
+    "class": "m",
+    "text": "Notation (M5d/M5e): `f = fGen N`, `𝔐 = Farey.Mfun N`, `E = Efun N = f − 𝔐`, `Y(β) = Farey.Yb N β`, `ν = nu N`,"
+   },
+   {
+    "line": 9,
+    "col": 10,
+    "cat": "milestone",
+    "match": "M5e",
+    "class": "m",
+    "text": "Bridges (M5e critic (c), K3):"
+   },
+   {
+    "line": 9,
+    "col": 14,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "Bridges (M5e critic (c), K3):"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/VarImaj.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7d (Z4). Appendix A, Lemma `lem:sharpmaj`, second inequality: `I ≤ N L 𝔦^♯(N)` (`Imaj`)."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7d",
+    "class": "m",
+    "text": "Faz 5 M7d (Z4). Appendix A, Lemma `lem:sharpmaj`, second inequality: `I ≤ N L 𝔦^♯(N)` (`Imaj`)."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/VarP4a2.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7d (Z1). Paper §8, Lemma `lem:P4a`(2): `|𝒳| ≤ 𝒳_Z⁺ + 𝒳_h⁺ + 𝒳_Θ⁺`."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7d",
+    "class": "m",
+    "text": "Faz 5 M7d (Z1). Paper §8, Lemma `lem:P4a`(2): `|𝒳| ≤ 𝒳_Z⁺ + 𝒳_h⁺ + 𝒳_Θ⁺`."
+   },
+   {
+    "line": 10,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "with the true Euler products `c_{8b}`, `c_{1/2}` (M6a)."
+   },
+   {
+    "line": 13,
+    "col": 75,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "character `(1 : DirichletCharacter ℂ q).primitiveCharacter` (conductor 1; critic 1730 (f)9: the type difference is"
+   },
+   {
+    "line": 17,
+    "col": 63,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "`s = 3/2` applied to the continuous pointwise A6(a) majorant (critic 1730 (d)); `∫₀^V(1+u²)^{−3/4} ≤ 3`,"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/VarP4a3.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7d (Z3). Paper §8, Lemma `lem:P4a`(3): for `N ≥ N_*` and `0 < t₀ ≤ 1`,"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7d",
+    "class": "m",
+    "text": "Faz 5 M7d (Z3). Paper §8, Lemma `lem:P4a`(3): for `N ≥ N_*` and `0 < t₀ ≤ 1`,"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/VarP4a45.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7d (Z2). Paper §8, Lemma `lem:P4a`(4) and (5), with (3) as the named hypothesis `A1bound`"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7d",
+    "class": "m",
+    "text": "Faz 5 M7d (Z2). Paper §8, Lemma `lem:P4a`(4) and (5), with (3) as the named hypothesis `A1bound`"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/VarP4b.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7b. Paper §8, Lemma `lem:P4b` (\"Main term\"), parts (1) and (2)."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7b",
+    "class": "m",
+    "text": "Faz 5 M7b. Paper §8, Lemma `lem:P4b` (\"Main term\"), parts (1) and (2)."
+   },
+   {
+    "line": 5,
+    "col": 2,
+    "cat": "milestone",
+    "match": "M6b",
+    "class": "m",
+    "text": "(M6b), `T_q(n) = Tq N q n`."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/VarP4b4.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7b4. Paper §8, Lemma `lem:P4b`(4) and the fourth inequality of Lemma `lem:sharpmaj`, `Bmaj`."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7b4",
+    "class": "m",
+    "text": "Faz 5 M7b4. Paper §8, Lemma `lem:P4b`(4) and the fourth inequality of Lemma `lem:sharpmaj`, `Bmaj`."
+   },
+   {
+    "line": 4,
+    "col": 77,
+    "cat": "faz",
+    "match": "faz5_M8pre",
+    "class": "m",
+    "text": "* `norm_Tcal_le_cert_nohyp`: kept name for `norm_Tcal_le_cert`, which since faz5_M8pre has no hypothesis"
+   },
+   {
+    "line": 32,
+    "col": 1,
+    "cat": "faz",
+    "match": "faz5_M8pre",
+    "class": "m",
+    "text": "faz5_M8pre `norm_Tcal_le_cert` itself has no `ϖ ≥ 0` hypothesis (`varpi_nonneg` is in `VarP4bTcal.lean`). -/"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/VarP4bArith.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7b2. Paper §8, Lemma `lem:P4b`(3), first inequality: `|𝔗_Q(n)| ≤ (2c_T/Q) ϱ(n)`."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7b2",
+    "class": "m",
+    "text": "Faz 5 M7b2. Paper §8, Lemma `lem:P4b`(3), first inequality: `|𝔗_Q(n)| ≤ (2c_T/Q) ϱ(n)`."
+   },
+   {
+    "line": 230,
+    "col": 44,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "`c_T ≤ Cert.cTP 10000` (Lemma `lem:A4`(e), M6a). -/"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/VarP4bTcal.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7b3. Paper §8, Lemma `lem:P4b`(3), second inequality: `|𝒯(n)| ≤ (c_T Q/π²) ϱ(n) ϖ(n)`,"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7b3",
+    "class": "m",
+    "text": "Faz 5 M7b3. Paper §8, Lemma `lem:P4b`(3), second inequality: `|𝒯(n)| ≤ (c_T Q/π²) ϱ(n) ϖ(n)`,"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/VarP4c.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7a. Paper §8: Lemma `lem:P4a`(1), first formula, and Lemma `lem:P4c` (\"Variance\")."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7a",
+    "class": "m",
+    "text": "Faz 5 M7a. Paper §8: Lemma `lem:P4a`(1), first formula, and Lemma `lem:P4c` (\"Variance\")."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/VarP4e.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7c (Y1, Y2). Paper §8, Lemma `lem:P4e` (1) and (2)."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7c",
+    "class": "m",
+    "text": "Faz 5 M7c (Y1, Y2). Paper §8, Lemma `lem:P4e` (1) and (2)."
+   },
+   {
+    "line": 4,
+    "col": 45,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "* `uOf_eq_div_nu`: `u = 2πλN|β| = 2π|β|/ν` (critic 1730 (d), (f)6, K1: the identity used by `lemmaA3`)."
+   },
+   {
+    "line": 6,
+    "col": 85,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "  quotient (`P2_5_weight_sq` with `G = |E|²` and the coercion bridge `ratCast_div`, critic (f)1)."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/VarP4e3.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M7c (Y3, Y4). Paper §8, Lemma `lem:P4e`(3) and the third inequality of Lemma `lem:sharpmaj`,"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7c",
+    "class": "m",
+    "text": "Faz 5 M7c (Y3, Y4). Paper §8, Lemma `lem:P4e`(3) and the third inequality of Lemma `lem:sharpmaj`,"
+   },
+   {
+    "line": 7,
+    "col": 84,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "  (`J_H⁺ = (λN/2) c_{8b}(1+log Q) 𝔥_Q(N)²`), with the true Euler product `c_{8b}` (M6a `c8b`), `c_A = cAf n₀^{D1}`,"
+   },
+   {
+    "line": 11,
+    "col": 39,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "  continuous `Ψ = (A6(c) majorant)²` (critic 1730 (d): A3 is applied to the pointwise A6 majorant, not to `Z⁺`);"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/WindowCount.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M2. **Lemma W (W3)** — paper Lemma 5.6 (`lem:W`, \"Window counts\"), s5_explicit.tex; notes"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "Faz 5 M2. **Lemma W (W3)** — paper Lemma 5.6 (`lem:W`, \"Window counts\"), s5_explicit.tex; notes"
+   },
+   {
+    "line": 3,
+    "col": 89,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "`code/notes/lemmas_4c_part3.md` §11 (Lemma W). Hypotheses: only `D1_used` (for `q > 1`; definitions.md"
+   },
+   {
+    "line": 4,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.4, implied by `D1_BMOR` via `Goldbach.D1_BMOR_imp_D1_used`) and `D2_BW` (for `q = 1`); GRH is not used."
+   },
+   {
+    "line": 253,
+    "col": 56,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "terms `−χ(−1)/4` no longer cancel and `+1/2` appears (`reviews/20261127-2320-critic.md` (b)). -/"
+   },
+   {
+    "line": 253,
+    "col": 78,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "terms `−χ(−1)/4` no longer cancel and `+1/2` appears (`reviews/20261127-2320-critic.md` (b)). -/"
+   },
+   {
+    "line": 277,
+    "col": 35,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- (D1) in real form (`D1_used`, definitions.md Sürüm 1.4): for `ℓ > 1.567`,"
+   },
+   {
+    "line": 277,
+    "col": 50,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- (D1) in real form (`D1_used`, definitions.md Sürüm 1.4): for `ℓ > 1.567`,"
+   },
+   {
+    "line": 278,
+    "col": 71,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`M_q(T) − 1/4 − 𝓔(ℓ) ≤ N(T,χ) ≤ max(0, M_q(T) + 1/4 + 𝓔(ℓ))`. (Before Sürüm 1.4 this lemma stated"
+   },
+   {
+    "line": 279,
+    "col": 51,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "`|N − (M_q − Re χ(−1)/4)| ≤ 𝓔(ℓ)` from `D1_BMOR`; geçersiz.) -/"
+   },
+   {
+    "line": 492,
+    "col": 91,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- **Lemma W (W3)** — paper Lemma 5.6 (W3), `lem:W`: assume (D1) (in the form `D1_used`, definitions.md"
+   },
+   {
+    "line": 493,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.4) and (D2)"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ZeroMajorants.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M4 (part 1). Paper §2 (`sec:zerocount`, the majorants `N⁺_q`, `N⁺_ζ`), Lemma 6.2(4)–(5) first sentences"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "Faz 5 M4 (part 1). Paper §2 (`sec:zerocount`, the majorants `N⁺_q`, `N⁺_ζ`), Lemma 6.2(4)–(5) first sentences"
+   },
+   {
+    "line": 8,
+    "col": 67,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "* `zeroCountL_le_NplusD1` : (D1) (in the form `Goldbach.D1_used`, definitions.md Sürüm 1.4; only its upper half"
+   },
+   {
+    "line": 8,
+    "col": 82,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "* `zeroCountL_le_NplusD1` : (D1) (in the form `Goldbach.D1_used`, definitions.md Sürüm 1.4; only its upper half"
+   },
+   {
+    "line": 13,
+    "col": 99,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "* `NplusD1_mono_q` : `q ↦ N⁺_q(t)` is nondecreasing on `[3,∞)` (as in the paper), every real `t` (Sürüm 1.4:"
+   },
+   {
+    "line": 72,
+    "col": 37,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- The branch `t ≥ 5/7` of `N⁺_q` (Sürüm 1.4: `max(0, 𝒫_q(T))`, the upper half of `D1_used`). -/"
+   },
+   {
+    "line": 150,
+    "col": 75,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- The branch of `N⁺_q` at `s ≥ 5/7` is nondecreasing in `q` on `[3,∞)` (Sürüm 1.4: `max(0, 𝒫_q(s))`;"
+   },
+   {
+    "line": 158,
+    "col": 8,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "paper; Sürüm 1.4 restricted the former `(0, ∞)` to `q₁ ≥ 3`). -/"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ZeroMajorantsA6.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5a. Paper §6 Lemma 6.5 (`lem:A6`, \"Majorants of zero sums\") (a), (b), (d), and the zero-sum bound used at"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5a",
+    "class": "m",
+    "text": "Faz 5 M5a. Paper §6 Lemma 6.5 (`lem:A6`, \"Majorants of zero sums\") (a), (b), (d), and the zero-sum bound used at"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ZeroSets.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M2. Finiteness of the zero sets of `Goldbach.Hypotheses` and the window-count lemma's"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "Faz 5 M2. Finiteness of the zero sets of `Goldbach.Hypotheses` and the window-count lemma's"
+   },
+   {
+    "line": 18,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "  `ζ(σ) = σ/(σ-1) - σ ∫_1^∞ {x} x^{-σ-1} dx < 0` (M1 `AS_b`, i.e. paper Lemma B.1(b))."
+   },
+   {
+    "line": 228,
+    "col": 23,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "(paper proof of (W2); M1 `AS_b` = paper Lemma B.1(b)). -/"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ZeroSums.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M4 (part 2). Paper §6 (`sec:zeros`): the weights `w_θ`, `W_ϑ`, the majorants `Z⁺_q`, `Z⁺_ζ`, `Ẑ_q`, Lemma 6.1"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "Faz 5 M4 (part 2). Paper §6 (`sec:zeros`): the weights `w_θ`, `W_ϑ`, the majorants `Z⁺_q`, `Z⁺_ζ`, `Ẑ_q`, Lemma 6.1"
+   },
+   {
+    "line": 15,
+    "col": 93,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "`ℛ₁ = Cert.Sharp.R1 Cert.Estar.Ifin` (`norm_R0_one_le_R1`), conditional on `L11_statement` (M3b)."
+   },
+   {
+    "line": 315,
+    "col": 76,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "/-- At `Y = 1`, under GRH: `Z_χ(0)` of Lemma 5.9 (`Zchi0 = ∑_ρ m_ρ|Γ(ρ)|`, M3) is `Z_χ(0)` of Lemma 6.2. -/"
+   },
+   {
+    "line": 544,
+    "col": 18,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "`L11_statement` (M3b); with the certificate's `𝖿₁ = Sharp.f1` and `c_{L11} = Sharp.cL11`. -/"
+   },
+   {
+    "line": 613,
+    "col": 33,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "conditional on `L11_statement` (M3b). -/"
+   },
+   {
+    "line": 637,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M3b",
+    "class": "m",
+    "text": "𝖿₁ + 𝗓₀ + 𝒥₁(0)`, conditional on `L11_statement` (M3b). -/"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ZeroSumsConj.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M5c. Paper §6, Lemma 6.2 (`lem:P3d`) (2) for general `q*` and (6)."
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M5c",
+    "class": "m",
+    "text": "Faz 5 M5c. Paper §6, Lemma 6.2 (`lem:P3d`) (2) for general `q*` and (6)."
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ZerosStrip.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 M1. Lemma Z of the paper (Lemma 5.4, `lem:Z`, \"Poles in the strip\"); notes"
+   },
+   {
+    "line": 2,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "Faz 5 M1. Lemma Z of the paper (Lemma 5.4, `lem:Z`, \"Poles in the strip\"); notes"
+   }
+  ],
+  "code/lean/Goldbach/Analytic/ZetaConj.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
+   },
+   {
+    "line": 2,
+    "col": 8,
+    "cat": "round",
+    "match": "Lean round",
+    "class": "m",
+    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
+   },
+   {
+    "line": 2,
+    "col": 33,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
+   },
+   {
+    "line": 2,
+    "col": 55,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
+   },
+   {
+    "line": 5,
+    "col": 96,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "`ρ ↦ ρ̄` is `Goldbach.Analytic.analyticOrderNatAt_riemannZeta_conj` (`Analytic/ZeroSets.lean`, M2, used there for"
+   },
+   {
+    "line": 32,
+    "col": 54,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "/-- **`a_𝟏(θ) = Z_𝟏(θ)`** (Lemma 6.2(2) for `q = 1`; critic 2320 T3): for the character mod 1 and every real"
+   }
+  ],
+  "code/lean/Goldbach/AxiomsFaz5.lean": [
+   {
+    "line": 39,
+    "col": 4,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "-- Sürüm 1.1 (C_A = 513/100)"
+   }
+  ],
+  "code/lean/Goldbach/Basic.lean": [
+   {
+    "line": 7,
+    "col": 6,
+    "cat": "state_path",
+    "match": "state/",
+    "class": "m",
+    "text": "See `state/definitions.md` (Version 0.1, G4; Version 0.4)."
+   },
+   {
+    "line": 7,
+    "col": 12,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "See `state/definitions.md` (Version 0.1, G4; Version 0.4)."
+   },
+   {
+    "line": 47,
+    "col": 91,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "**Superseded by `TheoremA_final`** (`Goldbach/TheoremA.lean`), which fixes `C = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz): `513/100`),"
+   },
+   {
+    "line": 47,
+    "col": 102,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "**Superseded by `TheoremA_final`** (`Goldbach/TheoremA.lean`), which fixes `C = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz): `513/100`),"
+   },
+   {
+    "line": 47,
+    "col": 113,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "**Superseded by `TheoremA_final`** (`Goldbach/TheoremA.lean`), which fixes `C = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz): `513/100`),"
+   },
+   {
+    "line": 47,
+    "col": 132,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "**Superseded by `TheoremA_final`** (`Goldbach/TheoremA.lean`), which fixes `C = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz): `513/100`),"
+   },
+   {
+    "line": 47,
+    "col": 143,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "**Superseded by `TheoremA_final`** (`Goldbach/TheoremA.lean`), which fixes `C = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz): `513/100`),"
+   },
+   {
+    "line": 48,
+    "col": 103,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "`k = 3`, `X₀ = 4·10^18` and adds the named hypotheses `D1_BMOR`, `D2_BW` (main formal statement since definitions.md"
+   },
+   {
+    "line": 49,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.4a: `TheoremA_used`, with `D1_used`, `D2_BW`); kept only for the"
+   }
+  ],
+  "code/lean/Goldbach/Cert/BoxAxioms.lean": [
+   {
+    "line": 10,
+    "col": 46,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "`propext`, `Classical.choice`, `Quot.sound` (definitions.md, iddia kuralı 1)."
+   }
+  ],
+  "code/lean/Goldbach/Cert/BoxEstar.lean": [
+   {
+    "line": 166,
+    "col": 48,
+    "cat": "milestone",
+    "match": "M5",
+    "class": "m",
+    "text": "/-- Monomial 2 of `s`: `a = 1 / 2`, forms [B1, M5]. -/"
+   },
+   {
+    "line": 184,
+    "col": 44,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "/-- Monomial 4 of `s`: `a = 1`, forms [B1, M2, M3]. -/"
+   },
+   {
+    "line": 184,
+    "col": 48,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "/-- Monomial 4 of `s`: `a = 1`, forms [B1, M2, M3]. -/"
+   },
+   {
+    "line": 202,
+    "col": 44,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "/-- Monomial 6 of `s`: `a = 1`, forms [B1, M4]. -/"
+   },
+   {
+    "line": 229,
+    "col": 48,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "/-- Monomial 9 of `s`: `a = 1 / 4`, forms [B1, M1]. -/"
+   },
+   {
+    "line": 255,
+    "col": 49,
+    "cat": "milestone",
+    "match": "M6",
+    "class": "m",
+    "text": "/-- Monomial 12 of `i`: `a = 1 / 2`, forms [B1, M6]. -/"
+   },
+   {
+    "line": 264,
+    "col": 45,
+    "cat": "milestone",
+    "match": "M7",
+    "class": "m",
+    "text": "/-- Monomial 13 of `i`: `a = 1`, forms [B1, M7]. -/"
+   },
+   {
+    "line": 291,
+    "col": 49,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 16 of `i`: `a = 1 / 2`, forms [B1, M8]. -/"
+   },
+   {
+    "line": 309,
+    "col": 57,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 18 of `i`: `a = 1`, forms [B1, B3, B4, B7, M8]. -/"
+   },
+   {
+    "line": 318,
+    "col": 49,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 19 of `i`: `a = 1`, forms [B1, B7, M8, M10]. -/"
+   },
+   {
+    "line": 327,
+    "col": 53,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 20 of `i`: `a = 5 / 4`, forms [B1, B7, M8, M11]. -/"
+   },
+   {
+    "line": 336,
+    "col": 57,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 21 of `i`: `a = 5 / 4`, forms [B1, B7, B9, M8]. -/"
+   },
+   {
+    "line": 354,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 23 of `JZn`: `a = 1 / 2`, forms [B1, M8, M13]. -/"
+   },
+   {
+    "line": 363,
+    "col": 55,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 24 of `JZn`: `a = 1 / 2`, forms [B1, B7, M8, M13, M14]. -/"
+   },
+   {
+    "line": 372,
+    "col": 55,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 25 of `JZn`: `a = 1 / 2`, forms [B1, B7, M8, M14]. -/"
+   },
+   {
+    "line": 381,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 26 of `JHn`: `a = 3 / 2`, forms [B1, M8, M15]. -/"
+   },
+   {
+    "line": 390,
+    "col": 59,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 27 of `JHn`: `a = 3 / 2`, forms [B1, B3, B4, M8, M15]. -/"
+   },
+   {
+    "line": 399,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "/-- Monomial 28 of `JHn`: `a = 7 / 4`, forms [B1, M2, M8, M15, M16]. -/"
+   },
+   {
+    "line": 399,
+    "col": 55,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 28 of `JHn`: `a = 7 / 4`, forms [B1, M2, M8, M15, M16]. -/"
+   },
+   {
+    "line": 408,
+    "col": 55,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 29 of `JHn`: `a = 7 / 4`, forms [B1, B9, M8, M15]. -/"
+   },
+   {
+    "line": 417,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 30 of `JHn`: `a = 7 / 4`, forms [B1, M8, M15, M17]. -/"
+   },
+   {
+    "line": 426,
+    "col": 59,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 31 of `JHn`: `a = 3 / 2`, forms [B1, B3, B4, M8]. -/"
+   },
+   {
+    "line": 435,
+    "col": 59,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "/-- Monomial 32 of `JHn`: `a = 7 / 4`, forms [B1, B3, B4, M2, M8, M16]. -/"
+   },
+   {
+    "line": 435,
+    "col": 63,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 32 of `JHn`: `a = 7 / 4`, forms [B1, B3, B4, M2, M8, M16]. -/"
+   },
+   {
+    "line": 444,
+    "col": 63,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 33 of `JHn`: `a = 7 / 4`, forms [B1, B3, B4, B9, M8]. -/"
+   },
+   {
+    "line": 453,
+    "col": 59,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 34 of `JHn`: `a = 7 / 4`, forms [B1, B3, B4, M8, M17]. -/"
+   },
+   {
+    "line": 462,
+    "col": 47,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "/-- Monomial 35 of `JHn`: `a = 2`, forms [B1, M2, M8, M16]. -/"
+   },
+   {
+    "line": 462,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 35 of `JHn`: `a = 2`, forms [B1, M2, M8, M16]. -/"
+   },
+   {
+    "line": 471,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "/-- Monomial 36 of `JHn`: `a = 2`, forms [B1, B9, M2, M8, M16]. -/"
+   },
+   {
+    "line": 471,
+    "col": 55,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 36 of `JHn`: `a = 2`, forms [B1, B9, M2, M8, M16]. -/"
+   },
+   {
+    "line": 480,
+    "col": 47,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "/-- Monomial 37 of `JHn`: `a = 2`, forms [B1, M2, M8, M16, M17]. -/"
+   },
+   {
+    "line": 480,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 37 of `JHn`: `a = 2`, forms [B1, M2, M8, M16, M17]. -/"
+   },
+   {
+    "line": 489,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 38 of `JHn`: `a = 2`, forms [B1, B9, M8]. -/"
+   },
+   {
+    "line": 498,
+    "col": 51,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 39 of `JHn`: `a = 2`, forms [B1, B9, M8, M17]. -/"
+   },
+   {
+    "line": 507,
+    "col": 47,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-- Monomial 40 of `JHn`: `a = 2`, forms [B1, M8, M17]. -/"
+   }
+  ],
+  "code/lean/Goldbach/Cert/BoxLemmaU.lean": [
+   {
+    "line": 5,
+    "col": 53,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "# Certificate N26♮: the constant `a₀♮` of Lemma U♮ (Sürüm 1.3)"
+   },
+   {
+    "line": 19,
+    "col": 77,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "The names `phi0`, `curve0`, `a0_segment_le`, `a0_curve_le` are those of the Sürüm 1.1 file (Lemma U (Rev. 1));"
+   },
+   {
+    "line": 20,
+    "col": 34,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "their content is now the ♮ form. Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `φ₀` of `lemmas_4c_part3.md`"
+   },
+   {
+    "line": 20,
+    "col": 45,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "their content is now the ♮ form. Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `φ₀` of `lemmas_4c_part3.md`"
+   },
+   {
+    "line": 20,
+    "col": 55,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "their content is now the ♮ form. Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `φ₀` of `lemmas_4c_part3.md`"
+   },
+   {
+    "line": 21,
+    "col": 38,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "§5R, `A0 = 102757/10000` (archived; `results/faz5_step2b/20261127-001110`)."
+   },
+   {
+    "line": 21,
+    "col": 46,
+    "cat": "faz",
+    "match": "faz5_step2b",
+    "class": "m",
+    "text": "§5R, `A0 = 102757/10000` (archived; `results/faz5_step2b/20261127-001110`)."
+   },
+   {
+    "line": 796,
+    "col": 36,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-! ## (i+) Lemma 7.4 — new proof (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §3, §5, §9)"
+   },
+   {
+    "line": 796,
+    "col": 51,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-! ## (i+) Lemma 7.4 — new proof (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §3, §5, §9)"
+   },
+   {
+    "line": 799,
+    "col": 21,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "this section is the Sürüm 1.3 file, unchanged. With `ℓ(t) = max(L_*/2, −log(tκ))` (Lemma S′, `N ≥ N_*`):"
+   }
+  ],
+  "code/lean/Goldbach/Cert/BoxN0.lean": [
+   {
+    "line": 13,
+    "col": 4,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  (Sürüm 1.4: for the majorant `max(0, 𝒫_q(max(t, 5/7)))` without the `ℓ ≤ 1.567 ⇒ 0` branch; same constant,"
+   },
+   {
+    "line": 14,
+    "col": 4,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "  `results/D1_weaken_impact/20261127-231447/metrics.json → variants.V1.n0D1_interval`)"
+   },
+   {
+    "line": 15,
+    "col": 32,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "  (= `0.744906`, the 4d value `results/4d_C/20261126-221304/metrics.json → n0.n0_D1_used`);"
+   },
+   {
+    "line": 52,
+    "col": 48,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- D1's majorant `N^{+,+1}_q(t)` (part 1 P3d; definitions.md Sürüm 1.4, `Goldbach.D1_used`): for `t ≥ 5/7` it is"
+   },
+   {
+    "line": 52,
+    "col": 63,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- D1's majorant `N^{+,+1}_q(t)` (part 1 P3d; definitions.md Sürüm 1.4, `Goldbach.D1_used`): for `t ≥ 5/7` it is"
+   },
+   {
+    "line": 53,
+    "col": 67,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`max(0, 𝒫_q(t))`; for `0 ≤ t < 5/7` it equals its value at `5/7`. Sürüm 1.4 removed the branch \"`0` if"
+   },
+   {
+    "line": 141,
+    "col": 85,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "`PD1_five_sevenths_le`, `PD1_ge_le`, which was used there only through `1 + ℓ > 0` (definitions.md Sürüm 1.4). -/"
+   },
+   {
+    "line": 141,
+    "col": 100,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`PD1_five_sevenths_le`, `PD1_ge_le`, which was used there only through `1 + ℓ > 0` (definitions.md Sürüm 1.4). -/"
+   },
+   {
+    "line": 150,
+    "col": 80,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- The plateau `0 ≤ t < 5/7`: `𝒫_q(5/7) ≤ n₀^{D1} log(qe)` for every `q ≥ 3` (Sürüm 1.4: no condition on"
+   },
+   {
+    "line": 188,
+    "col": 84,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- The range `t ≥ 5/7`: `𝒫_q(t) ≤ (t/π + n₀^{D1}) log(q(t+e))` for every `q ≥ 3` (Sürüm 1.4: no condition on"
+   }
+  ],
+  "code/lean/Goldbach/Cert/Close2c.lean": [
+   {
+    "line": 18,
+    "col": 99,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "* the boxed constant: `C ≤ C_A = 311/100` (`Sharp.C_le_C_A`, via the (i+) bound `Sharp.C_le_C_I`; definitions.md Sürüm 1.5;"
+   },
+   {
+    "line": 18,
+    "col": 114,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "* the boxed constant: `C ≤ C_A = 311/100` (`Sharp.C_le_C_A`, via the (i+) bound `Sharp.C_le_C_I`; definitions.md Sürüm 1.5;"
+   },
+   {
+    "line": 19,
+    "col": 3,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`)."
+   },
+   {
+    "line": 19,
+    "col": 14,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "  Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`)."
+   },
+   {
+    "line": 19,
+    "col": 24,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`)."
+   },
+   {
+    "line": 19,
+    "col": 44,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`)."
+   },
+   {
+    "line": 19,
+    "col": 55,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "  Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`)."
+   },
+   {
+    "line": 19,
+    "col": 65,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`)."
+   },
+   {
+    "line": 66,
+    "col": 31,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "constant `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`). The theorem itself has no hypothesis. Not included here: (C5) ="
+   },
+   {
+    "line": 66,
+    "col": 42,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "constant `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`). The theorem itself has no hypothesis. Not included here: (C5) ="
+   },
+   {
+    "line": 66,
+    "col": 53,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "constant `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`). The theorem itself has no hypothesis. Not included here: (C5) ="
+   },
+   {
+    "line": 70,
+    "col": 20,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "elsewhere in Lean, M6a): the `P = 10^4` majorant inequalities for `c_{8b}, c_{1/2}, c_T, c_g` (Lemma `lem:A4`(e);"
+   }
+  ],
+  "code/lean/Goldbach/Cert/Close2cBasic.lean": [
+   {
+    "line": 7,
+    "col": 2,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "`reviews/2026-11-27_critic_faz5_step2b.md` items Ö-2, K-1 (first half), K-2:"
+   },
+   {
+    "line": 13,
+    "col": 9,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "  (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,"
+   },
+   {
+    "line": 13,
+    "col": 24,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,"
+   },
+   {
+    "line": 13,
+    "col": 40,
+    "cat": "faz",
+    "match": "faz5_iplus",
+    "class": "m",
+    "text": "  (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,"
+   },
+   {
+    "line": 16,
+    "col": 3,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  Sürüm 1.3 (replaced by (i+)): `a₀ = a₀♮` of Lemma U♮ (`code/notes/lemmas_4c_part4.md` §4; `Box.phi0` = `φ₀♮`,"
+   },
+   {
+    "line": 18,
+    "col": 3,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R, `κ = 937/2000`, `a₀ ≤ 102757/10000`;"
+   },
+   {
+    "line": 18,
+    "col": 14,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "  Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R, `κ = 937/2000`, `a₀ ≤ 102757/10000`;"
+   },
+   {
+    "line": 18,
+    "col": 24,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R, `κ = 937/2000`, `a₀ ≤ 102757/10000`;"
+   },
+   {
+    "line": 106,
+    "col": 7,
+    "cat": "faz",
+    "match": "faz5_iplus",
+    "class": "m",
+    "text": "(i+) (faz5_iplus): `a0Val = a₀'`, so `φ₀ = φ₀'` (`Box.phi0I`) and the curve entry is `max(E_lo, E_hi, c_d)`"
+   },
+   {
+    "line": 107,
+    "col": 17,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "(`Box.curveI`). Sürüm 1.3 (replaced by (i+)): `a₀♮` of Lemma U♮ (`lemmas_4c_part4.md` §4; `φ₀ = φ₀♮`, curve entry"
+   },
+   {
+    "line": 108,
+    "col": 23,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`(1+c̄²)^{−1/4}(…)`). Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R. The proof is the same in all versions. -/"
+   },
+   {
+    "line": 108,
+    "col": 34,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "`(1+c̄²)^{−1/4}(…)`). Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R. The proof is the same in all versions. -/"
+   },
+   {
+    "line": 108,
+    "col": 44,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`(1+c̄²)^{−1/4}(…)`). Sürüm 1.1 (geçersiz, Sürüm 1.3): Lemma U (Rev. 1), §5R. The proof is the same in all versions. -/"
+   },
+   {
+    "line": 119,
+    "col": 42,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **K-2.** `a₀♮ ≤ A0 = 186/25 = 7.44` (Sürüm 1.3). Sürüm 1.1 (geçersiz, Sürüm 1.3): `a₀ ≤ 102757/10000`. -/"
+   },
+   {
+    "line": 119,
+    "col": 54,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **K-2.** `a₀♮ ≤ A0 = 186/25 = 7.44` (Sürüm 1.3). Sürüm 1.1 (geçersiz, Sürüm 1.3): `a₀ ≤ 102757/10000`. -/"
+   },
+   {
+    "line": 119,
+    "col": 65,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-- **K-2.** `a₀♮ ≤ A0 = 186/25 = 7.44` (Sürüm 1.3). Sürüm 1.1 (geçersiz, Sürüm 1.3): `a₀ ≤ 102757/10000`. -/"
+   },
+   {
+    "line": 119,
+    "col": 75,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **K-2.** `a₀♮ ≤ A0 = 186/25 = 7.44` (Sürüm 1.3). Sürüm 1.1 (geçersiz, Sürüm 1.3): `a₀ ≤ 102757/10000`. -/"
+   },
+   {
+    "line": 126,
+    "col": 72,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- **K-1 (first half).** The `ℓ` of hypotheses `D1_used` (main chain, definitions.md Sürüm 1.4) and `D1_BMOR`"
+   },
+   {
+    "line": 126,
+    "col": 87,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **K-1 (first half).** The `ℓ` of hypotheses `D1_used` (main chain, definitions.md Sürüm 1.4) and `D1_BMOR`"
+   }
+  ],
+  "code/lean/Goldbach/Cert/Close2d.lean": [
+   {
+    "line": 6,
+    "col": 2,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "`reviews/2026-11-27_critic_faz5_step2c.md` T-3, K-2 and `reviews/2026-11-27_critic_faz5_step2a.md`"
+   },
+   {
+    "line": 6,
+    "col": 58,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "`reviews/2026-11-27_critic_faz5_step2c.md` T-3, K-2 and `reviews/2026-11-27_critic_faz5_step2a.md`"
+   },
+   {
+    "line": 18,
+    "col": 42,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "That D1 (in the form `Goldbach.D1_used`, definitions.md Sürüm 1.4), D2 give `N ≤ N⁺` for the majorants"
+   },
+   {
+    "line": 18,
+    "col": 57,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "That D1 (in the form `Goldbach.D1_used`, definitions.md Sürüm 1.4), D2 give `N ≤ N⁺` for the majorants"
+   },
+   {
+    "line": 20,
+    "col": 80,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "`Goldbach.Analytic.zeroCountZeta_le_NplusZeta`, `Analytic/ZeroMajorants.lean`, M4); Proposition K̄* itself"
+   },
+   {
+    "line": 23,
+    "col": 97,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "Lean outside this file (`Goldbach.Elementary.c8b_le_c8bP`, …, `Elementary/EulerMajorants.lean`, M6a)."
+   },
+   {
+    "line": 30,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- `κ` of Lemma U♮ (Sürüm 1.3; `BoxLemmaU.lean`) is the `κ` of `SharpDefs.lean`. -/"
+   },
+   {
+    "line": 34,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- `λ` of Lemma U♮ (Sürüm 1.3; `BoxLemmaU.lean`) is the `λ` of `SharpDefs.lean`. -/"
+   },
+   {
+    "line": 38,
+    "col": 24,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- `N_*` of Lemma U♮ (Sürüm 1.3; `BoxLemmaU.lean`) is the `N_*` of `SharpDefs.lean`. -/"
+   },
+   {
+    "line": 47,
+    "col": 33,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- `c̄ = 2πλ/κ₋²` of Lemma U♮ (Sürüm 1.3; `BoxLemmaU.lean`) is the `c̄` of `SharpDefs.lean`. -/"
+   },
+   {
+    "line": 70,
+    "col": 55,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "(C7), (E\\*)(i), (E\\*)(ii), (X6), `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz):"
+   },
+   {
+    "line": 70,
+    "col": 66,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "(C7), (E\\*)(i), (E\\*)(ii), (X6), `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz):"
+   },
+   {
+    "line": 70,
+    "col": 77,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "(C7), (E\\*)(i), (E\\*)(ii), (X6), `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz):"
+   },
+   {
+    "line": 70,
+    "col": 96,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "(C7), (E\\*)(i), (E\\*)(ii), (X6), `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz):"
+   },
+   {
+    "line": 70,
+    "col": 107,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "(C7), (E\\*)(i), (E\\*)(ii), (X6), `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz):"
+   },
+   {
+    "line": 75,
+    "col": 55,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "majorants is proved in `Analytic/ZeroMajorants.lean` (M4); Proposition K̄* is proved in `Analytic/Montage.lean`."
+   },
+   {
+    "line": 76,
+    "col": 82,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "Not covered by this theorem (proved in Lean in `Elementary/EulerMajorants.lean`, M6a): the `P = 10^4` majorant"
+   }
+  ],
+  "code/lean/Goldbach/Cert/Compose.lean": [
+   {
+    "line": 11,
+    "col": 1,
+    "cat": "faz",
+    "match": "faz5_iplus",
+    "class": "m",
+    "text": "faz5_iplus, faz5_iplus2) — do not regenerate with `gen_sharp.py` (it would overwrite them)."
+   },
+   {
+    "line": 11,
+    "col": 13,
+    "cat": "faz",
+    "match": "faz5_iplus2",
+    "class": "m",
+    "text": "faz5_iplus, faz5_iplus2) — do not regenerate with `gen_sharp.py` (it would overwrite them)."
+   },
+   {
+    "line": 22,
+    "col": 16,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "  value `a₀'` (definitions.md Sürüm 1.5/1.5a), with the sharper bound `a₀' ≤ A0I = 326443/100000` (`enc_a0Val_I`)."
+   },
+   {
+    "line": 22,
+    "col": 31,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  value `a₀'` (definitions.md Sürüm 1.5/1.5a), with the sharper bound `a₀' ≤ A0I = 326443/100000` (`enc_a0Val_I`)."
+   },
+   {
+    "line": 24,
+    "col": 37,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "  `Elementary/EulerMajorants.lean` (M6a). `C₂⁻ ≤ C₂` (P5(c)): in Lean, `Goldbach.Elementary.C2m_le_C2`."
+   },
+   {
+    "line": 26,
+    "col": 34,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
+   },
+   {
+    "line": 26,
+    "col": 49,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
+   },
+   {
+    "line": 26,
+    "col": 61,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
+   },
+   {
+    "line": 26,
+    "col": 72,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
+   },
+   {
+    "line": 26,
+    "col": 82,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
+   },
+   {
+    "line": 45,
+    "col": 31,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- The rational composition (Sürüm 1.3 step-2b bounds, `a₀ ≤ 186/25`): with the certified upper bounds the boxed"
+   },
+   {
+    "line": 54,
+    "col": 36,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Main certificate of step 2a (Sürüm 1.3).** Under the explicit hypotheses on the step-2b quantities"
+   },
+   {
+    "line": 57,
+    "col": 65,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "with every other ingredient certified in Lean, is `≤ 22/5` (the Sürüm 1.3 constant `C_A_v13`; suffix `_v13`, the"
+   },
+   {
+    "line": 89,
+    "col": 56,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "/-! ## Step 2b inputs (namespace `Goldbach.Cert.Box`, `results/faz5_const44, cert_box_2b.py --params 1.3`;"
+   },
+   {
+    "line": 89,
+    "col": 64,
+    "cat": "faz",
+    "match": "faz5_const44",
+    "class": "m",
+    "text": "/-! ## Step 2b inputs (namespace `Goldbach.Cert.Box`, `results/faz5_const44, cert_box_2b.py --params 1.3`;"
+   },
+   {
+    "line": 90,
+    "col": 70,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "`a₀` since (i+): `BoxLemmaU.lean` (i+) section, `cert_box_iplus.py`, results/faz5_iplus) -/"
+   },
+   {
+    "line": 90,
+    "col": 78,
+    "cat": "faz",
+    "match": "faz5_iplus",
+    "class": "m",
+    "text": "`a₀` since (i+): `BoxLemmaU.lean` (i+) section, `cert_box_iplus.py`, results/faz5_iplus) -/"
+   },
+   {
+    "line": 92,
+    "col": 11,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus; hand edit, not produced by `gen_sharp.py`):"
+   },
+   {
+    "line": 92,
+    "col": 26,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus; hand edit, not produced by `gen_sharp.py`):"
+   },
+   {
+    "line": 92,
+    "col": 42,
+    "cat": "faz",
+    "match": "faz5_iplus",
+    "class": "m",
+    "text": "/-- (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus; hand edit, not produced by `gen_sharp.py`):"
+   },
+   {
+    "line": 95,
+    "col": 11,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "section). Sürüm 1.3 (replaced by (i+)): `a₀♮ = (κλ)^{1/2} max{ sup (φ₀♮)⁺, a₀^{♮,curve} }` with `Box.phi0`,"
+   },
+   {
+    "line": 147,
+    "col": 14,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-! ## (i+) (definitions.md Sürüm 1.5/1.5a): `a₀ ≤ A0I` and the Lean-certified C bound"
+   },
+   {
+    "line": 147,
+    "col": 29,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-! ## (i+) (definitions.md Sürüm 1.5/1.5a): `a₀ ≤ A0I` and the Lean-certified C bound"
+   },
+   {
+    "line": 150,
+    "col": 36,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "`code/numerics/cert_box_iplus.py` (results/faz5_iplus). `a0Val` above is now the (i+) value `a₀'`. -/"
+   },
+   {
+    "line": 150,
+    "col": 44,
+    "cat": "faz",
+    "match": "faz5_iplus",
+    "class": "m",
+    "text": "`code/numerics/cert_box_iplus.py` (results/faz5_iplus). `a0Val` above is now the (i+) value `a₀'`. -/"
+   },
+   {
+    "line": 184,
+    "col": 44,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "hypothesis. `C_le_C_A` (`≤ C_A = 311/100`, definitions.md Sürüm 1.5) is proved from this bound. -/"
+   },
+   {
+    "line": 184,
+    "col": 59,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "hypothesis. `C_le_C_A` (`≤ C_A = 311/100`, definitions.md Sürüm 1.5) is proved from this bound. -/"
+   },
+   {
+    "line": 213,
+    "col": 46,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- **Main certificate (steps 2a + 2b, (i+); definitions.md Sürüm 1.5).** With `n₀^{D1} = 372453/500000`,"
+   },
+   {
+    "line": 213,
+    "col": 61,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Main certificate (steps 2a + 2b, (i+); definitions.md Sürüm 1.5).** With `n₀^{D1} = 372453/500000`,"
+   },
+   {
+    "line": 220,
+    "col": 69,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "(Lemmas A4(e), L8(b)): in Lean in `Elementary/EulerMajorants.lean` (M6a). `C₂⁻ ≤ C₂` (P5(c)): in Lean,"
+   },
+   {
+    "line": 221,
+    "col": 34,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`Goldbach.Elementary.C2m_le_C2`. Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5`, proved by `C_le_C_A_v13_of_step2b`"
+   },
+   {
+    "line": 221,
+    "col": 45,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "`Goldbach.Elementary.C2m_le_C2`. Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5`, proved by `C_le_C_A_v13_of_step2b`"
+   },
+   {
+    "line": 221,
+    "col": 55,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`Goldbach.Elementary.C2m_le_C2`. Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5`, proved by `C_le_C_A_v13_of_step2b`"
+   }
+  ],
+  "code/lean/Goldbach/Cert/Const44Axioms.lean": [
+   {
+    "line": 5,
+    "col": 44,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "# Axiom audit — constant renewal C = 22/5 (definitions.md Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)"
+   },
+   {
+    "line": 5,
+    "col": 59,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "# Axiom audit — constant renewal C = 22/5 (definitions.md Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)"
+   },
+   {
+    "line": 5,
+    "col": 107,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "# Axiom audit — constant renewal C = 22/5 (definitions.md Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)"
+   },
+   {
+    "line": 7,
+    "col": 48,
+    "cat": "faz",
+    "match": "faz5_const44_axioms_gen",
+    "class": "m",
+    "text": "**Generated file** — produced by `code/scripts/faz5_const44_axioms_gen.py` (do not edit by hand)."
+   }
+  ],
+  "code/lean/Goldbach/Cert/EstarForms.lean": [
+   {
+    "line": 322,
+    "col": 15,
+    "cat": "milestone",
+    "match": "M1",
+    "class": "m",
+    "text": "/-! ### Form `M1` -/"
+   },
+   {
+    "line": 348,
+    "col": 15,
+    "cat": "milestone",
+    "match": "M2",
+    "class": "m",
+    "text": "/-! ### Form `M2` -/"
+   },
+   {
+    "line": 371,
+    "col": 15,
+    "cat": "milestone",
+    "match": "M3",
+    "class": "m",
+    "text": "/-! ### Form `M3` -/"
+   },
+   {
+    "line": 403,
+    "col": 15,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "/-! ### Form `M4` -/"
+   },
+   {
+    "line": 435,
+    "col": 15,
+    "cat": "milestone",
+    "match": "M5",
+    "class": "m",
+    "text": "/-! ### Form `M5` -/"
+   },
+   {
+    "line": 503,
+    "col": 15,
+    "cat": "milestone",
+    "match": "M8",
+    "class": "m",
+    "text": "/-! ### Form `M8` -/"
+   }
+  ],
+  "code/lean/Goldbach/Cert/EulerProducts.lean": [
+   {
+    "line": 45,
+    "col": 59,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "constant `C₂ = ∏_{p≥3}(1 - (p-1)^{-2})`, normalisation of definitions.md Sürüm 0.1). -/"
+   },
+   {
+    "line": 45,
+    "col": 74,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "constant `C₂ = ∏_{p≥3}(1 - (p-1)^{-2})`, normalisation of definitions.md Sürüm 0.1). -/"
+   }
+  ],
+  "code/lean/Goldbach/Cert/Prototype.lean": [
+   {
+    "line": 8,
+    "col": 2,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "`results/4d_C/20261126-221304/metrics.json`). No `sorry`, no `native_decide`; only"
+   },
+   {
+    "line": 21,
+    "col": 5,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  **Sürüm 1.0 (geçersiz, Sürüm 1.1):** Theorem A was stated with `C = 51222/10000 = 5.1222`."
+   },
+   {
+    "line": 21,
+    "col": 16,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "  **Sürüm 1.0 (geçersiz, Sürüm 1.1):** Theorem A was stated with `C = 51222/10000 = 5.1222`."
+   },
+   {
+    "line": 21,
+    "col": 26,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  **Sürüm 1.0 (geçersiz, Sürüm 1.1):** Theorem A was stated with `C = 51222/10000 = 5.1222`."
+   },
+   {
+    "line": 22,
+    "col": 9,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "  Since definitions.md Sürüm 1.1 (user decision 2026-11-26) the constant of `TheoremA_final` is"
+   },
+   {
+    "line": 22,
+    "col": 24,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  Since definitions.md Sürüm 1.1 (user decision 2026-11-26) the constant of `TheoremA_final` is"
+   },
+   {
+    "line": 179,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.0 (geçersiz, Sürüm 1.1): `5.1222` is no longer the constant of Theorem A (now `5.13`);"
+   },
+   {
+    "line": 179,
+    "col": 12,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "Sürüm 1.0 (geçersiz, Sürüm 1.1): `5.1222` is no longer the constant of Theorem A (now `5.13`);"
+   },
+   {
+    "line": 179,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.0 (geçersiz, Sürüm 1.1): `5.1222` is no longer the constant of Theorem A (now `5.13`);"
+   },
+   {
+    "line": 191,
+    "col": 3,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "**Sürüm 1.0 (geçersiz, Sürüm 1.1) — the note below explains the former choice"
+   },
+   {
+    "line": 191,
+    "col": 14,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "**Sürüm 1.0 (geçersiz, Sürüm 1.1) — the note below explains the former choice"
+   },
+   {
+    "line": 191,
+    "col": 24,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "**Sürüm 1.0 (geçersiz, Sürüm 1.1) — the note below explains the former choice"
+   },
+   {
+    "line": 192,
+    "col": 26,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`C = 51222/10000`; since Sürüm 1.1 `TheoremA_final` uses `C = 513/100`, because the Lean-feasible"
+   },
+   {
+    "line": 193,
+    "col": 26,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "coarse cuts measured in `results/4d_C_lean/20261126-231232` give at most `5.126956813229`.**"
+   },
+   {
+    "line": 212,
+    "col": 27,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Conclusion: `C ≤ 5.1222`. Sürüm 1.0 (geçersiz, Sürüm 1.1): Theorem A now uses `C = 5.13`;"
+   },
+   {
+    "line": 212,
+    "col": 38,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "Conclusion: `C ≤ 5.1222`. Sürüm 1.0 (geçersiz, Sürüm 1.1): Theorem A now uses `C = 5.13`;"
+   },
+   {
+    "line": 212,
+    "col": 48,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Conclusion: `C ≤ 5.1222`. Sürüm 1.0 (geçersiz, Sürüm 1.1): Theorem A now uses `C = 5.13`;"
+   }
+  ],
+  "code/lean/Goldbach/Cert/Series.lean": [
+   {
+    "line": 14,
+    "col": 37,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "  its effect on `C` is measured in `results/faz5_step2a/<run>/` (it enters only through"
+   },
+   {
+    "line": 14,
+    "col": 45,
+    "cat": "faz",
+    "match": "faz5_step2a",
+    "class": "m",
+    "text": "  its effect on `C` is measured in `results/faz5_step2a/<run>/` (it enters only through"
+   }
+  ],
+  "code/lean/Goldbach/Cert/Step2aAxioms.lean": [
+   {
+    "line": 7,
+    "col": 16,
+    "cat": "faz",
+    "match": "faz5_step2a_build",
+    "class": "m",
+    "text": "(`code/scripts/faz5_step2a_build.sh`) keeps the output in `results/faz5_step2a/<run>/`."
+   },
+   {
+    "line": 7,
+    "col": 60,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "(`code/scripts/faz5_step2a_build.sh`) keeps the output in `results/faz5_step2a/<run>/`."
+   },
+   {
+    "line": 7,
+    "col": 68,
+    "cat": "faz",
+    "match": "faz5_step2a",
+    "class": "m",
+    "text": "(`code/scripts/faz5_step2a_build.sh`) keeps the output in `results/faz5_step2a/<run>/`."
+   }
+  ],
+  "code/lean/Goldbach/Elementary/ArithSums.lean": [
+   {
+    "line": 5,
+    "col": 49,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "# Arithmetic sums of `μ²/φ` type (Phase 5, Lean M6a, Z2): Lemma A4(b), (c), (d) (and L8(b), L8(d))"
+   }
+  ],
+  "code/lean/Goldbach/Elementary/Chebyshev.lean": [
+   {
+    "line": 32,
+    "col": 97,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "* **`theoremA_used_of_propKstar : PropKstar_analytic → TheoremA_used`** (main formal statement, definitions.md"
+   },
+   {
+    "line": 33,
+    "col": 3,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  Sürüm 1.4a; `theoremA_of_propKstar : PropKstar_analytic → TheoremA_final` follows by `D1_BMOR_imp_D1_used`)"
+   },
+   {
+    "line": 35,
+    "col": 3,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "  definitions.md Sürüm 1.5) from the analytic statement of Proposition K̄* (`lemmas_4c_part3.md` §9.1, with"
+   },
+   {
+    "line": 35,
+    "col": 18,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  definitions.md Sürüm 1.5) from the analytic statement of Proposition K̄* (`lemmas_4c_part3.md` §9.1, with"
+   },
+   {
+    "line": 39,
+    "col": 40,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  (`C_formula ≤ C_A = 311/100`, (C4)). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C = 22/5 = 4.4`, `a₀ = a₀♮` of Lemma U♮"
+   },
+   {
+    "line": 39,
+    "col": 51,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "  (`C_formula ≤ C_A = 311/100`, (C4)). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C = 22/5 = 4.4`, `a₀ = a₀♮` of Lemma U♮"
+   },
+   {
+    "line": 39,
+    "col": 61,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  (`C_formula ≤ C_A = 311/100`, (C4)). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C = 22/5 = 4.4`, `a₀ = a₀♮` of Lemma U♮"
+   },
+   {
+    "line": 40,
+    "col": 30,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  (`lemmas_4c_part4.md` §4). Sürüm 1.1 (geçersiz, Sürüm 1.3): `C = 5.13`, `κ = 937/2000`, `a₀` of"
+   },
+   {
+    "line": 40,
+    "col": 41,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "  (`lemmas_4c_part4.md` §4). Sürüm 1.1 (geçersiz, Sürüm 1.3): `C = 5.13`, `κ = 937/2000`, `a₀` of"
+   },
+   {
+    "line": 40,
+    "col": 51,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  (`lemmas_4c_part4.md` §4). Sürüm 1.1 (geçersiz, Sürüm 1.3): `C = 5.13`, `κ = 937/2000`, `a₀` of"
+   },
+   {
+    "line": 431,
+    "col": 45,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "named hypotheses D1 (in the form `D1_used`, definitions.md Sürüm 1.4: upper half for every `ℓ`, lower half for"
+   },
+   {
+    "line": 431,
+    "col": 60,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "named hypotheses D1 (in the form `D1_used`, definitions.md Sürüm 1.4: upper half for every `ℓ`, lower half for"
+   },
+   {
+    "line": 435,
+    "col": 49,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "Parameters: `κ = 3773/10000` (`Cert.Sharp.kap`, definitions.md Sürüm 1.3) and `a₀ = a₀'` of the (i+) form of"
+   },
+   {
+    "line": 435,
+    "col": 64,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Parameters: `κ = 3773/10000` (`Cert.Sharp.kap`, definitions.md Sürüm 1.3) and `a₀ = a₀'` of the (i+) form of"
+   },
+   {
+    "line": 436,
+    "col": 42,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "Lemma U (`code/notes/S1_iplus_lemma.md`, definitions.md Sürüm 1.5/1.5a; `Cert.Estar.Ifin.a0 = Cert.Sharp.a0Val`,"
+   },
+   {
+    "line": 436,
+    "col": 57,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Lemma U (`code/notes/S1_iplus_lemma.md`, definitions.md Sürüm 1.5/1.5a; `Cert.Estar.Ifin.a0 = Cert.Sharp.a0Val`,"
+   },
+   {
+    "line": 439,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.3 (geçersiz, Sürüm 1.5): `a₀ = a₀♮` of Lemma U♮ (`lemmas_4c_part4.md` §4: Lemma U (Rev. 1) with the sharp"
+   },
+   {
+    "line": 439,
+    "col": 12,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "Sürüm 1.3 (geçersiz, Sürüm 1.5): `a₀ = a₀♮` of Lemma U♮ (`lemmas_4c_part4.md` §4: Lemma U (Rev. 1) with the sharp"
+   },
+   {
+    "line": 439,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.3 (geçersiz, Sürüm 1.5): `a₀ = a₀♮` of Lemma U♮ (`lemmas_4c_part4.md` §4: Lemma U (Rev. 1) with the sharp"
+   },
+   {
+    "line": 441,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `a₀` of Lemma U (Rev. 1)."
+   },
+   {
+    "line": 441,
+    "col": 12,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `a₀` of Lemma U (Rev. 1)."
+   },
+   {
+    "line": 441,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.1 (geçersiz, Sürüm 1.3): `κ = 937/2000`, `a₀` of Lemma U (Rev. 1)."
+   },
+   {
+    "line": 494,
+    "col": 92,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- **Theorem A (main formal statement) from Proposition K̄\\*** (fully proved, no `sorry`; definitions.md"
+   },
+   {
+    "line": 495,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.4a): the analytic statement of Proposition K̄* (`PropKstar_analytic`) implies `TheoremA_used`: under"
+   },
+   {
+    "line": 496,
+    "col": 86,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "GRH, `D1_used`, D2, for every integer `X ≥ 4·10^18`, `E(X) ≤ (311/100)·√X·(log X)³` (definitions.md Sürüm 1.5)."
+   },
+   {
+    "line": 496,
+    "col": 101,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "GRH, `D1_used`, D2, for every integer `X ≥ 4·10^18`, `E(X) ≤ (311/100)·√X·(log X)³` (definitions.md Sürüm 1.5)."
+   },
+   {
+    "line": 499,
+    "col": 31,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`C_formula ≤ C_A = 311/100`). Sürüm 1.3 (geçersiz, Sürüm 1.5): the same proof with `22/5`. Sürüm 1.1 (geçersiz,"
+   },
+   {
+    "line": 499,
+    "col": 42,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "`C_formula ≤ C_A = 311/100`). Sürüm 1.3 (geçersiz, Sürüm 1.5): the same proof with `22/5`. Sürüm 1.1 (geçersiz,"
+   },
+   {
+    "line": 499,
+    "col": 52,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`C_formula ≤ C_A = 311/100`). Sürüm 1.3 (geçersiz, Sürüm 1.5): the same proof with `22/5`. Sürüm 1.1 (geçersiz,"
+   },
+   {
+    "line": 499,
+    "col": 92,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`C_formula ≤ C_A = 311/100`). Sürüm 1.3 (geçersiz, Sürüm 1.5): the same proof with `22/5`. Sürüm 1.1 (geçersiz,"
+   },
+   {
+    "line": 499,
+    "col": 103,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "`C_formula ≤ C_A = 311/100`). Sürüm 1.3 (geçersiz, Sürüm 1.5): the same proof with `22/5`. Sürüm 1.1 (geçersiz,"
+   },
+   {
+    "line": 500,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.3): the same proof with `513/100`. -/"
+   },
+   {
+    "line": 532,
+    "col": 82,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- **Corollary C (main formal statement) from Proposition K̄\\*** (fully proved; definitions.md Sürüm 1.4a): with"
+   },
+   {
+    "line": 532,
+    "col": 97,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Corollary C (main formal statement) from Proposition K̄\\*** (fully proved; definitions.md Sürüm 1.4a): with"
+   },
+   {
+    "line": 534,
+    "col": 36,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):"
+   },
+   {
+    "line": 534,
+    "col": 47,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):"
+   },
+   {
+    "line": 534,
+    "col": 58,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):"
+   },
+   {
+    "line": 534,
+    "col": 68,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):"
+   },
+   {
+    "line": 534,
+    "col": 87,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):"
+   },
+   {
+    "line": 534,
+    "col": 98,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):"
+   },
+   {
+    "line": 534,
+    "col": 108,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`X ≥ 4`, under GRH, `D1_used`, D2 (Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5): `4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3):"
+   },
+   {
+    "line": 541,
+    "col": 64,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "`D1_BMOR` of `TheoremA_final` enters only through this bridge (definitions.md Sürüm 1.4, 1.4a). -/"
+   },
+   {
+    "line": 541,
+    "col": 79,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`D1_BMOR` of `TheoremA_final` enters only through this bridge (definitions.md Sürüm 1.4, 1.4a). -/"
+   },
+   {
+    "line": 546,
+    "col": 68,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "from `corollaryC_used_of_propKstar` by `corollaryC_final_of_used` (Sürüm 1.4a; before: via"
+   }
+  ],
+  "code/lean/Goldbach/Elementary/EulerMajorants.lean": [
+   {
+    "line": 5,
+    "col": 89,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "# Euler products `c_{8b}, c_{1/2}, c_T, c_g` and their cut-`P` majorants (Phase 5, Lean M6a, Z1)"
+   }
+  ],
+  "code/lean/Goldbach/Elementary/M6aAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M6a",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 42,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6a/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M6a_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M6a_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Elementary/M6bAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M6b",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 42,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6b/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M6b_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M6b_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Elementary/M6cAxioms.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 12,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 17,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 25,
+    "cat": "faz",
+    "match": "faz5_M6c",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 2,
+    "col": 42,
+    "cat": "prereg",
+    "match": "prereg",
+    "class": "m",
+    "text": "Faz 5 Lean M6a (results/faz5_M6c/<STAMP>/prereg.md): `#print axioms` for every declaration of the Lean files"
+   },
+   {
+    "line": 5,
+    "col": 19,
+    "cat": "faz",
+    "match": "faz5_M6c_axioms_gen",
+    "class": "m",
+    "text": "(see code/scripts/faz5_M6c_axioms_gen.py). Generated; do not edit by hand."
+   }
+  ],
+  "code/lean/Goldbach/Elementary/MuPhiLower.lean": [
+   {
+    "line": 5,
+    "col": 50,
+    "cat": "milestone",
+    "match": "M6b",
+    "class": "m",
+    "text": "# Lower bounds for `Σ μ²(q)/φ(q)` (Phase 5, Lean M6b, Y3): Lemma A4(a) (= L8(c)) and L8(a)"
+   }
+  ],
+  "code/lean/Goldbach/Elementary/RamanujanSums.lean": [
+   {
+    "line": 8,
+    "col": 57,
+    "cat": "milestone",
+    "match": "M6b",
+    "class": "m",
+    "text": "# Ramanujan sums and the singular series (Phase 5, Lean M6b, Y2): Lemma P5(a), steps 1–4"
+   },
+   {
+    "line": 20,
+    "col": 3,
+    "cat": "milestone",
+    "match": "M7",
+    "class": "m",
+    "text": "* M7 bridge `sum_eAdd_neg_eq_cqZ`: `Σ_{a∈𝒜_q} e(−n·a/q) = c_q(|n|)` for `n ∈ ℤ`, in the form of"
+   },
+   {
+    "line": 376,
+    "col": 8,
+    "cat": "milestone",
+    "match": "M7",
+    "class": "m",
+    "text": "/-! ## M7 bridge -/"
+   },
+   {
+    "line": 386,
+    "col": 7,
+    "cat": "milestone",
+    "match": "M7",
+    "class": "m",
+    "text": "/-- **M7 bridge** (P4b(1)): for `q ≥ 1` and `n ∈ ℤ`, `Σ_{a∈𝒜_q} e(−n·a/q) = c_q(|n|)`, in the form of"
+   }
+  ],
+  "code/lean/Goldbach/Elementary/RhoMoments.lean": [
+   {
+    "line": 5,
+    "col": 39,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "# Second moment of `ϱ` (Phase 5, Lean M6a, Z3): Lemma A5(1)"
+   }
+  ],
+  "code/lean/Goldbach/Elementary/RhoMomentsAbel.lean": [
+   {
+    "line": 5,
+    "col": 62,
+    "cat": "milestone",
+    "match": "M6c",
+    "class": "m",
+    "text": "# Second moments of `ϱ`, Abel-summation parts (Phase 5, Lean M6c, W2): Lemma A5(2)–(4)"
+   },
+   {
+    "line": 8,
+    "col": 59,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "`G(x) = Σ_{n≤x} ϱ(n)² ≤ G⁺(x) = c_g x(1+log x)³` (`A5_1`, M6a), `P₃(v) = v³+3v²+6v+6`:"
+   }
+  ],
+  "code/lean/Goldbach/Elementary/SingularSeries.lean": [
+   {
+    "line": 29,
+    "col": 2,
+    "cat": "state_file",
+    "match": "limits.md",
+    "class": "m",
+    "text": "(limits.md L4, `TheoremA.lean` docstring)."
+   }
+  ],
+  "code/lean/Goldbach/Final.lean": [
+   {
+    "line": 2,
+    "col": 21,
+    "cat": "faz",
+    "match": "faz5_M8pre",
+    "class": "m",
+    "text": "# Final statements (faz5_M8pre)"
+   }
+  ],
+  "code/lean/Goldbach/Hypotheses.lean": [
+   {
+    "line": 8,
+    "col": 50,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "statement, never axioms). Main formal statement (definitions.md Sürüm 1.4a): `Goldbach.TheoremA_used`, with"
+   },
+   {
+    "line": 8,
+    "col": 65,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "statement, never axioms). Main formal statement (definitions.md Sürüm 1.4a): `Goldbach.TheoremA_used`, with"
+   },
+   {
+    "line": 11,
+    "col": 25,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "`D1_BMOR_imp_D1_used`. (definitions.md Versions 0.8 and 0.9: the original two named hypotheses were"
+   },
+   {
+    "line": 12,
+    "col": 21,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`D1_BMOR`, `D2_BW`; Sürüm 1.4 replaced `D1_BMOR` by `D1_used` in the proof chain.)"
+   },
+   {
+    "line": 22,
+    "col": 3,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "**Sürüm 1.4 (definitions.md).** The main chain (Proposition K̄*, the explicit formula, the zero"
+   },
+   {
+    "line": 22,
+    "col": 14,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "**Sürüm 1.4 (definitions.md).** The main chain (Proposition K̄*, the explicit formula, the zero"
+   },
+   {
+    "line": 26,
+    "col": 92,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "faithful to the source; it is the hypothesis of `TheoremA_final`, `CorollaryC_final` only (Sürüm 1.4a: the"
+   },
+   {
+    "line": 31,
+    "col": 17,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "by Corollary C (definitions.md Version 0.2)."
+   },
+   {
+    "line": 103,
+    "col": 34,
+    "cat": "state_path",
+    "match": "state/",
+    "class": "m",
+    "text": "Theorem 1.1 (TeX lines 170–176, `state/literature.md` Tur 15)."
+   },
+   {
+    "line": 103,
+    "col": 40,
+    "cat": "state_file",
+    "match": "literature.md",
+    "class": "m",
+    "text": "Theorem 1.1 (TeX lines 170–176, `state/literature.md` Tur 15)."
+   },
+   {
+    "line": 103,
+    "col": 55,
+    "cat": "tur",
+    "match": "Tur",
+    "class": "m",
+    "text": "Theorem 1.1 (TeX lines 170–176, `state/literature.md` Tur 15)."
+   },
+   {
+    "line": 105,
+    "col": 7,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "Since definitions.md Sürüm 1.4 this is **not** a hypothesis of the main chain: the main chain"
+   },
+   {
+    "line": 105,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Since definitions.md Sürüm 1.4 this is **not** a hypothesis of the main chain: the main chain"
+   },
+   {
+    "line": 138,
+    "col": 59,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-! ## D1_used: the weakest form of D1 used by the proof (definitions.md Sürüm 1.4) -/"
+   },
+   {
+    "line": 138,
+    "col": 74,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-! ## D1_used: the weakest form of D1 used by the proof (definitions.md Sürüm 1.4) -/"
+   },
+   {
+    "line": 140,
+    "col": 67,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- **`D1_used`** — the form of (D1) that the main chain assumes (definitions.md Sürüm 1.4;"
+   },
+   {
+    "line": 140,
+    "col": 82,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **`D1_used`** — the form of (D1) that the main chain assumes (definitions.md Sürüm 1.4;"
+   },
+   {
+    "line": 141,
+    "col": 2,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "`reviews/20261127-2320-critic.md` C1, (b)). For χ primitive mod `q > 1` and `T ≥ 5/7`, with"
+   },
+   {
+    "line": 141,
+    "col": 24,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "`reviews/20261127-2320-critic.md` C1, (b)). For χ primitive mod `q > 1` and `T ≥ 5/7`, with"
+   },
+   {
+    "line": 160,
+    "col": 30,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- **`D1_BMOR → D1_used`** (definitions.md Sürüm 1.4, item 3). For `ℓ ≤ 1.567` the source gives"
+   },
+   {
+    "line": 160,
+    "col": 45,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **`D1_BMOR → D1_used`** (definitions.md Sürüm 1.4, item 3). For `ℓ ≤ 1.567` the source gives"
+   },
+   {
+    "line": 187,
+    "col": 4,
+    "cat": "round",
+    "match": "Lean round",
+    "class": "m",
+    "text": "/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion"
+   },
+   {
+    "line": 187,
+    "col": 21,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion"
+   },
+   {
+    "line": 187,
+    "col": 29,
+    "cat": "reviews_path",
+    "match": "reviews/",
+    "class": "m",
+    "text": "/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion"
+   },
+   {
+    "line": 187,
+    "col": 51,
+    "cat": "critic",
+    "match": "critic",
+    "class": "m",
+    "text": "/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion"
+   },
+   {
+    "line": 210,
+    "col": 45,
+    "cat": "state_path",
+    "match": "state/",
+    "class": "m",
+    "text": "estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11; primary TeX check of v2: Tur 15). -/"
+   },
+   {
+    "line": 210,
+    "col": 51,
+    "cat": "state_file",
+    "match": "literature.md",
+    "class": "m",
+    "text": "estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11; primary TeX check of v2: Tur 15). -/"
+   },
+   {
+    "line": 210,
+    "col": 67,
+    "cat": "tur",
+    "match": "Tur",
+    "class": "m",
+    "text": "estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11; primary TeX check of v2: Tur 15). -/"
+   },
+   {
+    "line": 210,
+    "col": 100,
+    "cat": "tur",
+    "match": "Tur",
+    "class": "m",
+    "text": "estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11; primary TeX check of v2: Tur 15). -/"
+   },
+   {
+    "line": 223,
+    "col": 103,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "gaps up to 4·10^18*, Math. Comp. 83 (2014), 2033–2060, DOI 10.1090/S0025-5718-2013-02787-1. **Caveat (definitions.md Version 0.2,"
+   },
+   {
+    "line": 224,
+    "col": 1,
+    "cat": "state_file",
+    "match": "limits.md",
+    "class": "m",
+    "text": "limits.md L1):** the test was run up to `4·10^18`, but the independent double check covers"
+   }
+  ],
+  "code/lean/Goldbach/Pilot/GammaDecay.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 pilot, extension E1 (not imported by the root `Goldbach.lean`)."
+   }
+  ],
+  "code/lean/Goldbach/Pilot/Landau.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 pilot, extension E2 (not imported by the root `Goldbach.lean`)."
+   }
+  ],
+  "code/lean/Goldbach/Pilot/LowerBoundL.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 pilot, extension E4 (not imported by the root `Goldbach.lean`)."
+   }
+  ],
+  "code/lean/Goldbach/Pilot/Parseval.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 pilot, extension E5 (not imported by the root `Goldbach.lean`)."
+   }
+  ],
+  "code/lean/Goldbach/Pilot/RectResidue.lean": [
+   {
+    "line": 2,
+    "col": 1,
+    "cat": "faz",
+    "match": "Faz",
+    "class": "m",
+    "text": "Faz 5 pilot (not imported by the root `Goldbach.lean`)."
+   }
+  ],
+  "code/lean/Goldbach/TheoremA.lean": [
+   {
+    "line": 7,
+    "col": 76,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "# Theorem A and Corollary C — final statements (Phase 5, step 1; constant: Sürüm 1.5)"
+   },
+   {
+    "line": 10,
+    "col": 26,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "**Main formal statement (definitions.md Sürüm 1.4a): `TheoremA_used`** (and `CorollaryC_used`), with the"
+   },
+   {
+    "line": 10,
+    "col": 41,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "**Main formal statement (definitions.md Sürüm 1.4a): `TheoremA_used`** (and `CorollaryC_used`), with the"
+   },
+   {
+    "line": 25,
+    "col": 12,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "Constants (definitions.md Sürüm 1.5, user decision 2026-12-01):"
+   },
+   {
+    "line": 25,
+    "col": 27,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Constants (definitions.md Sürüm 1.5, user decision 2026-12-01):"
+   },
+   {
+    "line": 26,
+    "col": 98,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "* `C = 311 / 100 = 3.11`. Reason: with the (i+) form of Lemma U (`code/notes/S1_iplus_lemma.md`; definitions.md"
+   },
+   {
+    "line": 27,
+    "col": 3,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  Sürüm 1.5/1.5a), the boxed formula with every ingredient certified in Lean is"
+   },
+   {
+    "line": 30,
+    "col": 5,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  **Sürüm 1.3 (geçersiz, Sürüm 1.5):** `C = 22/5 = 4.4` (`C_A_v13`): with the sharp zero-sum majorant A6♮ and"
+   },
+   {
+    "line": 30,
+    "col": 16,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "  **Sürüm 1.3 (geçersiz, Sürüm 1.5):** `C = 22/5 = 4.4` (`C_A_v13`): with the sharp zero-sum majorant A6♮ and"
+   },
+   {
+    "line": 30,
+    "col": 26,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  **Sürüm 1.3 (geçersiz, Sürüm 1.5):** `C = 22/5 = 4.4` (`C_A_v13`): with the sharp zero-sum majorant A6♮ and"
+   },
+   {
+    "line": 32,
+    "col": 5,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "  (`results/4d_C_A6sharp/20261127-153308/metrics.json`, `result.C_rational_upper`) gave"
+   },
+   {
+    "line": 36,
+    "col": 5,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  **Sürüm 1.1 (geçersiz, Sürüm 1.3):** `C = 513/100 = 5.13` (`C_A_v11`), with `κ = 937/2000` and `a₀` of"
+   },
+   {
+    "line": 36,
+    "col": 16,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "  **Sürüm 1.1 (geçersiz, Sürüm 1.3):** `C = 513/100 = 5.13` (`C_A_v11`), with `κ = 937/2000` and `a₀` of"
+   },
+   {
+    "line": 36,
+    "col": 26,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  **Sürüm 1.1 (geçersiz, Sürüm 1.3):** `C = 513/100 = 5.13` (`C_A_v11`), with `κ = 937/2000` and `a₀` of"
+   },
+   {
+    "line": 37,
+    "col": 23,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  Lemma U (Rev. 1). **Sürüm 1.0 (geçersiz, Sürüm 1.1):** `C = 51222/10000 = 5.1222`."
+   },
+   {
+    "line": 37,
+    "col": 34,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "  Lemma U (Rev. 1). **Sürüm 1.0 (geçersiz, Sürüm 1.1):** `C = 51222/10000 = 5.1222`."
+   },
+   {
+    "line": 37,
+    "col": 44,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "  Lemma U (Rev. 1). **Sürüm 1.0 (geçersiz, Sürüm 1.1):** `C = 51222/10000 = 5.1222`."
+   },
+   {
+    "line": 41,
+    "col": 72,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Hypotheses — hypotheses of the statement, not axioms. `TheoremA_used` (Sürüm 1.4a): `GRHHyp`, `D1_used`"
+   },
+   {
+    "line": 42,
+    "col": 56,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "(the weaker form of [BMOR, Thm 1.1] used by the proof, Sürüm 1.4), `D2_BW`. `TheoremA_final` (Versions 0.8,"
+   },
+   {
+    "line": 48,
+    "col": 92,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "parameters `b = 207/50, λ = 667/1250, κ = 3773/10000, N_* = 64670000000000, X₀ = 4·10^18` (Sürüm 1.3;"
+   },
+   {
+    "line": 49,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.1 (geçersiz): `κ = 937/2000`); they do"
+   },
+   {
+    "line": 49,
+    "col": 12,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "Sürüm 1.1 (geçersiz): `κ = 937/2000`); they do"
+   },
+   {
+    "line": 59,
+    "col": 34,
+    "cat": "milestone",
+    "match": "M4",
+    "class": "m",
+    "text": "  `Analytic/ZeroMajorants.lean`, M4); Proposition K̄* itself is proved in Lean (`propKstar_analytic_holds`,"
+   },
+   {
+    "line": 65,
+    "col": 38,
+    "cat": "milestone",
+    "match": "M6a",
+    "class": "m",
+    "text": "  (`Elementary/EulerMajorants.lean`, M6a; bridges `c8b_le_cert`, … at `P = 10^4`)."
+   },
+   {
+    "line": 73,
+    "col": 56,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- The constant `C` of Theorem A: `311 / 100 = 3.11` (definitions.md Sürüm 1.5, user decision 2026-12-01). The"
+   },
+   {
+    "line": 73,
+    "col": 71,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- The constant `C` of Theorem A: `311 / 100 = 3.11` (definitions.md Sürüm 1.5, user decision 2026-12-01). The"
+   },
+   {
+    "line": 76,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5` (kept as `C_A_v13`)."
+   },
+   {
+    "line": 76,
+    "col": 12,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5` (kept as `C_A_v13`)."
+   },
+   {
+    "line": 76,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5` (kept as `C_A_v13`)."
+   },
+   {
+    "line": 77,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.1 (geçersiz, Sürüm 1.3): `C_A = 513/100` (kept as `C_A_v11`)."
+   },
+   {
+    "line": 77,
+    "col": 12,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "Sürüm 1.1 (geçersiz, Sürüm 1.3): `C_A = 513/100` (kept as `C_A_v11`)."
+   },
+   {
+    "line": 77,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.1 (geçersiz, Sürüm 1.3): `C_A = 513/100` (kept as `C_A_v11`)."
+   },
+   {
+    "line": 78,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.0 (geçersiz, Sürüm 1.1): `C_A = 51222/10000`. -/"
+   },
+   {
+    "line": 78,
+    "col": 12,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "Sürüm 1.0 (geçersiz, Sürüm 1.1): `C_A = 51222/10000`. -/"
+   },
+   {
+    "line": 78,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.0 (geçersiz, Sürüm 1.1): `C_A = 51222/10000`. -/"
+   },
+   {
+    "line": 81,
+    "col": 7,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,"
+   },
+   {
+    "line": 81,
+    "col": 18,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,"
+   },
+   {
+    "line": 81,
+    "col": 28,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,"
+   },
+   {
+    "line": 81,
+    "col": 90,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,"
+   },
+   {
+    "line": 81,
+    "col": 105,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,"
+   },
+   {
+    "line": 82,
+    "col": 50,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "user decision 2026-11-27). Kept only so that the Sürüm 1.3 measurement lemmas below stay true statements about the"
+   },
+   {
+    "line": 86,
+    "col": 7,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md"
+   },
+   {
+    "line": 86,
+    "col": 18,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md"
+   },
+   {
+    "line": 86,
+    "col": 28,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md"
+   },
+   {
+    "line": 86,
+    "col": 94,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md"
+   },
+   {
+    "line": 87,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.1, user decision 2026-11-26). Kept only so that the Sürüm 1.1 lemmas below stay true statements"
+   },
+   {
+    "line": 87,
+    "col": 61,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.1, user decision 2026-11-26). Kept only so that the Sürüm 1.1 lemmas below stay true statements"
+   },
+   {
+    "line": 101,
+    "col": 17,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "`X₀ = 4·10^18` (definitions.md Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2)."
+   },
+   {
+    "line": 101,
+    "col": 32,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`X₀ = 4·10^18` (definitions.md Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2)."
+   },
+   {
+    "line": 101,
+    "col": 96,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`X₀ = 4·10^18` (definitions.md Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2)."
+   },
+   {
+    "line": 105,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant was `22/5 = 4.4`."
+   },
+   {
+    "line": 105,
+    "col": 12,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant was `22/5 = 4.4`."
+   },
+   {
+    "line": 105,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant was `22/5 = 4.4`."
+   },
+   {
+    "line": 106,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.1 (geçersiz, Sürüm 1.3): the constant was `513/100 = 5.13`."
+   },
+   {
+    "line": 106,
+    "col": 12,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "Sürüm 1.1 (geçersiz, Sürüm 1.3): the constant was `513/100 = 5.13`."
+   },
+   {
+    "line": 106,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.1 (geçersiz, Sürüm 1.3): the constant was `513/100 = 5.13`."
+   },
+   {
+    "line": 107,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.0 (geçersiz, Sürüm 1.1): the constant was `51222/10000 = 5.1222`."
+   },
+   {
+    "line": 107,
+    "col": 12,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "Sürüm 1.0 (geçersiz, Sürüm 1.1): the constant was `51222/10000 = 5.1222`."
+   },
+   {
+    "line": 107,
+    "col": 22,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.0 (geçersiz, Sürüm 1.1): the constant was `51222/10000 = 5.1222`."
+   },
+   {
+    "line": 108,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.4a: the main formal statement is `TheoremA_used` (hypothesis `D1_used` in place of `D1_BMOR`, same"
+   },
+   {
+    "line": 118,
+    "col": 1,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "definitions.md Version 0.2, limits.md L1), the bound of Theorem A,"
+   },
+   {
+    "line": 118,
+    "col": 29,
+    "cat": "state_file",
+    "match": "limits.md",
+    "class": "m",
+    "text": "definitions.md Version 0.2, limits.md L1), the bound of Theorem A,"
+   },
+   {
+    "line": 119,
+    "col": 50,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
+   },
+   {
+    "line": 119,
+    "col": 65,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
+   },
+   {
+    "line": 119,
+    "col": 76,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
+   },
+   {
+    "line": 119,
+    "col": 87,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
+   },
+   {
+    "line": 119,
+    "col": 97,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
+   },
+   {
+    "line": 120,
+    "col": 8,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `5.13`; Sürüm 1.0 (geçersiz): `5.1222`), holds for every `X ≥ 4`."
+   },
+   {
+    "line": 120,
+    "col": 19,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "`4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `5.13`; Sürüm 1.0 (geçersiz): `5.1222`), holds for every `X ≥ 4`."
+   },
+   {
+    "line": 120,
+    "col": 29,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `5.13`; Sürüm 1.0 (geçersiz): `5.1222`), holds for every `X ≥ 4`."
+   },
+   {
+    "line": 120,
+    "col": 49,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `5.13`; Sürüm 1.0 (geçersiz): `5.1222`), holds for every `X ≥ 4`."
+   },
+   {
+    "line": 120,
+    "col": 60,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "`4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `5.13`; Sürüm 1.0 (geçersiz): `5.1222`), holds for every `X ≥ 4`."
+   },
+   {
+    "line": 158,
+    "col": 8,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-! ## Sürüm 1.4a: the main formal statements with `D1_used` -/"
+   },
+   {
+    "line": 160,
+    "col": 41,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- **Theorem A (main formal statement, definitions.md Sürüm 1.4a).** Assume GRH for all Dirichlet"
+   },
+   {
+    "line": 160,
+    "col": 56,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Theorem A (main formal statement, definitions.md Sürüm 1.4a).** Assume GRH for all Dirichlet"
+   },
+   {
+    "line": 172,
+    "col": 43,
+    "cat": "state_file",
+    "match": "definitions.md",
+    "class": "m",
+    "text": "/-- **Corollary C (main formal statement, definitions.md Sürüm 1.4a).** Under the hypotheses of"
+   },
+   {
+    "line": 172,
+    "col": 58,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Corollary C (main formal statement, definitions.md Sürüm 1.4a).** Under the hypotheses of"
+   },
+   {
+    "line": 208,
+    "col": 8,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-! ## Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant `C_A_v13 = 22/5` against the A6♮ measurements"
+   },
+   {
+    "line": 208,
+    "col": 19,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-! ## Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant `C_A_v13 = 22/5` against the A6♮ measurements"
+   },
+   {
+    "line": 208,
+    "col": 29,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-! ## Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant `C_A_v13 = 22/5` against the A6♮ measurements"
+   },
+   {
+    "line": 210,
+    "col": 43,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "The three lemmas below are stated for the Sürüm 1.3 constant `C_A_v13 = 22/5` they were made for and carry the"
+   },
+   {
+    "line": 215,
+    "col": 7,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The rigorous upper bound of the full-precision A6♮ run"
+   },
+   {
+    "line": 215,
+    "col": 18,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The rigorous upper bound of the full-precision A6♮ run"
+   },
+   {
+    "line": 215,
+    "col": 28,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The rigorous upper bound of the full-precision A6♮ run"
+   },
+   {
+    "line": 216,
+    "col": 3,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "(`results/4d_C_A6sharp/20261127-153308/metrics.json` → `result.C_rational_upper`) is below the Sürüm 1.3 constant:"
+   },
+   {
+    "line": 216,
+    "col": 96,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "(`results/4d_C_A6sharp/20261127-153308/metrics.json` → `result.C_rational_upper`) is below the Sürüm 1.3 constant:"
+   },
+   {
+    "line": 221,
+    "col": 7,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Coarsest Lean-compatible A6♮ scenario is below the Sürüm 1.3 constant:"
+   },
+   {
+    "line": 221,
+    "col": 18,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Coarsest Lean-compatible A6♮ scenario is below the Sürüm 1.3 constant:"
+   },
+   {
+    "line": 221,
+    "col": 28,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Coarsest Lean-compatible A6♮ scenario is below the Sürüm 1.3 constant:"
+   },
+   {
+    "line": 221,
+    "col": 93,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Coarsest Lean-compatible A6♮ scenario is below the Sürüm 1.3 constant:"
+   },
+   {
+    "line": 223,
+    "col": 3,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "(`results/4d_C_A6sharp/20261127-153308/metrics.json` →"
+   },
+   {
+    "line": 229,
+    "col": 7,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Lean loss budget of Sürüm 1.3:"
+   },
+   {
+    "line": 229,
+    "col": 18,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Lean loss budget of Sürüm 1.3:"
+   },
+   {
+    "line": 229,
+    "col": 28,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Lean loss budget of Sürüm 1.3:"
+   },
+   {
+    "line": 229,
+    "col": 62,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Lean loss budget of Sürüm 1.3:"
+   },
+   {
+    "line": 235,
+    "col": 23,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-! Deprecated names (Sürüm 1.3 lemmas before the `_v13` renaming). -/"
+   },
+   {
+    "line": 240,
+    "col": 39,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- The current constant is below the Sürüm 1.3 constant: `C_A = 311/100 ≤ C_A_v13 = 22/5`. -/"
+   },
+   {
+    "line": 244,
+    "col": 39,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- The current constant is below the Sürüm 1.1 constant: `C_A = 311/100 ≤ C_A_v11 = 513/100`. -/"
+   },
+   {
+    "line": 248,
+    "col": 8,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-! ## Sürüm 1.1 (geçersiz, Sürüm 1.3)"
+   },
+   {
+    "line": 248,
+    "col": 19,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-! ## Sürüm 1.1 (geçersiz, Sürüm 1.3)"
+   },
+   {
+    "line": 248,
+    "col": 29,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-! ## Sürüm 1.1 (geçersiz, Sürüm 1.3)"
+   },
+   {
+    "line": 250,
+    "col": 36,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "The following lemmas belong to the Sürüm 1.1 constant `C_A_v11 = 513/100` (parameters `κ = 937/2000`, `a₀` of"
+   },
+   {
+    "line": 252,
+    "col": 87,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "constant they were proved for); they are not used for Theorem A with `C_A = 311/100` (Sürüm 1.5; Sürüm 1.3: `22/5`)."
+   },
+   {
+    "line": 252,
+    "col": 98,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "constant they were proved for); they are not used for Theorem A with `C_A = 311/100` (Sürüm 1.5; Sürüm 1.3: `22/5`)."
+   },
+   {
+    "line": 256,
+    "col": 2,
+    "cat": "state_path",
+    "match": "state/",
+    "class": "m",
+    "text": "`state/claims.md` and earlier `#print axioms` files stay valid. Not to be confused with"
+   },
+   {
+    "line": 256,
+    "col": 8,
+    "cat": "state_file",
+    "match": "claims.md",
+    "class": "m",
+    "text": "`state/claims.md` and earlier `#print axioms` files stay valid. Not to be confused with"
+   },
+   {
+    "line": 257,
+    "col": 68,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`Goldbach.Cert.Sharp.C_le_C_A` (the certificate `≤ C_A = 311/100`, Sürüm 1.5; Sürüm 1.3: `≤ 22/5`). -/"
+   },
+   {
+    "line": 257,
+    "col": 79,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`Goldbach.Cert.Sharp.C_le_C_A` (the certificate `≤ C_A = 311/100`, Sürüm 1.5; Sürüm 1.3: `≤ 22/5`). -/"
+   },
+   {
+    "line": 259,
+    "col": 7,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The rigorous upper bound of the full-precision 4d run (metrics.json →"
+   },
+   {
+    "line": 259,
+    "col": 18,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The rigorous upper bound of the full-precision 4d run (metrics.json →"
+   },
+   {
+    "line": 259,
+    "col": 28,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The rigorous upper bound of the full-precision 4d run (metrics.json →"
+   },
+   {
+    "line": 260,
+    "col": 41,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "`result.C_rational_upper`) is below the Sürüm 1.1 constant:"
+   },
+   {
+    "line": 262,
+    "col": 2,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "(Sürüm 1.0 (geçersiz, Sürüm 1.1): the same lemma with `C_A = 51222/10000`.) -/"
+   },
+   {
+    "line": 262,
+    "col": 13,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "(Sürüm 1.0 (geçersiz, Sürüm 1.1): the same lemma with `C_A = 51222/10000`.) -/"
+   },
+   {
+    "line": 262,
+    "col": 23,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "(Sürüm 1.0 (geçersiz, Sürüm 1.1): the same lemma with `C_A = 51222/10000`.) -/"
+   },
+   {
+    "line": 266,
+    "col": 7,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** `51222/10000 = 5.1222 ≤ C_A_v11 = 5.13`."
+   },
+   {
+    "line": 266,
+    "col": 18,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** `51222/10000 = 5.1222 ≤ C_A_v11 = 5.13`."
+   },
+   {
+    "line": 266,
+    "col": 28,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** `51222/10000 = 5.1222 ≤ C_A_v11 = 5.13`."
+   },
+   {
+    "line": 267,
+    "col": 67,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Used to transport the `≤ 5.1222` certificates of `Goldbach.Cert` (Sürüm 1.0 (geçersiz,"
+   },
+   {
+    "line": 267,
+    "col": 78,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "Used to transport the `≤ 5.1222` certificates of `Goldbach.Cert` (Sürüm 1.0 (geçersiz,"
+   },
+   {
+    "line": 268,
+    "col": 1,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.1)) to the Sürüm 1.1 constant. -/"
+   },
+   {
+    "line": 268,
+    "col": 20,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "Sürüm 1.1)) to the Sürüm 1.1 constant. -/"
+   },
+   {
+    "line": 272,
+    "col": 7,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The coarsest Lean-compatible scenario of Sürüm 1.1 is below `C_A_v11`:"
+   },
+   {
+    "line": 272,
+    "col": 18,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The coarsest Lean-compatible scenario of Sürüm 1.1 is below `C_A_v11`:"
+   },
+   {
+    "line": 272,
+    "col": 28,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The coarsest Lean-compatible scenario of Sürüm 1.1 is below `C_A_v11`:"
+   },
+   {
+    "line": 272,
+    "col": 83,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The coarsest Lean-compatible scenario of Sürüm 1.1 is below `C_A_v11`:"
+   },
+   {
+    "line": 274,
+    "col": 3,
+    "cat": "results_path",
+    "match": "results/",
+    "class": "m",
+    "text": "(`results/4d_C_lean/20261126-231232/metrics.json` →"
+   },
+   {
+    "line": 280,
+    "col": 7,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Margin of the Sürüm 1.1 constant above its coarsest scenario:"
+   },
+   {
+    "line": 280,
+    "col": 18,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Margin of the Sürüm 1.1 constant above its coarsest scenario:"
+   },
+   {
+    "line": 280,
+    "col": 28,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Margin of the Sürüm 1.1 constant above its coarsest scenario:"
+   },
+   {
+    "line": 280,
+    "col": 56,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Margin of the Sürüm 1.1 constant above its coarsest scenario:"
+   },
+   {
+    "line": 286,
+    "col": 7,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The composition certified in `Goldbach.Cert.C_formula_reported_le`"
+   },
+   {
+    "line": 286,
+    "col": 18,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The composition certified in `Goldbach.Cert.C_formula_reported_le`"
+   },
+   {
+    "line": 286,
+    "col": 28,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The composition certified in `Goldbach.Cert.C_formula_reported_le`"
+   },
+   {
+    "line": 287,
+    "col": 34,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "(12-decimal factor bounds of the Sürüm 1.1 metrics.json, `F3` from the Lean-proved `m_b` bound) is `≤ C_A_v11`,"
+   },
+   {
+    "line": 288,
+    "col": 27,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "via `≤ 5.1222 ≤ 5.13` (in Sürüm 1.0 (geçersiz) `C_A` was `5.1222` itself). -/"
+   },
+   {
+    "line": 288,
+    "col": 38,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "via `≤ 5.1222 ≤ 5.13` (in Sürüm 1.0 (geçersiz) `C_A` was `5.1222` itself). -/"
+   },
+   {
+    "line": 295,
+    "col": 7,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Link between the step-1 certificate and the Sürüm 1.1 constant: with"
+   },
+   {
+    "line": 295,
+    "col": 18,
+    "cat": "turkish_misc",
+    "match": "geçersiz",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Link between the step-1 certificate and the Sürüm 1.1 constant: with"
+   },
+   {
+    "line": 295,
+    "col": 28,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Link between the step-1 certificate and the Sürüm 1.1 constant: with"
+   },
+   {
+    "line": 295,
+    "col": 86,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** Link between the step-1 certificate and the Sürüm 1.1 constant: with"
+   },
+   {
+    "line": 297,
+    "col": 72,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "step 1 (`F2`, `η_*`, `K⁺_*`, N-term) as explicit hypotheses with their Sürüm 1.1 metrics.json bounds, the boxed"
+   },
+   {
+    "line": 299,
+    "col": 28,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "**Superseded (steps 2a–2c; Sürüm 1.3):** the factors `F2`, `η_*`, `K⁺_*`, N-term are certified for their"
+   },
+   {
+    "line": 311,
+    "col": 23,
+    "cat": "surum",
+    "match": "Sürüm",
+    "class": "m",
+    "text": "/-! Deprecated names (Sürüm 1.1 lemmas before the `_v11` renaming). -/"
+   }
+  ]
+ }
+}

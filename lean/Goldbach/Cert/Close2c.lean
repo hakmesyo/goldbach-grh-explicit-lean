@@ -15,7 +15,8 @@ collects (each statement is proved without hypotheses; for what is *not* covered
   as a function of real `N`, is nonincreasing (and nonnegative) on `[N_*, ∞)` (`EstarMono.lean`: the
   expansion into the 46 monomials is proved, each monomial is handled by `Box.A7_of_lower`);
 * (X6): `(𝔰^♯√𝔦^♯ + 𝔧^♯ + 𝔟^♯)²(N) ≤ K⁺_*` for every real `N ≥ N_*` (`KN_le`);
-* the boxed constant: `C ≤ 22/5` (`Sharp.C_le_C_A`; definitions.md Sürüm 1.3; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`).
+* the boxed constant: `C ≤ C_A = 311/100` (`Sharp.C_le_C_A`, via the (i+) bound `Sharp.C_le_C_I`; definitions.md Sürüm 1.5;
+  Sürüm 1.3 (geçersiz, Sürüm 1.5): `22/5`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `513/100`).
 -/
 
 namespace Goldbach.Cert.Estar
@@ -62,7 +63,7 @@ theorem KN_le {N : ℝ} (hN : Nst ≤ N) : KN Ifin N ≤ Kp Ifin := by
 /-- **Proposition K̄\* — numerical conditions (C1)–(C4), (C6), (C7) proved (step 2c).** With the final inputs `Ifin`:
 (C1)–(C4), (C7); (E\*)(i) for the base forms at `L_* = log N_*`; (E\*)(ii) for the six quantities as
 functions of `N` on `[N_*, ∞)`; the (X6) consequence `K(N) ≤ K⁺_*` for all `N ≥ N_*`; and the boxed
-constant `C ≤ 22/5` (Sürüm 1.3). The theorem itself has no hypothesis. Not included here: (C5) =
+constant `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`). The theorem itself has no hypothesis. Not included here: (C5) =
 (G_D1), (G_ζ) (`Box.G_D1`, `Box.G_zeta`; packaged with this theorem in
 `propKstar_numeric_full`, `Close2d.lean`). `C₂⁻ ≤ C₂` (P5(c)): in Lean,
 `Goldbach.Elementary.C2m_le_C2` (`Elementary/SingularSeries.lean`). Not part of this theorem (proved

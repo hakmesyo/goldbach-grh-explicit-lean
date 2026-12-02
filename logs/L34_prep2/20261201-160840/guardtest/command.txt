@@ -1,0 +1,13 @@
+cwd: <project>
+env: PYTHONIOENCODING=utf-8
+R=<project>/results/L34_prep2/20261201-160840/guardtest
+B=<data>/results_big/L34_prep2/20261201-160840/guardtest
+<data>/venv/Scripts/python.exe -B code/scripts/L34_guardtest_util.py init "$R" "$B"
+<data>/venv/Scripts/python.exe -B code/scripts/L34_guardtest_util.py btests "$R" "$B"
+<data>/venv/Scripts/python.exe -B code/scripts/L34_guardtest_util.py pilot "$R" "$B"
+<data>/venv/Scripts/python.exe -B code/scripts/L34_guardtest_util.py guards "$R" "$B"
+<data>/venv/Scripts/python.exe -B code/scripts/L34_guardtest_util.py report "$R"
+(guards calls internally, from the cwd above: bash code/scripts/faz5_L34_run.sh --run results/L34_prep2/20261201-160840/guardtest/run_noprereg --phase build ;
+ bash code/scripts/faz5_L34_run.sh --run results/L34_prep2/20261201-160840/guardtest/run_badsha --phase build ;
+ bash code/scripts/faz5_L34_run.sh --run results/L34_prep2/20261201-160840/guardtest/run_noprereg --phase build)
+big_files.txt and this command.txt written afterwards with the Write tool.

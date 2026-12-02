@@ -1,0 +1,64 @@
+{
+ "P": {
+  "replacements": {},
+  "expected_replacements": {},
+  "replacements_ok": true,
+  "region_first_line": 140,
+  "n_lines": 194,
+  "expect_compiles": true
+ },
+ "N1": {
+  "replacements": {
+   "311 / 100": 2
+  },
+  "expected_replacements": {
+   "311 / 100": 2
+  },
+  "replacements_ok": true,
+  "region_first_line": 140,
+  "n_lines": 194,
+  "expect_compiles": false
+ },
+ "N2a": {
+  "replacements": {
+   "4 * 10 ^ 18 ≤ X": 1
+  },
+  "expected_replacements": {
+   "4 * 10 ^ 18 ≤ X": 1
+  },
+  "replacements_ok": true,
+  "region_first_line": 140,
+  "n_lines": 194,
+  "expect_compiles": false
+ },
+ "N2b": {
+  "replacements": {
+   "BinaryGoldbachUpTo (4 * 10 ^ 18)": 1
+  },
+  "expected_replacements": {
+   "BinaryGoldbachUpTo (4 * 10 ^ 18)": 1
+  },
+  "replacements_ok": true,
+  "region_first_line": 140,
+  "n_lines": 194,
+  "expect_compiles": false
+ },
+ "CA311": {
+  "C_A_literal_count": 1,
+  "C_A_literal": "311 / 100",
+  "n_Goldbach_C_A_replaced": 2,
+  "replacements_ok": true,
+  "region_first_line": 9,
+  "n_lines": 14,
+  "expect_compiles": true
+ },
+ "CA310": {
+  "C_A_literal_count": 1,
+  "C_A_literal": "310 / 100",
+  "n_Goldbach_C_A_replaced": 2,
+  "replacements_ok": true,
+  "region_first_line": 9,
+  "n_lines": 14,
+  "expect_compiles": false
+ }
+}

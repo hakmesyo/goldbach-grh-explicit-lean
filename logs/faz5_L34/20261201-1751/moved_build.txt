@@ -1,0 +1,7 @@
+source_path: <data>/cache/lean/.lake/build
+target_path: <data>/results_big/faz5_L34/20261201-1751/old_build
+moved_files: 1096
+moved_bytes: 1107957817
+pre_move_sha_list: <data>/results_big/faz5_L34/20261201-1751/pre_move_build_sha256.txt sha256 4d4b28b7202e2d8eea5e4e5971db7928dbea1788dc61c7707ed6c124224ab261
+mv: ok 2026-12-01 17:54:32
+build_dir_after_move: absent

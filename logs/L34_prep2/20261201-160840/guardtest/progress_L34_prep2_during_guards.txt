@@ -1,0 +1,9 @@
+deney: faz5_L34 / L34_prep2 (C_A = 311/100; temiz derleme + leanchecker + olcumler)
+kosu klasoru: <project>/results/L34_prep2/20261201-160840/guardtest/run_badsha
+faz: build (sira: [dry], build, lc, check, final)
+asama: faz build
+biten/toplam (bu faz): 0/0 (%-)
+faz baslangici: 2026-12-01 17:50:18
+son guncelleme: 2026-12-01 17:50:18 (gecen 0s)
+TAHMIN faz bitisi (gozlenen hiza gore, kaba): -; ust sinir 6900s
+durum: basarisiz: erken cikis (prereg check)

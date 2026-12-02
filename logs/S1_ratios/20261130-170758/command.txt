@@ -1,0 +1,2 @@
+cwd: <project>
+<data>\venv\Scripts\python.exe -B code/numerics/S1_ratios.py --out results/S1_ratios/20261130-170758 --seed 0

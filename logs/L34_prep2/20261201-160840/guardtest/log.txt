@@ -1,0 +1,11 @@
+2026-12-01 17:49:42 init ok res=<project>/results/L34_prep2/20261201-160840/guardtest big=<data>/results_big/L34_prep2/20261201-160840/guardtest
+2026-12-01 17:49:46 btests {"b_control_unchanged_copy": true, "b_control_real_tree_with_freeze": true, "b_statement_extra_literal": true, "b_theoremA_non_alias_line": true, "b_compose_alias_deleted": true, "deflist_control_unchanged_copy": true, "deflist_extra_def_statement": true, "deflist_extra_def_hypotheses": true, "all_ok": true}
+2026-12-01 17:50:11 pilot exit=0 secs=17.1 axscan={'scanned': 5681, 'bad': 0, 'axiom_decls': 0, 'pilot': 0} ok_need=False ok=True control=True
+2026-12-01 17:50:17 call i_noprereg: (cd <project> && bash code/scripts/faz5_L34_run.sh --run results/L34_prep2/20261201-160840/guardtest/run_noprereg --phase build)
+2026-12-01 17:50:17 call i_noprereg exit=4 secs=0.1 stdout='prereg.md / prereg_sha256.txt missing in <project>/results/L34_prep2/20261201-160840/guardtest/run_noprereg' stderr_bytes=0
+2026-12-01 17:50:18 call ii_badsha: (cd <project> && bash code/scripts/faz5_L34_run.sh --run results/L34_prep2/20261201-160840/guardtest/run_badsha --phase build)
+2026-12-01 17:50:18 call ii_badsha exit=4 secs=0.4 stdout='' stderr_bytes=0
+2026-12-01 17:50:19 call iii_repeat: (cd <project> && bash code/scripts/faz5_L34_run.sh --run results/L34_prep2/20261201-160840/guardtest/run_noprereg --phase build)
+2026-12-01 17:50:19 call iii_repeat exit=2 secs=0.1 stdout='ync/PAPERS/Sending/JOURNALS/SCI/PUBLISHED/2026/2026_GOLDBACH/results/L34_prep2/20261201-160840/guardtest/run_noprereg (2026-12-01 17:50:17); use a new stamp or <project>/results/L34_prep2/20261201-160840/guardtest/run_noprereg/attemptN/' stderr_bytes=0
+2026-12-01 17:50:20 guards {"i_prereg_missing": true, "ii_prereg_sha_wrong": true, "iii_same_phase_repeat": true} build_unchanged_all=True all_ok=True
+2026-12-01 17:50:25 report all_ok=True result.txt sha256 46410ea5c2daa5595fb383360c4e7957388681d9acf2fd152f3929ca88e50a9a

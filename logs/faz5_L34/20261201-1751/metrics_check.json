@@ -1,0 +1,892 @@
+{
+ "phase": "check",
+ "calls": {
+  "frozenbox": {
+   "exit": 0,
+   "seconds": 0,
+   "stderr_bytes": 0
+  },
+  "cert": {
+   "exit": 0,
+   "seconds": 0,
+   "stderr_bytes": 0
+  },
+  "mkcheck": {
+   "exit": 0,
+   "seconds": 0,
+   "stderr_bytes": 0
+  },
+  "check": {
+   "exit": 0,
+   "seconds": 31,
+   "stderr_bytes": 0
+  },
+  "mkneg": {
+   "exit": 0,
+   "seconds": 0,
+   "stderr_bytes": 0
+  },
+  "neg_P": {
+   "exit": 0,
+   "seconds": 15,
+   "stderr_bytes": 0
+  },
+  "neg_N1": {
+   "exit": 1,
+   "seconds": 15,
+   "stderr_bytes": 0
+  },
+  "neg_N2a": {
+   "exit": 1,
+   "seconds": 15,
+   "stderr_bytes": 0
+  },
+  "neg_N2b": {
+   "exit": 1,
+   "seconds": 15,
+   "stderr_bytes": 0
+  },
+  "neg_CA311": {
+   "exit": 0,
+   "seconds": 15,
+   "stderr_bytes": 0
+  },
+  "neg_CA310": {
+   "exit": 1,
+   "seconds": 15,
+   "stderr_bytes": 0
+  }
+ },
+ "f_prime_def_lists": {
+  "code/lean/Goldbach/Statement.lean": {
+   "expected": [
+    "GRH",
+    "IsSumOfTwoPrimes",
+    "E",
+    "BinaryGoldbachUpTo",
+    "bmorZeroSet",
+    "zeroCountL",
+    "bwZeroSet",
+    "zeroCountZeta",
+    "bmorEll",
+    "D1_BMOR",
+    "D2_BW",
+    "mainTheorem",
+    "corollary"
+   ],
+   "found": [
+    "GRH",
+    "IsSumOfTwoPrimes",
+    "E",
+    "BinaryGoldbachUpTo",
+    "bmorZeroSet",
+    "zeroCountL",
+    "bwZeroSet",
+    "zeroCountZeta",
+    "bmorEll",
+    "D1_BMOR",
+    "D2_BW",
+    "mainTheorem",
+    "corollary"
+   ],
+   "equal": true
+  },
+  "code/lean/Goldbach/Hypotheses.lean": {
+   "expected": [
+    "bmorZeroSet",
+    "zeroCountL",
+    "bwZeroSet",
+    "zeroCountZeta",
+    "bmorEll",
+    "D1_BMOR",
+    "D1_used",
+    "D2_BW",
+    "BinaryGoldbachUpTo"
+   ],
+   "found": [
+    "bmorZeroSet",
+    "zeroCountL",
+    "bwZeroSet",
+    "zeroCountZeta",
+    "bmorEll",
+    "D1_BMOR",
+    "D1_used",
+    "D2_BW",
+    "BinaryGoldbachUpTo"
+   ],
+   "equal": true
+  }
+ },
+ "f_prime": {
+  "value:Goldbach.C_A": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Goldbach.TheoremA_used": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Goldbach.CorollaryC_used": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Goldbach.TheoremA_final": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Goldbach.CorollaryC_final": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.mainTheorem": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.corollary": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "type:Goldbach.Final.final_theoremA": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "type:Goldbach.Final.final_corollaryC": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "type:Goldbach.Analytic.LowOrder.theoremA_used_holds": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "type:Goldbach.Analytic.LowOrder.corollaryC_used_holds": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "type:StatementBridge.mainTheorem_holds": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "l34_prep2_pre_edit_copy"
+  },
+  "type:StatementBridge.corollary_holds": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "l34_prep2_pre_edit_copy"
+  },
+  "type:Goldbach.Analytic.LowOrder.Splus_bound": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "l34_prep2_pre_edit_copy"
+  },
+  "type:Goldbach.Analytic.lemmaU_main": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "type:Goldbach.Cert.Sharp.C_le_C_A": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "type:Goldbach.Cert.Sharp.C_le_C_I": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.GRH": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.IsSumOfTwoPrimes": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.E": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.BinaryGoldbachUpTo": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.bmorZeroSet": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.zeroCountL": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.bwZeroSet": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.zeroCountZeta": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.bmorEll": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.D1_BMOR": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Statement.D2_BW": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "asama2_base_copy"
+  },
+  "value:Goldbach.bmorZeroSet": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "l34_prep_pre_edit_copy"
+  },
+  "value:Goldbach.zeroCountL": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "l34_prep_pre_edit_copy"
+  },
+  "value:Goldbach.bwZeroSet": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "l34_prep_pre_edit_copy"
+  },
+  "value:Goldbach.zeroCountZeta": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "l34_prep_pre_edit_copy"
+  },
+  "value:Goldbach.bmorEll": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "l34_prep_pre_edit_copy"
+  },
+  "value:Goldbach.D1_BMOR": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "l34_prep_pre_edit_copy"
+  },
+  "value:Goldbach.D1_used": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "l34_prep_pre_edit_copy"
+  },
+  "value:Goldbach.D2_BW": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "l34_prep_pre_edit_copy"
+  },
+  "value:Goldbach.BinaryGoldbachUpTo": {
+   "eqv_ok": true,
+   "literal_count_ok": true,
+   "base_sha_ok": true,
+   "origin": "l34_prep_pre_edit_copy"
+  }
+ },
+ "b_source_tree": {
+  "lean_dir": "<project>/code/lean",
+  "n_tree": 140,
+  "n_base": 140,
+  "tree_equals_freeze": true,
+  "freeze_list_sha256": "73be1a1397bbce40109168b08db01ea9ad159c9ba269120eb16ab5855398d1ba",
+  "changed": [
+   "code/lean/Goldbach/Analytic/LemmaUAnalytic.lean",
+   "code/lean/Goldbach/Analytic/Montage.lean",
+   "code/lean/Goldbach/Analytic/VarAssembly.lean",
+   "code/lean/Goldbach/Basic.lean",
+   "code/lean/Goldbach/Cert/Close2c.lean",
+   "code/lean/Goldbach/Cert/Close2cBasic.lean",
+   "code/lean/Goldbach/Cert/Close2d.lean",
+   "code/lean/Goldbach/Cert/Compose.lean",
+   "code/lean/Goldbach/Cert/Const44Axioms.lean",
+   "code/lean/Goldbach/Elementary/Chebyshev.lean",
+   "code/lean/Goldbach/Final.lean",
+   "code/lean/Goldbach/Hypotheses.lean",
+   "code/lean/Goldbach/Statement.lean",
+   "code/lean/Goldbach/TheoremA.lean"
+  ],
+  "expected_changed": [
+   "code/lean/Goldbach/Analytic/LemmaUAnalytic.lean",
+   "code/lean/Goldbach/Analytic/Montage.lean",
+   "code/lean/Goldbach/Analytic/VarAssembly.lean",
+   "code/lean/Goldbach/Basic.lean",
+   "code/lean/Goldbach/Cert/Close2c.lean",
+   "code/lean/Goldbach/Cert/Close2cBasic.lean",
+   "code/lean/Goldbach/Cert/Close2d.lean",
+   "code/lean/Goldbach/Cert/Compose.lean",
+   "code/lean/Goldbach/Cert/Const44Axioms.lean",
+   "code/lean/Goldbach/Elementary/Chebyshev.lean",
+   "code/lean/Goldbach/Final.lean",
+   "code/lean/Goldbach/Hypotheses.lean",
+   "code/lean/Goldbach/Statement.lean",
+   "code/lean/Goldbach/TheoremA.lean"
+  ],
+  "added": [],
+  "removed": [],
+  "set_ok": true,
+  "unexpected_changed": [],
+  "missing_changed": [],
+  "per_file": {
+   "code/lean/Goldbach/Statement.lean": {
+    "rule": "literal_only",
+    "base_origin": "asama2_base_copy",
+    "base_sha_ok": true,
+    "base_count_old_lit": 2,
+    "expected_count": 2,
+    "ok": true
+   },
+   "code/lean/Goldbach/Final.lean": {
+    "rule": "literal_only",
+    "base_origin": "asama2_base_copy",
+    "base_sha_ok": true,
+    "base_count_old_lit": 2,
+    "expected_count": 2,
+    "ok": true
+   },
+   "code/lean/Goldbach/Elementary/Chebyshev.lean": {
+    "rule": "literal_only",
+    "base_origin": "asama2_base_copy",
+    "base_sha_ok": true,
+    "base_count_old_lit": 3,
+    "expected_count": 3,
+    "ok": true
+   },
+   "code/lean/Goldbach/Cert/Close2cBasic.lean": {
+    "rule": "comment_only",
+    "base_origin": "asama2_base_copy",
+    "base_sha_ok": true,
+    "stripped_sha_base": "48d2bdc40757b5fc8781abb4e87b2469dbc0c1313596213cbd8dba5cad2bf278",
+    "stripped_sha_now": "48d2bdc40757b5fc8781abb4e87b2469dbc0c1313596213cbd8dba5cad2bf278",
+    "ok": true
+   },
+   "code/lean/Goldbach/Analytic/LemmaUAnalytic.lean": {
+    "rule": "comment_only",
+    "base_origin": "asama2_base_copy",
+    "base_sha_ok": true,
+    "stripped_sha_base": "fe4508140a4b6224695b8bf0c5aaa77002747c26ded2593074843eb6d65d19f0",
+    "stripped_sha_now": "fe4508140a4b6224695b8bf0c5aaa77002747c26ded2593074843eb6d65d19f0",
+    "ok": true
+   },
+   "code/lean/Goldbach/Basic.lean": {
+    "rule": "comment_only",
+    "base_origin": "asama2_base_copy",
+    "base_sha_ok": true,
+    "stripped_sha_base": "1019a6689060548fe0ee033f83168f142e90601c68ed123f7689758df028580e",
+    "stripped_sha_now": "1019a6689060548fe0ee033f83168f142e90601c68ed123f7689758df028580e",
+    "ok": true
+   },
+   "code/lean/Goldbach/Cert/Close2c.lean": {
+    "rule": "comment_only",
+    "base_origin": "asama2_base_copy",
+    "base_sha_ok": true,
+    "stripped_sha_base": "7f3e91ccf6d0655452c3cdb99f28430cdc65895fdd8bd0aeb87237750164ad47",
+    "stripped_sha_now": "7f3e91ccf6d0655452c3cdb99f28430cdc65895fdd8bd0aeb87237750164ad47",
+    "ok": true
+   },
+   "code/lean/Goldbach/Cert/Close2d.lean": {
+    "rule": "comment_only",
+    "base_origin": "asama2_base_copy",
+    "base_sha_ok": true,
+    "stripped_sha_base": "8f69ed34eef28b28efc489de0a85865592c2f54f3ba887cd0c72e9441c8fbc80",
+    "stripped_sha_now": "8f69ed34eef28b28efc489de0a85865592c2f54f3ba887cd0c72e9441c8fbc80",
+    "ok": true
+   },
+   "code/lean/Goldbach/Analytic/Montage.lean": {
+    "rule": "comment_only",
+    "base_origin": "asama2_base_copy",
+    "base_sha_ok": true,
+    "stripped_sha_base": "83725f1360724461ca002a52698c8f5f8937eeb2eb83473f89fea3a6fb4a9aa4",
+    "stripped_sha_now": "83725f1360724461ca002a52698c8f5f8937eeb2eb83473f89fea3a6fb4a9aa4",
+    "ok": true
+   },
+   "code/lean/Goldbach/Cert/Const44Axioms.lean": {
+    "rule": "comment_only",
+    "base_origin": "asama2_base_copy",
+    "base_sha_ok": true,
+    "stripped_sha_base": "9310f63297a57cea2a8913e5c136db5e3310e751468b969d62be9a5a8d583414",
+    "stripped_sha_now": "9310f63297a57cea2a8913e5c136db5e3310e751468b969d62be9a5a8d583414",
+    "ok": true
+   },
+   "code/lean/Goldbach/Hypotheses.lean": {
+    "rule": "comment_only",
+    "base_origin": "l34_prep_pre_edit_copy",
+    "base_sha_ok": true,
+    "stripped_sha_base": "31c2cc4abc74419f7051cc132f4ba81ceeba12ffb66c2a736bf52f7249e76948",
+    "stripped_sha_now": "31c2cc4abc74419f7051cc132f4ba81ceeba12ffb66c2a736bf52f7249e76948",
+    "ok": true
+   },
+   "code/lean/Goldbach/Analytic/VarAssembly.lean": {
+    "rule": "comment_only",
+    "base_origin": "l34_prep_pre_edit_copy",
+    "base_sha_ok": true,
+    "stripped_sha_base": "f1467397364a34ce195c41694dec81600c145bd023df8df065405e3f4c8bfb46",
+    "stripped_sha_now": "f1467397364a34ce195c41694dec81600c145bd023df8df065405e3f4c8bfb46",
+    "ok": true
+   },
+   "code/lean/Goldbach/TheoremA.lean": {
+    "rule": "asama2_end_then_rename_alias",
+    "asama2_end_copy": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/TheoremA.lean",
+    "asama2_end_sha_ok": true,
+    "added_code_lines": [
+     "@[deprecated C_A6sharp_le_C_A_v13 (since := \"2026-12-01\")] alias C_A6sharp_le_C_A := C_A6sharp_le_C_A_v13",
+     "@[deprecated C_A6sharp_coarse_le_C_A_v13 (since := \"2026-12-01\")] alias C_A6sharp_coarse_le_C_A := C_A6sharp_coarse_le_C_A_v13",
+     "@[deprecated C_A_v13_sub_A6sharp_coarse (since := \"2026-12-01\")] alias C_A_sub_A6sharp_coarse := C_A_v13_sub_A6sharp_coarse"
+    ],
+    "removed_code_lines": [],
+    "alias_set_ok": true,
+    "ok": true
+   },
+   "code/lean/Goldbach/Cert/Compose.lean": {
+    "rule": "asama2_end_then_rename_alias",
+    "asama2_end_copy": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/Cert/Compose.lean",
+    "asama2_end_sha_ok": true,
+    "added_code_lines": [
+     "@[deprecated C_le_C_A_v13_of_step2b (since := \"2026-12-01\")] alias C_le_C_A_of_step2b := C_le_C_A_v13_of_step2b"
+    ],
+    "removed_code_lines": [],
+    "alias_set_ok": true,
+    "ok": true
+   }
+  },
+  "rules_ok": true,
+  "b_ok": true
+ },
+ "info_text_compare": {
+  "types": {
+   "Goldbach.Final.final_theoremA": true,
+   "Goldbach.Final.final_corollaryC": true,
+   "Goldbach.Analytic.LowOrder.theoremA_used_holds": true,
+   "Goldbach.Analytic.LowOrder.corollaryC_used_holds": true,
+   "StatementBridge.mainTheorem_holds": true,
+   "StatementBridge.corollary_holds": true,
+   "Goldbach.Analytic.LowOrder.Splus_bound": true,
+   "Goldbach.Analytic.lemmaU_main": true,
+   "Goldbach.Cert.Sharp.C_le_C_A": true,
+   "Goldbach.Cert.Sharp.C_le_C_I": true
+  },
+  "values": {
+   "Goldbach.C_A": true,
+   "Goldbach.TheoremA_used": true,
+   "Goldbach.CorollaryC_used": true,
+   "Goldbach.TheoremA_final": true,
+   "Goldbach.CorollaryC_final": true,
+   "Statement.mainTheorem": true,
+   "Statement.corollary": true
+  }
+ },
+ "j_prime": {
+  "binders": "0",
+  "le": "true",
+  "rhs_const": "true",
+  "ok": "true"
+ },
+ "axioms": {
+  "Goldbach.Final.final_theoremA": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Final.final_corollaryC": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "StatementBridge.mainTheorem_holds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "StatementBridge.corollary_holds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Sharp.C_le_C_A": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Sharp.C_le_C_I": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Analytic.lemmaU_main": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Box.LSlo_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Box.bAz_sub_cstar_neg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Box.betaT1_neg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Box.log_e1_cbar_t1_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Box.ElowU_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Box.EhighU_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Box.gZI_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Box.gD_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Box.a0I_segment_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Box.a0I_curve_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Box.A0I_le_A0": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Sharp.enc_a0Val_I": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Sharp.enc_a0Val_I'": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Sharp.enc_s_I": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Sharp.enc_Kp_I": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Sharp.C_formula_bounds_le_I": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Sharp.enc_a0Val": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Sharp.a0Val_eq_def": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Analytic.Zhat_le_splitS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Analytic.LowOrder.Splus_bound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.TheoremA_used": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.CorollaryC_used": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Analytic.LowOrder.theoremA_used_holds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Analytic.LowOrder.corollaryC_used_holds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Elementary.theoremA_used_of_propKstar": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Estar.propKstar_numeric": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Estar.propKstar_numeric_full": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Sharp.C_le_C_A_v13_of_step2b": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.theoremA_final_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.theoremA_used_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.C_A6sharp_le_C_A_v13": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.C_A6sharp_coarse_le_C_A_v13": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.C_A_v13_sub_A6sharp_coarse": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.C_A_le_C_A_v11": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.C_A_le_C_A_v13": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.Cert.Sharp.C_le_C_A_of_step2b": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.C_A6sharp_le_C_A": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.C_A6sharp_coarse_le_C_A": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Goldbach.C_A_sub_A6sharp_coarse": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "axscan": {
+  "summary": {
+   "scanned": 5784,
+   "bad": 0,
+   "axiom_decls": 0,
+   "pilot": 103
+  },
+  "bad": [],
+  "axiom_decls": []
+ },
+ "d_prime_i_token_hits": {},
+ "d_prime_i_n_files": 137,
+ "h_values": {
+  "A0I_generator": "326443/100000",
+  "A0I_lean": "326443/100000",
+  "R_new_generator": "776861545863/250000000000",
+  "R_lean": "776861545863/250000000000",
+  "current_equals_generated": true,
+  "block_sha256_file": "d331fd8587eed62b0289c16f0688606197d2da73d8ff9da9b421ee4f5e85e620",
+  "block_sha256_generator": "d331fd8587eed62b0289c16f0688606197d2da73d8ff9da9b421ee4f5e85e620",
+  "generator_block_file_sha256": "d331fd8587eed62b0289c16f0688606197d2da73d8ff9da9b421ee4f5e85e620",
+  "cert_exit": 0
+ },
+ "C_le_C_A_margin": {
+  "R": "776861545863/250000000000",
+  "margin_311_100_minus_R": "638454137/250000000000",
+  "margin_decimal": 0.002553816548
+ },
+ "negative_tests": {
+  "P": {
+   "exit": 0,
+   "error_lines": [],
+   "region_first_line": 140,
+   "expect_compiles": true,
+   "replacements": {},
+   "ok": true
+  },
+  "N1": {
+   "exit": 1,
+   "error_lines": [
+    184,
+    191
+   ],
+   "region_first_line": 140,
+   "expect_compiles": false,
+   "replacements": {
+    "311 / 100": 2
+   },
+   "ok": true
+  },
+  "N2a": {
+   "exit": 1,
+   "error_lines": [
+    185
+   ],
+   "region_first_line": 140,
+   "expect_compiles": false,
+   "replacements": {
+    "4 * 10 ^ 18 ≤ X": 1
+   },
+   "ok": true
+  },
+  "N2b": {
+   "exit": 1,
+   "error_lines": [
+    192
+   ],
+   "region_first_line": 140,
+   "expect_compiles": false,
+   "replacements": {
+    "BinaryGoldbachUpTo (4 * 10 ^ 18)": 1
+   },
+   "ok": true
+  },
+  "CA311": {
+   "exit": 0,
+   "error_lines": [],
+   "region_first_line": 9,
+   "expect_compiles": true,
+   "replacements": "311 / 100",
+   "ok": true
+  },
+  "CA310": {
+   "exit": 1,
+   "error_lines": [
+    10
+   ],
+   "region_first_line": 9,
+   "expect_compiles": false,
+   "replacements": "310 / 100",
+   "ok": true
+  }
+ },
+ "olean_equal": {
+  "build_end_eq_check_start": true,
+  "check_start_eq_check_end": true
+ },
+ "verify": {
+  "src_check_start": true,
+  "src_check_end": true,
+  "scripts_check_start": true,
+  "scripts_check_end": true
+ },
+ "criteria": {
+  "f_prime_expr_eqv": true,
+  "b_source_tree": true,
+  "e_named_axioms": true,
+  "e_main_theorems_axioms": true,
+  "l_full_axiom_scan": true,
+  "d_prime": true,
+  "h_values": true,
+  "j_prime_C_le_C_A": true,
+  "i_negative_tests": true,
+  "g_olean_unchanged": true,
+  "m_sources_frozen": true,
+  "m_scripts_frozen": true
+ },
+ "all_criteria_true": true,
+ "seed": 0
+}

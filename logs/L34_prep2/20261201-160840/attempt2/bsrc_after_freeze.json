@@ -1,0 +1,168 @@
+{
+ "lean_dir": "code/lean",
+ "n_tree": 140,
+ "n_base": 140,
+ "tree_equals_freeze": true,
+ "freeze_list_sha256": "73be1a1397bbce40109168b08db01ea9ad159c9ba269120eb16ab5855398d1ba",
+ "changed": [
+  "code/lean/Goldbach/Analytic/LemmaUAnalytic.lean",
+  "code/lean/Goldbach/Analytic/Montage.lean",
+  "code/lean/Goldbach/Analytic/VarAssembly.lean",
+  "code/lean/Goldbach/Basic.lean",
+  "code/lean/Goldbach/Cert/Close2c.lean",
+  "code/lean/Goldbach/Cert/Close2cBasic.lean",
+  "code/lean/Goldbach/Cert/Close2d.lean",
+  "code/lean/Goldbach/Cert/Compose.lean",
+  "code/lean/Goldbach/Cert/Const44Axioms.lean",
+  "code/lean/Goldbach/Elementary/Chebyshev.lean",
+  "code/lean/Goldbach/Final.lean",
+  "code/lean/Goldbach/Hypotheses.lean",
+  "code/lean/Goldbach/Statement.lean",
+  "code/lean/Goldbach/TheoremA.lean"
+ ],
+ "expected_changed": [
+  "code/lean/Goldbach/Analytic/LemmaUAnalytic.lean",
+  "code/lean/Goldbach/Analytic/Montage.lean",
+  "code/lean/Goldbach/Analytic/VarAssembly.lean",
+  "code/lean/Goldbach/Basic.lean",
+  "code/lean/Goldbach/Cert/Close2c.lean",
+  "code/lean/Goldbach/Cert/Close2cBasic.lean",
+  "code/lean/Goldbach/Cert/Close2d.lean",
+  "code/lean/Goldbach/Cert/Compose.lean",
+  "code/lean/Goldbach/Cert/Const44Axioms.lean",
+  "code/lean/Goldbach/Elementary/Chebyshev.lean",
+  "code/lean/Goldbach/Final.lean",
+  "code/lean/Goldbach/Hypotheses.lean",
+  "code/lean/Goldbach/Statement.lean",
+  "code/lean/Goldbach/TheoremA.lean"
+ ],
+ "added": [],
+ "removed": [],
+ "set_ok": true,
+ "unexpected_changed": [],
+ "missing_changed": [],
+ "per_file": {
+  "code/lean/Goldbach/Statement.lean": {
+   "rule": "literal_only",
+   "base_origin": "asama2_base_copy",
+   "base_sha_ok": true,
+   "base_count_old_lit": 2,
+   "expected_count": 2,
+   "ok": true
+  },
+  "code/lean/Goldbach/Final.lean": {
+   "rule": "literal_only",
+   "base_origin": "asama2_base_copy",
+   "base_sha_ok": true,
+   "base_count_old_lit": 2,
+   "expected_count": 2,
+   "ok": true
+  },
+  "code/lean/Goldbach/Elementary/Chebyshev.lean": {
+   "rule": "literal_only",
+   "base_origin": "asama2_base_copy",
+   "base_sha_ok": true,
+   "base_count_old_lit": 3,
+   "expected_count": 3,
+   "ok": true
+  },
+  "code/lean/Goldbach/Cert/Close2cBasic.lean": {
+   "rule": "comment_only",
+   "base_origin": "asama2_base_copy",
+   "base_sha_ok": true,
+   "stripped_sha_base": "48d2bdc40757b5fc8781abb4e87b2469dbc0c1313596213cbd8dba5cad2bf278",
+   "stripped_sha_now": "48d2bdc40757b5fc8781abb4e87b2469dbc0c1313596213cbd8dba5cad2bf278",
+   "ok": true
+  },
+  "code/lean/Goldbach/Analytic/LemmaUAnalytic.lean": {
+   "rule": "comment_only",
+   "base_origin": "asama2_base_copy",
+   "base_sha_ok": true,
+   "stripped_sha_base": "fe4508140a4b6224695b8bf0c5aaa77002747c26ded2593074843eb6d65d19f0",
+   "stripped_sha_now": "fe4508140a4b6224695b8bf0c5aaa77002747c26ded2593074843eb6d65d19f0",
+   "ok": true
+  },
+  "code/lean/Goldbach/Basic.lean": {
+   "rule": "comment_only",
+   "base_origin": "asama2_base_copy",
+   "base_sha_ok": true,
+   "stripped_sha_base": "1019a6689060548fe0ee033f83168f142e90601c68ed123f7689758df028580e",
+   "stripped_sha_now": "1019a6689060548fe0ee033f83168f142e90601c68ed123f7689758df028580e",
+   "ok": true
+  },
+  "code/lean/Goldbach/Cert/Close2c.lean": {
+   "rule": "comment_only",
+   "base_origin": "asama2_base_copy",
+   "base_sha_ok": true,
+   "stripped_sha_base": "7f3e91ccf6d0655452c3cdb99f28430cdc65895fdd8bd0aeb87237750164ad47",
+   "stripped_sha_now": "7f3e91ccf6d0655452c3cdb99f28430cdc65895fdd8bd0aeb87237750164ad47",
+   "ok": true
+  },
+  "code/lean/Goldbach/Cert/Close2d.lean": {
+   "rule": "comment_only",
+   "base_origin": "asama2_base_copy",
+   "base_sha_ok": true,
+   "stripped_sha_base": "8f69ed34eef28b28efc489de0a85865592c2f54f3ba887cd0c72e9441c8fbc80",
+   "stripped_sha_now": "8f69ed34eef28b28efc489de0a85865592c2f54f3ba887cd0c72e9441c8fbc80",
+   "ok": true
+  },
+  "code/lean/Goldbach/Analytic/Montage.lean": {
+   "rule": "comment_only",
+   "base_origin": "asama2_base_copy",
+   "base_sha_ok": true,
+   "stripped_sha_base": "83725f1360724461ca002a52698c8f5f8937eeb2eb83473f89fea3a6fb4a9aa4",
+   "stripped_sha_now": "83725f1360724461ca002a52698c8f5f8937eeb2eb83473f89fea3a6fb4a9aa4",
+   "ok": true
+  },
+  "code/lean/Goldbach/Cert/Const44Axioms.lean": {
+   "rule": "comment_only",
+   "base_origin": "asama2_base_copy",
+   "base_sha_ok": true,
+   "stripped_sha_base": "9310f63297a57cea2a8913e5c136db5e3310e751468b969d62be9a5a8d583414",
+   "stripped_sha_now": "9310f63297a57cea2a8913e5c136db5e3310e751468b969d62be9a5a8d583414",
+   "ok": true
+  },
+  "code/lean/Goldbach/Hypotheses.lean": {
+   "rule": "comment_only",
+   "base_origin": "l34_prep_pre_edit_copy",
+   "base_sha_ok": true,
+   "stripped_sha_base": "31c2cc4abc74419f7051cc132f4ba81ceeba12ffb66c2a736bf52f7249e76948",
+   "stripped_sha_now": "31c2cc4abc74419f7051cc132f4ba81ceeba12ffb66c2a736bf52f7249e76948",
+   "ok": true
+  },
+  "code/lean/Goldbach/Analytic/VarAssembly.lean": {
+   "rule": "comment_only",
+   "base_origin": "l34_prep_pre_edit_copy",
+   "base_sha_ok": true,
+   "stripped_sha_base": "f1467397364a34ce195c41694dec81600c145bd023df8df065405e3f4c8bfb46",
+   "stripped_sha_now": "f1467397364a34ce195c41694dec81600c145bd023df8df065405e3f4c8bfb46",
+   "ok": true
+  },
+  "code/lean/Goldbach/TheoremA.lean": {
+   "rule": "asama2_end_then_rename_alias",
+   "asama2_end_copy": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/TheoremA.lean",
+   "asama2_end_sha_ok": true,
+   "added_code_lines": [
+    "@[deprecated C_A6sharp_le_C_A_v13 (since := \"2026-12-01\")] alias C_A6sharp_le_C_A := C_A6sharp_le_C_A_v13",
+    "@[deprecated C_A6sharp_coarse_le_C_A_v13 (since := \"2026-12-01\")] alias C_A6sharp_coarse_le_C_A := C_A6sharp_coarse_le_C_A_v13",
+    "@[deprecated C_A_v13_sub_A6sharp_coarse (since := \"2026-12-01\")] alias C_A_sub_A6sharp_coarse := C_A_v13_sub_A6sharp_coarse"
+   ],
+   "removed_code_lines": [],
+   "alias_set_ok": true,
+   "ok": true
+  },
+  "code/lean/Goldbach/Cert/Compose.lean": {
+   "rule": "asama2_end_then_rename_alias",
+   "asama2_end_copy": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/Cert/Compose.lean",
+   "asama2_end_sha_ok": true,
+   "added_code_lines": [
+    "@[deprecated C_le_C_A_v13_of_step2b (since := \"2026-12-01\")] alias C_le_C_A_of_step2b := C_le_C_A_v13_of_step2b"
+   ],
+   "removed_code_lines": [],
+   "alias_set_ok": true,
+   "ok": true
+  }
+ },
+ "rules_ok": true,
+ "b_ok": true
+}

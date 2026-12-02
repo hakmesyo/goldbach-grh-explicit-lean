@@ -1,0 +1,8 @@
+M2 Statement full b63ddde78dfa4bb8c087c2f17edfb4807207888b3cc7927d3ccb4dc640d44843 eq408 True
+M2 Statement stripped R1-R5 ee398ed1e8ce3e4a5fd142131796f35c449bdc922d950ae3b71ec4fa5393432b eq408 True
+M2 freeze file sha 73be1a1397bbce40109168b08db01ea9ad159c9ba269120eb16ab5855398d1ba n_frozen 140 n_measured 140 differ []
+M3 Goldbach olean n 137 Goldbach-prefix 137 list_sha256 985f84d027261c45117d793378edc9c752288da5bceff342dc98b265346424b4 eq True bytes_eq_check_end True
+M1 all packages n 9049 list_sha256 9f57f8e7aee2b43b9672f171322df5fdfbf965331cf2cf010535397182c0cb54 eq364 True True
+M1 mathlib 8643 4ff47481f84e7410951164f24507ff6dbfe7a3a183b6890b0210c454f80eb585
+ALL_EQUAL True
+RUN_DIR <project>\results\L34_post_info\20261201-200122

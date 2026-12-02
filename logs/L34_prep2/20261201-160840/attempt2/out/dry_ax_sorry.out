@@ -1,0 +1,3 @@
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_ax_sorry.lean:146:8: warning: declaration uses `sorry`
+L34_AXBAD	l34d_bad_sorryAx	[sorryAx]
+L34_AXSCAN	31	1	0	include_this_file=true	pilot=0

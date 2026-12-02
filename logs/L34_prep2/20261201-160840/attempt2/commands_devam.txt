@@ -1,0 +1,17 @@
+L34 hazırlık-2 DEVAM (attempt2) — çalıştırılan komutlar, sırayla. cwd: <project>
+PY = <data>/venv/Scripts/python.exe ; P = results/L34_prep2/20261201-160840 ; B = <data>/results_big/L34_prep2/20261201-160840/attempt2
+
+0. Durum tespiti (yalnız okuma): sha256sum betikler; tasklist (lean/lake yok); kaynak ağacı eski donmayla (L34_prep/…/source_freeze_sha256.txt) karşılaştırıldı: 140 dosya, değişen yalnız Final.lean ve Hypotheses.lean.
+1. $PY -B code/scripts/L34_prep2_util.py devtopo $P/attempt2/devbuild_list.txt code/lean/Goldbach/Hypotheses.lean code/lean/Goldbach/Final.lean
+   -> n=88; liste sha f4b25b1c… = $P/devbuild_list.txt (yarım turun listesi) ile aynı.
+2. PROG_NAME=L34_prep2 bash code/scripts/L34_prep_devbuild.sh <ROOT>/$P/attempt2 $B devbuild   (17:10:45–17:30:18; exit 0)
+3. bash code/scripts/faz5_L34_run.sh --run <ROOT>/$P/attempt2 --phase dry --seed 0   (17:3x–17:33:54; exit 0; ayrıntı command.txt, log.txt)
+4. $PY -B code/scripts/L34_prep2_util.py runlog $B/info/a2_check_rerun <ROOT>/code/lean lake env lean <data>/results_big/faz5_iplus2/20261201-135324/check.lean
+   -> BAŞARISIZ deneme: Windows CreateProcess "lake"i PATH'ten bulamadı (FileNotFoundError); hiçbir çıktı dosyası yazılmadı.
+4b. aynı komut, lake yerine <user-home>/.elan/bin/lake.exe -> exit 0, 18 s ($B/info/a2_check_rerun.meta.json)
+5. $PY -B code/scripts/L34_prep2_util.py info $P/attempt2 $P/attempt2/info_K3_K4.json $B/dry/dry_pilot.out $B/info/a2_check_rerun.out
+6. $PY -B code/scripts/L34_prep_util.py freeze $P/source_freeze_sha256.txt
+   $PY -B code/scripts/L34_prep_util.py freeze $P/scripts_freeze_sha256.txt <14 betik; liste dosyada>
+7. $PY -B code/scripts/faz5_L34_util.py verify src $P/attempt2 prep2_after_freeze ; ... verify scripts $P/attempt2 prep2_after_freeze
+8. $PY -B code/scripts/faz5_L34_util.py bsrc code/lean $P/attempt2/bsrc_after_freeze.json
+seed: 0 (yalnız kayıt; deterministik)

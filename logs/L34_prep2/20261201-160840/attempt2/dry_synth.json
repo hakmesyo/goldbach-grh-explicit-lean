@@ -1,0 +1,54 @@
+{
+ "b_real_tree": {
+  "b_ok": true,
+  "set_ok": true,
+  "rules_ok": true,
+  "failed_files": [],
+  "unexpected_changed": [],
+  "missing_changed": [],
+  "expected": true,
+  "ok": true
+ },
+ "b_mut_depbody": {
+  "replacements_in_code": 1,
+  "b_ok": false,
+  "set_ok": true,
+  "hypotheses_rule_ok": false,
+  "expected": false,
+  "ok": true
+ },
+ "b_mut_outside_comment": {
+  "b_ok": false,
+  "set_ok": false,
+  "unexpected_changed": [
+   "code/lean/Goldbach/StatementBridge.lean"
+  ],
+  "expected": false,
+  "ok": true
+ },
+ "final_pass": {
+  "pre_exit": 0,
+  "final_exit": 0,
+  "failed_after_pre": null,
+  "failed_end": null,
+  "metrics_all": true,
+  "pre_all": false,
+  "pre_file_present": true,
+  "stdout": "L34_FINAL pre all=False\nL34_FINAL final all=True",
+  "stderr": "",
+  "ok": true
+ },
+ "final_fail": {
+  "pre_exit": 0,
+  "final_exit": 1,
+  "failed_after_pre": "FAILED: phase lc rc=1 (synthetic earlier line, must be kept)\n",
+  "failed_end": "FAILED: phase lc rc=1 (synthetic earlier line, must be kept)\nFAILED — on kayitli olcut(ler) tutmadi: check.x (Ayrinti: metrics.json, metrics_<faz>.json)\n",
+  "metrics_all": false,
+  "pre_all": false,
+  "pre_file_present": true,
+  "stdout": "L34_FINAL pre all=False\nL34_FINAL final all=False",
+  "stderr": "",
+  "ok": true
+ },
+ "all_ok": true
+}

@@ -1,0 +1,696 @@
+{
+ "mode": "real",
+ "body_sha256": "e76b1042e14dd1e7282bf5cbcaa0ff335e4fe397e1068db51ab9601ee75ceb35",
+ "def_lists": {
+  "code/lean/Goldbach/Statement.lean": {
+   "expected": [
+    "GRH",
+    "IsSumOfTwoPrimes",
+    "E",
+    "BinaryGoldbachUpTo",
+    "bmorZeroSet",
+    "zeroCountL",
+    "bwZeroSet",
+    "zeroCountZeta",
+    "bmorEll",
+    "D1_BMOR",
+    "D2_BW",
+    "mainTheorem",
+    "corollary"
+   ],
+   "found": [
+    "GRH",
+    "IsSumOfTwoPrimes",
+    "E",
+    "BinaryGoldbachUpTo",
+    "bmorZeroSet",
+    "zeroCountL",
+    "bwZeroSet",
+    "zeroCountZeta",
+    "bmorEll",
+    "D1_BMOR",
+    "D2_BW",
+    "mainTheorem",
+    "corollary"
+   ],
+   "equal": true
+  },
+  "code/lean/Goldbach/Hypotheses.lean": {
+   "expected": [
+    "bmorZeroSet",
+    "zeroCountL",
+    "bwZeroSet",
+    "zeroCountZeta",
+    "bmorEll",
+    "D1_BMOR",
+    "D1_used",
+    "D2_BW",
+    "BinaryGoldbachUpTo"
+   ],
+   "found": [
+    "bmorZeroSet",
+    "zeroCountL",
+    "bwZeroSet",
+    "zeroCountZeta",
+    "bmorEll",
+    "D1_BMOR",
+    "D1_used",
+    "D2_BW",
+    "BinaryGoldbachUpTo"
+   ],
+   "equal": true
+  }
+ },
+ "entries": [
+  {
+   "kind": "value",
+   "target": "Goldbach.C_A",
+   "base_def": "Goldbach.L34B_00_C_A",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/TheoremA.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "c6590728a772842cf27e06bb83e5b489b7be882e2bf556a41673b558a575aab4",
+    "base_list_sha256": "c6590728a772842cf27e06bb83e5b489b7be882e2bf556a41673b558a575aab4",
+    "sha_ok": true
+   },
+   "decl_line": 77,
+   "old_literal_count": 1,
+   "expected_old_literal_count": 1,
+   "literal_count_ok": true,
+   "statement_sha256": "5d75c996ea1c356dfcad3319344076a28407a9d5e78eb9f374f5854500b6fa8f"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.TheoremA_used",
+   "base_def": "Goldbach.L34B_01_TheoremA_used",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/TheoremA.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "c6590728a772842cf27e06bb83e5b489b7be882e2bf556a41673b558a575aab4",
+    "base_list_sha256": "c6590728a772842cf27e06bb83e5b489b7be882e2bf556a41673b558a575aab4",
+    "sha_ok": true
+   },
+   "decl_line": 159,
+   "old_literal_count": 1,
+   "expected_old_literal_count": 1,
+   "literal_count_ok": true,
+   "statement_sha256": "18f61a4cdccb6b12575d51c9356ec31226a444df31514d1b156a31a7f464c040"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.CorollaryC_used",
+   "base_def": "Goldbach.L34B_02_CorollaryC_used",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/TheoremA.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "c6590728a772842cf27e06bb83e5b489b7be882e2bf556a41673b558a575aab4",
+    "base_list_sha256": "c6590728a772842cf27e06bb83e5b489b7be882e2bf556a41673b558a575aab4",
+    "sha_ok": true
+   },
+   "decl_line": 167,
+   "old_literal_count": 1,
+   "expected_old_literal_count": 1,
+   "literal_count_ok": true,
+   "statement_sha256": "224b427c94f025a4f4009387311e38135bf23443507a8af7914c8f6f23fa66a1"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.TheoremA_final",
+   "base_def": "Goldbach.L34B_03_TheoremA_final",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/TheoremA.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "c6590728a772842cf27e06bb83e5b489b7be882e2bf556a41673b558a575aab4",
+    "base_list_sha256": "c6590728a772842cf27e06bb83e5b489b7be882e2bf556a41673b558a575aab4",
+    "sha_ok": true
+   },
+   "decl_line": 102,
+   "old_literal_count": 1,
+   "expected_old_literal_count": 1,
+   "literal_count_ok": true,
+   "statement_sha256": "5f9521724ede24c18d9ce7006891505da6c902b04ae7fb20b914a216252aa0c2"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.CorollaryC_final",
+   "base_def": "Goldbach.L34B_04_CorollaryC_final",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/TheoremA.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "c6590728a772842cf27e06bb83e5b489b7be882e2bf556a41673b558a575aab4",
+    "base_list_sha256": "c6590728a772842cf27e06bb83e5b489b7be882e2bf556a41673b558a575aab4",
+    "sha_ok": true
+   },
+   "decl_line": 114,
+   "old_literal_count": 1,
+   "expected_old_literal_count": 1,
+   "literal_count_ok": true,
+   "statement_sha256": "09e8ed07ab4b6c721fc8afdf2573a3042383f42d152ecfa2e7aa0f2a4c251a32"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.mainTheorem",
+   "base_def": "Statement.L34B_05_mainTheorem",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 124,
+   "old_literal_count": 1,
+   "expected_old_literal_count": 1,
+   "literal_count_ok": true,
+   "statement_sha256": "73f7d61f644818afb83870870066b429050249b053747133faf4e98eafc1affd"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.corollary",
+   "base_def": "Statement.L34B_06_corollary",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 132,
+   "old_literal_count": 1,
+   "expected_old_literal_count": 1,
+   "literal_count_ok": true,
+   "statement_sha256": "be69486fdc049fb07ef88576f9d713fdf77d3ce20db870349a10a8c299f377c8"
+  },
+  {
+   "kind": "type",
+   "target": "Goldbach.Final.final_theoremA",
+   "base_def": "Goldbach.Final.L34B_07_final_theoremA",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Final.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "524155e150d7cc4ee4571fb28f85fbdcd372695fd7dc5282b17b7e26e8eab273",
+    "base_list_sha256": "524155e150d7cc4ee4571fb28f85fbdcd372695fd7dc5282b17b7e26e8eab273",
+    "sha_ok": true
+   },
+   "decl_line": 21,
+   "old_literal_count": 1,
+   "expected_old_literal_count": 1,
+   "literal_count_ok": true,
+   "statement_sha256": "6551235a396d9692e9b6151c39c2ececc27d164ab336259d67ea3db41196c818"
+  },
+  {
+   "kind": "type",
+   "target": "Goldbach.Final.final_corollaryC",
+   "base_def": "Goldbach.Final.L34B_08_final_corollaryC",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Final.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "524155e150d7cc4ee4571fb28f85fbdcd372695fd7dc5282b17b7e26e8eab273",
+    "base_list_sha256": "524155e150d7cc4ee4571fb28f85fbdcd372695fd7dc5282b17b7e26e8eab273",
+    "sha_ok": true
+   },
+   "decl_line": 28,
+   "old_literal_count": 1,
+   "expected_old_literal_count": 1,
+   "literal_count_ok": true,
+   "statement_sha256": "420bfc147be220a72618a1a0c0bcf670c7bce7fdbd82530c8244a875221d66ec"
+  },
+  {
+   "kind": "type",
+   "target": "Goldbach.Analytic.LowOrder.theoremA_used_holds",
+   "base_def": "Goldbach.Analytic.LowOrder.L34B_09_theoremA_used_holds",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Analytic/Montage.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "8870e1425f448b54fb4b1b224847214d8da705baff45550ba2b22f63c8885a63",
+    "base_list_sha256": "8870e1425f448b54fb4b1b224847214d8da705baff45550ba2b22f63c8885a63",
+    "sha_ok": true
+   },
+   "decl_line": 28,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "fbcaab8361307d03998308d11441ebabc54b63e3263a64c8904759dcc6e9f81c"
+  },
+  {
+   "kind": "type",
+   "target": "Goldbach.Analytic.LowOrder.corollaryC_used_holds",
+   "base_def": "Goldbach.Analytic.LowOrder.L34B_10_corollaryC_used_holds",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Analytic/Montage.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "8870e1425f448b54fb4b1b224847214d8da705baff45550ba2b22f63c8885a63",
+    "base_list_sha256": "8870e1425f448b54fb4b1b224847214d8da705baff45550ba2b22f63c8885a63",
+    "sha_ok": true
+   },
+   "decl_line": 33,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "7fc628996ccebb47c1b5fe3b27f314f314cfac4ae2f4cf53eb1a76ec6c2251ba"
+  },
+  {
+   "kind": "type",
+   "target": "StatementBridge.mainTheorem_holds",
+   "base_def": "StatementBridge.L34B_11_mainTheorem_holds",
+   "source": {
+    "path": "<data>/results_big/L34_prep2/20261201-160840/pre_edit/code/lean/Goldbach/StatementBridge.lean",
+    "origin": "l34_prep2_pre_edit_copy",
+    "sha256": "64642332cb73c28360dc88ec0bbe97271a7a27f5a6769b484ef938d65352605d",
+    "base_list_sha256": "64642332cb73c28360dc88ec0bbe97271a7a27f5a6769b484ef938d65352605d",
+    "sha_ok": true
+   },
+   "decl_line": 44,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "bcd49fa8d2fb03fe0e82af63fc31654f126823c91da3dd2a26fa3b59f3535622"
+  },
+  {
+   "kind": "type",
+   "target": "StatementBridge.corollary_holds",
+   "base_def": "StatementBridge.L34B_12_corollary_holds",
+   "source": {
+    "path": "<data>/results_big/L34_prep2/20261201-160840/pre_edit/code/lean/Goldbach/StatementBridge.lean",
+    "origin": "l34_prep2_pre_edit_copy",
+    "sha256": "64642332cb73c28360dc88ec0bbe97271a7a27f5a6769b484ef938d65352605d",
+    "base_list_sha256": "64642332cb73c28360dc88ec0bbe97271a7a27f5a6769b484ef938d65352605d",
+    "sha_ok": true
+   },
+   "decl_line": 51,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "69d3dcc255c25e060c16228b220307ba43fbcf8f0af9dac7afc78af1f899f779"
+  },
+  {
+   "kind": "type",
+   "target": "Goldbach.Analytic.LowOrder.Splus_bound",
+   "base_def": "Goldbach.Analytic.LowOrder.L34B_13_Splus_bound",
+   "source": {
+    "path": "<data>/results_big/L34_prep2/20261201-160840/pre_edit/code/lean/Goldbach/Analytic/LowOrder.lean",
+    "origin": "l34_prep2_pre_edit_copy",
+    "sha256": "6f6da3cf68fc17a22296ac76cfcf751ed4911d5eac08832036d319f9d3cd0d79",
+    "base_list_sha256": "6f6da3cf68fc17a22296ac76cfcf751ed4911d5eac08832036d319f9d3cd0d79",
+    "sha_ok": true
+   },
+   "decl_line": 389,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "b91e466323b51bc3b71fb552a4d7b30604d8351aa6654935eb326c4407107c9d"
+  },
+  {
+   "kind": "type",
+   "target": "Goldbach.Analytic.lemmaU_main",
+   "base_def": "Goldbach.Analytic.L34B_14_lemmaU_main",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Analytic/LemmaUAnalytic.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "9bd8adaa7086ecde6a1257ea7653e42cabd685e01b08308711aa2911b9f3a233",
+    "base_list_sha256": "9bd8adaa7086ecde6a1257ea7653e42cabd685e01b08308711aa2911b9f3a233",
+    "sha_ok": true
+   },
+   "decl_line": 325,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "2f5acfcefcf223613106915ab1395db09312ff26b254f968f2bb662e7a75fe8e"
+  },
+  {
+   "kind": "type",
+   "target": "Goldbach.Cert.Sharp.C_le_C_A",
+   "base_def": "Goldbach.Cert.Sharp.L34B_15_C_le_C_A",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Cert/Compose.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ef6dba872cd5ba7cc537ad56f313f69b6e1f9e532fb0761c6436177595d0af37",
+    "base_list_sha256": "ef6dba872cd5ba7cc537ad56f313f69b6e1f9e532fb0761c6436177595d0af37",
+    "sha_ok": true
+   },
+   "decl_line": 146,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "08f899f34f857d99eb445051672dbb712cd0b34a097ef1390790d121ea09ea92"
+  },
+  {
+   "kind": "type",
+   "target": "Goldbach.Cert.Sharp.C_le_C_I",
+   "base_def": "Goldbach.Cert.Sharp.L34B_16_C_le_C_I",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Cert/Compose.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ef6dba872cd5ba7cc537ad56f313f69b6e1f9e532fb0761c6436177595d0af37",
+    "base_list_sha256": "ef6dba872cd5ba7cc537ad56f313f69b6e1f9e532fb0761c6436177595d0af37",
+    "sha_ok": true
+   },
+   "decl_line": 195,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "0734d30a37462024e5cec27349d820cde71dd3b9b9ab94afc4d2e490a442b4ec"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.GRH",
+   "base_def": "Statement.L34B_17_GRH",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 40,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "8b82b83eba29c8dcba1720f42ece1857af29cc5d0f9e3b426082e5fd5b90f50b"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.IsSumOfTwoPrimes",
+   "base_def": "Statement.L34B_18_IsSumOfTwoPrimes",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 47,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "b3d72a0f054976547749bd0c6d510a26aa6aeaed60d475af524a9575084dea41"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.E",
+   "base_def": "Statement.L34B_19_E",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 54,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "dbd1c5bb1f012479c2599e5745c108d630defca8a19740f9f3a33a977096864f"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.BinaryGoldbachUpTo",
+   "base_def": "Statement.L34B_20_BinaryGoldbachUpTo",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 62,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "9ebabe03ad8aa295f869b6be6f2a546ca9920a54f1e5c01972a43f545db20237"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.bmorZeroSet",
+   "base_def": "Statement.L34B_21_bmorZeroSet",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 70,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "859302c93cede24b612c2ffc990e935cbaf7b5b313d2233b742abae318ff11d8"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.zeroCountL",
+   "base_def": "Statement.L34B_22_zeroCountL",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 77,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "b82b4ec02a43120b9a65b7b76a294372fa9f38409fb9e4f2c42643fc574d91f4"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.bwZeroSet",
+   "base_def": "Statement.L34B_23_bwZeroSet",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 82,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "8dac2b0877e5ddc43b9aff242a511ca02582b77216ae6578427207ad4ad2d081"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.zeroCountZeta",
+   "base_def": "Statement.L34B_24_zeroCountZeta",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 88,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "cffffa42daf9341f78d5d2451ee7bd6bbf3f3e7c67e81c93bf883ba359ddd91d"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.bmorEll",
+   "base_def": "Statement.L34B_25_bmorEll",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 92,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "30410ad23b0b7430271ecbe8bd129c247a89fe1c0f73c51c9f3690cd9e1ba939"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.D1_BMOR",
+   "base_def": "Statement.L34B_26_D1_BMOR",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 101,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "fcbd477599763a9c1069a443ebd44e2473b798e4d0d9cdd5dc2c7e8de7c02c3b"
+  },
+  {
+   "kind": "value",
+   "target": "Statement.D2_BW",
+   "base_def": "Statement.L34B_27_D2_BW",
+   "source": {
+    "path": "<data>/results_big/faz5_iplus2/20261201-135324/base/code/lean/Goldbach/Statement.lean",
+    "origin": "asama2_base_copy",
+    "sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "base_list_sha256": "ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17",
+    "sha_ok": true
+   },
+   "decl_line": 114,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "6d899d791402ff5e97837617bf1d1fad511cc23caac2d2108d6f9f5360efb06a"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.bmorZeroSet",
+   "base_def": "Goldbach.L34B_28_bmorZeroSet",
+   "source": {
+    "path": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/Hypotheses.lean",
+    "origin": "l34_prep_pre_edit_copy",
+    "sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "base_list_sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "sha_ok": true
+   },
+   "decl_line": 70,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "859302c93cede24b612c2ffc990e935cbaf7b5b313d2233b742abae318ff11d8"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.zeroCountL",
+   "base_def": "Goldbach.L34B_29_zeroCountL",
+   "source": {
+    "path": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/Hypotheses.lean",
+    "origin": "l34_prep_pre_edit_copy",
+    "sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "base_list_sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "sha_ok": true
+   },
+   "decl_line": 77,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "b82b4ec02a43120b9a65b7b76a294372fa9f38409fb9e4f2c42643fc574d91f4"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.bwZeroSet",
+   "base_def": "Goldbach.L34B_30_bwZeroSet",
+   "source": {
+    "path": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/Hypotheses.lean",
+    "origin": "l34_prep_pre_edit_copy",
+    "sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "base_list_sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "sha_ok": true
+   },
+   "decl_line": 85,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "8dac2b0877e5ddc43b9aff242a511ca02582b77216ae6578427207ad4ad2d081"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.zeroCountZeta",
+   "base_def": "Goldbach.L34B_31_zeroCountZeta",
+   "source": {
+    "path": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/Hypotheses.lean",
+    "origin": "l34_prep_pre_edit_copy",
+    "sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "base_list_sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "sha_ok": true
+   },
+   "decl_line": 90,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "cffffa42daf9341f78d5d2451ee7bd6bbf3f3e7c67e81c93bf883ba359ddd91d"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.bmorEll",
+   "base_def": "Goldbach.L34B_32_bmorEll",
+   "source": {
+    "path": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/Hypotheses.lean",
+    "origin": "l34_prep_pre_edit_copy",
+    "sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "base_list_sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "sha_ok": true
+   },
+   "decl_line": 94,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "30410ad23b0b7430271ecbe8bd129c247a89fe1c0f73c51c9f3690cd9e1ba939"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.D1_BMOR",
+   "base_def": "Goldbach.L34B_33_D1_BMOR",
+   "source": {
+    "path": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/Hypotheses.lean",
+    "origin": "l34_prep_pre_edit_copy",
+    "sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "base_list_sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "sha_ok": true
+   },
+   "decl_line": 128,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "fcbd477599763a9c1069a443ebd44e2473b798e4d0d9cdd5dc2c7e8de7c02c3b"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.D1_used",
+   "base_def": "Goldbach.L34B_34_D1_used",
+   "source": {
+    "path": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/Hypotheses.lean",
+    "origin": "l34_prep_pre_edit_copy",
+    "sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "base_list_sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "sha_ok": true
+   },
+   "decl_line": 149,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "5f43eb8837d7d21a4022aa80455fbe56b561c16203be770b2f5664bc44b62821"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.D2_BW",
+   "base_def": "Goldbach.L34B_35_D2_BW",
+   "source": {
+    "path": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/Hypotheses.lean",
+    "origin": "l34_prep_pre_edit_copy",
+    "sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "base_list_sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "sha_ok": true
+   },
+   "decl_line": 211,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "6d899d791402ff5e97837617bf1d1fad511cc23caac2d2108d6f9f5360efb06a"
+  },
+  {
+   "kind": "value",
+   "target": "Goldbach.BinaryGoldbachUpTo",
+   "base_def": "Goldbach.L34B_36_BinaryGoldbachUpTo",
+   "source": {
+    "path": "<data>/results_big/L34_prep/20261201-150405/base_pre_edit/code/lean/Goldbach/Hypotheses.lean",
+    "origin": "l34_prep_pre_edit_copy",
+    "sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "base_list_sha256": "ee200b845545250c6706616f58959e95a0cb9a589074fb80ff0fa8094b580ce8",
+    "sha_ok": true
+   },
+   "decl_line": 228,
+   "old_literal_count": 0,
+   "expected_old_literal_count": 0,
+   "literal_count_ok": true,
+   "statement_sha256": "9ebabe03ad8aa295f869b6be6f2a546ca9920a54f1e5c01972a43f545db20237"
+  }
+ ],
+ "check_sha256": "5ccd07e429a93f3a2588e8cceee7c800e63ba7837ce6b6ed3e364d3cb569aacc"
+}

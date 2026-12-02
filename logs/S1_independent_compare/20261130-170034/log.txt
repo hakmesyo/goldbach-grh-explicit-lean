@@ -1,0 +1,7 @@
+mine  C_new_upper = 3.106405698601943445286575  (results/S1_independent/20261130-165856\metrics.json)
+main  scenarios.full.iplus.C_rational_upper = 1553202849607/500000000000  (results/S1_rigorous/20261130-165231/metrics.json)
+main as decimal = 3.106405699214
+difference mine - main = -6.120566e-10; relative = -1.970305e-10
+criterion |rel| <= 1e-6 (definitions.md v1.5 4(b)): True
+main upper >= mine upper (main is the more conservative bound): True
+wrote <project>\results\S1_independent_compare\20261130-170034

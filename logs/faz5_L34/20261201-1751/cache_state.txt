@@ -1,0 +1,6 @@
+LAKE_ARTIFACT_CACHE=<unset>
+LAKE_CACHE_DIR=<unset>
+LAKE_NO_CACHE=<unset>
+~/.cache/lake: absent
+enableArtifactCache_in_lakefile: no
+lake --help mentions --no-cache: 1

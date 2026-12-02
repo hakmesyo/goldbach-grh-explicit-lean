@@ -390,8 +390,8 @@ theorem Splus_bound {N t u : ℝ} (hN : Nst ≤ N) (ht0 : 1 / (Box.kapU * √N) 
     (hu1 : u ≤ Box.cbarU / t) {q : ℕ} (hq1 : 1 ≤ q) (hqQ : q ≤ Qn N) :
     xq N ^ 3 * (√(t * Box.kapU * Box.lamU) * (1 + u ^ 2) ^ (-(1 / 4 : ℝ)) *
         Zhat (t * Box.kapU * √N) (Real.arctan u)) + LamLow N q ≤ Splus N := by
-  have hN1 : 1 ≤ N := le_trans (by unfold Nst; norm_num) hN
-  have hU := lemmaU_main hN1 ht0 ht1 hu0 hu1
+  have hNs : Box.NstarU ≤ N := by rw [Box.NstarU_eq]; exact hN
+  have hU := lemmaU_main hNs ht0 ht1 hu0 hu1
   have hS := lemmaSigma hN hq1 hqQ
   have hx : 0 ≤ xq N ^ 3 := by unfold xq; positivity
   unfold Splus

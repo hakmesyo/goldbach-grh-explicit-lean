@@ -1,0 +1,85 @@
+== phase build start 2026-12-01 17:54:24
+L34_PREREG ok=True {"prereg": {"sha256": "071850a4d90fd5a841598f14b1da0690013f2f75a44c1a50a9e94b3ec172e571", "recorded": "071850a4d90fd5a841598f14b1da0690013f2f75a44c1a50a9e94b3ec172e571", "match": true, "has_CR": false}, "prereg_ek_K5": {"sha256": "d15c98bb6fa14bdc86ac5031bd7f612ac6ecb23638cafeb64d98c5e628bf97b9", "recorded": "d15c98bb6fa14bdc86ac5031bd7f612ac6ecb23638cafeb64d98c5e628bf97b9", "match": true, "has_CR": false}, "prereg_ek_draft": {"sha256": "1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4", "recorded": "1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4", "match": true, "has_CR": false}, "prereg_ek_scripts": {"sha256": "6870c520da997d022a044507a0ec85953fa98bc30784aa54277271275d905589", "recorded": "6870c520da997d022a044507a0ec85953fa98bc30784aa54277271275d905589", "match": true, "has_CR": false}}
+L34_VERIFY src build_start equal=True differ=[]
+2026-12-01 17:54:25 [build] == verify src build_start exit=0
+L34_VERIFY scripts build_start equal=True differ=[]
+2026-12-01 17:54:25 [build] == verify scripts build_start exit=0
+closure 131 modules (non-Axioms 99, Axioms 32); outside 5; last = Goldbach.Analytic.M7eAxioms; notes 0 
+L34_TOPO outside=5
+2026-12-01 18:38:39 [build] == build rc=0 seconds=2640 calls=137/137
+L34_OLEAN n=137 list_sha256=985f84d027261c45117d793378edc9c752288da5bceff342dc98b265346424b4
+filtered 13437 of 1307050 lines; 1358539 bytes
+L34_VERIFY src build_end equal=True differ=[]
+2026-12-01 18:41:11 [build] == verify src build_end exit=0
+L34_VERIFY scripts build_end equal=True differ=[]
+2026-12-01 18:41:11 [build] == verify scripts build_end exit=0
+2026-12-01 18:41:17 [build] == phase end rc=0
+== phase lc start 2026-12-01 18:42:43
+L34_PREREG ok=True {"prereg": {"sha256": "071850a4d90fd5a841598f14b1da0690013f2f75a44c1a50a9e94b3ec172e571", "recorded": "071850a4d90fd5a841598f14b1da0690013f2f75a44c1a50a9e94b3ec172e571", "match": true, "has_CR": false}, "prereg_ek_K5": {"sha256": "d15c98bb6fa14bdc86ac5031bd7f612ac6ecb23638cafeb64d98c5e628bf97b9", "recorded": "d15c98bb6fa14bdc86ac5031bd7f612ac6ecb23638cafeb64d98c5e628bf97b9", "match": true, "has_CR": false}, "prereg_ek_draft": {"sha256": "1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4", "recorded": "1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4", "match": true, "has_CR": false}, "prereg_ek_scripts": {"sha256": "6870c520da997d022a044507a0ec85953fa98bc30784aa54277271275d905589", "recorded": "6870c520da997d022a044507a0ec85953fa98bc30784aa54277271275d905589", "match": true, "has_CR": false}}
+L34_VERIFY src lc_start equal=True differ=[]
+2026-12-01 18:42:44 [lc] == verify src lc_start exit=0
+L34_VERIFY scripts lc_start equal=True differ=[]
+2026-12-01 18:42:44 [lc] == verify scripts lc_start exit=0
+L34_OLEAN n=137 list_sha256=985f84d027261c45117d793378edc9c752288da5bceff342dc98b265346424b4
+L34_OLEAN n=137 list_sha256=985f84d027261c45117d793378edc9c752288da5bceff342dc98b265346424b4
+L34_VERIFY src lc_end equal=True differ=[]
+2026-12-01 19:53:13 [lc] == verify src lc_end exit=0
+L34_VERIFY scripts lc_end equal=True differ=[]
+2026-12-01 19:53:13 [lc] == verify scripts lc_end exit=0
+2026-12-01 19:53:15 [lc] == phase end rc=0
+== phase check start 2026-12-01 19:54:41
+L34_PREREG ok=True {"prereg": {"sha256": "071850a4d90fd5a841598f14b1da0690013f2f75a44c1a50a9e94b3ec172e571", "recorded": "071850a4d90fd5a841598f14b1da0690013f2f75a44c1a50a9e94b3ec172e571", "match": true, "has_CR": false}, "prereg_ek_K5": {"sha256": "d15c98bb6fa14bdc86ac5031bd7f612ac6ecb23638cafeb64d98c5e628bf97b9", "recorded": "d15c98bb6fa14bdc86ac5031bd7f612ac6ecb23638cafeb64d98c5e628bf97b9", "match": true, "has_CR": false}, "prereg_ek_draft": {"sha256": "1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4", "recorded": "1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4", "match": true, "has_CR": false}, "prereg_ek_scripts": {"sha256": "6870c520da997d022a044507a0ec85953fa98bc30784aa54277271275d905589", "recorded": "6870c520da997d022a044507a0ec85953fa98bc30784aa54277271275d905589", "match": true, "has_CR": false}}
+L34_VERIFY src check_start equal=True differ=[]
+2026-12-01 19:54:42 [check] == verify src check_start exit=0
+L34_VERIFY scripts check_start equal=True differ=[]
+2026-12-01 19:54:42 [check] == verify scripts check_start exit=0
+L34_OLEAN n=137 list_sha256=985f84d027261c45117d793378edc9c752288da5bceff342dc98b265346424b4
+2026-12-01 19:54:45 [check] == step frozenbox start: (cd <project> && <data>/venv/Scripts/python.exe -B <project>/code/scripts/faz5_iplus2_util.py frozenbox <data>/results_big/faz5_L34/20261201-1751/frozen_BoxLemmaU.lean)
+2026-12-01 19:54:46 [check] == step frozenbox exit=0 seconds=0 stderr_bytes=0
+2026-12-01 19:54:46 [check] == step cert start: (cd <project> && <data>/venv/Scripts/python.exe -B code/numerics/cert_box_iplus.py --out <project>/results/faz5_L34/20261201-1751/cert --base <data>/results_big/faz5_L34/20261201-1751/frozen_BoxLemmaU.lean --seed 0 --compose-doc iplus2)
+2026-12-01 19:54:46 [check] == step cert exit=0 seconds=0 stderr_bytes=0
+2026-12-01 19:54:47 [check] == step mkcheck start: (cd <project> && <data>/venv/Scripts/python.exe -B <project>/code/scripts/faz5_L34_util.py mkcheck real <data>/results_big/faz5_L34/20261201-1751/check.lean <data>/results_big/faz5_L34/20261201-1751/check.json)
+2026-12-01 19:54:47 [check] == step mkcheck exit=0 seconds=0 stderr_bytes=0
+2026-12-01 19:54:47 [check] == step check start: (cd <project>/code/lean && lake env lean <data>/results_big/faz5_L34/20261201-1751/check.lean)
+2026-12-01 19:55:19 [check] == step check exit=0 seconds=31 stderr_bytes=0
+2026-12-01 19:55:19 [check] == step mkneg start: (cd <project> && <data>/venv/Scripts/python.exe -B <project>/code/scripts/faz5_L34_util.py mkneg <data>/results_big/faz5_L34/20261201-1751/neg)
+2026-12-01 19:55:19 [check] == step mkneg exit=0 seconds=0 stderr_bytes=0
+2026-12-01 19:55:19 [check] == step neg_P start: (cd <project>/code/lean && lake env lean <data>/results_big/faz5_L34/20261201-1751/neg/P.lean)
+2026-12-01 19:55:35 [check] == step neg_P exit=0 seconds=15 stderr_bytes=0
+2026-12-01 19:55:35 [check] == step neg_N1 start: (cd <project>/code/lean && lake env lean <data>/results_big/faz5_L34/20261201-1751/neg/N1.lean)
+2026-12-01 19:55:50 [check] == step neg_N1 exit=1 seconds=15 stderr_bytes=0
+2026-12-01 19:55:50 [check] == step neg_N2a start: (cd <project>/code/lean && lake env lean <data>/results_big/faz5_L34/20261201-1751/neg/N2a.lean)
+2026-12-01 19:56:05 [check] == step neg_N2a exit=1 seconds=15 stderr_bytes=0
+2026-12-01 19:56:05 [check] == step neg_N2b start: (cd <project>/code/lean && lake env lean <data>/results_big/faz5_L34/20261201-1751/neg/N2b.lean)
+2026-12-01 19:56:20 [check] == step neg_N2b exit=1 seconds=15 stderr_bytes=0
+2026-12-01 19:56:20 [check] == step neg_CA311 start: (cd <project>/code/lean && lake env lean <data>/results_big/faz5_L34/20261201-1751/neg/CA311.lean)
+2026-12-01 19:56:35 [check] == step neg_CA311 exit=0 seconds=15 stderr_bytes=0
+2026-12-01 19:56:35 [check] == step neg_CA310 start: (cd <project>/code/lean && lake env lean <data>/results_big/faz5_L34/20261201-1751/neg/CA310.lean)
+2026-12-01 19:56:50 [check] == step neg_CA310 exit=1 seconds=15 stderr_bytes=0
+L34_OLEAN n=137 list_sha256=985f84d027261c45117d793378edc9c752288da5bceff342dc98b265346424b4
+L34_VERIFY src check_end equal=True differ=[]
+2026-12-01 19:56:51 [check] == verify src check_end exit=0
+L34_VERIFY scripts check_end equal=True differ=[]
+2026-12-01 19:56:51 [check] == verify scripts check_end exit=0
+2026-12-01 19:56:55 [check] == phase end rc=0
+== phase final start 2026-12-01 19:57:01
+L34_PREREG ok=True {"prereg": {"sha256": "071850a4d90fd5a841598f14b1da0690013f2f75a44c1a50a9e94b3ec172e571", "recorded": "071850a4d90fd5a841598f14b1da0690013f2f75a44c1a50a9e94b3ec172e571", "match": true, "has_CR": false}, "prereg_ek_K5": {"sha256": "d15c98bb6fa14bdc86ac5031bd7f612ac6ecb23638cafeb64d98c5e628bf97b9", "recorded": "d15c98bb6fa14bdc86ac5031bd7f612ac6ecb23638cafeb64d98c5e628bf97b9", "match": true, "has_CR": false}, "prereg_ek_draft": {"sha256": "1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4", "recorded": "1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4", "match": true, "has_CR": false}, "prereg_ek_scripts": {"sha256": "6870c520da997d022a044507a0ec85953fa98bc30784aa54277271275d905589", "recorded": "6870c520da997d022a044507a0ec85953fa98bc30784aa54277271275d905589", "match": true, "has_CR": false}}
+L34_VERIFY src final_pre_metrics equal=True differ=[]
+2026-12-01 19:57:02 [final] == verify src final_pre_metrics exit=0
+L34_VERIFY scripts final_pre_metrics equal=True differ=[]
+2026-12-01 19:57:02 [final] == verify scripts final_pre_metrics exit=0
+L34_METRICS build {"a_clean_start": true, "b_all_built_first_status_Built": true, "c_closure_and_root_exit0": true, "c_outside_closure_built": true, "d_no_errors": true, "e_no_sorry": true, "j_packages_untouched": true, "m_sources_frozen": true, "m_scripts_frozen": true, "a0_prereg": true} all=True
+2026-12-01 19:57:13 [final] == metrics build exit=0
+L34_METRICS lc {"g_leanchecker_all": true, "g_olean_unchanged": true, "m_sources_frozen": true, "m_scripts_frozen": true} all=True
+2026-12-01 19:57:14 [final] == metrics lc exit=0
+L34_METRICS check {"f_prime_expr_eqv": true, "b_source_tree": true, "e_named_axioms": true, "e_main_theorems_axioms": true, "l_full_axiom_scan": true, "d_prime": true, "h_values": true, "j_prime_C_le_C_A": true, "i_negative_tests": true, "g_olean_unchanged": true, "m_sources_frozen": true, "m_scripts_frozen": true} all=True
+2026-12-01 19:57:15 [final] == metrics check exit=0
+L34_FINAL pre all=False
+2026-12-01 19:57:15 [final] == final --pre exit=0
+L34_VERIFY src final_post_metrics equal=True differ=[]
+2026-12-01 19:57:15 [final] == verify src final_post_metrics exit=0
+L34_VERIFY scripts final_post_metrics equal=True differ=[]
+2026-12-01 19:57:15 [final] == verify scripts final_post_metrics exit=0
+L34_FINAL final all=True
+2026-12-01 19:57:15 [final] == final exit=0 (0 = all criteria true)
+2026-12-01 19:57:19 [final] == phase end rc=0

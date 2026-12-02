@@ -1,0 +1,2 @@
+cwd: <project>
+cmd: <data>\venv\Scripts\python.exe -B code/scripts/L34_post_info.py

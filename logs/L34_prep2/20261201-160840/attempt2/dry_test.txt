@@ -1,0 +1,38 @@
+faz5_L34 kuru sinama (definitions.md Surum 1.5d dort madde + Surum 1.5b dort d' sinamasi)
+
+1.5d (i) taban-taban (gercek Asama 2 tabani; Expr.eqv + metin bilgi; NOT critic 1700 K1: ayni metin ayni dosyada iki kez -> neredeyse totolojik; asil sinama asagidaki "gercek karsilastirma"): GECTI
+1.5d (i) ek: gercek karsilastirma (taban + literal -> guncel ortam) hepsi true: GECTI
+1.5d (ii) yalniz bosluk farki -> f' true: GECTI
+1.5d (iii) fazladan hipotez -> false: GECTI
+1.5d (iv) lake build, bilerek sorry iceren modul -> sayim 1 (iki tirnak bicimi): GECTI
+1.5b d'(i) kod icinde sorry -> false: GECTI
+1.5b d'(i) ic ice yorumda sorry -> true: GECTI
+1.5b d'(i) dize icinde sorry -> true: GECTI
+1.5b d'(ii) sorryAx kullanan bildirim -> false: GECTI
+
+ek: j' gercek C_le_C_A -> true: GECTI
+ek: j' hipotezli bildirim -> false: GECTI
+ek: j' sag taraf C_A_v13 -> false: GECTI
+ek: baska literal (31/10) -> false: GECTI
+ek: d'(ii) temiz -> true: GECTI
+ek: d'(ii) axiom bildirimi -> false: GECTI
+ek: python olcut fonksiyonlari ve d'(i) ek durumlar: GECTI
+1.5f: final sentetik, gecen kosu -> FAILED.txt yok, --pre FAILED yazmaz, metrics.json true: GECTI
+1.5f: final sentetik, bozuk kosu -> FAILED.txt ekleme kipinde (eski satir korunur), metrics.json false: GECTI
+1.5f: baglayici-literal varyantlari (D1_used, Statement.D1_BMOR 5/7->5/8; final_theoremA 4*10^18->4*10^17) -> false: GECTI
+1.5f: govdesi degismis bagimlilik -> ifade f' true (ad-duzeyi bosluk), bagimliligin kendi f'si false: GECTI
+1.5f: govdesi degismis bagimlilik (sentetik agac, Hypotheses D2_BW) -> (b) false: GECTI
+1.5f: kume disi dosyada yalniz yorum degisikligi (sentetik agac) -> (b) false: GECTI
+1.5f: (b) gercek kaynak agacina karsi -> true: GECTI
+1.5f: Pilot axscan (import Goldbach + Goldbach.Pilot.*) -> standart, pilot > 0: GECTI
+1.5f: Statement/Hypotheses def listesi mekanik bulunanla ayni: GECTI
+ek: negatif testler P/CA311 derlenir; N1, N2a, N2b, CA310 derlenmez (hata bolgede): GECTI
+
+variants: {"ws:Goldbach.TheoremA_used": {"expected_ok": true, "got_ok": true, "ok": true}, "hyp:Goldbach.TheoremA_used": {"expected_ok": false, "got_ok": false, "ok": true}, "lit:Goldbach.TheoremA_used": {"expected_ok": false, "got_ok": false, "ok": true}, "ws:Statement.mainTheorem": {"expected_ok": true, "got_ok": true, "ok": true}, "hyp:Statement.mainTheorem": {"expected_ok": false, "got_ok": false, "ok": true}, "lit:Statement.mainTheorem": {"expected_ok": false, "got_ok": false, "ok": true}, "ws:Goldbach.Final.final_theoremA": {"expected_ok": true, "got_ok": true, "ok": true}, "hyp:Goldbach.Final.final_theoremA": {"expected_ok": false, "got_ok": false, "ok": true}, "lit:Goldbach.Final.final_theoremA": {"expected_ok": false, "got_ok": false, "ok": true}, "binlit:Goldbach.Final.final_theoremA": {"expected_ok": false, "got_ok": false, "ok": true}, "binlit:Statement.D1_BMOR": {"expected_ok": false, "got_ok": false, "ok": true}, "binlit:Goldbach.D1_used": {"expected_ok": false, "got_ok": false, "ok": true}}
+iv lake sorry: {"count_both_forms": 1, "straight": 0, "backtick": 1, "ok": true}
+baglayici-literal: {"Goldbach.Final.final_theoremA": {"needle": "4 * 10 ^ 18 ≤ X", "needle_count": 1, "got_ok": false}, "Statement.D1_BMOR": {"needle": "5 / 7 ≤ T", "needle_count": 1, "got_ok": false}, "Goldbach.D1_used": {"needle": "5 / 7 ≤ T", "needle_count": 1, "got_ok": false}}
+govdesi degismis bagimlilik (f'): [{"target": "L34DD.stmt", "expected_ok": true, "got_ok": true, "ok": true}, {"target": "L34DD.dep", "expected_ok": false, "got_ok": false, "ok": true}]
+Pilot axscan: {"axscan": {"scanned": 5784, "bad": 0, "axiom_decls": 0, "pilot": 103}, "ok": true}
+drysynth: {"b_real_tree": true, "b_mut_depbody": true, "b_mut_outside_comment": true, "final_pass": true, "final_fail": true, "all_ok": true}
+negatif testler: {"P": {"exit": 0, "errors": [], "region": 140, "ok": true}, "N1": {"exit": 1, "errors": [184, 191], "region": 140, "ok": true}, "N2a": {"exit": 1, "errors": [185], "region": 140, "ok": true}, "N2b": {"exit": 1, "errors": [192], "region": 140, "ok": true}, "CA311": {"exit": 0, "errors": [], "region": 9, "ok": true}, "CA310": {"exit": 1, "errors": [10], "region": 9, "ok": true}}
+HEPSI: True

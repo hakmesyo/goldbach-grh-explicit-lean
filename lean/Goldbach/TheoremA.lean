@@ -4,7 +4,7 @@ import Goldbach.Hypotheses
 import Goldbach.Cert.Prototype
 
 /-!
-# Theorem A and Corollary C — final statements (Phase 5, step 1; constant: Sürüm 1.3)
+# Theorem A and Corollary C — final statements (Phase 5, step 1; constant: Sürüm 1.5)
 
 Statements (`def … : Prop`) and the reductions between them; no proof of Theorem A in this file.
 **Main formal statement (definitions.md Sürüm 1.4a): `TheoremA_used`** (and `CorollaryC_used`), with the
@@ -22,14 +22,17 @@ statements written out explicitly are `Goldbach.Final.final_theoremA`, `Goldbach
 kept with unchanged text and are derived from the `_used` statements by `D1_BMOR_imp_D1_used`
 (`theoremA_final_of_used`, `corollaryC_final_of_used`).
 
-Constants (definitions.md Sürüm 1.3, user decision 2026-11-27):
-* `C = 22 / 5 = 4.4`. Reason: with the sharp zero-sum majorant A6♮ and Lemma U♮
-  (`code/notes/lemmas_4c_part4.md`), the full-precision computation
-  (`results/4d_C_A6sharp/20261127-153308/metrics.json`, `result.C_rational_upper`) gives
-  `2174143521563/500000000000 = 4.348287043126` (`C_A6sharp_le_C_A`), the coarsest Lean-compatible scenario
-  (`A6sharp_extra.scenarios.composite_coarse_lemma."A6sharp@new_selected"`) gives
-  `870261034683/200000000000 = 4.351305173415` (`C_A6sharp_coarse_le_C_A`), and the boxed formula with every
-  ingredient certified in Lean is `≤ 22/5` (`Goldbach.Cert.Sharp.C_le_C_A`, `Cert/Compose.lean`).
+Constants (definitions.md Sürüm 1.5, user decision 2026-12-01):
+* `C = 311 / 100 = 3.11`. Reason: with the (i+) form of Lemma U (`code/notes/S1_iplus_lemma.md`; definitions.md
+  Sürüm 1.5/1.5a), the boxed formula with every ingredient certified in Lean is
+  `≤ 776861545863/250000000000 = 3.107446183452` (`Goldbach.Cert.Sharp.C_le_C_I`, `Cert/Compose.lean`), hence
+  `≤ 311/100` (`Goldbach.Cert.Sharp.C_le_C_A`).
+  **Sürüm 1.3 (geçersiz, Sürüm 1.5):** `C = 22/5 = 4.4` (`C_A_v13`): with the sharp zero-sum majorant A6♮ and
+  Lemma U♮ (`code/notes/lemmas_4c_part4.md`), the full-precision computation
+  (`results/4d_C_A6sharp/20261127-153308/metrics.json`, `result.C_rational_upper`) gave
+  `2174143521563/500000000000 = 4.348287043126` (`C_A6sharp_le_C_A_v13`), the coarsest Lean-compatible scenario
+  (`A6sharp_extra.scenarios.composite_coarse_lemma."A6sharp@new_selected"`) gave
+  `870261034683/200000000000 = 4.351305173415` (`C_A6sharp_coarse_le_C_A_v13`); both are stated against `C_A_v13`.
   **Sürüm 1.1 (geçersiz, Sürüm 1.3):** `C = 513/100 = 5.13` (`C_A_v11`), with `κ = 937/2000` and `a₀` of
   Lemma U (Rev. 1). **Sürüm 1.0 (geçersiz, Sürüm 1.1):** `C = 51222/10000 = 5.1222`.
 * `k = 3`,
@@ -67,14 +70,18 @@ The composition of these pieces with P5–P7 into Theorem A is in Lean:
 
 namespace Goldbach
 
-/-- The constant `C` of Theorem A: `22 / 5 = 4.4` (definitions.md Sürüm 1.3, user decision
-2026-11-27). It is `≥ 870261034683/200000000000 = 4.351305173415` (coarsest Lean-compatible scenario with A6♮,
-`results/4d_C_A6sharp/20261127-153308/metrics.json`; `C_A6sharp_coarse_le_C_A`) and
-`≥ 2174143521563/500000000000 = 4.348287043126` (full precision with A6♮; `C_A6sharp_le_C_A`); the boxed
-formula certified in Lean is `≤ C_A` (`Goldbach.Cert.Sharp.C_le_C_A`).
-Sürüm 1.1 (geçersiz, Sürüm 1.3): `C_A = 513/100` (now `C_A_v11`).
+/-- The constant `C` of Theorem A: `311 / 100 = 3.11` (definitions.md Sürüm 1.5, user decision 2026-12-01). The
+boxed formula certified in Lean is `≤ 776861545863/250000000000 = 3.107446183452` (`Goldbach.Cert.Sharp.C_le_C_I`),
+hence `≤ C_A` (`Goldbach.Cert.Sharp.C_le_C_A`).
+Sürüm 1.3 (geçersiz, Sürüm 1.5): `C_A = 22/5` (kept as `C_A_v13`).
+Sürüm 1.1 (geçersiz, Sürüm 1.3): `C_A = 513/100` (kept as `C_A_v11`).
 Sürüm 1.0 (geçersiz, Sürüm 1.1): `C_A = 51222/10000`. -/
-noncomputable def C_A : ℝ := 22 / 5
+noncomputable def C_A : ℝ := 311 / 100
+
+/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,
+user decision 2026-11-27). Kept only so that the Sürüm 1.3 measurement lemmas below stay true statements about the
+constant they were made for. -/
+noncomputable def C_A_v13 : ℝ := 22 / 5
 
 /-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md
 Sürüm 1.1, user decision 2026-11-26). Kept only so that the Sürüm 1.1 lemmas below stay true statements
@@ -87,14 +94,15 @@ def X0_A : ℕ := 4 * 10 ^ 18
 /-- **Theorem A (source-faithful form).** Assume GRH for all Dirichlet L-functions (`GRHHyp`) and
 the named hypotheses D1 = [BMOR, Thm 1.1] restricted to primitive characters (`D1_BMOR`) and
 D2 = [BW, Thm 1.1, second estimate] (`D2_BW`). Then for every integer `X ≥ 4·10^18`,
-`E(X) ≤ (22/5) · √X · (log X)^3`,
+`E(X) ≤ (311/100) · √X · (log X)^3`,
 where `E X = #{n | 4 ≤ n ≤ X, n even, n not a sum of two primes}` (`Goldbach.E`).
 
-Paper statement: "Under GRH, for every X ≥ X₀, E(X) ≤ C X^{1/2} (log X)^3", with `C = 4.4`, `k = 3`,
-`X₀ = 4·10^18` (definitions.md Sürüm 1.3; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2).
-Reason for `C = 4.4`: with A6♮ / Lemma U♮ the full-precision computation gives `C ≤ 4.348287043126`,
-the coarsest Lean-compatible scenario `C ≤ 4.351305173415` (`results/4d_C_A6sharp/20261127-153308`), and the
-boxed formula certified in Lean is `≤ 22/5` (`Goldbach.Cert.Sharp.C_le_C_A`).
+Paper statement: "Under GRH, for every X ≥ X₀, E(X) ≤ C X^{1/2} (log X)^3", with `C = 3.11`, `k = 3`,
+`X₀ = 4·10^18` (definitions.md Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2).
+Reason for `C = 3.11`: with the (i+) form of Lemma U the boxed formula certified in Lean is
+`≤ 776861545863/250000000000 = 3.107446183452` (`Goldbach.Cert.Sharp.C_le_C_I`), hence `≤ 311/100`
+(`Goldbach.Cert.Sharp.C_le_C_A`).
+Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant was `22/5 = 4.4`.
 Sürüm 1.1 (geçersiz, Sürüm 1.3): the constant was `513/100 = 5.13`.
 Sürüm 1.0 (geçersiz, Sürüm 1.1): the constant was `51222/10000 = 5.1222`.
 Sürüm 1.4a: the main formal statement is `TheoremA_used` (hypothesis `D1_used` in place of `D1_BMOR`, same
@@ -102,19 +110,19 @@ conclusion); this statement follows from it by `theoremA_final_of_used`. -/
 def TheoremA_final : Prop :=
   GRHHyp → D1_BMOR → D2_BW →
     ∀ X : ℕ, 4 * 10 ^ 18 ≤ X →
-      (E X : ℝ) ≤ 22 / 5 * Real.sqrt X * (Real.log X) ^ 3
+      (E X : ℝ) ≤ 311 / 100 * Real.sqrt X * (Real.log X) ^ 3
 
 /-- **Corollary C (final statement).** Under the hypotheses of Theorem A and the named
 hypothesis `BinaryGoldbachUpTo (4 * 10^18)` (numerical verification of Oliveira e Silva,
 Herzog, Pardi 2014; **tested up to 4·10^18, independent double check only up to 4·10^17**,
 definitions.md Version 0.2, limits.md L1), the bound of Theorem A,
-`E(X) ≤ (22/5) · √X · (log X)^3` (`C = 4.4`, definitions.md Sürüm 1.3; Sürüm 1.1 (geçersiz, Sürüm 1.3):
-`5.13`; Sürüm 1.0 (geçersiz): `5.1222`), holds for every `X ≥ 4`.
+`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):
+`4.4`; Sürüm 1.1 (geçersiz, Sürüm 1.3): `5.13`; Sürüm 1.0 (geçersiz): `5.1222`), holds for every `X ≥ 4`.
 Since `X₀ = 4·10^18`, the two ranges `[4, 4·10^18]` and `[4·10^18, ∞)` cover all `X ≥ 4`. -/
 def CorollaryC_final : Prop :=
   GRHHyp → D1_BMOR → D2_BW → BinaryGoldbachUpTo (4 * 10 ^ 18) →
     ∀ X : ℕ, 4 ≤ X →
-      (E X : ℝ) ≤ 22 / 5 * Real.sqrt X * (Real.log X) ^ 3
+      (E X : ℝ) ≤ 311 / 100 * Real.sqrt X * (Real.log X) ^ 3
 
 /-- Consistency of the two statement forms: `TheoremA_final` is `TheoremA_statement` of
 `Goldbach.Basic` with `C = C_A`, `k = 3`, `X₀ = X0_A`, with the additional hypotheses D1, D2
@@ -154,20 +162,20 @@ L-functions (`GRHHyp`), the named hypothesis `D1_used` (the form of [BMOR, Thm 1
 primitive mod `q > 1` and `T ≥ 5/7`, `N(T,χ) ≤ max(0, M_q(T) + 1/4 + 𝓔(ℓ))`, and `M_q(T) − 1/4 − 𝓔(ℓ) ≤ N(T,χ)`
 if `ℓ > 1.567`; it follows from [BMOR, Thm 1.1], `D1_BMOR_imp_D1_used`) and D2 = [BW, Thm 1.1, second
 estimate] (`D2_BW`). Then for every integer `X ≥ 4·10^18`,
-`E(X) ≤ (22/5) · √X · (log X)^3`.
-The conclusion and the constant `22/5` are literally those of `TheoremA_final`. -/
+`E(X) ≤ (311/100) · √X · (log X)^3`.
+The conclusion and the constant `311/100` are literally those of `TheoremA_final`. -/
 def TheoremA_used : Prop :=
   GRHHyp → D1_used → D2_BW →
     ∀ X : ℕ, 4 * 10 ^ 18 ≤ X →
-      (E X : ℝ) ≤ 22 / 5 * Real.sqrt X * (Real.log X) ^ 3
+      (E X : ℝ) ≤ 311 / 100 * Real.sqrt X * (Real.log X) ^ 3
 
 /-- **Corollary C (main formal statement, definitions.md Sürüm 1.4a).** Under the hypotheses of
-`TheoremA_used` and the named hypothesis `BinaryGoldbachUpTo (4 * 10^18)`, `E(X) ≤ (22/5) · √X · (log X)^3`
+`TheoremA_used` and the named hypothesis `BinaryGoldbachUpTo (4 * 10^18)`, `E(X) ≤ (311/100) · √X · (log X)^3`
 for every `X ≥ 4`. The conclusion is literally that of `CorollaryC_final`. -/
 def CorollaryC_used : Prop :=
   GRHHyp → D1_used → D2_BW → BinaryGoldbachUpTo (4 * 10 ^ 18) →
     ∀ X : ℕ, 4 ≤ X →
-      (E X : ℝ) ≤ 22 / 5 * Real.sqrt X * (Real.log X) ^ 3
+      (E X : ℝ) ≤ 311 / 100 * Real.sqrt X * (Real.log X) ^ 3
 
 /-- Consistency of the statement forms for `TheoremA_used` (the analogue of `theoremA_final_iff`): it is
 `TheoremA_statement`-like with `C = C_A`, `k = 3`, `X₀ = X0_A` and the named hypotheses `D1_used`, `D2_BW`. -/
@@ -197,28 +205,43 @@ theorem theoremA_final_of_used : TheoremA_used → TheoremA_final :=
 theorem corollaryC_final_of_used : CorollaryC_used → CorollaryC_final :=
   fun h hG hD1 hD2 => h hG (D1_BMOR_imp_D1_used hD1) hD2
 
-/-! ## Sürüm 1.3: the constant `C_A = 22/5` against the A6♮ measurements -/
+/-! ## Sürüm 1.3 (geçersiz, Sürüm 1.5): the constant `C_A_v13 = 22/5` against the A6♮ measurements
 
-/-- The rigorous upper bound of the full-precision A6♮ run (`results/4d_C_A6sharp/20261127-153308/metrics.json`
-→ `result.C_rational_upper`) is below the stated constant:
-`2174143521563/500000000000 = 4.348287043126 ≤ C_A = 22/5`. -/
-theorem C_A6sharp_le_C_A : (2174143521563 / 500000000000 : ℝ) ≤ C_A := by
-  unfold C_A; norm_num
+The three lemmas below are stated for the Sürüm 1.3 constant `C_A_v13 = 22/5` they were made for and carry the
+suffix `_v13`; the former names (`C_A6sharp_le_C_A`, `C_A6sharp_coarse_le_C_A`, `C_A_sub_A6sharp_coarse`) remain
+as `@[deprecated]` aliases at the end of this section. The measured values `4.348…`, `4.351…` are above the
+current constant `C_A = 311/100`. -/
 
-/-- **Coarsest Lean-compatible A6♮ scenario is below the stated constant**:
-`870261034683/200000000000 = 4.351305173415 ≤ C_A = 22/5`
+/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The rigorous upper bound of the full-precision A6♮ run
+(`results/4d_C_A6sharp/20261127-153308/metrics.json` → `result.C_rational_upper`) is below the Sürüm 1.3 constant:
+`2174143521563/500000000000 = 4.348287043126 ≤ C_A_v13 = 22/5`. -/
+theorem C_A6sharp_le_C_A_v13 : (2174143521563 / 500000000000 : ℝ) ≤ C_A_v13 := by
+  unfold C_A_v13; norm_num
+
+/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Coarsest Lean-compatible A6♮ scenario is below the Sürüm 1.3 constant:
+`870261034683/200000000000 = 4.351305173415 ≤ C_A_v13 = 22/5`
 (`results/4d_C_A6sharp/20261127-153308/metrics.json` →
 `A6sharp_extra.scenarios.composite_coarse_lemma."A6sharp@new_selected".C_rational_upper`). Measurement of the
-boxed formula, not a Lean certificate of it (the certificate is `Goldbach.Cert.Sharp.C_le_C_A`). -/
-theorem C_A6sharp_coarse_le_C_A : (870261034683 / 200000000000 : ℝ) ≤ C_A := by
-  unfold C_A; norm_num
+boxed formula, not a Lean certificate of it. -/
+theorem C_A6sharp_coarse_le_C_A_v13 : (870261034683 / 200000000000 : ℝ) ≤ C_A_v13 := by
+  unfold C_A_v13; norm_num
 
-/-- Lean loss budget of Sürüm 1.3: `C_A − 870261034683/200000000000 = 9738965317/200000000000 ≈ 0.0487`. -/
-theorem C_A_sub_A6sharp_coarse :
-    C_A - (870261034683 / 200000000000 : ℝ) = 9738965317 / 200000000000 := by
-  unfold C_A; norm_num
+/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** Lean loss budget of Sürüm 1.3:
+`C_A_v13 − 870261034683/200000000000 = 9738965317/200000000000 ≈ 0.0487`. -/
+theorem C_A_v13_sub_A6sharp_coarse :
+    C_A_v13 - (870261034683 / 200000000000 : ℝ) = 9738965317 / 200000000000 := by
+  unfold C_A_v13; norm_num
 
-/-- The current constant is below the Sürüm 1.1 constant: `C_A = 22/5 ≤ C_A_v11 = 513/100`. -/
+/-! Deprecated names (Sürüm 1.3 lemmas before the `_v13` renaming). -/
+@[deprecated C_A6sharp_le_C_A_v13 (since := "2026-12-01")] alias C_A6sharp_le_C_A := C_A6sharp_le_C_A_v13
+@[deprecated C_A6sharp_coarse_le_C_A_v13 (since := "2026-12-01")] alias C_A6sharp_coarse_le_C_A := C_A6sharp_coarse_le_C_A_v13
+@[deprecated C_A_v13_sub_A6sharp_coarse (since := "2026-12-01")] alias C_A_sub_A6sharp_coarse := C_A_v13_sub_A6sharp_coarse
+
+/-- The current constant is below the Sürüm 1.3 constant: `C_A = 311/100 ≤ C_A_v13 = 22/5`. -/
+theorem C_A_le_C_A_v13 : C_A ≤ C_A_v13 := by
+  unfold C_A C_A_v13; norm_num
+
+/-- The current constant is below the Sürüm 1.1 constant: `C_A = 311/100 ≤ C_A_v11 = 513/100`. -/
 theorem C_A_le_C_A_v11 : C_A ≤ C_A_v11 := by
   unfold C_A C_A_v11; norm_num
 
@@ -226,12 +249,12 @@ theorem C_A_le_C_A_v11 : C_A ≤ C_A_v11 := by
 
 The following lemmas belong to the Sürüm 1.1 constant `C_A_v11 = 513/100` (parameters `κ = 937/2000`, `a₀` of
 Lemma U (Rev. 1)). They are kept with their content unchanged (their conclusions now name `C_A_v11`, the
-constant they were proved for); they are not used for Theorem A with `C_A = 22/5`.
-Renamed with the suffix `_v11` (critic const44 T4, 2026-11-27, small Lean round `results/faz5_small/`): the old names
+constant they were proved for); they are not used for Theorem A with `C_A = 311/100` (Sürüm 1.5; Sürüm 1.3: `22/5`).
+Renamed with the suffix `_v11`: the old names
 (`C_4d_le_C_A`, `C_v10_le_C_A`, `C_coarse_le_C_A`, `C_A_sub_coarse`, `C_formula_reported_le_C_A`,
 `C_le_C_A_of_factor_bounds`) remain as `@[deprecated]` aliases at the end of this section, so the records in
 `state/claims.md` and earlier `#print axioms` files stay valid. Not to be confused with
-`Goldbach.Cert.Sharp.C_le_C_A` (the Sürüm 1.3 certificate `≤ C_A = 22/5`). -/
+`Goldbach.Cert.Sharp.C_le_C_A` (the certificate `≤ C_A = 311/100`, Sürüm 1.5; Sürüm 1.3: `≤ 22/5`). -/
 
 /-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The rigorous upper bound of the full-precision 4d run (metrics.json →
 `result.C_rational_upper`) is below the Sürüm 1.1 constant:
@@ -274,7 +297,7 @@ theorem C_formula_reported_le_C_A_v11 :
 step 1 (`F2`, `η_*`, `K⁺_*`, N-term) as explicit hypotheses with their Sürüm 1.1 metrics.json bounds, the boxed
 formula of lemmas_4c_part3.md §9.2 is `≤ 5.1222 ≤ C_A_v11 = 5.13`.
 **Superseded (steps 2a–2c; Sürüm 1.3):** the factors `F2`, `η_*`, `K⁺_*`, N-term are certified for their
-definitions without hypotheses, `Goldbach.Cert.Sharp.C_le_C_A` (`Cert/Compose.lean`, `≤ C_A = 22/5`); this
+definitions without hypotheses, `Goldbach.Cert.Sharp.C_le_C_A` (`Cert/Compose.lean`, `≤ C_A = 311/100`); this
 step-1 lemma is kept for the record only. -/
 theorem C_le_C_A_v11_of_factor_bounds {F2 eta K Nt : ℝ}
     (h2 : 0 ≤ F2) (h2' : F2 ≤ 229455888013 / 100000000000)

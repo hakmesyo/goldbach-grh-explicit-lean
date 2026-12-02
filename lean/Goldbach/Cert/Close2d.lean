@@ -67,7 +67,8 @@ theorem Ifin_n0D1 : Ifin.n0D1 = Box.n0D1 := rfl
 theorem Ifin_n0z : Ifin.n0z = Box.n0Zeta := rfl
 
 /-- **Proposition K̄\* — full numerical package (step 2d).** `propKstar_numeric` (step 2c: (C1)–(C4),
-(C7), (E\*)(i), (E\*)(ii), (X6), `C ≤ 22/5` (Sürüm 1.3; Sürüm 1.1 (geçersiz): `513/100`)) together with (C5): (G_D1) for all real `q ≥ 3`,
+(C7), (E\*)(i), (E\*)(ii), (X6), `C ≤ C_A = 311/100` (Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`; Sürüm 1.1 (geçersiz):
+`513/100`)) together with (C5): (G_D1) for all real `q ≥ 3`,
 `t ≥ 0` and (G_ζ) for all `t ≥ 0` with the constants `n₀^{D1} = Ifin.n0D1`, `n₀^ζ = Ifin.n0z`
 (`n₁ = 1/π`), and the enclosure of `a_J`. Proved without hypotheses. `C₂⁻ ≤ C₂` (P5(c)): in Lean,
 `Goldbach.Elementary.C2m_le_C2`. D1 (`D1_used`), D2 ⇒ `N ≤ N⁺` for the

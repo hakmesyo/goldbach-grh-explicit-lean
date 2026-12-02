@@ -1,0 +1,13 @@
+{
+ "run": "20261130-170034",
+ "seed": 0,
+ "mine_C_new_upper": "3.106405698601943445286575",
+ "mine_source": "results/S1_independent/20261130-165856\\metrics.json -> C_new_upper",
+ "main_C_rational_upper": "1553202849607/500000000000",
+ "main_source": "results/S1_rigorous/20261130-165231/metrics.json -> scenarios.full.iplus.C_rational_upper",
+ "main_decimal": 3.106405699214,
+ "abs_diff_mine_minus_main": -6.12056554713425e-10,
+ "rel_diff_mine_minus_main": -1.9703046349299802e-10,
+ "criterion_rel_le_1e-6": true,
+ "main_ge_mine": true
+}

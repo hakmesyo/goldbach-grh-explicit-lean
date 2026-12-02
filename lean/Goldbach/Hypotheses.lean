@@ -5,11 +5,11 @@ import Goldbach.Basic
 # Named hypotheses of Theorem A (Phase 5, step 1)
 
 Named hypotheses of the formal statements of Theorem A, besides `GRHHyp` (they are hypotheses of the
-statement, never axioms). Main formal statement (definitions.md Sürüm 1.4a): `Goldbach.TheoremA_used`, with
+statement, never axioms). Main formal statement: `Goldbach.TheoremA_used`, with
 the two named hypotheses `D1_used` (below) and `D2_BW`. The source-faithful form of D1, `D1_BMOR`, is a
 hypothesis only of `TheoremA_final`, `CorollaryC_final`, which are derived from the `_used` statements by
-`D1_BMOR_imp_D1_used`. (definitions.md Versions 0.8 and 0.9: the original two named hypotheses were
-`D1_BMOR`, `D2_BW`; Sürüm 1.4 replaced `D1_BMOR` by `D1_used` in the proof chain.)
+`D1_BMOR_imp_D1_used`. (Earlier versions of the development had the two named hypotheses
+`D1_BMOR`, `D2_BW`; `D1_BMOR` was then replaced by `D1_used` in the proof chain.)
 
 * `D1_BMOR` — Bennett, Martin, O'Bryant, Rechnitzer, *Counting zeros of Dirichlet
   L-functions*: **Theorem 1.1 as stated in arXiv:2005.02989v1** (published as Math. Comp. 90
@@ -17,18 +17,18 @@ hypothesis only of `TheoremA_final`, `CorollaryC_final`, which are derived from 
 * `D2_BW` — Bellotti, Wong, *Improved estimates for the argument and zero-counting function of
   the Riemann zeta-function*: **Theorem 1.1, second estimate, as stated in
   arXiv:2412.15470v2** (published Math. Comp., DOI 10.1090/mcom/4133; journal constants
-  DOĞRULANMADI).
+  not verified).
 
-**Sürüm 1.4 (definitions.md).** The main chain (Proposition K̄*, the explicit formula, the zero
+**The form of D1 used by the proof.** The main chain (Proposition K̄*, the explicit formula, the zero
 majorants) assumes the weaker named hypothesis `D1_used` (upper half for every `ℓ`, lower half only
 for `ℓ > 1.567`, no `χ(−1)`), and `D1_BMOR_imp_D1_used : D1_BMOR → D1_used` is proved below.
 `D1_BMOR` (the restriction to primitive characters of [BMOR, Thm 1.1]) stays as the statement
-faithful to the source; it is the hypothesis of `TheoremA_final`, `CorollaryC_final` only (Sürüm 1.4a: the
+faithful to the source; it is the hypothesis of `TheoremA_final`, `CorollaryC_final` only (the
 main formal statements `TheoremA_used`, `CorollaryC_used` assume `D1_used`).
 
 The numerical verification of binary Goldbach up to `4·10^18` (Oliveira e Silva, Herzog,
 Pardi, Math. Comp. 83 (2014) 2033–2060) is the named hypothesis `BinaryGoldbachUpTo`, used only
-by Corollary C (definitions.md Version 0.2).
+by Corollary C.
 
 Decimal constants of the sources are written as exact rationals:
 `1.567 = 1567/1000`, `0.22737 = 22737/100000`, `0.5 = 1/2`,
@@ -100,9 +100,9 @@ noncomputable def bmorEll (q : ℕ) (T : ℝ) : ℝ :=
 arXiv:2005.02989v1 (published as Math. Comp. 90 (2021) 1455–1482; journal constants not compared):
 M. A. Bennett, G. Martin, K. O'Bryant, A. Rechnitzer, *Counting zeros of Dirichlet L-functions*,
 Math. Comp. 90 (2021), no. 329, 1455–1482, DOI 10.1090/mcom/3599; arXiv:2005.02989v1, §1,
-Theorem 1.1 (TeX lines 170–176, `state/literature.md` Tur 15).
+Theorem 1.1 (TeX lines 170–176 of the arXiv source).
 
-Since definitions.md Sürüm 1.4 this is **not** a hypothesis of the main chain: the main chain
+This is **not** a hypothesis of the main chain: the main chain
 assumes the weaker `D1_used` below, and `D1_BMOR_imp_D1_used` proves `D1_BMOR → D1_used`.
 `D1_BMOR` is kept as the text faithful to the source; it is a hypothesis of `TheoremA_final`,
 `CorollaryC_final` (statements unchanged) and, through the bridge, of nothing else in the chain.
@@ -135,17 +135,17 @@ def D1_BMOR : Prop :=
               - χ (-1) / 4)‖
           ≤ 22737 / 100000 * bmorEll q T + 2 * Real.log (1 + bmorEll q T) - 1 / 2)
 
-/-! ## D1_used: the weakest form of D1 used by the proof (definitions.md Sürüm 1.4) -/
+/-! ## D1_used: the weakest form of D1 used by the proof -/
 
-/-- **`D1_used`** — the form of (D1) that the main chain assumes (definitions.md Sürüm 1.4;
-`reviews/20261127-2320-critic.md` C1, (b)). For χ primitive mod `q > 1` and `T ≥ 5/7`, with
+/-- **`D1_used`** — the form of (D1) that the main chain assumes.
+For χ primitive mod `q > 1` and `T ≥ 5/7`, with
 `ℓ = bmorEll q T`, `M_q(T) = (T/π) log(qT/(2πe))`, `𝓔(ℓ) = 0.22737ℓ + 2 log(1+ℓ) − 0.5`:
 * (upper half, every `ℓ`) `N(T,χ) ≤ max(0, M_q(T) + 1/4 + 𝓔(ℓ))`;
 * (lower half, only for `ℓ > 1.567`) `M_q(T) − 1/4 − 𝓔(ℓ) ≤ N(T,χ)`.
-The upper half does not depend on the threshold `1.567` nor on the sign of `χ(−1)`; the lower
-half keeps the guard `ℓ > 1.567` (without it the statement is false: `q = 3`, `T = 5/7`,
-`χ₋₃`, `N = 0`, `M_3(5/7) ≈ −0.472`, `𝓔 ≈ 0.020`). It follows from `D1_BMOR`
-(`D1_BMOR_imp_D1_used`). -/
+The upper half does not depend on the threshold `1.567` nor on the sign of `χ(−1)`; it needs the
+`max 0` (without it the upper half is false: `q = 3`, `T = 5/7`, `χ₋₃`, `N = 0`, `M_3(5/7) ≈ −0.472`,
+`𝓔 ≈ 0.020`, so `M_3(5/7) + 1/4 + 𝓔 < 0 = N`). The lower half keeps the guard `ℓ > 1.567` of the
+source. It follows from `D1_BMOR` (`D1_BMOR_imp_D1_used`). -/
 def D1_used : Prop :=
   ∀ (q : ℕ) [NeZero q] (χ : DirichletCharacter ℂ q), χ.IsPrimitive → 1 < q →
     ∀ T : ℝ, 5 / 7 ≤ T →
@@ -157,7 +157,7 @@ def D1_used : Prop :=
             (22737 / 100000 * bmorEll q T + 2 * Real.log (1 + bmorEll q T) - 1 / 2) ≤
           (zeroCountL χ T : ℝ))
 
-/-- **`D1_BMOR → D1_used`** (definitions.md Sürüm 1.4, item 3). For `ℓ ≤ 1.567` the source gives
+/-- **`D1_BMOR → D1_used`**. For `ℓ ≤ 1.567` the source gives
 `N = 0 ≤ max(0, ·)`; for `ℓ > 1.567` the real part of the source inequality gives
 `|N − (M_q − Re χ(−1)/4)| ≤ 𝓔(ℓ)`, and `|Re χ(−1)| ≤ ‖χ(−1)‖ ≤ 1` gives both halves. -/
 theorem D1_BMOR_imp_D1_used : D1_BMOR → D1_used := by
@@ -184,14 +184,13 @@ theorem D1_BMOR_imp_D1_used : D1_BMOR → D1_used := by
   · push Not at hℓ
     exact le_max_of_le_right (key hℓ).2
 
-/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion
-`instCoeD1BMORD1used : Coe D1_BMOR D1_used` was removed; `Goldbach.Analytic.summable_Zchi` now takes `D1_used`.
+/- There is no coercion from `D1_BMOR` to `D1_used`; `Goldbach.Analytic.summable_Zchi` takes `D1_used`.
 `D1_BMOR` is used only through the explicit bridge `D1_BMOR_imp_D1_used`. -/
 
 /-! ## D2: Bellotti–Wong, Theorem 1.1 (second estimate) -/
 
 /-- **Named hypothesis D2** = Theorem 1.1, second estimate, as stated in arXiv:2412.15470v2
-(published Math. Comp., DOI 10.1090/mcom/4133; journal constants DOĞRULANMADI):
+(published Math. Comp., DOI 10.1090/mcom/4133; journal constants not verified):
 C. Bellotti, P.-J. Wong,
 *Improved estimates for the argument and zero-counting function of the Riemann
 zeta-function*, Math. Comp. (online 2025-11-14), DOI 10.1090/mcom/4133; arXiv:2412.15470v2
@@ -206,8 +205,8 @@ multiplicity (`zeroCountZeta`). The constant 7/8 of the Riemann–von Mangoldt f
 already inside 3.77417 (BW (3.14), (5.1)); it is **not** added.
 
 Constants: `0.11200 = 14/125`, `0.12567 = 12567/100000`, `3.77417 = 377417/100000`;
-`e = Real.exp 1`. Version note: the values are those of arXiv v2; the journal version's second
-estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11). -/
+`e = Real.exp 1`. Version note: the values are those of arXiv v2 (checked against its TeX source); the
+journal version's second estimate has not been verified. -/
 def D2_BW : Prop :=
   ∀ T : ℝ, Real.exp 1 ≤ T →
     |(zeroCountZeta T : ℝ) - T / (2 * Real.pi) * Real.log (T / (2 * Real.pi * Real.exp 1))|
@@ -220,8 +219,8 @@ primes.
 
 Used with `N = 4·10^18`, the range of the computation of T. Oliveira e Silva, S. Herzog,
 S. Pardi, *Empirical verification of the even Goldbach conjecture and computation of prime
-gaps up to 4·10^18*, Math. Comp. 83 (2014), 2033–2060, DOI 10.1090/S0025-5718-2013-02787-1. **Caveat (definitions.md Version 0.2,
-limits.md L1):** the test was run up to `4·10^18`, but the independent double check covers
+gaps up to 4·10^18*, Math. Comp. 83 (2014), 2033–2060, DOI 10.1090/S0025-5718-2013-02787-1. **Caveat:**
+the test was run up to `4·10^18`, but the independent double check covers
 only `n ≤ 4·10^17`; the range `(4·10^17, 4·10^18]` rests on a single computation. Lean does
 not (and cannot) recompute it; it enters only as this hypothesis, never as an axiom.
 Theorem A does not use it. -/

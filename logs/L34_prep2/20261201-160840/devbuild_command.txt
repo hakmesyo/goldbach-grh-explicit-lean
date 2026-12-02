@@ -1,0 +1,3 @@
+cwd: <project>/code/lean
+command: bash code/scripts/L34_prep_devbuild.sh <project>/results/L34_prep2/20261201-160840 <data>/results_big/L34_prep2/20261201-160840 devbuild (2026-12-01 16:15:56)
+per module: (cd code/lean && lake build <M>) for M in devbuild_list.txt (88), then (cd code/lean && lake build Goldbach)

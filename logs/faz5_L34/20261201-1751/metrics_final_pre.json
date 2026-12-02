@@ -1,0 +1,114 @@
+{
+ "experiment": "faz5_L34",
+ "phases": {
+  "build": {
+   "criteria": {
+    "a_clean_start": true,
+    "b_all_built_first_status_Built": true,
+    "c_closure_and_root_exit0": true,
+    "c_outside_closure_built": true,
+    "d_no_errors": true,
+    "e_no_sorry": true,
+    "j_packages_untouched": true,
+    "m_sources_frozen": true,
+    "m_scripts_frozen": true,
+    "a0_prereg": true
+   },
+   "all": true
+  },
+  "lc": {
+   "criteria": {
+    "g_leanchecker_all": true,
+    "g_olean_unchanged": true,
+    "m_sources_frozen": true,
+    "m_scripts_frozen": true
+   },
+   "all": true
+  },
+  "check": {
+   "criteria": {
+    "f_prime_expr_eqv": true,
+    "b_source_tree": true,
+    "e_named_axioms": true,
+    "e_main_theorems_axioms": true,
+    "l_full_axiom_scan": true,
+    "d_prime": true,
+    "h_values": true,
+    "j_prime_C_le_C_A": true,
+    "i_negative_tests": true,
+    "g_olean_unchanged": true,
+    "m_sources_frozen": true,
+    "m_scripts_frozen": true
+   },
+   "all": true
+  }
+ },
+ "call": "pre (provisional; FAILED.txt not written)",
+ "verify_final": {
+  "src_final_pre_metrics": true,
+  "src_final_post_metrics": false,
+  "scripts_final_pre_metrics": true,
+  "scripts_final_post_metrics": false
+ },
+ "prereg": {
+  "prereg": {
+   "sha256": "071850a4d90fd5a841598f14b1da0690013f2f75a44c1a50a9e94b3ec172e571",
+   "recorded": "071850a4d90fd5a841598f14b1da0690013f2f75a44c1a50a9e94b3ec172e571",
+   "match": true,
+   "has_CR": false
+  },
+  "prereg_ek_K5": {
+   "sha256": "d15c98bb6fa14bdc86ac5031bd7f612ac6ecb23638cafeb64d98c5e628bf97b9",
+   "recorded": "d15c98bb6fa14bdc86ac5031bd7f612ac6ecb23638cafeb64d98c5e628bf97b9",
+   "match": true,
+   "has_CR": false
+  },
+  "prereg_ek_draft": {
+   "sha256": "1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4",
+   "recorded": "1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4",
+   "match": true,
+   "has_CR": false
+  },
+  "prereg_ek_scripts": {
+   "sha256": "6870c520da997d022a044507a0ec85953fa98bc30784aa54277271275d905589",
+   "recorded": "6870c520da997d022a044507a0ec85953fa98bc30784aa54277271275d905589",
+   "match": true,
+   "has_CR": false
+  }
+ },
+ "criteria": {
+  "build.a_clean_start": true,
+  "build.b_all_built_first_status_Built": true,
+  "build.c_closure_and_root_exit0": true,
+  "build.c_outside_closure_built": true,
+  "build.d_no_errors": true,
+  "build.e_no_sorry": true,
+  "build.j_packages_untouched": true,
+  "build.m_sources_frozen": true,
+  "build.m_scripts_frozen": true,
+  "build.a0_prereg": true,
+  "build.present": true,
+  "lc.g_leanchecker_all": true,
+  "lc.g_olean_unchanged": true,
+  "lc.m_sources_frozen": true,
+  "lc.m_scripts_frozen": true,
+  "lc.present": true,
+  "check.f_prime_expr_eqv": true,
+  "check.b_source_tree": true,
+  "check.e_named_axioms": true,
+  "check.e_main_theorems_axioms": true,
+  "check.l_full_axiom_scan": true,
+  "check.d_prime": true,
+  "check.h_values": true,
+  "check.j_prime_C_le_C_A": true,
+  "check.i_negative_tests": true,
+  "check.g_olean_unchanged": true,
+  "check.m_sources_frozen": true,
+  "check.m_scripts_frozen": true,
+  "check.present": true,
+  "final.scripts_pre_and_post_metrics": false,
+  "final.sources_pre_and_post_metrics": false,
+  "final.prereg": true
+ },
+ "all_criteria_true": false
+}

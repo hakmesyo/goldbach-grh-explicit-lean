@@ -1,0 +1,71 @@
+L34 hazirlik gelistirme derlemesi (devbuild) — KAYIT DEGIL (gelistirme amacli)
+baslangic: 2026-12-01 17:10:45; bitis: 2026-12-01 17:30:18; toplam saniye: 1173
+cagri: 89/89; ilk sifir-olmayan cikis: 0
+sifir-olmayan cikislar:
+error satirlari: 0
+sorry uyarilari (duz tirnak): 0
+sorry uyarilari (ters tirnak): 0
+deprecated uyarilari: 7253
+Build completed satirlari: 89
+--- error / sorry / deprecated satirlari (ilk 60):
+17:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+19:Hint: Replace the deprecated name:
+52:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+54:Hint: Replace the deprecated name:
+141:warning: Goldbach/Cert/Series.lean:209:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+170:warning: Goldbach/Cert/LemmaUa1.lean:68:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+177:warning: Goldbach/Cert/LemmaUa1.lean:87:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+230:warning: Goldbach/Cert/Series.lean:209:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+238:warning: Goldbach/Cert/LemmaUa1.lean:68:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+245:warning: Goldbach/Cert/LemmaUa1.lean:87:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+292:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+294:Hint: Replace the deprecated name:
+359:warning: Goldbach/Cert/Series.lean:209:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+367:warning: Goldbach/Cert/LemmaUa1.lean:68:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+374:warning: Goldbach/Cert/LemmaUa1.lean:87:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+458:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+460:Hint: Replace the deprecated name:
+493:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+495:Hint: Replace the deprecated name:
+612:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+614:Hint: Replace the deprecated name:
+731:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+733:Hint: Replace the deprecated name:
+822:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+824:Hint: Replace the deprecated name:
+945:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+947:Hint: Replace the deprecated name:
+1068:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+1070:Hint: Replace the deprecated name:
+1185:warning: Goldbach/Cert/Series.lean:209:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+1193:warning: Goldbach/Cert/LemmaUa1.lean:68:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+1200:warning: Goldbach/Cert/LemmaUa1.lean:87:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+1282:warning: Goldbach/Cert/Series.lean:209:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+1290:warning: Goldbach/Cert/LemmaUa1.lean:68:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+1297:warning: Goldbach/Cert/LemmaUa1.lean:87:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+1539:warning: Goldbach/Cert/Series.lean:209:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+1547:warning: Goldbach/Cert/LemmaUa1.lean:68:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+1554:warning: Goldbach/Cert/LemmaUa1.lean:87:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+3100:warning: Goldbach/Cert/Series.lean:209:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+3108:warning: Goldbach/Cert/LemmaUa1.lean:68:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+3115:warning: Goldbach/Cert/LemmaUa1.lean:87:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+4661:warning: Goldbach/Cert/Series.lean:209:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+4669:warning: Goldbach/Cert/LemmaUa1.lean:68:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+4676:warning: Goldbach/Cert/LemmaUa1.lean:87:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+6228:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+6230:Hint: Replace the deprecated name:
+6342:warning: Goldbach/Cert/Series.lean:209:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+6350:warning: Goldbach/Cert/LemmaUa1.lean:68:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+6357:warning: Goldbach/Cert/LemmaUa1.lean:87:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+7864:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+7866:Hint: Replace the deprecated name:
+8017:warning: Goldbach/Cert/Series.lean:209:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+8025:warning: Goldbach/Cert/LemmaUa1.lean:68:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+8032:warning: Goldbach/Cert/LemmaUa1.lean:87:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+9541:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+9543:Hint: Replace the deprecated name:
+9694:warning: Goldbach/Cert/Series.lean:209:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+9702:warning: Goldbach/Cert/LemmaUa1.lean:68:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+9709:warning: Goldbach/Cert/LemmaUa1.lean:87:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+11218:warning: Goldbach/Analytic/ZerosStrip.lean:278:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+--- ham cikti: <data>/results_big/L34_prep2/20261201-160840/attempt2/devbuild_full.txt 8796400 d72ddf1a8bf147d48fd06823f0170635a6045293766477b46aef4f075ef821c8

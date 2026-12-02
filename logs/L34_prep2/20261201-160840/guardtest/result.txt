@@ -1,0 +1,49 @@
+L34 ek kuru sinama (guardtest) -- definitions.md Surum 1.5g (O3); critic 20261201-1900 bolum 2
+arac: code/scripts/L34_guardtest_util.py sha256 c5a1b93b861ce629b87265c7af788f2f6267d2504d57d29cfe03c569662df87f
+donmus betikler degistirilmedi: scripts_freeze f56d6c2758e4901b066ad046b168a8839fc6423d9e2c0b65b418b620587a0fa7, verify asagida
+rapor zamani: 2026-12-01 17:50:25
+
+== (b) sentetik agaclar (faz5_L34_util.b_source_tree, degistirilmeden)
+b_control_unchanged_copy             beklenen b_ok=True gozlenen b_ok=True set_ok=True failed_files=[] -> GECTI
+b_control_real_tree_with_freeze      beklenen b_ok=True gozlenen b_ok=True set_ok=True failed_files=[] -> GECTI
+b_statement_extra_literal            beklenen b_ok=False gozlenen b_ok=False set_ok=True failed_files=['code/lean/Goldbach/Statement.lean'] -> GECTI
+    mutasyon: Statement.lean: code `22737 / 100000` -> `22738 / 100000` (D1_BMOR)
+    dosya kurali: literal_only ok=False ayrinti={"base_sha_ok": true, "base_count_old_lit": 2, "expected_count": 2}
+b_theoremA_non_alias_line            beklenen b_ok=False gozlenen b_ok=False set_ok=True failed_files=['code/lean/Goldbach/TheoremA.lean'] -> GECTI
+    mutasyon: TheoremA.lean: line `theorem l34_guard_extra_line : (1 : ℕ) = 1 := rfl` inserted after the last 2026-12-01 alias line (line 239 of the copy)
+    dosya kurali: asama2_end_then_rename_alias ok=False ayrinti={"asama2_end_sha_ok": true, "added_code_lines": ["@[deprecated C_A6sharp_le_C_A_v13 (since := \"2026-12-01\")] alias C_A6sharp_le_C_A := C_A6sharp_le_C_A_v13", "@[deprecated C_A6sharp_coarse_le_C_A_v13 (since := \"2026-12-01\")] alias C_A6sharp_coarse_le_C_A := C_A6sharp_coarse_le_C_A_v13", "@[deprecated C_A_v13_sub_A6sharp_coarse (since := \"2026-12-01\")] alias C_A_sub_A6sharp_coarse := C_A_v13_sub_A6sharp_coarse", "theorem l34_guard_extra_line : (1 : ℕ) = 1 := rfl"], "removed_code_lines": [], "alias_set_ok": true}
+b_compose_alias_deleted              beklenen b_ok=False gozlenen b_ok=False set_ok=True failed_files=['code/lean/Goldbach/Cert/Compose.lean'] -> GECTI
+    mutasyon: Compose.lean: alias line(s) deleted: ['@[deprecated C_le_C_A_v13_of_step2b (since := "2026-12-01")] alias C_le_C_A_of_step2b := C_le_C_A_v13_of_step2b']
+    dosya kurali: asama2_end_then_rename_alias ok=False ayrinti={"asama2_end_sha_ok": true, "added_code_lines": [], "removed_code_lines": [], "alias_set_ok": false}
+
+== def listesi esitligi (faz5_L34_util.def_names_in / cmd_mkcheck real, ROOT sentetik kopya; olcut parcasi metrics_check:1247-1248)
+deflist_control_unchanged_copy       beklenen=True gozlenen=True def_lists={"code/lean/Goldbach/Statement.lean": {"equal": true, "extra_found": [], "missing": []}, "code/lean/Goldbach/Hypotheses.lean": {"equal": true, "extra_found": [], "missing": []}} -> GECTI
+deflist_extra_def_statement          beklenen=False gozlenen=False def_lists={"code/lean/Goldbach/Statement.lean": {"equal": false, "extra_found": ["l34GuardExtra"], "missing": []}, "code/lean/Goldbach/Hypotheses.lean": {"equal": true, "extra_found": [], "missing": []}} -> GECTI
+deflist_extra_def_hypotheses         beklenen=False gozlenen=False def_lists={"code/lean/Goldbach/Statement.lean": {"equal": true, "extra_found": [], "missing": []}, "code/lean/Goldbach/Hypotheses.lean": {"equal": false, "extra_found": ["l34GuardExtra"], "missing": []}} -> GECTI
+
+== pilot > 0 (faz5_L34_util.parse_l34 + axscan_ok(need_pilot=True))
+Pilot import etmeyen girdi: lean exit=0 sure=17.1s ['L34_AXSCAN\t5681\t0\t0\tinclude_this_file=false\tpilot=0'] -> axscan_ok=False (beklenen False); pilot sarti olmadan=True -> GECTI
+kontrol (attempt2 dry_pilot.out): axscan={'scanned': 5784, 'bad': 0, 'axiom_decls': 0, 'pilot': 103} axscan_ok=True (beklenen True) -> GECTI
+
+== run.sh korumalari (bash code/scripts/faz5_L34_run.sh --run <guard> --phase build)
+i_prereg_missing         komut: bash code/scripts/faz5_L34_run.sh --run results/L34_prep2/20261201-160840/guardtest/run_noprereg --phase build
+    exit=4 (beklenen 4); stdout='prereg.md / prereg_sha256.txt missing in <project>/results/L34_prep2/20261201-160840/guardtest/run_noprereg'
+    FAILED.txt='FAILED: phase build early exit: prereg.md / prereg_sha256.txt missing (2026-12-01 17:50:17)\n'
+    klasor dosyalari=['FAILED.txt', 'phase_started_build.txt']; build basladi mi=False; old_build=False; .lake/build degismedi=True -> GECTI
+ii_prereg_sha_wrong      komut: bash code/scripts/faz5_L34_run.sh --run results/L34_prep2/20261201-160840/guardtest/run_badsha --phase build
+    exit=4 (beklenen 4); stdout=''
+    FAILED.txt='FAILED: phase build early exit: prereg check (2026-12-01 17:50:18)\n'
+    klasor dosyalari=['FAILED.txt', 'command.txt', 'log.txt', 'phase_started_build.txt', 'prereg.md', 'prereg_sha256.txt', 'seeds.txt']; build basladi mi=False; old_build=False; .lake/build degismedi=True -> GECTI
+iii_same_phase_repeat    komut: bash code/scripts/faz5_L34_run.sh --run results/L34_prep2/20261201-160840/guardtest/run_noprereg --phase build
+    exit=2 (beklenen 2); stdout='phase build already started in <project>/results/L34_prep2/20261201-160840/guardtest/run_noprereg (2026-12-01 17:50:17); use a new stamp or <project>/results/L34_prep2/20261201-160840/guardtest/run_noprereg/attemptN/'
+    FAILED.txt='FAILED: phase build early exit: prereg.md / prereg_sha256.txt missing (2026-12-01 17:50:17)\n'
+    klasor dosyalari=['FAILED.txt', 'phase_started_build.txt']; build basladi mi=False; old_build=False; .lake/build degismedi=True -> GECTI
+
+.lake/build anlik goruntuleri (her cagridan once ve sonra; dosya listesi + boyut + mtime + sha256):
+  0_before     2026-12-01 17:50:17 exists=True n_files=1096 bytes=1107957817 listing_sha256=7657ae7f33a8c093123fd0fd5e5e04a6cc6ba64b408e4622974d0a582502b462 sha_name_list_sha256=9c6fb9093c303aaae11e73b0f6f7e81ce949df88968a39a9aac3630f601182b8 dir_mtime_ns=1795974549154912300 realpath=<data>/cache/lean/.lake
+  1_after_i    2026-12-01 17:50:18 exists=True n_files=1096 bytes=1107957817 listing_sha256=7657ae7f33a8c093123fd0fd5e5e04a6cc6ba64b408e4622974d0a582502b462 sha_name_list_sha256=9c6fb9093c303aaae11e73b0f6f7e81ce949df88968a39a9aac3630f601182b8 dir_mtime_ns=1795974549154912300 realpath=<data>/cache/lean/.lake
+  2_after_ii   2026-12-01 17:50:19 exists=True n_files=1096 bytes=1107957817 listing_sha256=7657ae7f33a8c093123fd0fd5e5e04a6cc6ba64b408e4622974d0a582502b462 sha_name_list_sha256=9c6fb9093c303aaae11e73b0f6f7e81ce949df88968a39a9aac3630f601182b8 dir_mtime_ns=1795974549154912300 realpath=<data>/cache/lean/.lake
+  3_after_iii  2026-12-01 17:50:20 exists=True n_files=1096 bytes=1107957817 listing_sha256=7657ae7f33a8c093123fd0fd5e5e04a6cc6ba64b408e4622974d0a582502b462 sha_name_list_sha256=9c6fb9093c303aaae11e73b0f6f7e81ce949df88968a39a9aac3630f601182b8 dir_mtime_ns=1795974549154912300 realpath=<data>/cache/lean/.lake
+build_unchanged_all=True
+
+SONUC: btests=True pilot=True guards=True => HEPSI BEKLENDIGI GIBI: True

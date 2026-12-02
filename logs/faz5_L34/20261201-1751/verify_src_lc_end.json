@@ -1,0 +1,10 @@
+{
+ "kind": "src",
+ "label": "lc_end",
+ "freeze_list": "<project>/results/L34_prep2/20261201-160840/source_freeze_sha256.txt",
+ "freeze_list_sha256": "73be1a1397bbce40109168b08db01ea9ad159c9ba269120eb16ab5855398d1ba",
+ "n_frozen": 140,
+ "n_measured": 140,
+ "differ": [],
+ "equal": true
+}

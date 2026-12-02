@@ -1,0 +1,105 @@
+{
+ "phase": "build",
+ "b_built": {
+  "n_closure": 131,
+  "n_outside": 5,
+  "n_expected_with_root": 137,
+  "modules_not_built_exactly_once": [],
+  "modules_first_status_not_built": [],
+  "built_targets_outside_expected": [],
+  "calls_building_other_than_target": [],
+  "n_calls": 137,
+  "status_verbs": {
+   "Ran": 1919,
+   "Replayed": 1128769,
+   "Built": 137
+  }
+ },
+ "c_exit_codes": {
+  "n_calls_recorded": 137,
+  "nonzero": {},
+  "root_exit": 0,
+  "outside_exits": {
+   "Goldbach.Pilot.GammaDecay": 0,
+   "Goldbach.Pilot.Landau": 0,
+   "Goldbach.Pilot.LowerBoundL": 0,
+   "Goldbach.Pilot.Parseval": 0,
+   "Goldbach.Pilot.RectResidue": 0
+  }
+ },
+ "d_error_lines": 0,
+ "e_sorry_warnings_both_forms": 0,
+ "j_packages_newer_files": 0,
+ "j_non_goldbach_built": 0,
+ "j_mathlib": {
+  "n_olean": 8643,
+  "list_sha256": "4ff47481f84e7410951164f24507ff6dbfe7a3a183b6890b0210c454f80eb585",
+  "expected_list_sha256": "4ff47481f84e7410951164f24507ff6dbfe7a3a183b6890b0210c454f80eb585"
+ },
+ "info_cache_state": [
+  "LAKE_ARTIFACT_CACHE=<unset>",
+  "LAKE_CACHE_DIR=<unset>",
+  "LAKE_NO_CACHE=<unset>",
+  "~/.cache/lake: absent",
+  "enableArtifactCache_in_lakefile: no",
+  "lake --help mentions --no-cache: 1"
+ ],
+ "olean_build_end": {},
+ "verify": {
+  "src_build_start": true,
+  "src_build_end": true,
+  "scripts_build_start": true,
+  "scripts_build_end": true
+ },
+ "prereg": {
+  "prereg": {
+   "sha256": "071850a4d90fd5a841598f14b1da0690013f2f75a44c1a50a9e94b3ec172e571",
+   "recorded": "071850a4d90fd5a841598f14b1da0690013f2f75a44c1a50a9e94b3ec172e571",
+   "match": true,
+   "has_CR": false
+  },
+  "prereg_ek_K5": {
+   "sha256": "d15c98bb6fa14bdc86ac5031bd7f612ac6ecb23638cafeb64d98c5e628bf97b9",
+   "recorded": "d15c98bb6fa14bdc86ac5031bd7f612ac6ecb23638cafeb64d98c5e628bf97b9",
+   "match": true,
+   "has_CR": false
+  },
+  "prereg_ek_draft": {
+   "sha256": "1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4",
+   "recorded": "1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4",
+   "match": true,
+   "has_CR": false
+  },
+  "prereg_ek_scripts": {
+   "sha256": "6870c520da997d022a044507a0ec85953fa98bc30784aa54277271275d905589",
+   "recorded": "6870c520da997d022a044507a0ec85953fa98bc30784aa54277271275d905589",
+   "match": true,
+   "has_CR": false
+  }
+ },
+ "build_seconds": 2640,
+ "memory": {
+  "max_ws_mb": 3755.734375,
+  "t_sum_ws": "2026-12-01 18:16:12",
+  "sum_ws_mb": 4361.27734375,
+  "min_sys_free_mb": 512.29296875,
+  "max_peak_ws_mb": 3802.2890625,
+  "sum_private_mb": 9924.25,
+  "n": 1290,
+  "proc_at_max": "lake:1364:597 lake:12512:8 lean:8548:3756"
+ },
+ "criteria": {
+  "a_clean_start": true,
+  "b_all_built_first_status_Built": true,
+  "c_closure_and_root_exit0": true,
+  "c_outside_closure_built": true,
+  "d_no_errors": true,
+  "e_no_sorry": true,
+  "j_packages_untouched": true,
+  "m_sources_frozen": true,
+  "m_scripts_frozen": true,
+  "a0_prereg": true
+ },
+ "all_criteria_true": true,
+ "seed": 0
+}

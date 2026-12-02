@@ -1,0 +1,75 @@
+{
+ "packages": {
+  "LeanSearchClient": {
+   "n_olean": 4,
+   "bytes": 951640,
+   "list_sha256": "7e70fe9385d391b7bbf7f1890d3eb821f9af0fee573adacc0aaae20e93f20294",
+   "mtime_min": "2026-11-26 18:17:44",
+   "mtime_max": "2026-11-26 18:18:37"
+  },
+  "Qq": {
+   "n_olean": 14,
+   "bytes": 4233424,
+   "list_sha256": "65b354a6cfcda7f4b4322abec890b90ead1662c6ef4d1c5f160e22fb7ab4cd20",
+   "mtime_min": "2026-11-26 18:17:07",
+   "mtime_max": "2026-11-26 18:19:03"
+  },
+  "aesop": {
+   "n_olean": 132,
+   "bytes": 17245288,
+   "list_sha256": "feda601bf1ef1a90c9a2f0f2fbe711f446ce2654e20c1e970be8dcf389d81005",
+   "mtime_min": "2026-11-26 18:17:06",
+   "mtime_max": "2026-11-26 18:19:13"
+  },
+  "batteries": {
+   "n_olean": 195,
+   "bytes": 28339720,
+   "list_sha256": "7d0856890d3c3a5c2ee62c4cb2e8583f7ddb132ac15f8bb2a16c486c70df102e",
+   "mtime_min": "2026-11-26 18:15:30",
+   "mtime_max": "2026-11-26 18:19:13"
+  },
+  "importGraph": {
+   "n_olean": 35,
+   "bytes": 4594312,
+   "list_sha256": "54cf8e48346aa3e493a7f5d20daf7f588d4799507691f79f9c2468845c770612",
+   "mtime_min": "2026-11-26 18:17:12",
+   "mtime_max": "2026-11-26 18:19:13"
+  },
+  "mathlib": {
+   "n_olean": 8643,
+   "bytes": 1817687448,
+   "list_sha256": "4ff47481f84e7410951164f24507ff6dbfe7a3a183b6890b0210c454f80eb585",
+   "mtime_min": "2026-11-26 18:15:27",
+   "mtime_max": "2026-11-26 18:19:13"
+  },
+  "plausible": {
+   "n_olean": 13,
+   "bytes": 2339576,
+   "list_sha256": "958e2796359e87d7b3cf6b08a72f6151cee242b3f01812086b1125db6c19c5df",
+   "mtime_min": "2026-11-26 18:17:07",
+   "mtime_max": "2026-11-26 18:19:08"
+  },
+  "proofwidgets": {
+   "n_olean": 13,
+   "bytes": 5948888,
+   "list_sha256": "7de2523ec90c06fb98e7e16c6e00deea6088a2089f5d40643b3e42a479a66943",
+   "mtime_min": "2026-11-26 18:17:06",
+   "mtime_max": "2026-11-26 18:19:09"
+  }
+ },
+ "all_packages_list_sha256": "9f57f8e7aee2b43b9672f171322df5fdfbf965331cf2cf010535397182c0cb54",
+ "n_olean_all": 9049,
+ "out_tsv": "<data>/results_big/L34_post_info/20261201-200122/packages_olean_sha256.tsv",
+ "out_tsv_sha256": "4a5f86e8644724141befc71af80c63b007a605d7b8c8a4938b98bd4475134ed9",
+ "out_tsv_bytes": 1505743,
+ "cache_evidence": {
+  "ltar_dir": "<user-home>/.cache/mathlib",
+  "ltar_dir_exists": true,
+  "n_ltar": 9031,
+  "ltar_mtime_min": "2026-11-26 18:17:05",
+  "ltar_mtime_max": "2026-11-26 18:19:04",
+  "n_mathlib_olean_mtime_in_ltar_window_minus60s_plus600s": 8625,
+  "fraction_in_window": 0.9979173897952099,
+  "status": "cache (inferred from timestamps): >= 99% of Mathlib .olean files have mtimes within the download window of the ~/.cache/mathlib *.ltar archives, as written by `lake exe cache get`; no log of the command itself"
+ }
+}

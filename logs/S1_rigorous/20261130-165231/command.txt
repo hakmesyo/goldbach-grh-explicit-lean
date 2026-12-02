@@ -1,0 +1,2 @@
+cwd: <project>
+<data>\venv\Scripts\python.exe -B code/numerics/S1_rigorous.py --out results/S1_rigorous/20261130-165231 --seed 0

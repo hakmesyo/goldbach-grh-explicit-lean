@@ -1,0 +1,396 @@
+{
+ "items": {
+  "1.5d (i) taban-taban (gercek Asama 2 tabani; Expr.eqv + metin bilgi; NOT critic 1700 K1: ayni metin ayni dosyada iki kez -> neredeyse totolojik; asil sinama asagidaki \"gercek karsilastirma\")": true,
+  "1.5d (i) ek: gercek karsilastirma (taban + literal -> guncel ortam) hepsi true": true,
+  "1.5d (ii) yalniz bosluk farki -> f' true": true,
+  "1.5d (iii) fazladan hipotez -> false": true,
+  "1.5d (iv) lake build, bilerek sorry iceren modul -> sayim 1 (iki tirnak bicimi)": true,
+  "1.5b d'(i) kod icinde sorry -> false": true,
+  "1.5b d'(i) ic ice yorumda sorry -> true": true,
+  "1.5b d'(i) dize icinde sorry -> true": true,
+  "1.5b d'(ii) sorryAx kullanan bildirim -> false": true
+ },
+ "extras": {
+  "ek: j' gercek C_le_C_A -> true": true,
+  "ek: j' hipotezli bildirim -> false": true,
+  "ek: j' sag taraf C_A_v13 -> false": true,
+  "ek: baska literal (31/10) -> false": true,
+  "ek: d'(ii) temiz -> true": true,
+  "ek: d'(ii) axiom bildirimi -> false": true,
+  "ek: python olcut fonksiyonlari ve d'(i) ek durumlar": true,
+  "1.5f: final sentetik, gecen kosu -> FAILED.txt yok, --pre FAILED yazmaz, metrics.json true": true,
+  "1.5f: final sentetik, bozuk kosu -> FAILED.txt ekleme kipinde (eski satir korunur), metrics.json false": true,
+  "1.5f: baglayici-literal varyantlari (D1_used, Statement.D1_BMOR 5/7->5/8; final_theoremA 4*10^18->4*10^17) -> false": true,
+  "1.5f: govdesi degismis bagimlilik -> ifade f' true (ad-duzeyi bosluk), bagimliligin kendi f'si false": true,
+  "1.5f: govdesi degismis bagimlilik (sentetik agac, Hypotheses D2_BW) -> (b) false": true,
+  "1.5f: kume disi dosyada yalniz yorum degisikligi (sentetik agac) -> (b) false": true,
+  "1.5f: (b) gercek kaynak agacina karsi -> true": true,
+  "1.5f: Pilot axscan (import Goldbach + Goldbach.Pilot.*) -> standart, pilot > 0": true,
+  "1.5f: Statement/Hypotheses def listesi mekanik bulunanla ayni": true,
+  "ek: negatif testler P/CA311 derlenir; N1, N2a, N2b, CA310 derlenmez (hata bolgede)": true
+ },
+ "detail": {
+  "i_real_literal_all_true": true,
+  "i_taban_taban_all_true": true,
+  "variants": {
+   "ws:Goldbach.TheoremA_used": {
+    "expected_ok": true,
+    "got_ok": true,
+    "ok": true
+   },
+   "hyp:Goldbach.TheoremA_used": {
+    "expected_ok": false,
+    "got_ok": false,
+    "ok": true
+   },
+   "lit:Goldbach.TheoremA_used": {
+    "expected_ok": false,
+    "got_ok": false,
+    "ok": true
+   },
+   "ws:Statement.mainTheorem": {
+    "expected_ok": true,
+    "got_ok": true,
+    "ok": true
+   },
+   "hyp:Statement.mainTheorem": {
+    "expected_ok": false,
+    "got_ok": false,
+    "ok": true
+   },
+   "lit:Statement.mainTheorem": {
+    "expected_ok": false,
+    "got_ok": false,
+    "ok": true
+   },
+   "ws:Goldbach.Final.final_theoremA": {
+    "expected_ok": true,
+    "got_ok": true,
+    "ok": true
+   },
+   "hyp:Goldbach.Final.final_theoremA": {
+    "expected_ok": false,
+    "got_ok": false,
+    "ok": true
+   },
+   "lit:Goldbach.Final.final_theoremA": {
+    "expected_ok": false,
+    "got_ok": false,
+    "ok": true
+   },
+   "binlit:Goldbach.Final.final_theoremA": {
+    "expected_ok": false,
+    "got_ok": false,
+    "ok": true
+   },
+   "binlit:Statement.D1_BMOR": {
+    "expected_ok": false,
+    "got_ok": false,
+    "ok": true
+   },
+   "binlit:Goldbach.D1_used": {
+    "expected_ok": false,
+    "got_ok": false,
+    "ok": true
+   }
+  },
+  "ii_whitespace_true": true,
+  "iii_extra_hypothesis_false": true,
+  "extra_other_literal_false": true,
+  "binder_literal": {
+   "Goldbach.Final.final_theoremA": {
+    "needle": "4 * 10 ^ 18 ≤ X",
+    "needle_count": 1,
+    "got_ok": false
+   },
+   "Statement.D1_BMOR": {
+    "needle": "5 / 7 ≤ T",
+    "needle_count": 1,
+    "got_ok": false
+   },
+   "Goldbach.D1_used": {
+    "needle": "5 / 7 ≤ T",
+    "needle_count": 1,
+    "got_ok": false
+   }
+  },
+  "binder_literal_false": true,
+  "depbody": [
+   {
+    "target": "L34DD.stmt",
+    "expected_ok": true,
+    "got_ok": true,
+    "ok": true
+   },
+   {
+    "target": "L34DD.dep",
+    "expected_ok": false,
+    "got_ok": false,
+    "ok": true
+   }
+  ],
+  "depbody_ok": true,
+  "def_lists": {
+   "code/lean/Goldbach/Statement.lean": {
+    "expected": [
+     "GRH",
+     "IsSumOfTwoPrimes",
+     "E",
+     "BinaryGoldbachUpTo",
+     "bmorZeroSet",
+     "zeroCountL",
+     "bwZeroSet",
+     "zeroCountZeta",
+     "bmorEll",
+     "D1_BMOR",
+     "D2_BW",
+     "mainTheorem",
+     "corollary"
+    ],
+    "found": [
+     "GRH",
+     "IsSumOfTwoPrimes",
+     "E",
+     "BinaryGoldbachUpTo",
+     "bmorZeroSet",
+     "zeroCountL",
+     "bwZeroSet",
+     "zeroCountZeta",
+     "bmorEll",
+     "D1_BMOR",
+     "D2_BW",
+     "mainTheorem",
+     "corollary"
+    ],
+    "equal": true
+   },
+   "code/lean/Goldbach/Hypotheses.lean": {
+    "expected": [
+     "bmorZeroSet",
+     "zeroCountL",
+     "bwZeroSet",
+     "zeroCountZeta",
+     "bmorEll",
+     "D1_BMOR",
+     "D1_used",
+     "D2_BW",
+     "BinaryGoldbachUpTo"
+    ],
+    "found": [
+     "bmorZeroSet",
+     "zeroCountL",
+     "bwZeroSet",
+     "zeroCountZeta",
+     "bmorEll",
+     "D1_BMOR",
+     "D1_used",
+     "D2_BW",
+     "BinaryGoldbachUpTo"
+    ],
+    "equal": true
+   }
+  },
+  "def_lists_equal": true,
+  "j_real_true": true,
+  "j_hyp_false": true,
+  "j_rhs_false": true,
+  "n_eqv_lines": 88,
+  "d2_axscan": {
+   "dry_ax_clean": {
+    "expected_pass": true,
+    "got_pass": true,
+    "ok": true,
+    "axscan": {
+     "scanned": 30,
+     "bad": 0,
+     "axiom_decls": 0,
+     "pilot": 0
+    },
+    "axbad": [],
+    "axdecl": []
+   },
+   "dry_ax_sorry": {
+    "expected_pass": false,
+    "got_pass": false,
+    "ok": true,
+    "axscan": {
+     "scanned": 31,
+     "bad": 1,
+     "axiom_decls": 0,
+     "pilot": 0
+    },
+    "axbad": [
+     [
+      "l34d_bad_sorryAx",
+      "[sorryAx]"
+     ]
+    ],
+    "axdecl": []
+   },
+   "dry_ax_axiom": {
+    "expected_pass": false,
+    "got_pass": false,
+    "ok": true,
+    "axscan": {
+     "scanned": 32,
+     "bad": 2,
+     "axiom_decls": 1,
+     "pilot": 0
+    },
+    "axbad": [
+     [
+      "l34d_uses_ax",
+      "[l34d_bad_axiom]"
+     ],
+     [
+      "l34d_bad_axiom",
+      "[l34d_bad_axiom]"
+     ]
+    ],
+    "axdecl": [
+     [
+      "l34d_bad_axiom",
+      "_this_file"
+     ]
+    ]
+   }
+  },
+  "pilot_axscan": {
+   "axscan": {
+    "scanned": 5784,
+    "bad": 0,
+    "axiom_decls": 0,
+    "pilot": 103
+   },
+   "axbad": [],
+   "axdecl": [],
+   "ok": true
+  },
+  "drysynth": {
+   "b_real_tree": {
+    "b_ok": true,
+    "set_ok": true,
+    "rules_ok": true,
+    "failed_files": [],
+    "unexpected_changed": [],
+    "missing_changed": [],
+    "expected": true,
+    "ok": true
+   },
+   "b_mut_depbody": {
+    "replacements_in_code": 1,
+    "b_ok": false,
+    "set_ok": true,
+    "hypotheses_rule_ok": false,
+    "expected": false,
+    "ok": true
+   },
+   "b_mut_outside_comment": {
+    "b_ok": false,
+    "set_ok": false,
+    "unexpected_changed": [
+     "code/lean/Goldbach/StatementBridge.lean"
+    ],
+    "expected": false,
+    "ok": true
+   },
+   "final_pass": {
+    "pre_exit": 0,
+    "final_exit": 0,
+    "failed_after_pre": null,
+    "failed_end": null,
+    "metrics_all": true,
+    "pre_all": false,
+    "pre_file_present": true,
+    "stdout": "L34_FINAL pre all=False\nL34_FINAL final all=True",
+    "stderr": "",
+    "ok": true
+   },
+   "final_fail": {
+    "pre_exit": 0,
+    "final_exit": 1,
+    "failed_after_pre": "FAILED: phase lc rc=1 (synthetic earlier line, must be kept)\n",
+    "failed_end": "FAILED: phase lc rc=1 (synthetic earlier line, must be kept)\nFAILED — on kayitli olcut(ler) tutmadi: check.x (Ayrinti: metrics.json, metrics_<faz>.json)\n",
+    "metrics_all": false,
+    "pre_all": false,
+    "pre_file_present": true,
+    "stdout": "L34_FINAL pre all=False\nL34_FINAL final all=False",
+    "stderr": "",
+    "ok": true
+   },
+   "all_ok": true
+  },
+  "iv_lake_sorry": {
+   "count_both_forms": 1,
+   "straight": 0,
+   "backtick": 1,
+   "ok": true
+  },
+  "negative_tests": {
+   "P": {
+    "exit": 0,
+    "error_lines": [],
+    "region_first_line": 140,
+    "expect_compiles": true,
+    "replacements": {},
+    "ok": true
+   },
+   "N1": {
+    "exit": 1,
+    "error_lines": [
+     184,
+     191
+    ],
+    "region_first_line": 140,
+    "expect_compiles": false,
+    "replacements": {
+     "311 / 100": 2
+    },
+    "ok": true
+   },
+   "N2a": {
+    "exit": 1,
+    "error_lines": [
+     185
+    ],
+    "region_first_line": 140,
+    "expect_compiles": false,
+    "replacements": {
+     "4 * 10 ^ 18 ≤ X": 1
+    },
+    "ok": true
+   },
+   "N2b": {
+    "exit": 1,
+    "error_lines": [
+     192
+    ],
+    "region_first_line": 140,
+    "expect_compiles": false,
+    "replacements": {
+     "BinaryGoldbachUpTo (4 * 10 ^ 18)": 1
+    },
+    "ok": true
+   },
+   "CA311": {
+    "exit": 0,
+    "error_lines": [],
+    "region_first_line": 9,
+    "expect_compiles": true,
+    "replacements": "311 / 100",
+    "ok": true
+   },
+   "CA310": {
+    "exit": 1,
+    "error_lines": [
+     10
+    ],
+    "region_first_line": 9,
+    "expect_compiles": false,
+    "replacements": "310 / 100",
+    "ok": true
+   }
+  }
+ },
+ "all_ok": true
+}

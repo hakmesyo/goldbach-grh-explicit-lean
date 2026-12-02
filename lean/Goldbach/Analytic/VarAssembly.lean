@@ -1,5 +1,5 @@
 /-
-Faz 5 M7a. Paper §8, proof of Proposition `prop:Kstar`, first sentence, and Appendix A, Lemma `lem:sharpmaj`: the assembly skeleton.
+Paper §8, proof of Proposition `prop:Kstar`, first sentence, and Appendix A, Lemma `lem:sharpmaj`: the assembly skeleton.
 
 Lemma `lem:sharpmaj` has four inequalities for `N ≥ N_*`; all four are proved in Lean:
 1. `𝖲⁺(N) ≤ N^{3/4} L 𝔰^♯` — `supE_le_sN` (`|E| ≤ N^{3/4} L 𝔰^♯(N)` pointwise, GRH, D1, D2);

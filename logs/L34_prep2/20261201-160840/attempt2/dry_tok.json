@@ -1,0 +1,315 @@
+{
+ "tok_code_sorry": {
+  "expected_pass": false,
+  "got_pass": false,
+  "ok": true
+ },
+ "tok_nested_comment_sorry": {
+  "expected_pass": true,
+  "got_pass": true,
+  "ok": true
+ },
+ "tok_string_sorry": {
+  "expected_pass": true,
+  "got_pass": true,
+  "ok": true
+ },
+ "tok_extra_docstring_sorry": {
+  "expected_pass": true,
+  "got_pass": true,
+  "ok": true
+ },
+ "tok_extra_axiom_decl": {
+  "expected_pass": false,
+  "got_pass": false,
+  "ok": true
+ },
+ "tok_extra_native_decide": {
+  "expected_pass": false,
+  "got_pass": false,
+  "ok": true
+ },
+ "metric_functions": {
+  "sorry_count_backtick": true,
+  "sorry_count_straight": true,
+  "sorry_count_none": true,
+  "errors_lean_pos": true,
+  "errors_lake": true,
+  "errors_none_module_name": true,
+  "jprime_parse_ok": true,
+  "jprime_parse_binders": true,
+  "axscan_parse_bad": true,
+  "axscan_parse_clean": true,
+  "axscan_parse_missing": true,
+  "eqv_parse_missing": true
+ },
+ "baseline_text_self": {
+  "n_types": 10,
+  "n_values": 7,
+  "all_true": true
+ },
+ "baseline_text_ws": true,
+ "baseline_text_hyp": true,
+ "extraction": [
+  {
+   "target": "Goldbach.C_A",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 1,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.TheoremA_used",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 1,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.CorollaryC_used",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 1,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.TheoremA_final",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 1,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.CorollaryC_final",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 1,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.mainTheorem",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 1,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.corollary",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 1,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.Final.final_theoremA",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 1,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.Final.final_corollaryC",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 1,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.Analytic.LowOrder.theoremA_used_holds",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.Analytic.LowOrder.corollaryC_used_holds",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "StatementBridge.mainTheorem_holds",
+   "origin": "l34_prep2_pre_edit_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "StatementBridge.corollary_holds",
+   "origin": "l34_prep2_pre_edit_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.Analytic.LowOrder.Splus_bound",
+   "origin": "l34_prep2_pre_edit_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.Analytic.lemmaU_main",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.Cert.Sharp.C_le_C_A",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.Cert.Sharp.C_le_C_I",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.GRH",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.IsSumOfTwoPrimes",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.E",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.BinaryGoldbachUpTo",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.bmorZeroSet",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.zeroCountL",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.bwZeroSet",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.zeroCountZeta",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.bmorEll",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.D1_BMOR",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Statement.D2_BW",
+   "origin": "asama2_base_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.bmorZeroSet",
+   "origin": "l34_prep_pre_edit_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.zeroCountL",
+   "origin": "l34_prep_pre_edit_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.bwZeroSet",
+   "origin": "l34_prep_pre_edit_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.zeroCountZeta",
+   "origin": "l34_prep_pre_edit_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.bmorEll",
+   "origin": "l34_prep_pre_edit_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.D1_BMOR",
+   "origin": "l34_prep_pre_edit_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.D1_used",
+   "origin": "l34_prep_pre_edit_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.D2_BW",
+   "origin": "l34_prep_pre_edit_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  },
+  {
+   "target": "Goldbach.BinaryGoldbachUpTo",
+   "origin": "l34_prep_pre_edit_copy",
+   "sha_ok": true,
+   "old_literal_count": 0,
+   "literal_count_ok": true
+  }
+ ],
+ "all_ok": true
+}

@@ -1,0 +1,177 @@
+{
+ "snapshots": [
+  {
+   "tag": "0_before",
+   "time": "2026-12-01 17:50:17",
+   "build_dir": "<data>/cache/lean/.lake/build",
+   "exists": true,
+   "dir_mtime_ns": 1795974549154912300,
+   "dir_ctime_ns": 1795974549154912300,
+   "lean_dotlake_realpath": "<data>/cache/lean/.lake",
+   "n_files": 1096,
+   "total_bytes": 1107957817,
+   "listing_file": "<data>/results_big/L34_prep2/20261201-160840/guardtest/build_snapshot_0_before.txt",
+   "listing_sha256": "7657ae7f33a8c093123fd0fd5e5e04a6cc6ba64b408e4622974d0a582502b462",
+   "sha_name_list_sha256": "9c6fb9093c303aaae11e73b0f6f7e81ce949df88968a39a9aac3630f601182b8",
+   "seconds": 1.4
+  },
+  {
+   "tag": "1_after_i",
+   "time": "2026-12-01 17:50:18",
+   "build_dir": "<data>/cache/lean/.lake/build",
+   "exists": true,
+   "dir_mtime_ns": 1795974549154912300,
+   "dir_ctime_ns": 1795974549154912300,
+   "lean_dotlake_realpath": "<data>/cache/lean/.lake",
+   "n_files": 1096,
+   "total_bytes": 1107957817,
+   "listing_file": "<data>/results_big/L34_prep2/20261201-160840/guardtest/build_snapshot_1_after_i.txt",
+   "listing_sha256": "7657ae7f33a8c093123fd0fd5e5e04a6cc6ba64b408e4622974d0a582502b462",
+   "sha_name_list_sha256": "9c6fb9093c303aaae11e73b0f6f7e81ce949df88968a39a9aac3630f601182b8",
+   "seconds": 1.0
+  },
+  {
+   "tag": "2_after_ii",
+   "time": "2026-12-01 17:50:19",
+   "build_dir": "<data>/cache/lean/.lake/build",
+   "exists": true,
+   "dir_mtime_ns": 1795974549154912300,
+   "dir_ctime_ns": 1795974549154912300,
+   "lean_dotlake_realpath": "<data>/cache/lean/.lake",
+   "n_files": 1096,
+   "total_bytes": 1107957817,
+   "listing_file": "<data>/results_big/L34_prep2/20261201-160840/guardtest/build_snapshot_2_after_ii.txt",
+   "listing_sha256": "7657ae7f33a8c093123fd0fd5e5e04a6cc6ba64b408e4622974d0a582502b462",
+   "sha_name_list_sha256": "9c6fb9093c303aaae11e73b0f6f7e81ce949df88968a39a9aac3630f601182b8",
+   "seconds": 1.0
+  },
+  {
+   "tag": "3_after_iii",
+   "time": "2026-12-01 17:50:20",
+   "build_dir": "<data>/cache/lean/.lake/build",
+   "exists": true,
+   "dir_mtime_ns": 1795974549154912300,
+   "dir_ctime_ns": 1795974549154912300,
+   "lean_dotlake_realpath": "<data>/cache/lean/.lake",
+   "n_files": 1096,
+   "total_bytes": 1107957817,
+   "listing_file": "<data>/results_big/L34_prep2/20261201-160840/guardtest/build_snapshot_3_after_iii.txt",
+   "listing_sha256": "7657ae7f33a8c093123fd0fd5e5e04a6cc6ba64b408e4622974d0a582502b462",
+   "sha_name_list_sha256": "9c6fb9093c303aaae11e73b0f6f7e81ce949df88968a39a9aac3630f601182b8",
+   "seconds": 1.0
+  }
+ ],
+ "i_prereg_missing": {
+  "command": "bash code/scripts/faz5_L34_run.sh --run results/L34_prep2/20261201-160840/guardtest/run_noprereg --phase build",
+  "cwd": "<project>",
+  "exit": 4,
+  "seconds": 0.1,
+  "stdout": "prereg.md / prereg_sha256.txt missing in <project>/results/L34_prep2/20261201-160840/guardtest/run_noprereg",
+  "stderr": "",
+  "pre": {
+   "folder_exists_before": false
+  },
+  "folder": {
+   "files": [
+    "FAILED.txt",
+    "phase_started_build.txt"
+   ],
+   "FAILED.txt": "FAILED: phase build early exit: prereg.md / prereg_sha256.txt missing (2026-12-01 17:50:17)\n",
+   "phase_started_build.txt": "2026-12-01 17:50:17",
+   "log_tail": [],
+   "big_run": "<data>/results_big/L34_prep2/20261201-160840/guardtest/run_noprereg",
+   "big_old_build_present": false,
+   "big_files": [
+    "out"
+   ],
+   "build_not_started": true
+  },
+  "build_unchanged": true,
+  "expected_exit": 4,
+  "ok": true
+ },
+ "ii_prereg_sha_wrong": {
+  "command": "bash code/scripts/faz5_L34_run.sh --run results/L34_prep2/20261201-160840/guardtest/run_badsha --phase build",
+  "cwd": "<project>",
+  "exit": 4,
+  "seconds": 0.4,
+  "stdout": "",
+  "stderr": "",
+  "pre": {
+   "prereg_check_ok": false,
+   "prereg_check": {
+    "prereg": {
+     "sha256": "e0e761d76171ec652d9a69df195295c1860c0e92fca2b2218854a8d4f06fd0e5",
+     "recorded": "0000000000000000000000000000000000000000000000000000000000000000",
+     "match": false,
+     "has_CR": false
+    }
+   },
+   "recorded_sha": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "folder": {
+   "files": [
+    "FAILED.txt",
+    "command.txt",
+    "log.txt",
+    "phase_started_build.txt",
+    "prereg.md",
+    "prereg_sha256.txt",
+    "seeds.txt"
+   ],
+   "FAILED.txt": "FAILED: phase build early exit: prereg check (2026-12-01 17:50:18)\n",
+   "phase_started_build.txt": "2026-12-01 17:50:18",
+   "log_tail": [
+    "== phase build start 2026-12-01 17:50:18",
+    "L34_PREREG ok=False {\"prereg\": {\"sha256\": \"e0e761d76171ec652d9a69df195295c1860c0e92fca2b2218854a8d4f06fd0e5\", \"recorded\": \"0000000000000000000000000000000000000000000000000000000000000000\", \"match\": false, \"has_CR\": false}}",
+    "2026-12-01 17:50:18 [build] == EARLY EXIT: prereg check"
+   ],
+   "big_run": "<data>/results_big/L34_prep2/20261201-160840/guardtest/run_badsha",
+   "big_old_build_present": false,
+   "big_files": [
+    "mem_stop_build",
+    "out",
+    "progress_stop_build"
+   ],
+   "build_not_started": true
+  },
+  "build_unchanged": true,
+  "expected_exit": 4,
+  "ok": true
+ },
+ "iii_same_phase_repeat": {
+  "command": "bash code/scripts/faz5_L34_run.sh --run results/L34_prep2/20261201-160840/guardtest/run_noprereg --phase build",
+  "cwd": "<project>",
+  "exit": 2,
+  "seconds": 0.1,
+  "stdout": "phase build already started in <project>/results/L34_prep2/20261201-160840/guardtest/run_noprereg (2026-12-01 17:50:17); use a new stamp or <project>/results/L34_prep2/20261201-160840/guardtest/run_noprereg/attemptN/",
+  "stderr": "",
+  "folder": {
+   "files": [
+    "FAILED.txt",
+    "phase_started_build.txt"
+   ],
+   "FAILED.txt": "FAILED: phase build early exit: prereg.md / prereg_sha256.txt missing (2026-12-01 17:50:17)\n",
+   "phase_started_build.txt": "2026-12-01 17:50:17",
+   "log_tail": [],
+   "big_run": "<data>/results_big/L34_prep2/20261201-160840/guardtest/run_noprereg",
+   "big_old_build_present": false,
+   "big_files": [
+    "out"
+   ],
+   "build_not_started": true
+  },
+  "build_unchanged": true,
+  "expected_exit": 2,
+  "failed_unchanged": true,
+  "phase_started_unchanged": true,
+  "ok": true
+ },
+ "build_unchanged_all": true,
+ "all_ok": true,
+ "progress_L34_prep2": {
+  "sha_before": "d6bfe3ea57d61283106febba5b631a4dae3dc7b9cd37d2055f725087d971a792",
+  "sha_after_calls": "36e79b0efbff80918e6fb0073190f4198afb963fc9cabd846545c16e7c2000a1",
+  "note": "run.sh derives results/_progress/L34_prep2.txt from the guard folder path; the content before the calls is kept in progress_L34_prep2_before.txt and restored"
+ }
+}

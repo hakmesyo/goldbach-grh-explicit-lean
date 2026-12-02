@@ -1,0 +1,70 @@
+{
+ "experiment": "L34_prep2",
+ "kind": "hazirlik turu 2, devam (attempt2; kayit degil; L34 tabani, betik donmasi, kuru sinama)",
+ "seed": 0,
+ "interrupted_first_attempt": {
+  "folder": "results/L34_prep2/20261201-160840",
+  "note": "YARIM_oturum_kapandi.txt; devbuild 59/89'da kesildi (VarP4bArith); kuru sinama, donma, bilgi olcumleri yapilmamisti"
+ },
+ "k5_comment_cleanup": {
+  "source": "../k5_rprime.txt, ../k5_rprime.json, ../prereg_ek_K5.md",
+  "files_changed": ["code/lean/Goldbach/Hypotheses.lean", "code/lean/Goldbach/Final.lean"],
+  "rprime_all_ok": true,
+  "hypotheses_full_sha_after": "4fa6e52df1ae863097768407718a933d17bb14f0a2010fd90b4df12f490696dc",
+  "final_full_sha_after": "33ece9cddeae87eaee29602ec6cd015f4b49d9f98952f196dbda3c2924bc0df6",
+  "n_tree_files_changed_vs_L34_prep_freeze": 2,
+  "b_set_changed": false
+ },
+ "dev_build": {
+  "source": "devbuild_summary.txt, devbuild_calls.txt",
+  "n_calls": 89, "n_modules": 88, "root_included": true, "all_exit_0": true,
+  "error_lines": 0, "sorry_straight": 0, "sorry_backtick": 0, "deprecated_lines": 7253, "build_completed_lines": 89,
+  "seconds": 1173,
+  "note": "artimli gelistirme derlemesi (yarim turun devami; bitmis moduller lake tarafindan atlandi), kayit degil"
+ },
+ "dry_test": {
+  "source": "dry_test.txt, dry_test.json, dry_synth.json, dry_tok.json, dry_calls.txt",
+  "all_ok": true,
+  "attempt": "ilk deneme (bu turda uygulama duzeltmesi gerekmedi)",
+  "f_prime_real_comparison": "37/37 (17 ifade/deger girdisi + 20 def govdesi: Statement 11, Hypotheses 9)",
+  "eqv_lines": 88,
+  "binder_literal_variants_false": 3,
+  "depbody": {"stmt_f_prime": true, "dep_f_prime": false},
+  "pilot_axscan": {"scanned": 5784, "nonstandard": 0, "axiom_decls": 0, "pilot": 103},
+  "b_real_tree": true, "b_mut_depbody_false": true, "b_mut_outside_comment_false": true,
+  "final_synth_pass_ok": true, "final_synth_fail_ok": true,
+  "negative_tests_ok": true
+ },
+ "info_K3_K4": {
+  "source": "info_K3_K4.json",
+  "mathlib_n_olean": 8643,
+  "mathlib_list_sha256": "4ff47481f84e7410951164f24507ff6dbfe7a3a183b6890b0210c454f80eb585",
+  "mathlib_equal_claims_364": true,
+  "compose_block_sha256": "d331fd8587eed62b0289c16f0688606197d2da73d8ff9da9b421ee4f5e85e620",
+  "compose_block_equal_a2_generator": true,
+  "axscan_reconciliation": {
+   "l34_axscan_with_pilot": 5784, "pilot": 103, "goldbach_without_pilot": 5681,
+   "l34_prep_dev_axscan": 5681,
+   "a2_check_rerun_now_IP2_AUDIT": 5696, "a2_record_IP2_AUDIT": 5692,
+   "derived_a2_record_to_now": 4,
+   "derived_check_file_constants": 15,
+   "note": "5681 = 5784 - 103 (Goldbach.* Pilot haric; denetim dosyasi sabitleri haric). IP2_AUDIT denetim dosyasinin kendi sabitlerini de sayar: 5696 - 5681 = 15 (TURETILMIS, dogrudan olculmedi). 5692 -> 5696 farki 4 = T2'de eklenen 4 deprecated alias ile tutarli (TURETILMIS)."
+  }
+ },
+ "freeze": {
+  "source_freeze_file": "../source_freeze_sha256.txt", "source_freeze_n": 140,
+  "source_freeze_file_sha256": "73be1a1397bbce40109168b08db01ea9ad159c9ba269120eb16ab5855398d1ba",
+  "scripts_freeze_file": "../scripts_freeze_sha256.txt", "scripts_freeze_n": 14,
+  "scripts_freeze_file_sha256": "f56d6c2758e4901b066ad046b168a8839fc6423d9e2c0b65b418b620587a0fa7",
+  "verify_after_freeze": {"src": true, "scripts": true},
+  "b_source_tree_with_freeze": true,
+  "scripts_changed_vs_L34_prep_freeze": ["faz5_L34_check_body.lean", "faz5_L34_run.sh", "faz5_L34_util.py"],
+  "scripts_added_to_freeze": ["code/scripts/L34_prep_util.py (faz5_L34_util.py icine aktariyor)"]
+ },
+ "prep_tools_sha256": {
+  "code/scripts/L34_prep2_util.py": "7d7e12c271e4bc0145c4854be8cc491cf1b6a93b8bff8cfd07140bb533b3a374",
+  "code/scripts/L34_prep2_k5scan.py": "3df3342656b045ce35dcf2f9a1fff7d3695e362ee6098f433d2cba9a1adf0424",
+  "code/scripts/L34_prep_devbuild.sh": "3ddd8cabc134b4f0daa6c7eb7b4485ed5af0cc91bc424986da00454fd00dbc31",
+  "note": "L34_prep2_util.py S0 olcumunde (16:20:53) d171d012... idi; 16:21'de degismis (eski surum arsivi yok). L34 olcut betigi degil."
+ }
+}

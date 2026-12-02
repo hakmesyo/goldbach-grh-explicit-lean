@@ -1,0 +1,92 @@
+{
+  "experiment": "L34_post_info",
+  "smoke": false,
+  "expected": {
+    "all_packages_list_sha256": "9f57f8e7aee2b43b9672f171322df5fdfbf965331cf2cf010535397182c0cb54",
+    "n_olean_all": 9049,
+    "mathlib_list_sha256": "4ff47481f84e7410951164f24507ff6dbfe7a3a183b6890b0210c454f80eb585",
+    "mathlib_n_olean": 8643,
+    "statement_full": "b63ddde78dfa4bb8c087c2f17edfb4807207888b3cc7927d3ccb4dc640d44843",
+    "statement_stripped": "ee398ed1e8ce3e4a5fd142131796f35c449bdc922d950ae3b71ec4fa5393432b",
+    "src_freeze_file_sha256": "73be1a1397bbce40109168b08db01ea9ad159c9ba269120eb16ab5855398d1ba",
+    "src_freeze_n": 140,
+    "goldbach_olean_list_sha256": "985f84d027261c45117d793378edc9c752288da5bceff342dc98b265346424b4",
+    "goldbach_olean_n": 137
+  },
+  "seed": 0,
+  "m2_statement": {
+    "statement_full_sha256": "b63ddde78dfa4bb8c087c2f17edfb4807207888b3cc7927d3ccb4dc640d44843",
+    "statement_full_equal_408": true,
+    "statement_stripped_R1_R5_sha256": "ee398ed1e8ce3e4a5fd142131796f35c449bdc922d950ae3b71ec4fa5393432b",
+    "statement_stripped_equal_408": true,
+    "statement_freeze_entry": "b63ddde78dfa4bb8c087c2f17edfb4807207888b3cc7927d3ccb4dc640d44843",
+    "statement_full_equal_freeze_entry": true
+  },
+  "m2_source_freeze": {
+    "freeze_file_sha256": "73be1a1397bbce40109168b08db01ea9ad159c9ba269120eb16ab5855398d1ba",
+    "freeze_file_sha256_equal_expected": true,
+    "n_frozen": 140,
+    "n_measured": 140,
+    "differ": [],
+    "tree_equals_freeze": true
+  },
+  "m3_goldbach_olean": {
+    "build_dir": "<data>/cache/lean/.lake/build",
+    "n_olean": 137,
+    "n_olean_lib_lean_Goldbach_prefix": 137,
+    "list_sha256": "985f84d027261c45117d793378edc9c752288da5bceff342dc98b265346424b4",
+    "equal_expected": true,
+    "n_equal_expected": true,
+    "l34_olean_check_end_sha256": "985f84d027261c45117d793378edc9c752288da5bceff342dc98b265346424b4",
+    "bytes_equal_l34_olean_check_end": true,
+    "list_file": "olean_goldbach_now.txt"
+  },
+  "m1_all_packages": {
+    "all_packages_list_sha256": "9f57f8e7aee2b43b9672f171322df5fdfbf965331cf2cf010535397182c0cb54",
+    "n_olean_all": 9049,
+    "equal_364_sha": true,
+    "equal_364_n": true,
+    "mathlib_list_sha256": "4ff47481f84e7410951164f24507ff6dbfe7a3a183b6890b0210c454f80eb585",
+    "mathlib_n_olean": 8643,
+    "mathlib_equal_364": true,
+    "packages": {
+      "LeanSearchClient": {
+        "n_olean": 4,
+        "list_sha256": "7e70fe9385d391b7bbf7f1890d3eb821f9af0fee573adacc0aaae20e93f20294"
+      },
+      "Qq": {
+        "n_olean": 14,
+        "list_sha256": "65b354a6cfcda7f4b4322abec890b90ead1662c6ef4d1c5f160e22fb7ab4cd20"
+      },
+      "aesop": {
+        "n_olean": 132,
+        "list_sha256": "feda601bf1ef1a90c9a2f0f2fbe711f446ce2654e20c1e970be8dcf389d81005"
+      },
+      "batteries": {
+        "n_olean": 195,
+        "list_sha256": "7d0856890d3c3a5c2ee62c4cb2e8583f7ddb132ac15f8bb2a16c486c70df102e"
+      },
+      "importGraph": {
+        "n_olean": 35,
+        "list_sha256": "54cf8e48346aa3e493a7f5d20daf7f588d4799507691f79f9c2468845c770612"
+      },
+      "mathlib": {
+        "n_olean": 8643,
+        "list_sha256": "4ff47481f84e7410951164f24507ff6dbfe7a3a183b6890b0210c454f80eb585"
+      },
+      "plausible": {
+        "n_olean": 13,
+        "list_sha256": "958e2796359e87d7b3cf6b08a72f6151cee242b3f01812086b1125db6c19c5df"
+      },
+      "proofwidgets": {
+        "n_olean": 13,
+        "list_sha256": "7de2523ec90c06fb98e7e16c6e00deea6088a2089f5d40643b3e42a479a66943"
+      }
+    },
+    "summary_file": "provenance_summary.json",
+    "tsv_big": "<data>/results_big/L34_post_info/20261201-200122/packages_olean_sha256.tsv",
+    "tsv_sha256": "4a5f86e8644724141befc71af80c63b007a605d7b8c8a4938b98bd4475134ed9",
+    "tsv_bytes": 1505743
+  },
+  "all_equal": true
+}

@@ -6,7 +6,7 @@ Faz 5 M7e. Paper §8, Proposition `prop:Kstar` without hypothesis, and the main 
   `Bmaj_holds` (M7b4), assembled by `propKstar_analytic_of_maj` (VarAssembly, with (X6) `propKstar_of_sharp`).
 * `theoremA_used_holds : TheoremA_used` — `theoremA_used_of_propKstar propKstar_analytic_holds`. By the definition of
   `TheoremA_used` (TheoremA.lean) the only hypotheses are `GRHHyp`, `D1_used`, `D2_BW`: for every integer
-  `X ≥ 4·10^18`, `E(X) ≤ (22/5)√X (log X)³`.
+  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`).
 * `corollaryC_used_holds : CorollaryC_used` — the same with `BinaryGoldbachUpTo (4·10^18)`, for every `X ≥ 4`.
 The same two statements, written out without the names `TheoremA_used`, `CorollaryC_used`, are
 `Goldbach.Final.final_theoremA`, `Goldbach.Final.final_corollaryC` (`Goldbach/Final.lean`).
@@ -24,12 +24,12 @@ theorem propKstar_analytic_holds : Goldbach.Elementary.PropKstar_analytic :=
   propKstar_analytic_of_maj Imaj_holds Jmaj_holds Bmaj_holds
 
 /-- **Theorem A (main formal statement), proved**: `TheoremA_used`, i.e. under `GRHHyp`, `D1_used`, `D2_BW`, for every
-integer `X ≥ 4·10^18`, `E(X) ≤ (22/5)·√X·(log X)³`. No `PropKstar_analytic` hypothesis. -/
+integer `X ≥ 4·10^18`, `E(X) ≤ (311/100)·√X·(log X)³`. No `PropKstar_analytic` hypothesis. -/
 theorem theoremA_used_holds : Goldbach.TheoremA_used :=
   Goldbach.Elementary.theoremA_used_of_propKstar propKstar_analytic_holds
 
 /-- **Corollary C (main formal statement), proved**: `CorollaryC_used`, i.e. under `GRHHyp`, `D1_used`, `D2_BW` and
-`BinaryGoldbachUpTo (4·10^18)`, for every integer `X ≥ 4`, `E(X) ≤ (22/5)·√X·(log X)³`. -/
+`BinaryGoldbachUpTo (4·10^18)`, for every integer `X ≥ 4`, `E(X) ≤ (311/100)·√X·(log X)³`. -/
 theorem corollaryC_used_holds : Goldbach.CorollaryC_used :=
   Goldbach.Elementary.corollaryC_used_of_propKstar propKstar_analytic_holds
 

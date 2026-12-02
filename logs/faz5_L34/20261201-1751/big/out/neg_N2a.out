@@ -1,0 +1,8 @@
+<data>/results_big/faz5_L34/20261201-1751/neg/N2a.lean:185:22: error: Application type mismatch: The argument
+  hX
+has type
+  4 * 10 ^ 17 ≤ X
+but is expected to have type
+  4 * 10 ^ 18 ≤ X
+in the application
+  Goldbach.Final.final_theoremA (grh_iff.mp hG) (Goldbach.D1_BMOR_imp_D1_used (d1_iff.mp hD1)) (d2_iff.mp hD2) X hX

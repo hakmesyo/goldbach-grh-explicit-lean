@@ -1,0 +1,165 @@
+{
+ "b_control_unchanged_copy": {
+  "b_ok": true,
+  "set_ok": true,
+  "rules_ok": true,
+  "failed_files": [],
+  "unexpected_changed": [],
+  "missing_changed": [],
+  "file_rule": "literal_only",
+  "file_ok": true,
+  "file_detail": {
+   "base_sha_ok": true,
+   "base_count_old_lit": 2,
+   "expected_count": 2
+  },
+  "expected": true,
+  "ok": true
+ },
+ "b_control_real_tree_with_freeze": {
+  "b_ok": true,
+  "set_ok": true,
+  "rules_ok": true,
+  "failed_files": [],
+  "unexpected_changed": [],
+  "missing_changed": [],
+  "file_rule": "literal_only",
+  "file_ok": true,
+  "file_detail": {
+   "base_sha_ok": true,
+   "base_count_old_lit": 2,
+   "expected_count": 2
+  },
+  "tree_equals_freeze": true,
+  "expected": true,
+  "ok": true
+ },
+ "b_statement_extra_literal": {
+  "b_ok": false,
+  "set_ok": true,
+  "rules_ok": false,
+  "failed_files": [
+   "code/lean/Goldbach/Statement.lean"
+  ],
+  "unexpected_changed": [],
+  "missing_changed": [],
+  "file_rule": "literal_only",
+  "file_ok": false,
+  "file_detail": {
+   "base_sha_ok": true,
+   "base_count_old_lit": 2,
+   "expected_count": 2
+  },
+  "mutation": "Statement.lean: code `22737 / 100000` -> `22738 / 100000` (D1_BMOR)",
+  "n_code_occurrences": 1,
+  "expected": false,
+  "ok": true
+ },
+ "b_theoremA_non_alias_line": {
+  "b_ok": false,
+  "set_ok": true,
+  "rules_ok": false,
+  "failed_files": [
+   "code/lean/Goldbach/TheoremA.lean"
+  ],
+  "unexpected_changed": [],
+  "missing_changed": [],
+  "file_rule": "asama2_end_then_rename_alias",
+  "file_ok": false,
+  "file_detail": {
+   "asama2_end_sha_ok": true,
+   "added_code_lines": [
+    "@[deprecated C_A6sharp_le_C_A_v13 (since := \"2026-12-01\")] alias C_A6sharp_le_C_A := C_A6sharp_le_C_A_v13",
+    "@[deprecated C_A6sharp_coarse_le_C_A_v13 (since := \"2026-12-01\")] alias C_A6sharp_coarse_le_C_A := C_A6sharp_coarse_le_C_A_v13",
+    "@[deprecated C_A_v13_sub_A6sharp_coarse (since := \"2026-12-01\")] alias C_A_sub_A6sharp_coarse := C_A_v13_sub_A6sharp_coarse",
+    "theorem l34_guard_extra_line : (1 : ℕ) = 1 := rfl"
+   ],
+   "removed_code_lines": [],
+   "alias_set_ok": true
+  },
+  "mutation": "TheoremA.lean: line `theorem l34_guard_extra_line : (1 : ℕ) = 1 := rfl` inserted after the last 2026-12-01 alias line (line 239 of the copy)",
+  "n_alias_lines_found": 3,
+  "expected": false,
+  "ok": true
+ },
+ "b_compose_alias_deleted": {
+  "b_ok": false,
+  "set_ok": true,
+  "rules_ok": false,
+  "failed_files": [
+   "code/lean/Goldbach/Cert/Compose.lean"
+  ],
+  "unexpected_changed": [],
+  "missing_changed": [],
+  "file_rule": "asama2_end_then_rename_alias",
+  "file_ok": false,
+  "file_detail": {
+   "asama2_end_sha_ok": true,
+   "added_code_lines": [],
+   "removed_code_lines": [],
+   "alias_set_ok": false
+  },
+  "mutation": "Compose.lean: alias line(s) deleted: ['@[deprecated C_le_C_A_v13_of_step2b (since := \"2026-12-01\")] alias C_le_C_A_of_step2b := C_le_C_A_v13_of_step2b']",
+  "n_alias_lines_deleted": 1,
+  "expected": false,
+  "ok": true
+ },
+ "deflist_control_unchanged_copy": {
+  "def_lists": {
+   "code/lean/Goldbach/Statement.lean": {
+    "equal": true,
+    "extra_found": [],
+    "missing": []
+   },
+   "code/lean/Goldbach/Hypotheses.lean": {
+    "equal": true,
+    "extra_found": [],
+    "missing": []
+   }
+  },
+  "criterion_part": true,
+  "expected": true,
+  "ok": true
+ },
+ "deflist_extra_def_statement": {
+  "mutation": "code/lean/Goldbach/Statement.lean: appended `def l34GuardExtra : ℕ := 0` (namespace L34Guard)",
+  "def_lists": {
+   "code/lean/Goldbach/Statement.lean": {
+    "equal": false,
+    "extra_found": [
+     "l34GuardExtra"
+    ],
+    "missing": []
+   },
+   "code/lean/Goldbach/Hypotheses.lean": {
+    "equal": true,
+    "extra_found": [],
+    "missing": []
+   }
+  },
+  "criterion_part": false,
+  "expected": false,
+  "ok": true
+ },
+ "deflist_extra_def_hypotheses": {
+  "mutation": "code/lean/Goldbach/Hypotheses.lean: appended `def l34GuardExtra : ℕ := 0` (namespace L34Guard)",
+  "def_lists": {
+   "code/lean/Goldbach/Statement.lean": {
+    "equal": true,
+    "extra_found": [],
+    "missing": []
+   },
+   "code/lean/Goldbach/Hypotheses.lean": {
+    "equal": false,
+    "extra_found": [
+     "l34GuardExtra"
+    ],
+    "missing": []
+   }
+  },
+  "criterion_part": false,
+  "expected": false,
+  "ok": true
+ },
+ "all_ok": true
+}

@@ -1,0 +1,2 @@
+cwd: <project>
+<data>\venv\Scripts\python.exe -B code/numerics/independent3/compare.py --mine results/S1_independent/20261130-165856 --main results/S1_rigorous/20261130-165231/metrics.json --seed 0

@@ -1,0 +1,4 @@
+L34_AXBAD	l34d_uses_ax	[l34d_bad_axiom]
+L34_AXDECL	l34d_bad_axiom	_this_file
+L34_AXBAD	l34d_bad_axiom	[l34d_bad_axiom]
+L34_AXSCAN	32	2	1	include_this_file=true	pilot=0

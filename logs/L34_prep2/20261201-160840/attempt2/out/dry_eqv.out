@@ -1,0 +1,350 @@
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:264:17: warning: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:264:32: warning: Variable name `ht0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:264:64: warning: Variable name `ht1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:264:78: warning: Variable name `hu0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:265:5: warning: Variable name `hu1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:265:39: warning: Variable name `hq1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:265:53: warning: Variable name `hqQ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hqQ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:279:17: warning: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:279:39: warning: Variable name `ht0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:279:71: warning: Variable name `ht1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:280:5: warning: Variable name `hu0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:280:19: warning: Variable name `hu1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:608:17: warning: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:608:32: warning: Variable name `ht0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:608:64: warning: Variable name `ht1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:608:78: warning: Variable name `hu0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:609:5: warning: Variable name `hu1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:609:39: warning: Variable name `hq1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:609:53: warning: Variable name `hqQ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hqQ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:623:17: warning: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:623:39: warning: Variable name `ht0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:623:71: warning: Variable name `ht1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:624:5: warning: Variable name `hu0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:624:19: warning: Variable name `hu1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:952:17: warning: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:952:32: warning: Variable name `ht0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:952:64: warning: Variable name `ht1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:952:78: warning: Variable name `hu0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:953:5: warning: Variable name `hu1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:953:39: warning: Variable name `hq1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:953:53: warning: Variable name `hqQ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hqQ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:967:17: warning: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:967:39: warning: Variable name `ht0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:967:71: warning: Variable name `ht1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:968:5: warning: Variable name `hu0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:968:19: warning: Variable name `hu1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+L34_EQV	value	Goldbach.C_A	Goldbach.L34B_00_C_A	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Goldbach.TheoremA_used	Goldbach.L34B_01_TheoremA_used	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Goldbach.CorollaryC_used	Goldbach.L34B_02_CorollaryC_used	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Goldbach.TheoremA_final	Goldbach.L34B_03_TheoremA_final	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Goldbach.CorollaryC_final	Goldbach.L34B_04_CorollaryC_final	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Statement.mainTheorem	Statement.L34B_05_mainTheorem	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Statement.corollary	Statement.L34B_06_corollary	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	type	Goldbach.Final.final_theoremA	Goldbach.Final.L34B_07_final_theoremA	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	type	Goldbach.Final.final_corollaryC	Goldbach.Final.L34B_08_final_corollaryC	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	type	Goldbach.Analytic.LowOrder.theoremA_used_holds	Goldbach.Analytic.LowOrder.L34B_09_theoremA_used_holds	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	type	Goldbach.Analytic.LowOrder.corollaryC_used_holds	Goldbach.Analytic.LowOrder.L34B_10_corollaryC_used_holds	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	type	StatementBridge.mainTheorem_holds	StatementBridge.L34B_11_mainTheorem_holds	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	type	StatementBridge.corollary_holds	StatementBridge.L34B_12_corollary_holds	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	type	Goldbach.Analytic.LowOrder.Splus_bound	Goldbach.Analytic.LowOrder.L34B_13_Splus_bound	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	type	Goldbach.Analytic.lemmaU_main	Goldbach.Analytic.L34B_14_lemmaU_main	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	type	Goldbach.Cert.Sharp.C_le_C_A	Goldbach.Cert.Sharp.L34B_15_C_le_C_A	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	type	Goldbach.Cert.Sharp.C_le_C_I	Goldbach.Cert.Sharp.L34B_16_C_le_C_I	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Statement.GRH	Statement.L34B_17_GRH	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Statement.IsSumOfTwoPrimes	Statement.L34B_18_IsSumOfTwoPrimes	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.E	Statement.L34B_19_E	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.BinaryGoldbachUpTo	Statement.L34B_20_BinaryGoldbachUpTo	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.bmorZeroSet	Statement.L34B_21_bmorZeroSet	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.zeroCountL	Statement.L34B_22_zeroCountL	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.bwZeroSet	Statement.L34B_23_bwZeroSet	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.zeroCountZeta	Statement.L34B_24_zeroCountZeta	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.bmorEll	Statement.L34B_25_bmorEll	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Statement.D1_BMOR	Statement.L34B_26_D1_BMOR	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Statement.D2_BW	Statement.L34B_27_D2_BW	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Goldbach.bmorZeroSet	Goldbach.L34B_28_bmorZeroSet	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.zeroCountL	Goldbach.L34B_29_zeroCountL	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.bwZeroSet	Goldbach.L34B_30_bwZeroSet	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.zeroCountZeta	Goldbach.L34B_31_zeroCountZeta	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.bmorEll	Goldbach.L34B_32_bmorEll	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Goldbach.D1_BMOR	Goldbach.L34B_33_D1_BMOR	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Goldbach.D1_used	Goldbach.L34B_34_D1_used	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Goldbach.D2_BW	Goldbach.L34B_35_D2_BW	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Goldbach.BinaryGoldbachUpTo	Goldbach.L34B_36_BinaryGoldbachUpTo	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_00_C_A	Goldbach.L34DB_00_C_A	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_01_TheoremA_used	Goldbach.L34DB_01_TheoremA_used	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_02_CorollaryC_used	Goldbach.L34DB_02_CorollaryC_used	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_03_TheoremA_final	Goldbach.L34DB_03_TheoremA_final	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_04_CorollaryC_final	Goldbach.L34DB_04_CorollaryC_final	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_05_mainTheorem	Statement.L34DB_05_mainTheorem	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_06_corollary	Statement.L34DB_06_corollary	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.Final.L34DA_07_final_theoremA	Goldbach.Final.L34DB_07_final_theoremA	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.Final.L34DA_08_final_corollaryC	Goldbach.Final.L34DB_08_final_corollaryC	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.Analytic.LowOrder.L34DA_09_theoremA_used_holds	Goldbach.Analytic.LowOrder.L34DB_09_theoremA_used_holds	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.Analytic.LowOrder.L34DA_10_corollaryC_used_holds	Goldbach.Analytic.LowOrder.L34DB_10_corollaryC_used_holds	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	StatementBridge.L34DA_11_mainTheorem_holds	StatementBridge.L34DB_11_mainTheorem_holds	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	StatementBridge.L34DA_12_corollary_holds	StatementBridge.L34DB_12_corollary_holds	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.Analytic.LowOrder.L34DA_13_Splus_bound	Goldbach.Analytic.LowOrder.L34DB_13_Splus_bound	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.Analytic.L34DA_14_lemmaU_main	Goldbach.Analytic.L34DB_14_lemmaU_main	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.Cert.Sharp.L34DA_15_C_le_C_A	Goldbach.Cert.Sharp.L34DB_15_C_le_C_A	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.Cert.Sharp.L34DA_16_C_le_C_I	Goldbach.Cert.Sharp.L34DB_16_C_le_C_I	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_17_GRH	Statement.L34DB_17_GRH	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_18_IsSumOfTwoPrimes	Statement.L34DB_18_IsSumOfTwoPrimes	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_19_E	Statement.L34DB_19_E	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_20_BinaryGoldbachUpTo	Statement.L34DB_20_BinaryGoldbachUpTo	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_21_bmorZeroSet	Statement.L34DB_21_bmorZeroSet	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_22_zeroCountL	Statement.L34DB_22_zeroCountL	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_23_bwZeroSet	Statement.L34DB_23_bwZeroSet	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_24_zeroCountZeta	Statement.L34DB_24_zeroCountZeta	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_25_bmorEll	Statement.L34DB_25_bmorEll	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_26_D1_BMOR	Statement.L34DB_26_D1_BMOR	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Statement.L34DA_27_D2_BW	Statement.L34DB_27_D2_BW	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_28_bmorZeroSet	Goldbach.L34DB_28_bmorZeroSet	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_29_zeroCountL	Goldbach.L34DB_29_zeroCountL	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_30_bwZeroSet	Goldbach.L34DB_30_bwZeroSet	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_31_zeroCountZeta	Goldbach.L34DB_31_zeroCountZeta	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_32_bmorEll	Goldbach.L34DB_32_bmorEll	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_33_D1_BMOR	Goldbach.L34DB_33_D1_BMOR	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_34_D1_used	Goldbach.L34DB_34_D1_used	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_35_D2_BW	Goldbach.L34DB_35_D2_BW	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.L34DA_36_BinaryGoldbachUpTo	Goldbach.L34DB_36_BinaryGoldbachUpTo	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	Goldbach.TheoremA_used	Goldbach.L34DV_ws_01_TheoremA_used	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Goldbach.TheoremA_used	Goldbach.L34DV_hyp_01_TheoremA_used	eqv=false	type_eqv=true	levels_ok=true	eqv_raw=false	ok=false
+L34_EQV	value	Goldbach.TheoremA_used	Goldbach.L34DV_lit_01_TheoremA_used	eqv=false	type_eqv=true	levels_ok=true	eqv_raw=false	ok=false
+L34_EQV	value	Statement.mainTheorem	Statement.L34DV_ws_05_mainTheorem	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	value	Statement.mainTheorem	Statement.L34DV_hyp_05_mainTheorem	eqv=false	type_eqv=true	levels_ok=true	eqv_raw=false	ok=false
+L34_EQV	value	Statement.mainTheorem	Statement.L34DV_lit_05_mainTheorem	eqv=false	type_eqv=true	levels_ok=true	eqv_raw=false	ok=false
+L34_EQV	type	Goldbach.Final.final_theoremA	Goldbach.Final.L34DV_ws_07_final_theoremA	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=false	ok=true
+L34_EQV	type	Goldbach.Final.final_theoremA	Goldbach.Final.L34DV_hyp_07_final_theoremA	eqv=false	type_eqv=true	levels_ok=true	eqv_raw=false	ok=false
+L34_EQV	type	Goldbach.Final.final_theoremA	Goldbach.Final.L34DV_lit_07_final_theoremA	eqv=false	type_eqv=true	levels_ok=true	eqv_raw=false	ok=false
+L34_EQV	type	Goldbach.Final.final_theoremA	Goldbach.Final.L34DV_binlit_07_final_theoremA	eqv=false	type_eqv=true	levels_ok=true	eqv_raw=false	ok=false
+L34_EQV	value	Statement.D1_BMOR	Statement.L34DV_binlit_26_D1_BMOR	eqv=false	type_eqv=true	levels_ok=true	eqv_raw=false	ok=false
+L34_EQV	value	Goldbach.D1_used	Goldbach.L34DV_binlit_34_D1_used	eqv=false	type_eqv=true	levels_ok=true	eqv_raw=false	ok=false
+L34_EQV	value	L34DD.stmt	L34DD.stmt_base	eqv=true	type_eqv=true	levels_ok=true	eqv_raw=true	ok=true
+L34_EQV	value	L34DD.dep	L34DD.dep_base	eqv=false	type_eqv=true	levels_ok=true	eqv_raw=false	ok=false
+<data>/results_big/L34_prep2/20261201-160840/attempt2/dry/dry_eqv.lean:1413:19: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+L34_JPRIME	Goldbach.Cert.Sharp.C_le_C_A	binders=0	le=true	rhs_const=true	ok=true
+L34_JPRIME	L34DJ_hyp	binders=1	le=true	rhs_const=true	ok=false
+L34_JPRIME	L34DJ_rhs	binders=0	le=true	rhs_const=false	ok=false
+L34_TYPE	Goldbach.Final.final_theoremA	forall=true	Goldbach.GRHHyp → Goldbach.D1_used → Goldbach.D2_BW → ∀ (X : ℕ), 4 * 10 ^ 18 ≤ X → ↑(Goldbach.E X) ≤ 311 / 100 * √↑X * Real.log ↑X ^ 3
+L34_TYPE	Goldbach.Final.final_corollaryC	forall=true	Goldbach.GRHHyp → Goldbach.D1_used → Goldbach.D2_BW → Goldbach.BinaryGoldbachUpTo (4 * 10 ^ 18) → ∀ (X : ℕ), 4 ≤ X → ↑(Goldbach.E X) ≤ 311 / 100 * √↑X * Real.log ↑X ^ 3
+L34_TYPE	Goldbach.Analytic.LowOrder.theoremA_used_holds	forall=false	Goldbach.TheoremA_used
+L34_TYPE	Goldbach.Analytic.LowOrder.corollaryC_used_holds	forall=false	Goldbach.CorollaryC_used
+L34_TYPE	StatementBridge.mainTheorem_holds	forall=false	Statement.mainTheorem
+L34_TYPE	StatementBridge.corollary_holds	forall=false	Statement.corollary
+L34_TYPE	Goldbach.Analytic.LowOrder.Splus_bound	forall=true	∀ {N t u : ℝ}, Goldbach.Cert.Sharp.Nst ≤ N → 1 / (Goldbach.Cert.Box.kapU * √N) ≤ t → t ≤ 1 → 0 ≤ u → u ≤ Goldbach.Cert.Box.cbarU / t → ∀ {q : ℕ}, 1 ≤ q → q ≤ Goldbach.Analytic.LowOrder.Qn N → Goldbach.Cert.Estar.xq N ^ 3 * (√(t * Goldbach.Cert.Box.kapU * Goldbach.Cert.Box.lamU) * (1 + u ^ 2) ^ (-(1 / 4)) * Goldbach.Analytic.Zhat (t * Goldbach.Cert.Box.kapU * √N) (Real.arctan u)) + Goldbach.Analytic.LowOrder.LamLow N q ≤ Goldbach.Analytic.LowOrder.Splus N
+L34_TYPE	Goldbach.Analytic.lemmaU_main	forall=true	∀ {N t u : ℝ}, Goldbach.Cert.Box.NstarU ≤ N → 1 / (Goldbach.Cert.Box.kapU * √N) ≤ t → t ≤ 1 → 0 ≤ u → u ≤ Goldbach.Cert.Box.cbarU / t → √(t * Goldbach.Cert.Box.kapU * Goldbach.Cert.Box.lamU) * (1 + u ^ 2) ^ (-(1 / 4)) * Goldbach.Analytic.Zhat (t * Goldbach.Cert.Box.kapU * √N) (Real.arctan u) ≤ Goldbach.Cert.Sharp.a1Val Goldbach.Cert.Box.n0D1 * Real.log N + Goldbach.Cert.Sharp.a0Val
+L34_TYPE	Goldbach.Cert.Sharp.C_le_C_A	forall=false	Goldbach.Cert.C_formula (Goldbach.Cert.F1 (207 / 50)) Goldbach.Cert.Sharp.F2 Goldbach.Cert.Sharp.eta (1 / Goldbach.Cert.m_b (207 / 50) (667 / 1250)) (Goldbach.Cert.Sharp.Kp (Goldbach.Cert.Sharp.inputsOf Goldbach.Cert.Box.n0D1 Goldbach.Cert.Box.n0Zeta Goldbach.Cert.Sharp.a0Val Goldbach.Cert.Box.z0 (Goldbach.Cert.Box.J10 Goldbach.Cert.Sharp.cL11))) Goldbach.Cert.Sharp.Nterm ≤ Goldbach.C_A
+L34_TYPE	Goldbach.Cert.Sharp.C_le_C_I	forall=false	Goldbach.Cert.C_formula (Goldbach.Cert.F1 (207 / 50)) Goldbach.Cert.Sharp.F2 Goldbach.Cert.Sharp.eta (1 / Goldbach.Cert.m_b (207 / 50) (667 / 1250)) (Goldbach.Cert.Sharp.Kp (Goldbach.Cert.Sharp.inputsOf Goldbach.Cert.Box.n0D1 Goldbach.Cert.Box.n0Zeta Goldbach.Cert.Sharp.a0Val Goldbach.Cert.Box.z0 (Goldbach.Cert.Box.J10 Goldbach.Cert.Sharp.cL11))) Goldbach.Cert.Sharp.Nterm ≤ 776861545863 / 250000000000
+L34_VALUE	Goldbach.C_A	311 / 100
+L34_VALUE	Goldbach.TheoremA_used	Goldbach.GRHHyp → Goldbach.D1_used → Goldbach.D2_BW → ∀ (X : ℕ), 4 * 10 ^ 18 ≤ X → ↑(Goldbach.E X) ≤ 311 / 100 * √↑X * Real.log ↑X ^ 3
+L34_VALUE	Goldbach.CorollaryC_used	Goldbach.GRHHyp → Goldbach.D1_used → Goldbach.D2_BW → Goldbach.BinaryGoldbachUpTo (4 * 10 ^ 18) → ∀ (X : ℕ), 4 ≤ X → ↑(Goldbach.E X) ≤ 311 / 100 * √↑X * Real.log ↑X ^ 3
+L34_VALUE	Goldbach.TheoremA_final	Goldbach.GRHHyp → Goldbach.D1_BMOR → Goldbach.D2_BW → ∀ (X : ℕ), 4 * 10 ^ 18 ≤ X → ↑(Goldbach.E X) ≤ 311 / 100 * √↑X * Real.log ↑X ^ 3
+L34_VALUE	Goldbach.CorollaryC_final	Goldbach.GRHHyp → Goldbach.D1_BMOR → Goldbach.D2_BW → Goldbach.BinaryGoldbachUpTo (4 * 10 ^ 18) → ∀ (X : ℕ), 4 ≤ X → ↑(Goldbach.E X) ≤ 311 / 100 * √↑X * Real.log ↑X ^ 3
+L34_VALUE	Statement.mainTheorem	Statement.GRH → Statement.D1_BMOR → Statement.D2_BW → ∀ (X : ℕ), 4 * 10 ^ 18 ≤ X → ↑(Statement.E X) ≤ 311 / 100 * √↑X * Real.log ↑X ^ 3
+L34_VALUE	Statement.corollary	Statement.GRH → Statement.D1_BMOR → Statement.D2_BW → Statement.BinaryGoldbachUpTo (4 * 10 ^ 18) → ∀ (X : ℕ), 4 ≤ X → ↑(Statement.E X) ≤ 311 / 100 * √↑X * Real.log ↑X ^ 3
+L34_VALUE	Statement.GRH	∀ (N : ℕ) [inst : NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ), 0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
+L34_VALUE	Statement.IsSumOfTwoPrimes	fun n => ∃ p q, Nat.Prime p ∧ Nat.Prime q ∧ p + q = n
+L34_VALUE	Statement.E	fun X => {n ∈ Finset.Icc 4 X | Even n ∧ ¬Statement.IsSumOfTwoPrimes n}.card
+L34_VALUE	Statement.BinaryGoldbachUpTo	fun N => ∀ (n : ℕ), 4 ≤ n → n ≤ N → Even n → Statement.IsSumOfTwoPrimes n
+L34_VALUE	Statement.bmorZeroSet	fun {q} [NeZero q] χ T => {ρ | 0 < ρ.re ∧ ρ.re < 1 ∧ |ρ.im| ≤ T ∧ DirichletCharacter.LFunction χ ρ = 0}
+L34_VALUE	Statement.zeroCountL	fun {q} [NeZero q] χ T => ∑ᶠ (ρ : ℂ) (_ : ρ ∈ Statement.bmorZeroSet χ T), analyticOrderNatAt (DirichletCharacter.LFunction χ) ρ
+L34_VALUE	Statement.bwZeroSet	fun T => {ρ | 0 < ρ.re ∧ ρ.re < 1 ∧ 0 < ρ.im ∧ ρ.im ≤ T ∧ riemannZeta ρ = 0}
+L34_VALUE	Statement.zeroCountZeta	fun T => ∑ᶠ (ρ : ℂ) (_ : ρ ∈ Statement.bwZeroSet T), analyticOrderNatAt riemannZeta ρ
+L34_VALUE	Statement.bmorEll	fun q T => Real.log (↑q * (T + 2) / (2 * Real.pi))
+L34_VALUE	Statement.D1_BMOR	∀ (q : ℕ) [inst : NeZero q] (χ : DirichletCharacter ℂ q), χ.IsPrimitive → 1 < q → ∀ (T : ℝ), 5 / 7 ≤ T → (Statement.bmorEll q T ≤ 1567 / 1000 → Statement.zeroCountL χ T = 0) ∧ (1567 / 1000 < Statement.bmorEll q T → ‖↑↑(Statement.zeroCountL χ T) - (↑(T / Real.pi * Real.log (↑q * T / (2 * Real.pi * Real.exp 1))) - χ (-1) / 4)‖ ≤ 22737 / 100000 * Statement.bmorEll q T + 2 * Real.log (1 + Statement.bmorEll q T) - 1 / 2)
+L34_VALUE	Statement.D2_BW	∀ (T : ℝ), Real.exp 1 ≤ T → |↑(Statement.zeroCountZeta T) - T / (2 * Real.pi) * Real.log (T / (2 * Real.pi * Real.exp 1))| ≤ 14 / 125 * Real.log T + 12567 / 100000 * Real.log (Real.log T) + 377417 / 100000
+L34_VALUE	Goldbach.bmorZeroSet	fun {q} [NeZero q] χ T => {ρ | 0 < ρ.re ∧ ρ.re < 1 ∧ |ρ.im| ≤ T ∧ DirichletCharacter.LFunction χ ρ = 0}
+L34_VALUE	Goldbach.zeroCountL	fun {q} [NeZero q] χ T => ∑ᶠ (ρ : ℂ) (_ : ρ ∈ Goldbach.bmorZeroSet χ T), analyticOrderNatAt (DirichletCharacter.LFunction χ) ρ
+L34_VALUE	Goldbach.bwZeroSet	fun T => {ρ | 0 < ρ.re ∧ ρ.re < 1 ∧ 0 < ρ.im ∧ ρ.im ≤ T ∧ riemannZeta ρ = 0}
+L34_VALUE	Goldbach.zeroCountZeta	fun T => ∑ᶠ (ρ : ℂ) (_ : ρ ∈ Goldbach.bwZeroSet T), analyticOrderNatAt riemannZeta ρ
+L34_VALUE	Goldbach.bmorEll	fun q T => Real.log (↑q * (T + 2) / (2 * Real.pi))
+L34_VALUE	Goldbach.D1_BMOR	∀ (q : ℕ) [inst : NeZero q] (χ : DirichletCharacter ℂ q), χ.IsPrimitive → 1 < q → ∀ (T : ℝ), 5 / 7 ≤ T → (Goldbach.bmorEll q T ≤ 1567 / 1000 → Goldbach.zeroCountL χ T = 0) ∧ (1567 / 1000 < Goldbach.bmorEll q T → ‖↑↑(Goldbach.zeroCountL χ T) - (↑(T / Real.pi * Real.log (↑q * T / (2 * Real.pi * Real.exp 1))) - χ (-1) / 4)‖ ≤ 22737 / 100000 * Goldbach.bmorEll q T + 2 * Real.log (1 + Goldbach.bmorEll q T) - 1 / 2)
+L34_VALUE	Goldbach.D1_used	∀ (q : ℕ) [inst : NeZero q] (χ : DirichletCharacter ℂ q), χ.IsPrimitive → 1 < q → ∀ (T : ℝ), 5 / 7 ≤ T → ↑(Goldbach.zeroCountL χ T) ≤ max 0 (T / Real.pi * Real.log (↑q * T / (2 * Real.pi * Real.exp 1)) + 1 / 4 + (22737 / 100000 * Goldbach.bmorEll q T + 2 * Real.log (1 + Goldbach.bmorEll q T) - 1 / 2)) ∧ (1567 / 1000 < Goldbach.bmorEll q T → T / Real.pi * Real.log (↑q * T / (2 * Real.pi * Real.exp 1)) - 1 / 4 - (22737 / 100000 * Goldbach.bmorEll q T + 2 * Real.log (1 + Goldbach.bmorEll q T) - 1 / 2) ≤ ↑(Goldbach.zeroCountL χ T))
+L34_VALUE	Goldbach.D2_BW	∀ (T : ℝ), Real.exp 1 ≤ T → |↑(Goldbach.zeroCountZeta T) - T / (2 * Real.pi) * Real.log (T / (2 * Real.pi * Real.exp 1))| ≤ 14 / 125 * Real.log T + 12567 / 100000 * Real.log (Real.log T) + 377417 / 100000
+L34_VALUE	Goldbach.BinaryGoldbachUpTo	fun N => ∀ (n : ℕ), 4 ≤ n → n ≤ N → Even n → Goldbach.IsSumOfTwoPrimes n

@@ -1,0 +1,25 @@
+YARIM — oturum kapandı (kullanıcı bilgisayarı kapattı; ajan durduruldu). Not yazıldı: 2026-12-01, devam oturumu (experimenter).
+Bu klasördeki hiçbir dosya silinmedi ve üzerine yazılmadı.
+
+Kesilme anı (results/_progress/L34_prep2.txt, son güncelleme 2026-12-01 16:39:34):
+  aşama 4/6 artımlı geliştirme derlemesi (devbuild; kayıt değil), 59/89 bitti, derlenen modül Goldbach.Analytic.VarP4bArith.
+  devbuild_calls.txt 59 modül satırı (hepsi exit 0); 60. çağrı (VarP4bArith) satır yazılmadan kesildi.
+  devbuild_summary.txt YAZILMADI (betik sonuna ulaşmadı). Ham çıktı: results_big/L34_prep2/20261201-160840/devbuild_full.txt.
+Devam oturumundaki durum tespiti (bu notun yazıldığı an):
+  - Çalışan lean/lake/leanchecker süreci YOK (tasklist).
+  - .lake altında kilit dosyası yok.
+Aşamaların durumu:
+  1. K5 yorum temizliği: BİTTİ. Değişen 2 dosya (Hypotheses.lean, Final.lean); R′ yorumsuz metin eşit (k5_rprime.txt HEPSİ True).
+     Güncel sha'lar prereg_ek_K5.md'deki "sonra" sha'larıyla aynı (4fa6e52d…, 33ece9cd…). Başka kaynak dosya değişmemiş
+     (140 dosya, eski donma 42ec76f9… ile karşılaştırıldı). Diff tam ve tutarlı; yarım düzenleme yok.
+  2. Betik düzeltmeleri: BİTTİ (prereg_ek_scripts.md planı 1–8). Güncel sha'lar S0 satırıyla aynı:
+     run.sh 1472f53e…, util.py c724842e…, check_body e76b1042…, L34_prep_devbuild.sh 3ddd8cab….
+     Hazırlık aracı L34_prep2_util.py S0'da d171d012… idi; güncel 7d7e12c2… (16:21'de, S0 ölçümünden sonra değişmiş;
+     L34 ölçüt betiği değil, ama kayda geçer).
+  3. Python duman testi: results_big/.../smoke_python/ (drysynth all_ok true; mkcheck dosyaları üretildi). Kayıt değil.
+  4. Artımlı geliştirme derlemesi: YARIM (yukarıda).
+  5. Lean kuru sınaması (faz5_L34_run.sh --phase dry): ÇALIŞTIRILMADI (dry_test.txt yok).
+  6. Bilgi ölçümleri, yeni kaynak+betik donması, prereg_draft.md: ÇALIŞTIRILMADI.
+Devam: bu klasörün attempt2/ alt klasöründe (results/L34_prep2/20261201-160840/attempt2/). Donma listeleri
+(source_freeze_sha256.txt, scripts_freeze_sha256.txt) betikteki PREP yolu gereği bu klasörün köküne YENİ dosya olarak yazılır
+(şu an yoklar; üzerine yazma olmaz).

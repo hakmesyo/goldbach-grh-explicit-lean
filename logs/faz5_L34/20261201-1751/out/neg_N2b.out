@@ -1,0 +1,8 @@
+<data>/results_big/faz5_L34/20261201-1751/neg/N2b.lean:192:35: error: Application type mismatch: The argument
+  hBG
+has type
+  Statement.BinaryGoldbachUpTo (4 * 10 ^ 17)
+but is expected to have type
+  Statement.BinaryGoldbachUpTo (4 * 10 ^ 18)
+in the application
+  (bg_iff (4 * 10 ^ 18)).mp hBG

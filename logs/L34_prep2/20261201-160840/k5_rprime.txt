@@ -1,0 +1,23 @@
+L34 hazirlik-2: K5 yorum temizligi, R' kurali (R1-R5; dize sabitleri kod) ile yorumsuz metin esitligi
+on-kopya: <data>/results_big/L34_prep2/20261201-160840/pre_edit
+eklenen: []
+silinen: []
+degisen: 2 dosya
+
+== code/lean/Goldbach/Final.lean
+  full_sha_before: f2ce5815492abc3b56ed047e6996dd50701d5fffb81002d5d6a8f65af66bae1a
+  full_sha_after: 33ece9cddeae87eaee29602ec6cd015f4b49d9f98952f196dbda3c2924bc0df6
+  stripped_sha_before: 4502bfde328cd3109e2d63bfdf1fd58f015fbb7cb164e4daf8c3a34068a52646
+  stripped_sha_after: 4502bfde328cd3109e2d63bfdf1fd58f015fbb7cb164e4daf8c3a34068a52646
+  n_full_lines_changed: 2
+  SONUC (yalniz yorum; yorumsuz metin esit): True
+
+== code/lean/Goldbach/Hypotheses.lean
+  full_sha_before: 024150375a249df5b27be9b414f704aaca1dcb56fa735779e9e06e7fb3f06129
+  full_sha_after: 4fa6e52df1ae863097768407718a933d17bb14f0a2010fd90b4df12f490696dc
+  stripped_sha_before: 31c2cc4abc74419f7051cc132f4ba81ceeba12ffb66c2a736bf52f7249e76948
+  stripped_sha_after: 31c2cc4abc74419f7051cc132f4ba81ceeba12ffb66c2a736bf52f7249e76948
+  n_full_lines_changed: 45
+  SONUC (yalniz yorum; yorumsuz metin esit): True
+
+HEPSI: True

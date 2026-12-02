@@ -23,7 +23,7 @@ Conventions (Mathlib): `DirichletCharacter.LFunction χ` is the Dirichlet L-func
 it is `riemannZeta`); `riemannZeta` is `ζ(s)`; `analyticOrderNatAt f ρ` is the order of the zero of `f` at `ρ`
 (its multiplicity); `Real.log` is the natural logarithm; `Real.exp 1` is `e`; `Real.pi` is `π`. Decimal constants of
 the sources are written as exact rationals: `1.567 = 1567/1000`, `0.22737 = 22737/100000`, `0.5 = 1/2`,
-`0.11200 = 14/125`, `0.12567 = 12567/100000`, `3.77417 = 377417/100000`, `4.4 = 22/5`.
+`0.11200 = 14/125`, `0.12567 = 12567/100000`, `3.77417 = 377417/100000`, `3.11 = 311/100`.
 `∑ᶠ x ∈ s, f x` (Mathlib `finsum`) is the sum over `s` when the support is finite and `0` otherwise; the two zero
 counts below sum over finite sets (see their doc-strings), so they are genuine counts.
 -/
@@ -120,18 +120,18 @@ def D2_BW : Prop :=
 
 /-- **Theorem 1.1** (paper Section 1). Assume (GRH) and the published zero-counting theorems,
 Inputs A and B of the paper (`D1_BMOR`, `D2_BW`). Then for every integer `X ≥ 4·10^18`,
-`E(X) ≤ 4.4 · X^{1/2} · (log X)^3`. -/
+`E(X) ≤ 3.11 · X^{1/2} · (log X)^3`. -/
 def mainTheorem : Prop :=
   GRH → D1_BMOR → D2_BW →
     ∀ X : ℕ, 4 * 10 ^ 18 ≤ X →
-      (E X : ℝ) ≤ 22 / 5 * Real.sqrt X * (Real.log X) ^ 3
+      (E X : ℝ) ≤ 311 / 100 * Real.sqrt X * (Real.log X) ^ 3
 
 /-- **Corollary 1.2** (paper Section 1). Under the hypotheses of `mainTheorem` and the hypothesis that every
-even `n` with `4 ≤ n ≤ 4·10^18` is a sum of two primes, `E(X) ≤ 4.4 · X^{1/2} · (log X)^3` for every integer
+even `n` with `4 ≤ n ≤ 4·10^18` is a sum of two primes, `E(X) ≤ 3.11 · X^{1/2} · (log X)^3` for every integer
 `X ≥ 4`. -/
 def corollary : Prop :=
   GRH → D1_BMOR → D2_BW → BinaryGoldbachUpTo (4 * 10 ^ 18) →
     ∀ X : ℕ, 4 ≤ X →
-      (E X : ℝ) ≤ 22 / 5 * Real.sqrt X * (Real.log X) ^ 3
+      (E X : ℝ) ≤ 311 / 100 * Real.sqrt X * (Real.log X) ^ 3
 
 end Statement
