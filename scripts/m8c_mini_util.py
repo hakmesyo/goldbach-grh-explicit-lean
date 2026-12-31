@@ -1,6 +1,6 @@
 """Phase 5 M8c-mini helpers and metrics (results/faz5_M8c_mini/<STAMP>/prereg.md).
 
-Doc-string corrections in Goldbach/Statement.lean and Goldbach/StatementBridge.lean (critic 20261130-0930 T4).
+Doc-string corrections in Goldbach/Statement.lean and Goldbach/StatementBridge.lean (<internal> 20261130-0930 T4).
 
 Subcommands
   mkfp <old Statement.lean> <new Statement.lean> <snippet.lean> <outdir>

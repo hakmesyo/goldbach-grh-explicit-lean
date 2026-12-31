@@ -1,0 +1,162 @@
+{
+ "seed": 0,
+ "precision_bits": 120,
+ "tolerance": 1e-25,
+ "A0I": "326443/100000",
+ "cases": {
+  "current": {
+   "input_bounds": {
+    "n0D1": "372453/500000",
+    "n0z": "3091053/500000",
+    "a0": "326443/100000",
+    "z0": "77/4",
+    "J10": "1719401761884363991853/75000000000000000000",
+    "a1": "525335583659/1000000000000"
+   },
+   "quantities": {
+    "Kp": {
+     "generated_expression": 0.06059696881460888,
+     "full_precision_formula": 0.06059696881460888,
+     "abs_diff_upper": 2.638786205959493e-36,
+     "abs_diff_upper_3sig": "2.64e-36",
+     "overlap": true
+    },
+    "s": {
+     "generated_expression": 0.6280215828159248,
+     "full_precision_formula": 0.6280215828159248,
+     "abs_diff_upper": 5.048882789460269e-36,
+     "abs_diff_upper_3sig": "5.05e-36",
+     "overlap": true
+    },
+    "i": {
+     "generated_expression": 0.1343868552401619,
+     "full_precision_formula": 0.1343868552401619,
+     "abs_diff_upper": 8.00546219019457e-37,
+     "abs_diff_upper_3sig": "8.01e-37",
+     "overlap": true
+    },
+    "j": {
+     "generated_expression": 0.0009200306548361984,
+     "full_precision_formula": 0.0009200306548361984,
+     "abs_diff_upper": 5.682623365901576e-38,
+     "abs_diff_upper_3sig": "5.69e-38",
+     "overlap": true
+    },
+    "b": {
+     "generated_expression": 0.015019229007565681,
+     "full_precision_formula": 0.015019229007565681,
+     "abs_diff_upper": 9.744207702051047e-37,
+     "abs_diff_upper_3sig": "9.75e-37",
+     "overlap": true
+    },
+    "eta": {
+     "generated_expression": 1.0206425541410386e-05,
+     "full_precision_formula": 1.0206425541410386e-05,
+     "abs_diff_upper": 1.9739593793878255e-40,
+     "abs_diff_upper_3sig": "1.98e-40",
+     "overlap": true
+    },
+    "F2": {
+     "generated_expression": 2.2949727585395037,
+     "full_precision_formula": 2.2949727585395037,
+     "abs_diff_upper": 2.0443417874217005e-35,
+     "abs_diff_upper_3sig": "2.05e-35",
+     "overlap": true
+    }
+   },
+   "C_with_these_inputs_upper": 3.1074461830390048,
+   "C_with_these_inputs_upper_12dp": "3.107446183040",
+   "ok": true
+  },
+  "earlier": {
+   "input_bounds": {
+    "n0D1": "372453/500000",
+    "n0z": "3091053/500000",
+    "a0": "186/25",
+    "z0": "77/4",
+    "J10": "1719401761884363991853/75000000000000000000",
+    "a1": "525335583659/1000000000000"
+   },
+   "quantities": {
+    "Kp": {
+     "generated_expression": 0.08661231704663838,
+     "full_precision_formula": 0.08661231704663838,
+     "abs_diff_upper": 4.161787057955141e-36,
+     "abs_diff_upper_3sig": "4.17e-36",
+     "overlap": true
+    },
+    "s": {
+     "generated_expression": 0.7593275002669935,
+     "full_precision_formula": 0.7593275002669935,
+     "abs_diff_upper": 5.626370823395949e-36,
+     "abs_diff_upper_3sig": "5.63e-36",
+     "overlap": true
+    },
+    "i": {
+     "generated_expression": 0.1343868552401619,
+     "full_precision_formula": 0.1343868552401619,
+     "abs_diff_upper": 8.00546219019457e-37,
+     "abs_diff_upper_3sig": "8.01e-37",
+     "overlap": true
+    },
+    "j": {
+     "generated_expression": 0.0009200306548361984,
+     "full_precision_formula": 0.0009200306548361984,
+     "abs_diff_upper": 5.682623365901576e-38,
+     "abs_diff_upper_3sig": "5.69e-38",
+     "overlap": true
+    },
+    "b": {
+     "generated_expression": 0.015019229007565681,
+     "full_precision_formula": 0.015019229007565681,
+     "abs_diff_upper": 9.744207702051047e-37,
+     "abs_diff_upper_3sig": "9.75e-37",
+     "overlap": true
+    },
+    "eta": {
+     "generated_expression": 1.0206425541410386e-05,
+     "full_precision_formula": 1.0206425541410386e-05,
+     "abs_diff_upper": 1.9739593793878255e-40,
+     "abs_diff_upper_3sig": "1.98e-40",
+     "overlap": true
+    },
+    "F2": {
+     "generated_expression": 2.2949727585395037,
+     "full_precision_formula": 2.2949727585395037,
+     "abs_diff_upper": 2.0443417874217005e-35,
+     "abs_diff_upper_3sig": "2.05e-35",
+     "overlap": true
+    }
+   },
+   "C_with_these_inputs_upper": 4.353201092980863,
+   "C_with_these_inputs_upper_12dp": "4.353201092981",
+   "ok": true
+  }
+ },
+ "generated_text_identical_to_repository": {
+  "earlier: EulerProducts.lean": true,
+  "earlier: LemmaUa1.lean": true,
+  "earlier: Primes10k.lean": true,
+  "earlier: SharpBounds.lean": true,
+  "earlier: SharpDefs.lean": true,
+  "current: SharpDefs.lean": true
+ },
+ "earlier_equals_archived_comparison": {
+  "Kp": true,
+  "s": true,
+  "i": true,
+  "j": true,
+  "b": true,
+  "eta": true,
+  "F2": true
+ },
+ "checks": {
+  "current: input bounds equal those in Lean": true,
+  "current: seven quantities agree": true,
+  "earlier: input bounds equal those in Lean": true,
+  "earlier: seven quantities agree": true,
+  "generated text identical to the Lean files": true,
+  "earlier: values equal the archived comparison": true
+ },
+ "all_checks_hold": true
+}

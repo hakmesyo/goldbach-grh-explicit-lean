@@ -1,0 +1,2 @@
+cwd: <data>\release_v1.2.0\goldbach-grh-explicit-lean
+<data>\venv\Scripts\python.exe -B numerics/forms_monomials.py --out <project>/results/forms_monomials/20261231-175134 --progress <project>/results/_progress/forms_monomials.txt --seed 0

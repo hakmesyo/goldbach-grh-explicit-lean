@@ -1,7 +1,7 @@
 # Ön kayıt eki — L34 betik düzeltmeleri (hazırlık-2)
 
-Yazıldı: 2026-12-01, experimenter. faz5_L34 betiklerinin HERHANGİ bir değişikliğinden ÖNCE. Dayanak: definitions.md Sürüm 1.5f
-(betik değişikliklerinden önce orchestrator tarafından yazıldı), critic 20261201-1700 C1, C2, Soru 2, 5, 6, K2.
+Yazıldı: 2026-12-01, <internal>. faz5_L34 betiklerinin HERHANGİ bir değişikliğinden ÖNCE. Dayanak: <internal> Sürüm 1.5f
+(betik değişikliklerinden önce <internal> tarafından yazıldı), <internal> 20261201-1700 C1, C2, Soru 2, 5, 6, K2.
 
 ## Değişiklik öncesi sha'lar (arşiv: results_big/L34_prep2/20261201-160840/scripts_pre_edit/; liste scripts_sha256_pre_edit.txt)
 
@@ -9,7 +9,7 @@ Yazıldı: 2026-12-01, experimenter. faz5_L34 betiklerinin HERHANGİ bir değiş
 - code/scripts/faz5_L34_util.py         8db9254b228ee84a201ccbe2bc7e2866f3e5ae01109d3e60219573f6ff1acb73
 - code/scripts/faz5_L34_check_body.lean 17dd0a799b2092a030754e4d9de7bc2eeb1bcbdb7c689ed27e42117c957141ef
 
-Dosyalar yerinde düzenlenir (CLAUDE.md kural 11: sürüm kopyası açılmaz); eski sürümler yukarıdaki arşivde, sha'larıyla.
+Dosyalar yerinde düzenlenir (<internal> kural 11: sürüm kopyası açılmaz); eski sürümler yukarıdaki arşivde, sha'larıyla.
 
 ## Planlanan değişiklikler (yalnız bunlar)
 
@@ -55,7 +55,7 @@ her uygulama düzeltmesi için ÖNCE aşağıya bir satır ve L34_prep2_util.py 
 - code/scripts/faz5_L34_check_body.lean e76b1042e14dd1e7282bf5cbcaa0ff335e4fe397e1068db51ab9601ee75ceb35
 - hazırlık araçları (L34 ölçütü değil): L34_prep_devbuild.sh 3ddd8cab…dbc31 (yalnız ilerleme dosyası adı, PROG_NAME);
   L34_prep2_util.py d171d012…e323 (yeni); L34_prep2_k5scan.py 3df33426…0424 (yeni).
-- Planın dışında yapılan bir şey: drylean etiketinde 1.5d (i) taban-taban maddesine critic 1700 K1 notu eklendi (yalnız metin).
+- Planın dışında yapılan bir şey: drylean etiketinde 1.5d (i) taban-taban maddesine <internal> 1700 K1 notu eklendi (yalnız metin).
 
 ### Kuru sınama uygulama düzeltmeleri (her biri değişiklikten ÖNCE yazılır)
 

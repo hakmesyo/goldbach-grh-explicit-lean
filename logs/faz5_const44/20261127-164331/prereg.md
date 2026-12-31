@@ -1,14 +1,14 @@
 # Ön kayıt — Faz 5 "M2½ sabit yenileme": C = 22/5 Lean sertifikası (results/faz5_const44/20261127-164331)
 
 Yazılma zamanı: 2026-11-27 16:43 (+03), yeni parametrelerle (Sürüm 1.3) hiçbir Lean sertifikası, kutu listesi, a₁ parçası,
-C bileşimi ya da Lean derlemesi üretilmeden ÖNCE. Yazan: experimenter. Bu dosya koşudan sonra değiştirilmez.
+C bileşimi ya da Lean derlemesi üretilmeden ÖNCE. Yazan: <internal>. Bu dosya koşudan sonra değiştirilmez.
 (Önceden bilinen ve bu kaydın dayandığı sayılar yalnız şunlardır: results/4d_C_A6sharp/20261127-153308/metrics.json →
 `result.C_rational_upper` = 2174143521563/500000000000 ≈ 4.348287043126 (tam hassasiyet), `A6sharp_extra.scenarios.
 composite_coarse_lemma."A6sharp@new_selected".C_rational_upper` = 870261034683/200000000000 ≈ 4.351305173415 ("tümü kaba"),
 `lemma_U.A6sharp.a0_natural` üst ucu 7.429354747309; results/faz5_step2b/20261127-001110 C bütçesinde dC/da₀ ≈ 0.35.)
 
 ## 1. Bağlayıcı tanımlar
-- Sabit: definitions.md Sürüm 1.3, C_A = 22/5, k = 3, X₀ = 4·10¹⁸; b = 207/50, λ = 667/1250, κ = 3773/10000, N_* = 64670000000000.
+- Sabit: <internal> Sürüm 1.3, C_A = 22/5, k = 3, X₀ = 4·10¹⁸; b = 207/50, λ = 667/1250, κ = 3773/10000, N_* = 64670000000000.
 - a₀: Lemma U♮ (code/notes/lemmas_4c_part4.md §4, kutulu formül a₀♮); a₁: Lemma U (Rev. 1) (değişmez formül, yeni κ).
 - Değişmeyen sertifikalar (yeniden doğrulanır, bayt karşılaştırması kaydedilir): n₀^{D1} = 372453/500000, n₀^ζ = 3091053/500000
   (BoxN0.lean; κ'dan bağımsız), Euler çarpımları P = 10⁴ (Primes10k, EulerProducts), z₀ ≤ 77/4, 𝒥₁(0) ≤ 1029/1000 + 1017/1000·c_{L11}

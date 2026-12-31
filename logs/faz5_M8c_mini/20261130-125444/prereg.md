@@ -1,8 +1,8 @@
-# Ön kayıt — faz5_M8c_mini (Statement.lean ve StatementBridge.lean doc-string düzeltmesi; critic 20261130-0930 T4)
+# Ön kayıt — faz5_M8c_mini (Statement.lean ve StatementBridge.lean doc-string düzeltmesi; <internal> 20261130-0930 T4)
 
 Taslak saati (`date`): 2026-11-30 12:54:13 (taslak 12:44 civarı başladı; bu saat son doldurma). Kayıttan (record) önce yazıldı; sha256'sı kayıt başlamadan `prereg_sha256.txt`'ye yazılır,
 kayıt betiği bunu doğrular (ölçüt a). Deterministik; seed=0 yalnız kaydedilir.
-Dayanak: orchestrator görev metni (2026-11-30, M8c-mini); reviews/20261130-0930-critic.md T4 (a–e), K1, K5.
+Dayanak: <internal> görev metni (2026-11-30, M8c-mini); <internal> T4 (a–e), K1, K5.
 
 ## Değişiklik (kayıttan önce yapıldı; kayıt sırasında kaynak yazılmaz)
 - Yalnız iki yeni modülün yorum ve doc-string'leri değişti: `code/lean/Goldbach/Statement.lean` (M8c sha ef96b933…6fa5 →
@@ -10,8 +10,8 @@ Dayanak: orchestrator görev metni (2026-11-30, M8c-mini); reviews/20261130-0930
   (60cd42fe…2784 → a4b62fd857ff77e7d33b33405eadb855c5a9f1bd84dd6a0d73689659a4eb7952). Tanımlar, ifadeler ve
   kanıtlar değişmedi. Eski 128 modül, BoxSharpParams.lean, kök Goldbach.lean, Hypotheses.lean değişmedi.
 - (a) LaTeX etiketleri yerine makale numaraları: thm:main → Theorem 1.1, cor:all → Corollary 1.2, hyp:D1/hyp:D2 →
-  Theorem 2.1/2.2 (paper/sections/s1_intro.tex:14,20 ve s2_inputs.tex:53,63; ortam sayacı `lemma`, bölüm başına; derlenmiş
-  <data>/paper_staging/20261129-v7 .aux: thm:main 1.1, cor:all 1.2, hyp:D1 2.1, hyp:D2 2.2). Makale bu
+  Theorem 2.1/2.2 (<internal>:14,20 ve s2_inputs.tex:53,63; ortam sayacı `lemma`, bölüm başına; derlenmiş
+  <data>/<internal> .aux: thm:main 1.1, cor:all 1.2, hyp:D1 2.1, hyp:D2 2.2). Makale bu
   girdileri "Theorem 2.1/2.2" diye numaralar; "hypothesis (D1)/(D2)" adı makalede yok, bu yüzden kullanılmadı.
   (b) D1_BMOR: "Restricted to primitive characters; hence implied by [BMOR, Thm 1.1]."
   (c) BinaryGoldbachUpTo: OeSHP uyarısı (çift denetim yalnız 4·10^17'ye kadar), Hypotheses.lean:223-227 ile aynı içerik.
@@ -40,7 +40,7 @@ Dayanak: orchestrator görev metni (2026-11-30, M8c-mini); reviews/20261130-0930
 - Metrik negatif testi (sentetik): ilk deneme results/faz5_M8c_mini_negtest/20261130-125354 başarısız, betik hiç
   çalışmadı (komut satırında `cd` hatası; klasörde FAILED.txt). Resmî: results/faz5_M8c_mini_negtest/20261130-125407 →
   18/18 (P + her ölçüt için bir vaka + h için ek kapsam vakası h2). Hedef ölçüt her vakada false ve
-  all_success_criteria false. İki vakada hedefle birlikte başka bir ölçüt de false çıkıyor (critic K1 gereği açıkça):
+  all_success_criteria false. İki vakada hedefle birlikte başka bir ölçüt de false çıkıyor (<internal> K1 gereği açıkça):
   g vakasında h de false (bozulan fp_new, h'nin karşılaştırmasında da kullanılıyor), l vakasında o da false (BoxSharpParams
   dosyası o'nun izinli kümesinde değil). Diğer 15 vakada yalnız hedef ölçüt false.
 
@@ -64,10 +64,10 @@ Tek koşu sınırı RUN_LIMIT_S = 6900 s. Kayıt sırasında kaynak dosyası yaz
 - **b_old_olean_start**: kayıt başında 128 eski Goldbach .olean'ının sha256'sı M8b build_sha256_end.txt (liste sha 869df27a…)
   ile aynı, sayı tam 128.
 - **c_sources_vs_m8c**: M8c sources_sha256_end.txt'deki `paper/` dışı her yol kayıt başındaki listede; farklı olanlar ⊆
-  {Statement.lean, StatementBridge.lean} ve Statement.lean farklı. (`paper/sections/s11_lean.tex` writer ajanı paralel
+  {Statement.lean, StatementBridge.lean} ve Statement.lean farklı. (`<internal>` <internal> paralel
   çalıştığı için yalnız bilgi.)
 - **d_forbidden_tokens**: iki düzenlenen dosyada, yorumlar (iç içe blok, doc, satır yorumları) çıkarılınca
-  `sorry|admit|native_decide|axiom|skipKernelTC|debug.` 0 (critic K5: son iki desen eklendi).
+  `sorry|admit|native_decide|axiom|skipKernelTC|debug.` 0 (<internal> K5: son iki desen eklendi).
 - **e_builds**: build_Statement, build_StatementBridge, build_BoxSharpParams, build_root, elab_Statement, elab_StatementBridge:
   hepsi exit 0, hata satırı 0, "declaration uses 'sorry'" 0.
 - **f_comment_only_source_diff**: iki dosyanın her biri için eski kopyanın sha'sı M8c listesindekiyle aynı ve yorumlar

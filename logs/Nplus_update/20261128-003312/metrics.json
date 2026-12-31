@@ -1,7 +1,7 @@
 {
  "experiment": "Nplus_update",
  "seed": 0,
- "definition_new": "N+_q(t) = max(0, P_q(max(t,5/7))) for every ell (definitions.md Surum 1.4 D1_used; Lean Cert/BoxN0.lean NplusD1)",
+ "definition_new": "N+_q(t) = max(0, P_q(max(t,5/7))) for every ell (<internal> Surum 1.4 D1_used; Lean Cert/BoxN0.lean NplusD1)",
  "definition_old": "0 if ell_q(max(t,5/7)) <= 1.567, else max(0, P_q(max(t,5/7)))",
  "files_changed": {
   "code/numerics/constants_4d_pre.py": {

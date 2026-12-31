@@ -1,6 +1,6 @@
 # L34 KESİN ön kayıt (prereg.md) — faz5_L34, C_A = 311/100: son temiz derleme + leanchecker + ölçümler
 
-Koşu klasörü: results/faz5_L34/20261201-1751. Yazıldı: 2026-12-01, experimenter (orchestrator görevi; definitions.md Sürüm 1.5g).
+Koşu klasörü: results/faz5_L34/20261201-1751. Yazıldı: 2026-12-01, <internal> (<internal> görevi; <internal> Sürüm 1.5g).
 Koşu 1 (build) başlamadan ÖNCE yazıldı. sha256'sı prereg_sha256.txt'de (CR yok). Betik (`faz5_L34_util.py prereg`) bu klasördeki
 BÜTÜN `prereg*.md` dosyalarını kendi `*_sha256.txt` dosyalarıyla her fazın başında ve `final`'de denetler.
 Deterministik; seed=0 yalnız kaydedilir.
@@ -8,17 +8,17 @@ Deterministik; seed=0 yalnız kaydedilir.
 ## 0. Yapı ve öncelik
 
 Bu kesin ön kayıt = (A) taslak metin `prereg_ek_draft.md` (aşağıdaki sha; hazırlık klasöründeki prereg_draft.md'nin CR'siz, bayt bayt
-aynı kopyası) TAMAMIYLA + (B) critic 20261201-1900 "Kesin prereg.md için düzeltme listesi" maddeleri 1–10'un TAMAMI, definitions.md
-Sürüm 1.5g'deki orchestrator karar metinleriyle (§2 aşağıda) + (C) ek kuru sınama (guardtest) sonucu (§3) + (D) gösterildi /
-gösterilmedi listesi (§4). Çelişkide (B)–(D) taslağın (A) önüne geçer. Taslağın §9'undaki "açık noktalar" §2 madde 10 ve plan.md
+aynı kopyası) TAMAMIYLA + (B) <internal> 20261201-1900 "Kesin prereg.md için düzeltme listesi" maddeleri 1–10'un TAMAMI, <internal>
+Sürüm 1.5g'deki <internal> karar metinleriyle (§2 aşağıda) + (C) ek kuru sınama (guardtest) sonucu (§3) + (D) gösterildi /
+gösterilmedi listesi (§4). Çelişkide (B)–(D) taslağın (A) önüne geçer. Taslağın §9'undaki "açık noktalar" §2 madde 10 ve <internal>
 kararıyla kapanmıştır (414 yorum satırı bu turda temizlenmez; Ö5 Seçenek B).
 
 ## 1. Dayanak ve sha'lar (kesinleştirme anında ölçüldü, 2026-12-01 17:51)
 
-- state/definitions.md sha256 (kesinleştirme anında yeniden ölçüldü; critic 1900 K-h):
+- <internal> sha256 (kesinleştirme anında yeniden ölçüldü; <internal> 1900 K-h):
   8c17970b7312e745d52c791a9d499a2333b6a444b7d5420721b49d3fe83e8128 (taslaktaki 9c3dec7b… 1.5g eklenmeden önceki değerdir).
   Geçerli sürümler: 1.5, 1.5a, 1.5b, 1.5c, 1.5d, 1.5e, 1.5f, 1.5g.
-- reviews/20261201-1900-critic.md sha256 01f242b375644f6fa8c431fdeadd00a72d95397ab08fccc710f85c3b280c3568.
+- <internal> sha256 01f242b375644f6fa8c431fdeadd00a72d95397ab08fccc710f85c3b280c3568.
 - Ekler (bu klasörde, CR'siz; her birinin `<ad>_sha256.txt` dosyası var; asıllar results/L34_prep2/20261201-160840/ altında,
   asıllar da CR'siz ve sha'ları kopyalarla AYNI):
   - prereg_ek_draft.md   1b487486e3fe3569086d839a4a68de6898da0878e6f186273bd38b7b67785ee4 (asıl: prereg_draft.md)
@@ -29,7 +29,7 @@ kararıyla kapanmıştır (414 yorum satırı bu turda temizlenmez; Ö5 Seçenek
   betik donması scripts_freeze_sha256.txt liste sha f56d6c2758e4901b066ad046b168a8839fc6423d9e2c0b65b418b620587a0fa7 (14 dosya);
   faz5_L34_run.sh 1472f53e…e227, faz5_L34_util.py c724842e…0958, faz5_L34_check_body.lean e76b1042…eb35.
 
-## 2. Düzeltme listesi (critic 1900, 1–10) ve Sürüm 1.5g kararları
+## 2. Düzeltme listesi (<internal> 1900, 1–10) ve Sürüm 1.5g kararları
 
 1. **(b) kapsam cümlesi (Ö1; 1.5g: "aynen girer; bu noktada 1.5f'nin TheoremA/Compose kural metninin yerine geçer").**
    "TheoremA ve Compose için (b) yalnız Aşama 2 sonrası değişiklikleri denetler: bitiş kopyasının sha'sı end_B'ye eşit olmalı,
@@ -38,14 +38,14 @@ kararıyla kapanmıştır (414 yorum satırı bu turda temizlenmez; Ö5 Seçenek
    bütünüyle BAŞARISIZ, #406). Bu noktada §6, Sürüm 1.5f'nin TheoremA/Compose kural metninin yerine geçer."
    (§6 = taslağın §6'sı, prereg_ek_draft.md.)
 
-2. **Başarısızlık planı (Ö2; 1.5g: critic 1900 madde 2 aynen).**
+2. **Başarısızlık planı (Ö2; 1.5g: <internal> 1900 madde 2 aynen).**
    - (i) Altyapı ya da ortam hatasında (zaman sınırı, PATH, bellek, taşıma): betikler değişmeden yeni damga ya da attemptN'de bütün
-     fazlar yeniden koşulur. Bütün denemeler claims'e yazılır. Üst sınır 2 deneme; sonra kullanıcıya gidilir.
+     fazlar yeniden koşulur. Bütün denemeler claims'e yazılır. Üst sınır 2 deneme; sonra <internal> gidilir.
    - (ii) Ölçüt tasarım hatasında: kayıt BAŞARISIZ kalır; yeni ek, yeni donma ve yeni prereg gerekir.
-   - (iii) Gerçek bir derleme, aksiyom, f′ ya da (b) farkında: MCOM süreci durur, kullanıcıya gidilir, Sürüm 1.5 4(f)'deki geri
+   - (iii) Gerçek bir derleme, aksiyom, f′ ya da (b) farkında: <internal> durur, <internal> gidilir, Sürüm 1.5 4(f)'deki geri
      dönüş değerlendirilir.
-   - RUN_LIMIT_S = 6900 değişmez; artırmak kullanıcı onayı ister.
-   - Yeniden deneme kararını orchestrator verir; experimenter bir başarısızlıktan sonra kendiliğinden yeniden koşmaz.
+   - RUN_LIMIT_S = 6900 değişmez; artırmak <internal> onayı ister.
+   - Yeniden deneme kararını <internal> verir; <internal> bir başarısızlıktan sonra kendiliğinden yeniden koşmaz.
    - attemptN "tam yeni koşu klasörü"dür: build da yeniden koşar (kaldığı yerden devam yok; taslak §3).
 
 3. **Ek sha'ları (Ö4; 1.5g: sha'lar prereg.md'ye VE CR'siz kopyalar koşu klasörüne `prereg_ek_*.md` adlarıyla).** §1'de. Kopyalar
@@ -77,7 +77,7 @@ kararıyla kapanmıştır (414 yorum satırı bu turda temizlenmez; Ö5 Seçenek
    - "(b) ve d′ token taraması final fazında hesaplanır" (K-e): `metrics_check`, run.sh `final` fazında çağrılır; kaynak final başında
      ve metrics'ten sonra doğrulanır.
    - "d331fd85 bilgi; (h) bu koşunun üreticisiyle karşılaştırır" (K-f): taslak §2'deki d331fd85… bir ölçüt sabiti değildir.
-   - definitions.md sha'sı kesinleştirme anında yeniden ölçüldü (K-h): §1.
+   - <internal> sha'sı kesinleştirme anında yeniden ölçüldü (K-h): §1.
    - (K-d) `phase_started_<faz>.txt` prereg denetiminden ÖNCE yazılır; prereg eksikken çalıştırılan faz o klasörde "yanar", tekrar
      attemptN ister (guardtest (i)/(iii) bunu gösterdi).
    - (K-g) envinfo 14 betikten 7'sini loglar; ölçüt verify ile yapılır, envinfo yalnız bilgi.
@@ -85,7 +85,7 @@ kararıyla kapanmıştır (414 yorum satırı bu turda temizlenmez; Ö5 Seçenek
 10. **Ö5 kararı (1.5g): Seçenek B.** Kaynak dokunulmaz; depo README'sine (v1.1.0) "Notes on source comments" bölümü:
     ExplicitFormulaGRH:9-10, LeftEdge:4-5, ExplicitFormula:357-358'deki "L11 not yet in Lean" yorumları eskidir (L11 kanıtlı:
     Analytic/L11.lean:330, L11_statement_holds); yorumlardaki "geçersiz" = "superseded pre-registration version" (yanlış değil,
-    aşılmış). limits'e not. README notu ve limits maddesi L34'ten bağımsız olarak, gönderimden önce yapılır; L34'ün ölçütü değildir.
+    aşılmış). limits'e not. README notu ve limits maddesi L34'ten bağımsız olarak, <internal> yapılır; L34'ün ölçütü değildir.
 
 ## 3. Ek kuru sınama (guardtest) — önkoşul, SAĞLANDI
 
@@ -108,7 +108,7 @@ kararıyla kapanmıştır (414 yorum satırı bu turda temizlenmez; Ö5 Seçenek
   - `.lake/build` (<data>/cache/lean/.lake/build; code/lean/.lake bağlantısı) dört anlık görüntüde aynı:
     1096 dosya, 1107957817 bayt, listing sha 7657ae7f…b462, sha+ad listesi sha 9c6fb909…82b8, dizin mtime değişmedi.
 
-## 4. Gösterildi / gösterilmedi (critic 1900 §2, Ö3)
+## 4. Gösterildi / gösterilmedi (<internal> 1900 §2, Ö3)
 
 Hem true hem false yönü GÖSTERİLDİ:
 - f′ (true: 37 gerçek girdi, 3 ws varyantı; false: 3 hyp, 3 lit, 3 binlit, gövdesi değişmiş bağımlılık) — attempt2/dry_test.txt.
@@ -135,5 +135,5 @@ GÖSTERİLMEDİ (yalnız true yönü görüldü ya da hiç koşulmadı; kodu oku
 ## 5. Koşu planı (taslak §3 ile aynı; görev bölünmesi)
 
 - Koşu 1: `bash code/scripts/faz5_L34_run.sh --run results/faz5_L34/20261201-1751 --phase build` (seed varsayılan 0).
-- Koşu 2 (lc) ve Koşu 3 (check + final) ayrı çağrılarla, orchestrator tarafından sırayla başlatılır.
+- Koşu 2 (lc) ve Koşu 3 (check + final) ayrı çağrılarla, <internal> tarafından sırayla başlatılır.
 - Ölçütler taslak §4'teki adlarla; hepsi true olmalı. Yalnız bilgi kalemleri taslak §4 sonundaki gibi.

@@ -2,8 +2,8 @@
 
 Taslak saati (`date`): 2026-11-29 23:34:25. Kayıttan (record) önce yazıldı; sha256'sı kayıt başlamadan `prereg_sha256.txt`'ye
 yazılır ve kayıt betiği bunu doğrular (ölçüt a). Deterministik; seed=0 yalnız kaydedilir.
-Dayanak: görev metni (orchestrator, 2026-11-29), reviews/20261129-2335-critic.md "M8c için öncelikli öneriler" 1–6, 8;
-reviews/20261129-2200-reviewer-lean.md C3.
+Dayanak: görev metni (<internal>, 2026-11-29), <internal> "M8c için öncelikli öneriler" 1–6, 8;
+<internal> C3.
 
 ## Mimari (zorunlu kural)
 - Mevcut 128 bildirimli modülün hiçbiri değiştirilmedi. Yeni modüller: `Goldbach.Statement` (yalnız `import Mathlib`),
@@ -57,7 +57,7 @@ Bellek: mem_sampler.ps1 (2 s), yalnız bilgi. Tek koşu sınırı: RUN_LIMIT_S =
 - **a_prereg_sha**: prereg.md'nin sha256'sı prereg_sha256.txt'deki değerle aynı (kayıt başında).
 - **b_old_olean_start**: kayıt başında .lake/build'deki 128 eski Goldbach .olean'ının (`./lib/lean/Goldbach/**.olean`, kök hariç)
   sha256'sı M8b build_sha256_end.txt (869df27a…) ile aynı, sayı tam 128.
-- **c_old_sources_unchanged** (critic K2): M8b sources_sha256_end.txt'deki 141 yolun hepsi kayıt başındaki kaynak listesinde aynı
+- **c_old_sources_unchanged** (<internal> K2): M8b sources_sha256_end.txt'deki 141 yolun hepsi kayıt başındaki kaynak listesinde aynı
   sha ile var; tek fark `code/lean/Goldbach.lean` ve bu dosyanın ilk 128 satırının sha256'sı M8b kök sha'sına eşit.
 - **d_new_sources_forbidden_tokens**: üç yeni dosyada (yorumlar çıkarılınca) `sorry|admit|native_decide|axiom` 0.
 - **e_builds**: build_Statement, build_StatementBridge, build_BoxSharpParams, build_root, elab_Statement, elab_StatementBridge,
@@ -77,7 +77,7 @@ Bellek: mem_sampler.ps1 (2 s), yalnız bilgi. Tek koşu sınırı: RUN_LIMIT_S =
 - **k_dependency_closure_csv**: `final_theoremA`'nın full kapanışındaki, adı `Goldbach` ile başlayan modüllerden gelen sabitler
   modül, tür, ad olarak closure_final_theoremA_consts.csv'ye ve modül başına sayımlar closure_final_theoremA_by_module.csv'ye
   yazıldı; satır sayısı = checks'teki goldbach_module_consts > 0 ve `Goldbach.Final.final_theoremA` listede.
-- **l_paper_only_absent**: paper/sections/s11_lean.tex, Tablo tab:lean'in "Paper only" bloğundaki (`\bottomrule`'a kadar;
+- **l_paper_only_absent**: <internal>, Tablo tab:lean'in "Paper only" bloğundaki (`\bottomrule`'a kadar;
   "paper only" ve "script" satırları) `\texttt{…}` adlarından hiçbiri kapanışta yok (tam ad ya da `.ad` soneki). BEYAN: geliştirme
   okumasında bu blokta `\texttt` adı yok; ölçüt bu durumda boş kümeye uygulanır ve ad sayısı (0) raporlanır; anlamlı denetim m'dir.
 - **m_proxy_absent**: şu adlar (tam eşitlik) kapanışta YOK: Goldbach.D1_BMOR, Goldbach.D1_BMOR_imp_D1_used, Goldbach.TheoremA_final,

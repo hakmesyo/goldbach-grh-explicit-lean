@@ -1,6 +1,6 @@
 # Ön kayıt — faz5_M8pre, ikinci kayıt koşusu (ilk kayıt 20261129-194657 BAŞARISIZ)
 
-Yazan: experimenter. Zaman: `prereg_sha256.txt`'deki `date` damgası. Bu klasör, ilk kayıt koşusu başarısız olduktan
+Yazan: <internal>. Zaman: `prereg_sha256.txt`'deki `date` damgası. Bu klasör, ilk kayıt koşusu başarısız olduktan
 sonra ve ikinci kayıt koşusundan ÖNCE açıldı.
 
 **İlk kaydın sonucu (değiştirilmeden saklanır):** results/faz5_M8pre/20261129-194657 — `lake build Goldbach.Final`

@@ -12,7 +12,7 @@ Kural R (hesaptan ÖNCE yazıldı; iki metne aynı normalleştirme uygulanır):
      (boş satıra dönüştürülmez); özgün boş satırlar korunur.
  R4. Her satırın sonundaki boşluklar silinir.
  R5. Art arda gelen boş satırlar teke indirilir; baştaki ve sondaki boş satırlar silinir; metin tek bir '\\n' ile biter.
- appC bloğu: paper/sections/appC*.tex içinde '\\begin{verbatim}' satırı ile '\\end{verbatim}' satırı ARASINDAKİ satırlar
+ appC bloğu: <internal> içinde '\\begin{verbatim}' satırı ile '\\end{verbatim}' satırı ARASINDAKİ satırlar
  (bu iki satır hariç); yalnız R1, R4, R5 uygulanır. Dosyada birden fazla verbatim bloğu varsa betik durur.
 Ek bilgi (karşılaştırma ölçütü değil): normalleştirilmemiş appC bloğunun ve tam Statement.lean'in sha256'sı; eşit
 değilse ilk farklı satır.

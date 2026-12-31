@@ -1,7 +1,7 @@
-# Ön kayıt — faz5_docfix / docfix2 (Statement.lean ve StatementBridge.lean doc-string düzeltmesi; critic 20261130-1810 C1)
+# Ön kayıt — faz5_docfix / docfix2 (Statement.lean ve StatementBridge.lean doc-string düzeltmesi; <internal> 20261130-1810 C1)
 
 Kayıttan önce yazıldı (2026-11-30 17:19); sha256'sı prereg_sha256.txt'ye yazılır, kayıt betiği doğrular.
-Deterministik; seed=0 yalnız kaydedilir. Ölçütler orchestrator görev metnindeki (a)–(f) ile aynıdır.
+Deterministik; seed=0 yalnız kaydedilir. Ölçütler <internal> görev metnindeki (a)–(f) ile aynıdır.
 (Not: results/faz5_docfix/20261127-150348 ayrı, daha eski bir doc-fix turudur; bu tur onun betiklerini kullanmaz.)
 
 ## Değişiklik (kayıttan önce yapıldı, Edit aracıyla; kayıt sırasında kaynak yazılmaz)
@@ -11,7 +11,7 @@ Deterministik; seed=0 yalnız kaydedilir. Ölçütler orchestrator görev metnin
   "of Theorem 2.1/2.2" → "of Input A/B" (:73, :85, :91); "**Theorem 2.1/2.2** of the paper" → "**Input A/B** of the paper"
   (:95, :111); :4 "written from scratch on top of Mathlib only" → "written directly on top of Mathlib only";
   :6 "defines, from scratch," → "defines, directly in terms of Mathlib," (satır kırılımı yeniden düzenlendi).
-  Numaralar paper_staging/20261130-1659-v8.1 .aux ile denetlendi: hyp:D1 = A, hyp:D2 = B (Section 2), thm:main 1.1,
+  Numaralar <internal> .aux ile denetlendi: hyp:D1 = A, hyp:D2 = B (Section 2), thm:main 1.1,
   cor:all 1.2 (Theorem 1.1 / Corollary 1.2 atıfları değişmedi).
 - StatementBridge.lean :8 "from scratch" → "directly in terms of Mathlib"; paragraf satır kırılımı yeniden düzenlendi.
   Dosyada başka numaralı teorem atfı yok (yalnız Theorem 1.1, Corollary 1.2; doğru).

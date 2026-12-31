@@ -1,0 +1,2 @@
+cwd: <data>\release_v1.2.0\goldbach-grh-explicit-lean
+<data>\venv\Scripts\python.exe -B numerics/segment_branches.py --out <project>/results/segment_branches/20261231-185855 --progress <project>/results/_progress/segment_branches.txt --seed 0

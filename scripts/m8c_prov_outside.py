@@ -1,4 +1,4 @@
-"""Phase 5 M8c follow-up (critic 20261130-0930 T5): list the Mathlib .olean files of the M8c provenance TSV whose
+"""Phase 5 M8c follow-up (<internal> 20261130-0930 T5): list the Mathlib .olean files of the M8c provenance TSV whose
 mtime lies OUTSIDE the cache-download window used in M8c (ltar mtime min - 60 s .. ltar mtime max + 600 s).
 
 Usage: python -B code/scripts/m8c_prov_outside.py <packages_olean_sha256.tsv> <provenance_summary.json> <out_dir>

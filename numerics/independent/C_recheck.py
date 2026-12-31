@@ -252,7 +252,7 @@ def calE(l):
 def r1_box(y0, y1, t0, t1):
     """upper bound of r_1 on box log q in [y0,y1], t in [t0,t1].
 
-    N+_q(t) = max(0, P_q(max(t, 5/7))) for every ell (definitions.md Version 1.4, D1_used; Lean NplusD1). The former
+    N+_q(t) = max(0, P_q(max(t, 5/7))) for every ell (<internal> Version 1.4, D1_used; Lean NplusD1). The former
     "ell < 1.567 -> box skipped (N+ = 0)" branch was removed on 2026-11-28 (results/Nplus_update/20261128-003312).
     """
     Y = ival(arb(y0), arb(y1))

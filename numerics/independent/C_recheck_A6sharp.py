@@ -3,7 +3,7 @@ Independent recomputation of the Theorem A constant C, Version 1.3 (kappa = 3773
 
 Derived from code/numerics/independent/C_recheck.py (the independent program of the Faz 4d recheck, written only
 from the lemma notes; C_recheck.py itself is NOT modified). Changes relative to C_recheck.py:
-  (1) kappa = 3773/10000 (definitions.md Version 1.3); b, lambda, N_*, X0, P and the auxiliary settings
+  (1) kappa = 3773/10000 (<internal> Version 1.3); b, lambda, N_*, X0, P and the auxiliary settings
       (q_1 = 10^12, t_1 = 20, x_* = 20, t_1^zeta = 3, arb 128 bit) are those of C_recheck.py;
   (2) a_0 is the Lemma U-natural value a_0^natural, written from code/notes/lemmas_4c_part4.md §2 (Lemma A6-natural)
       and §4 (Lemma U-natural, boxed formula); a_1 and every other quantity are unchanged, as in §5 (scope table)
@@ -283,7 +283,7 @@ def calE(l):
 def r1_box(y0, y1, t0, t1):
     """upper bound of r_1 on box log q in [y0,y1], t in [t0,t1].
 
-    N+_q(t) = max(0, P_q(max(t, 5/7))) for every ell (definitions.md Version 1.4, D1_used; Lean NplusD1). The former
+    N+_q(t) = max(0, P_q(max(t, 5/7))) for every ell (<internal> Version 1.4, D1_used; Lean NplusD1). The former
     "ell < 1.567 -> box skipped (N+ = 0)" branch was removed on 2026-11-28 (results/Nplus_update/20261128-003312).
     """
     Y = ival(arb(y0), arb(y1))

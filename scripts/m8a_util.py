@@ -314,7 +314,7 @@ def cmd_metrics(argv):
     res["g_axioms"] = g
     crit["g_axioms_same"] = all(g[k] for k in ("g1_print_axioms_same", "g2_hypcheck_same", "g3_set_same",
                                                "g4_all_standard_subset", "g5_ok"))
-    # (h) declaration dump (critic T3)
+    # (h) declaration dump (<internal> T3)
     h = {}
     for mine, theirs, key in (("decl_dump.txt", "decl_dump_after.txt", "dump"),
                               ("decl_signatures.txt", "decl_signatures_after.txt", "signatures")):

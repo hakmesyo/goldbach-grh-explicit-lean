@@ -1,6 +1,6 @@
 """S1 (i+) iyilestirmesi: titiz (arb, yukari yuvarlamali) a_0' ve C_new ust sinirlari.
 
-On kayit: state/definitions.md Surum 1.5; lemma ve sabitler: code/notes/S1_iplus_lemma.md (hesaptan ONCE yazildi;
+On kayit: <internal> Surum 1.5; lemma ve sabitler: code/notes/S1_iplus_lemma.md (hesaptan ONCE yazildi;
 varyant secimi (i+), t_1 = 1/100000).
 
 Uygulama: code/numerics/C_4d_A6sharp.py icindeki C_at zinciri (C_4d.py, C_lean_sensitivity.py, constants_4d_pre.py)

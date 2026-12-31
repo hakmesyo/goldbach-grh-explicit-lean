@@ -9,14 +9,14 @@ Deterministiktir (rastgelelik yok); --seed yalniz kayit icindir.
 Her sabit [alt, ust] araligi olarak verilir; 'direction' alani makalede hangi ucun kullanilacagini soyler.
 Formul kaynaklari (code/notes/...):
   c_8b, c_1/2, c_T, c_g   : lemmas_4c_part2.md Lemma A4(e) (+ lemmas_4b.md L8(b)); part3 §9.4 4d-11
-  C_2^-                   : lemmas_4b.md P5(c) (C_2 normalizasyonu: definitions.md Surum 0.1); part3 §7.2 (ad)
+  C_2^-                   : lemmas_4b.md P5(c) (C_2 normalizasyonu: <internal> Surum 0.1); part3 §7.2 (ad)
   c_Theta                 : lemmas_4c_part1.md P3a(2); part3 §9.4 4d-2 (kuyruk <= 2 e^{-2^J})
   c_e, f_1                : lemmas_4c_part3.md §1 P3c*(6); part3 §9.4 4d-4
   c_Lambda, c_L11         : lemmas_4b.md L11; part3 §9.4 4d-3
   m_b, F1, F2, F3         : lemmas_4b.md P7 (m_b), part3 §9.2 kutusu; part3 §9.4 4d-13
   eta_*                   : part3 §9.2 (C4), g_P6 = lemmas_4b.md P6(c)
   n_0                     : lemmas_4c_part3.md §4 Lemma G' (2); D1 = BMOR Thm 1.1, D2 = Bellotti-Wong Thm 1.1
-                            ikinci tahmin (literature.md Tur 8, K36/K47; part1 P3d birebir)
+                            ikinci tahmin (<internal> Tur 8, K36/K47; part1 P3d birebir)
 """
 import argparse
 import heapq
@@ -235,7 +235,7 @@ def Nzeta(t):
 def Nq(qq, t):
     """N^{+,+1}_q(t), qq >= 3 araligi, t >= 0 araligi.
 
-    definitions.md Surum 1.4 (D1_used; Lean Cert/BoxN0.lean NplusD1): N+_q(t) = max(0, P_q(max(t, 5/7))) her ell
+    <internal> Surum 1.4 (D1_used; Lean Cert/BoxN0.lean NplusD1): N+_q(t) = max(0, P_q(max(t, 5/7))) her ell
     icin. Eski "ell <= 1.567 ise 0" dali 2026-11-28'de kaldirildi (results/Nplus_update/20261128-003312).
     """
     lo, hi = t.lower(), t.upper()

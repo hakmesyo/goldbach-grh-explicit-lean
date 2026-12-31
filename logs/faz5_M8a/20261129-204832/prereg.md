@@ -1,6 +1,6 @@
 # ÖN KAYIT — faz5_M8a: önbelleksiz, sıralı TEMİZ derleme (yazıldı: `date` 2026-11-29 20:38:35'ten sonra, kayıttan ve her derleme işinden önce)
 
-Görev: Faz 5, M8a (orchestrator). leanchecker bu turun işi DEĞİL (M8b). Lean kaynağı DEĞİŞTİRİLMEZ; bu bir doğrulama turudur.
+Görev: Faz 5, M8a (<internal>). leanchecker bu turun işi DEĞİL (M8b). Lean kaynağı DEĞİŞTİRİLMEZ; bu bir doğrulama turudur.
 Karşılaştırma tabanı: `results/faz5_M8pre/20261129-201936/` (M8pre ikinci kayıt; `metrics.json` yeniden hesap sürümü).
 
 ## 1. Ön adım (kaydın parçası, kayıt betiği yapar)
@@ -54,7 +54,7 @@ Karşılaştırma tabanı: `results/faz5_M8pre/20261129-201936/` (M8pre ikinci k
   birebir aynı (107 satır); (g3) tüm benzersiz `#print axioms` girdileri kümesi M8pre `build_log.txt`'deki küme ile aynı; (g4) her girdi
   {propext, Classical.choice, Quot.sound} alt kümesi; (g5) `final_check.txt` M8pre `final_check.txt` ile birebir aynı ve
   `final_theoremA`, `final_corollaryC` aksiyomları tam olarak [propext, Classical.choice, Quot.sound], FINALDEFEQ ok=true ×2.
-- (h) `decl_dump_same` (critic T3): `decl_dump.txt` M8pre `decl_dump_after.txt` ile bayt bayt aynı (5493 satır);
+- (h) `decl_dump_same` (<internal> T3): `decl_dump.txt` M8pre `decl_dump_after.txt` ile bayt bayt aynı (5493 satır);
   `decl_signatures.txt` M8pre `decl_signatures_after.txt` ile birebir aynı.
 - (i) `sources_unchanged`: kayıt sonu kaynak ağacı hash'i başla aynı (yeni/silinmiş dosya yok); Lean kaynakları (code/lean/Goldbach.lean
   ve Goldbach/**/*.lean, lake dosyaları) M8pre `sources_sha256_end.txt` ile aynı; prereg sha kayıt sonunda `prereg_sha256.txt` ile aynı.

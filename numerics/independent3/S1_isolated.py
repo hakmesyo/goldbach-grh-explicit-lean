@@ -1,7 +1,7 @@
 """
-S1 / (i+) -- isolated second program (definitions.md Version 1.5, criterion 4(b)).
+S1 / (i+) -- isolated second program (<internal> Version 1.5, criterion 4(b)).
 
-What is new here (written from code/notes/S1_iplus_lemma.md sections 0-7 ONLY, and paper/sections/s7_arcs.tex):
+What is new here (written from code/notes/S1_iplus_lemma.md sections 0-7 ONLY, and <internal>):
   * lemmaU_iplus(): a1 unchanged; a0' = (kappa lambda)^{1/2} max(a0^{seg'}, E_lo, E_hi, c_d) with
       phi0'(u) = w(u) max(U_zeta(u) - (L_*/2) phitilde(u),  b_A + (1+u) b_B(u) + d_{n0D1}(u)),
       U_zeta(u) = b_A^zeta + sqrt(pi/2)(1+u)(n1 log(e+1+u) + n1) + d_{n0Z}(u),  phitilde(u) = c_A + c_B(1+u),
@@ -16,7 +16,7 @@ whose original header follows.
 Isolated recomputation of the Theorem A constant C (Version 1.3 parameters, sharp form A6-natural).
 
 Sources used for the formulas (and nothing else):
-  paper/sections/s2_inputs.tex, s3_outline.tex (eq:C), s5_explicit.tex (L11, P3c, P3c*), s6_zeros.tex
+  <internal>, s3_outline.tex (eq:C), s5_explicit.tex (L11, P3c, P3c*), s6_zeros.tex
   (Lemma G', A6 (a)-(d)), s7_arcs.tex (Lemma U with A6-natural, sigma_S), s8_variance.tex (A4, P4a, P4e, P4b),
   s9_chebyshev.tex (P5, P6, P7), appA_sharp.tex (Lemma A8, Table tab:sharp); code/notes/lemmas_4c_part4.md (A6-natural,
   Lemma U-natural).  Structure (not code) of code/numerics/independent/C_recheck.py was looked at.
@@ -148,7 +148,7 @@ SQPI2 = (PI / 2).sqrt()   # sqrt(pi/2)
 LOG2 = arb(2).log()
 n1 = 1 / PI
 
-# ---------------------------------------------------------------- parameters (definitions.md Version 1.3)
+# ---------------------------------------------------------------- parameters (<internal> Version 1.3)
 b = Q(207, 50)
 lam = Q(667, 1250)
 kap = Q(3773, 10000)
@@ -707,7 +707,7 @@ out["C_new_upper"] = CI.upper().str(25, radius=False)
 out["a0_prime"] = J(results["iplus"]["a0"])
 out["a0_prime_upper"] = results["iplus"]["a0"].upper().str(25, radius=False)
 out["C_regression_upper"] = CR.upper().str(25, radius=False)
-# regression references: definitions.md Version 1.3 (main full-precision value) and the earlier isolated run (claims 143)
+# regression references: <internal> Version 1.3 (main full-precision value) and the earlier isolated run (claims 143)
 ref_main = Q(2174143521563, 500000000000)
 ref_iso2 = arb("4.3482870422423011034")
 out["regression"] = {

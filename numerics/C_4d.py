@@ -1031,7 +1031,7 @@ def main():
     Lmin_A7p = minimal_L(Qs, fm, used, L_, "A7p")
     Lmin_A7 = minimal_L(Qs, fm, used, L_, "A7")
 
-    # ---- pay raporlari (4d-10, 4d-15; critic 4b T1)
+    # ---- pay raporlari (4d-10, 4d-15; <internal> 4b T1)
     def Kdrop(d):
         return sharp(par, K, Ns, drop=frozenset(d))["K"]
 

@@ -1,6 +1,6 @@
-faz5_L34 kuru sinama (definitions.md Surum 1.5d dort madde + Surum 1.5b dort d' sinamasi)
+faz5_L34 kuru sinama (<internal> Surum 1.5d dort madde + Surum 1.5b dort d' sinamasi)
 
-1.5d (i) taban-taban (gercek Asama 2 tabani; Expr.eqv + metin bilgi; NOT critic 1700 K1: ayni metin ayni dosyada iki kez -> neredeyse totolojik; asil sinama asagidaki "gercek karsilastirma"): GECTI
+1.5d (i) taban-taban (gercek Asama 2 tabani; Expr.eqv + metin bilgi; NOT <internal> 1700 K1: ayni metin ayni dosyada iki kez -> neredeyse totolojik; asil sinama asagidaki "gercek karsilastirma"): GECTI
 1.5d (i) ek: gercek karsilastirma (taban + literal -> guncel ortam) hepsi true: GECTI
 1.5d (ii) yalniz bosluk farki -> f' true: GECTI
 1.5d (iii) fazladan hipotez -> false: GECTI

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Phase 5 "M2½" — constant renewal C = 22/5 (definitions.md Sürüm 1.3):
+# Phase 5 "M2½" — constant renewal C = 22/5 (<internal> Sürüm 1.3):
 #  1. regenerate the certificates with the Sürüm 1.3 parameters (kappa = 3773/10000, a0 = a0-natural of Lemma U-natural):
 #     cert_box_2b.py (BoxLemmaU, BoxEstar), gen_all.py (Primes10k, EulerProducts, SharpDefs, SharpBounds, LemmaUa1,
 #     Compose), gen_estar_2c.py (EstarForms, EstarMono), faz5_const44_axioms_gen.py (Const44Axioms);

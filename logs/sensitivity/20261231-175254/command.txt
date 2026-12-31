@@ -1,0 +1,2 @@
+cwd: <data>\release_v1.2.0\goldbach-grh-explicit-lean
+<data>\venv\Scripts\python.exe -B numerics/sensitivity.py --out <project>/results/sensitivity/20261231-175254 --seed 0 --progress <project>/results/_progress/sensitivity.txt --compare logs/sensitivity/20261231-154325/metrics.json

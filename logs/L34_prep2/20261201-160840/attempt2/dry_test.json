@@ -1,6 +1,6 @@
 {
  "items": {
-  "1.5d (i) taban-taban (gercek Asama 2 tabani; Expr.eqv + metin bilgi; NOT critic 1700 K1: ayni metin ayni dosyada iki kez -> neredeyse totolojik; asil sinama asagidaki \"gercek karsilastirma\")": true,
+  "1.5d (i) taban-taban (gercek Asama 2 tabani; Expr.eqv + metin bilgi; NOT <internal> 1700 K1: ayni metin ayni dosyada iki kez -> neredeyse totolojik; asil sinama asagidaki \"gercek karsilastirma\")": true,
   "1.5d (i) ek: gercek karsilastirma (taban + literal -> guncel ortam) hepsi true": true,
   "1.5d (ii) yalniz bosluk farki -> f' true": true,
   "1.5d (iii) fazladan hipotez -> false": true,

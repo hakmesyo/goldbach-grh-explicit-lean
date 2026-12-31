@@ -1,7 +1,7 @@
 /-! faz5_L34 mechanical checks — BODY (not a module of the library).
 
 `code/scripts/faz5_L34_util.py mkcheck` writes a check file = import header + this body + generated base declarations
-+ invocation lines (definitions.md Sürüm 1.5d; Sürüm 1.5b d′(ii); critic 20261201-1600 L34 brief). The same body is used
++ invocation lines (<internal> Sürüm 1.5d; Sürüm 1.5b d′(ii); <internal> 20261201-1600 L34 brief). The same body is used
 for the dry tests and for the record. Every output line starts with a tag; fields are separated by TAB.
 
 * `L34_EQV`    kind (`type`|`value`), target, base, `eqv=` structural equality (`Expr.eqv`, after replacing every
@@ -14,9 +14,9 @@ for the dry tests and for the record. Every output line starts with a tag; field
 * `L34_AXSCAN` scanned constants, constants whose axioms are not ⊆ {propext, Classical.choice, Quot.sound}, constants of
   kind `axiomInfo`; scope: every constant whose module is `Goldbach` or `Goldbach.*` (plus, for `#l34_axscan_here`, the
   constants declared in the checked file itself); `pilot=` the number of scanned constants whose module is
-  `Goldbach.Pilot.*` (the check file imports the Pilot modules; definitions.md Sürüm 1.5f). `L34_AXBAD` / `L34_AXDECL`
+  `Goldbach.Pilot.*` (the check file imports the Pilot modules; <internal> Sürüm 1.5f). `L34_AXBAD` / `L34_AXDECL`
   list the offending constants.
-* `L34_TYPE`, `L34_VALUE` (information only): pretty-printed with an explicit width, `fmt.pretty 100000` (critic T3:
+* `L34_TYPE`, `L34_VALUE` (information only): pretty-printed with an explicit width, `fmt.pretty 100000` (<internal> T3:
   `toString fmt` ignores `format.width`); newlines → spaces. -/
 
 open Lean Meta Elab Command

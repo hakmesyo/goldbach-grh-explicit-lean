@@ -1,0 +1,20 @@
+V1  C_cor_V1                   C_cor_V1               rel +3.4024e-12
+V1  Delta_sharp(X0)            Delta#(X0)             rel +1.8764e-13
+V1  I_sharp(X0)                I#(X0)                 rel +5.5449e-16
+V1  J_sharp(X0)                J#(X0)                 rel +7.6382e-17
+V1  V_sharp(X0)                V#(X0)                 rel +9.5908e-17
+V1  F(X0)                      F(X0)                  rel +1.8689e-13
+V1  eta(X0)                    eta(X0)                rel +1.5146e-12
+V2  C_cor_V2                   C_cor_V2               rel +3.4024e-12
+V2  i0                         i0                     rel +7.9704e-17
+V2  eps_I_sharp(X0)/X0         epsI#(X0)/X0           rel -7.9315e-14
+V2  i1                         i1                     rel -2.2209e-16
+V2  sigma_sharp(X0)/X0^{3/4}   sigma#(X0)/X0^(3/4)    rel +2.5512e-17
+V2  d                          d                      rel +6.6650e-14
+V2  h(0)                       h(0)                   rel +9.0167e-14
+V2  h(u0)                      h(u0)                  rel +1.0667e-13
+V2  lambda/4+i1*u0             lambda/4+i1*u0         rel +7.1427e-16
+V2  I_prime(X0)                I'(X0)                 rel +7.1427e-16
+largest |rel| = 3.402366e-12 at V1 C_cor_V1; rounded up: 3.5e-12 (2 significant digits), 3.41e-12 (3 significant digits)
+all |rel| <= 1e-6: True; conditions of both variants hold in both records: True
+ALL_CHECKS_HOLD

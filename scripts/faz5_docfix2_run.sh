@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Phase 5 docfix2 record driver (critic 20261130-1810 C1; see <run>/prereg.md). Comment/doc-string-only edit of
+# Phase 5 docfix2 record driver (<internal> 20261130-1810 C1; see <run>/prereg.md). Comment/doc-string-only edit of
 # Goldbach/Statement.lean and Goldbach/StatementBridge.lean ("Theorems 2.1/2.2" -> "Inputs A and B", "from scratch").
 # Same method as faz5_M8c_mini_run.sh; sequential, one Lean process at a time:
 #   start hashes (sources, .lake/build); comment-stripped sha (rule R1-R5, docfix2_util.py strip);

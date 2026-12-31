@@ -1,7 +1,7 @@
 {
-  "title": "A Machine-Checked Explicit Bound for Goldbach Exceptions under GRH: Lean 4 development and interval-arithmetic programs",
+  "title": "An explicit bound for the exceptional set in the binary Goldbach problem under GRH: Lean 4 development and interval-arithmetic programs",
   "upload_type": "software",
-  "description": "Lean 4 (Mathlib) formalisation of an explicit bound E(X) <= (311/100) X^(1/2) (log X)^3 for every integer X >= 4*10^18 for the binary Goldbach exceptional set, under GRH and two cited zero-counting theorems stated as hypotheses; the interval-arithmetic programs (python-flint/Arb) that evaluate the constant; and the logs of the recorded builds, kernel replays and negative tests. Version 1.1.0 belongs to the version of the article with C = 3.11 (Lemma 7.4 sharpened, C_A = 311/100); version 1.0.1 (C_A = 22/5) belongs to the arXiv version. See README.md.",
+  "description": "Lean 4 (Mathlib) formalisation of an explicit bound E(X) <= (311/100) X^(1/2) (log X)^3 for every integer X >= 4*10^18 for the binary Goldbach exceptional set, under GRH and two cited zero-counting theorems stated as hypotheses; the interval-arithmetic programs (python-flint/Arb) that evaluate the constant; and the logs of the recorded builds, kernel replays and negative tests. Version 1.2.0 adds the programs and records for the sensitivity of the constant, a comparison of the generated Lean definitions at the input bounds of the current certificate, a separate program that recomputes the constant, two programs for the constant of the bound for every X >= 4 from the blocks above 4*10^18, the list of the affine forms and monomials of the monotonicity condition, and a program that checks the fixed subdivisions for the segment entry of a_0; the Lean sources are byte-identical to version 1.1.0 (C_A = 311/100). Versions 1.0.0 and 1.0.1 (C_A = 22/5) belong to an earlier version of the article. See README.md and CHANGELOG.md.",
   "creators": [
     {
       "name": "Ataş, Musa",
@@ -21,7 +21,7 @@
   ],
   "access_right": "open",
   "license": "Apache-2.0",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "related_identifiers": [
     {
       "identifier": "https://github.com/hakmesyo/goldbach-grh-explicit-lean",
@@ -30,9 +30,15 @@
       "scheme": "url"
     },
     {
-      "identifier": "10.5281/zenodo.24716898",
+      "identifier": "10.5281/zenodo.24739292",
       "relation": "isNewVersionOf",
       "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24825584",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
       "scheme": "doi"
     }
   ]

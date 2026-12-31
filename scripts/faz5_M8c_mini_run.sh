@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Phase 5 M8c-mini record driver (see <run>/prereg.md). Doc-string corrections of Goldbach/Statement.lean and
-# Goldbach/StatementBridge.lean (critic 20261130-0930 T4). Sequential; one Lean process at a time.
+# Goldbach/StatementBridge.lean (<internal> 20261130-0930 T4). Sequential; one Lean process at a time.
 #   lake build Statement / StatementBridge / BoxSharpParams / root; `lake env lean` elaboration of the two edited
 #   files; declaration fingerprints (old copy, new copy, new .olean, negative copy); code/scripts/m8c_checks.lean
 #   (unchanged from M8c: TYPECONST, axioms, closures); leanchecker -v per edited module + root replay script;

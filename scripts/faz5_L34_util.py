@@ -1,7 +1,7 @@
-"""faz5_L34 (gonderim oncesi son temiz derleme + leanchecker + olcumler, C_A = 311/100) yardimcilari ve olcutleri.
+"""faz5_L34 (<internal> son temiz derleme + leanchecker + olcumler, C_A = 311/100) yardimcilari ve olcutleri.
 
-On kayit: definitions.md Surum 1.5d (1.5c/1.5b ile), reviews/20261201-1600-critic.md "L34 brief'i"; kosu klasorundeki
-prereg.md (+ ekler) orchestrator tarafindan kosudan ONCE yazilir. Kaynak tabani: SRC_FREEZE (L34 hazirlik turu).
+On kayit: <internal> Surum 1.5d (1.5c/1.5b ile), <internal> "L34 brief'i"; kosu klasorundeki
+prereg.md (+ ekler) <internal> tarafindan kosudan ONCE yazilir. Kaynak tabani: SRC_FREEZE (L34 hazirlik turu).
 Betik tabani: SCRIPTS_FREEZE (kuru sinamadan hemen sonra alinan sha listesi; her fazin basinda, metrics'ten once ve
 SONRA yeniden olculur; esitlik olcuttur).
 Python: <data>/venv/Scripts/python.exe -B code/scripts/faz5_L34_util.py <alt komut> ...
@@ -21,8 +21,8 @@ Alt komutlar
   metrics <phase> --run R --big B [--seed N]   phase: build | lc | check  -> <run>/metrics_<phase>.json
   final --run R [--pre]                  metrics_build/lc/check + betik/kaynak dogrulamalari. --pre: <run>/metrics_final_pre.json,
                                          FAILED.txt YAZILMAZ; --pre olmadan: <run>/metrics.json ve herhangi bir olcut false
-                                         ise FAILED.txt'ye satir EKLENIR (ekleme kipi; definitions.md Surum 1.5f, critic 1700 C1)
-  bsrc <tree_root> <out_json>            (b) kaynak agaci olcutu (Surum 1.5f; critic 1700 C2) verilen agaca karsi (kuru sinama
+                                         ise FAILED.txt'ye satir EKLENIR (ekleme kipi; <internal> Surum 1.5f, <internal> 1700 C1)
+  bsrc <tree_root> <out_json>            (b) kaynak agaci olcutu (Surum 1.5f; <internal> 1700 C2) verilen agaca karsi (kuru sinama
                                          ve bilgi); check fazinda olcut olarak metrics_check icinde hesaplanir
   drysynth <dir> <out_json>              kuru sinama ekleri (python): (b) gercek agac -> true; (b) sentetik agac (Hypotheses
                                          D2_BW govdesi degisik) -> false; final sentetik kosu klasorleri (gecen / bozuk)
@@ -56,7 +56,7 @@ PKG_DIR = '<data>/cache/lean/.lake/packages'
 PREP = ROOT + '/results/L34_prep2/20261201-160840'
 SRC_FREEZE = PREP + '/source_freeze_sha256.txt'
 SCRIPTS_FREEZE = PREP + '/scripts_freeze_sha256.txt'
-# Asama 2 tabani (definitions.md 1.5d (f'): dondurulmus Asama 2 taban kaynagi; mekanik)
+# Asama 2 tabani (<internal> 1.5d (f'): dondurulmus Asama 2 taban kaynagi; mekanik)
 A2_RUN = ROOT + '/results/faz5_iplus2/20261201-135324'
 A2_BASE_DIR = '<data>/results_big/faz5_iplus2/20261201-135324/base'
 A2_BASE_LIST = A2_RUN + '/base_sources_sha256.txt'
@@ -68,7 +68,7 @@ PREP1_PRE_EDIT = '<data>/results_big/L34_prep/20261201-150405/base_pre_edit'
 PREP2_PRE_EDIT = '<data>/results_big/L34_prep2/20261201-160840/pre_edit'
 BASE_CANDIDATES = [('asama2_base_copy', A2_BASE_DIR), ('l34_prep_pre_edit_copy', PREP1_PRE_EDIT),
                    ('l34_prep2_pre_edit_copy', PREP2_PRE_EDIT), ('current_file', ROOT)]
-# (b) kaynak agaci olcutu (definitions.md Surum 1.5f; K5 eki: kume degismez)
+# (b) kaynak agaci olcutu (<internal> Surum 1.5f; K5 eki: kume degismez)
 _G = 'code/lean/Goldbach/'
 B_LIT = {_G + 'Statement.lean': 2, _G + 'Final.lean': 2, _G + 'Elementary/Chebyshev.lean': 3}
 B_COMMENT_ONLY = [_G + 'Cert/Close2cBasic.lean', _G + 'Analytic/LemmaUAnalytic.lean', _G + 'Basic.lean',
@@ -105,7 +105,7 @@ F_ENTRIES = [
     ('type', 'Goldbach.Cert.Sharp.C_le_C_A', 'code/lean/Goldbach/Cert/Compose.lean', 'C_le_C_A', 0),
     ('type', 'Goldbach.Cert.Sharp.C_le_C_I', 'code/lean/Goldbach/Cert/Compose.lean', 'C_le_C_I', 0),
 ]
-# Surum 1.5f: Statement.lean ve Hypotheses.lean'deki BUTUN `def` govdeleri (ad-duzeyi karsilastirma boslugu; critic 1700 C2)
+# Surum 1.5f: Statement.lean ve Hypotheses.lean'deki BUTUN `def` govdeleri (ad-duzeyi karsilastirma boslugu; <internal> 1700 C2)
 DEF_LISTS = {
     'code/lean/Goldbach/Statement.lean': ('Statement', ['GRH', 'IsSumOfTwoPrimes', 'E', 'BinaryGoldbachUpTo', 'bmorZeroSet',
                                                         'zeroCountL', 'bwZeroSet', 'zeroCountZeta', 'bmorEll', 'D1_BMOR',
@@ -169,7 +169,7 @@ def write(p, s):
 
 
 def append(p, s):
-    """append mode (FAILED.txt: earlier lines are never overwritten; critic 1700 C1)."""
+    """append mode (FAILED.txt: earlier lines are never overwritten; <internal> 1700 C1)."""
     os.makedirs(os.path.dirname(os.path.abspath(p)), exist_ok=True)
     with open(p, 'a', encoding='utf-8', newline='\n') as f:
         f.write(s)
@@ -215,7 +215,7 @@ def count_errors(text):
 
 
 def count_sorry(text):
-    """both forms (definitions.md 1.5c/1.5d): declaration uses 'sorry'  and  declaration uses `sorry`."""
+    """both forms (<internal> 1.5c/1.5d): declaration uses 'sorry'  and  declaration uses `sorry`."""
     return text.count("declaration uses 'sorry'") + text.count('declaration uses `sorry`')
 
 
@@ -500,7 +500,7 @@ def cmd_mkcheck(mode, out_lean, out_json):
             s = s.replace(OLD_LIT, NEW_LIT)
             return s.replace(' ', '  ').replace('→', '→\n         ')
 
-        def binlit(a, b):  # binder-literal variant (critic 1700 Soru 2; Surum 1.5f): only the binder literal differs
+        def binlit(a, b):  # binder-literal variant (<internal> 1700 Soru 2; Surum 1.5f): only the binder literal differs
             return lambda s: s.replace(OLD_LIT, NEW_LIT).replace(a, b)
         std_variants = [('ws', ws, True, None),
                         ('hyp', lambda s: 'True → ' + s.replace(OLD_LIT, NEW_LIT), False, None),
@@ -709,7 +709,7 @@ def neg_eval(outdir, outs):
     return ok, res
 
 
-# ------------------------------------------------------------------ (b) source tree criterion (Surum 1.5f; critic 1700 C2)
+# ------------------------------------------------------------------ (b) source tree criterion (Surum 1.5f; <internal> 1700 C2)
 def src_tree_at(lean_dir):
     """sha map of a code/lean tree (same scope as src_tree), keys 'code/lean/<rel>'."""
     out = {}
@@ -1247,7 +1247,7 @@ def metrics_check(run, big):
     crit['f_prime_expr_eqv'] = (bool(meta.get('entries')) and len(meta['entries']) == len(F_ENTRIES) and fok
                                 and len(dl) == len(DEF_LISTS) and all(v.get('equal') for v in dl.values()))
     M['f_prime'] = fdet
-    # (b) source tree criterion (Surum 1.5f; critic 1700 C2)
+    # (b) source tree criterion (Surum 1.5f; <internal> 1700 C2)
     b = b_source_tree(LEAN, with_freeze=True)
     M['b_source_tree'] = b
     crit['b_source_tree'] = b['b_ok']

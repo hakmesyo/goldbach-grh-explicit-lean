@@ -1,4 +1,4 @@
-YARIM — oturum kapandı (kullanıcı bilgisayarı kapattı; ajan durduruldu). Not yazıldı: 2026-12-01, devam oturumu (experimenter).
+YARIM — oturum kapandı (<internal> bilgisayarı kapattı; <internal> durduruldu). Not yazıldı: 2026-12-01, devam oturumu (<internal>).
 Bu klasördeki hiçbir dosya silinmedi ve üzerine yazılmadı.
 
 Kesilme anı (results/_progress/L34_prep2.txt, son güncelleme 2026-12-01 16:39:34):

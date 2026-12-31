@@ -196,7 +196,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §7: Lemma 7.1 (`lem:P3e`, \"Bound on an arc\", P3e*), the reduction"
+    "text": "Faz 5 M5d (<internal> \"M5p\"). Paper §7: Lemma 7.1 (`lem:P3e`, \"Bound on an arc\", P3e*), the reduction"
    },
    {
     "line": 2,
@@ -204,15 +204,15 @@
     "cat": "milestone",
     "match": "M5d",
     "class": "m",
-    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §7: Lemma 7.1 (`lem:P3e`, \"Bound on an arc\", P3e*), the reduction"
+    "text": "Faz 5 M5d (<internal> \"M5p\"). Paper §7: Lemma 7.1 (`lem:P3e`, \"Bound on an arc\", P3e*), the reduction"
    },
    {
     "line": 2,
     "col": 12,
     "cat": "state_file",
-    "match": "plan.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §7: Lemma 7.1 (`lem:P3e`, \"Bound on an arc\", P3e*), the reduction"
+    "text": "Faz 5 M5d (<internal> \"M5p\"). Paper §7: Lemma 7.1 (`lem:P3e`, \"Bound on an arc\", P3e*), the reduction"
    },
    {
     "line": 6,
@@ -272,7 +272,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between"
+    "text": "Faz 5, small Lean round after M3 (`<internal>` K2, D(d)): bridge lemmas between"
    },
    {
     "line": 2,
@@ -280,7 +280,7 @@
     "cat": "round",
     "match": "small Lean round",
     "class": "m",
-    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between"
+    "text": "Faz 5, small Lean round after M3 (`<internal>` K2, D(d)): bridge lemmas between"
    },
    {
     "line": 2,
@@ -288,23 +288,23 @@
     "cat": "milestone",
     "match": "M3",
     "class": "m",
-    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between"
+    "text": "Faz 5, small Lean round after M3 (`<internal>` K2, D(d)): bridge lemmas between"
    },
    {
     "line": 2,
     "col": 36,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between"
+    "text": "Faz 5, small Lean round after M3 (`<internal>` K2, D(d)): bridge lemmas between"
    },
    {
     "line": 2,
     "col": 58,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` K2, D(d)): bridge lemmas between"
+    "text": "Faz 5, small Lean round after M3 (`<internal>` K2, D(d)): bridge lemmas between"
    },
    {
     "line": 3,
@@ -318,9 +318,9 @@
     "line": 9,
     "col": 30,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "  primitive χ of all moduli (critic M3 (d)); `L11_statement := L11Hyp Cert.Sharp.cL11` fixes the"
+    "text": "  primitive χ of all moduli (<internal> M3 (d)); `L11_statement := L11Hyp Cert.Sharp.cL11` fixes the"
    },
    {
     "line": 9,
@@ -328,7 +328,7 @@
     "cat": "milestone",
     "match": "M3",
     "class": "m",
-    "text": "  primitive χ of all moduli (critic M3 (d)); `L11_statement := L11Hyp Cert.Sharp.cL11` fixes the"
+    "text": "  primitive χ of all moduli (<internal> M3 (d)); `L11_statement := L11Hyp Cert.Sharp.cL11` fixes the"
    },
    {
     "line": 11,
@@ -342,9 +342,9 @@
     "line": 14,
     "col": 74,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "  `L11_statement_holds`. (D1) is assumed in the form `Goldbach.D1_used` (definitions.md Sürüm 1.4)."
+    "text": "  `L11_statement_holds`. (D1) is assumed in the form `Goldbach.D1_used` (<internal> Sürüm 1.4)."
    },
    {
     "line": 14,
@@ -352,7 +352,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "  `L11_statement_holds`. (D1) is assumed in the form `Goldbach.D1_used` (definitions.md Sürüm 1.4)."
+    "text": "  `L11_statement_holds`. (D1) is assumed in the form `Goldbach.D1_used` (<internal> Sürüm 1.4)."
    },
    {
     "line": 68,
@@ -378,7 +378,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers."
+    "text": "Faz 5, Lean round 1.4a (<internal> `<internal>` K5): unconditional wrappers."
    },
    {
     "line": 2,
@@ -386,31 +386,31 @@
     "cat": "round",
     "match": "Lean round",
     "class": "m",
-    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers."
+    "text": "Faz 5, Lean round 1.4a (<internal> `<internal>` K5): unconditional wrappers."
    },
    {
     "line": 2,
     "col": 25,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers."
+    "text": "Faz 5, Lean round 1.4a (<internal> `<internal>` K5): unconditional wrappers."
    },
    {
     "line": 2,
     "col": 33,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers."
+    "text": "Faz 5, Lean round 1.4a (<internal> `<internal>` K5): unconditional wrappers."
    },
    {
     "line": 2,
     "col": 55,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261128-0010-critic.md` K5): unconditional wrappers."
+    "text": "Faz 5, Lean round 1.4a (<internal> `<internal>` K5): unconditional wrappers."
    },
    {
     "line": 3,
@@ -470,7 +470,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5 M6b (Y1). Paper: Lemma `lem:A1`, \"Moreover\" sentence (`paper/sections/s8_variance.tex`; notes"
+    "text": "Faz 5 M6b (Y1). Paper: Lemma `lem:A1`, \"Moreover\" sentence (`<internal>`; notes"
    },
    {
     "line": 2,
@@ -478,7 +478,7 @@
     "cat": "milestone",
     "match": "M6b",
     "class": "m",
-    "text": "Faz 5 M6b (Y1). Paper: Lemma `lem:A1`, \"Moreover\" sentence (`paper/sections/s8_variance.tex`; notes"
+    "text": "Faz 5 M6b (Y1). Paper: Lemma `lem:A1`, \"Moreover\" sentence (`<internal>`; notes"
    },
    {
     "line": 12,
@@ -540,15 +540,15 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5 D1_used round (definitions.md Sürüm 1.4): `#print axioms` for every declaration of the Lean files changed"
+    "text": "Faz 5 D1_used round (<internal> Sürüm 1.4): `#print axioms` for every declaration of the Lean files changed"
    },
    {
     "line": 2,
     "col": 22,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5 D1_used round (definitions.md Sürüm 1.4): `#print axioms` for every declaration of the Lean files changed"
+    "text": "Faz 5 D1_used round (<internal> Sürüm 1.4): `#print axioms` for every declaration of the Lean files changed"
    },
    {
     "line": 2,
@@ -556,7 +556,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "Faz 5 D1_used round (definitions.md Sürüm 1.4): `#print axioms` for every declaration of the Lean files changed"
+    "text": "Faz 5 D1_used round (<internal> Sürüm 1.4): `#print axioms` for every declaration of the Lean files changed"
    },
    {
     "line": 4,
@@ -572,15 +572,15 @@
     "cat": "round",
     "match": "Lean round",
     "class": "m",
-    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
+    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, <internal> 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
    },
    {
     "line": 120,
     "col": 62,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
+    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, <internal> 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
    },
    {
     "line": 120,
@@ -588,7 +588,7 @@
     "cat": "faz",
     "match": "faz5_D1used",
     "class": "m",
-    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
+    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, <internal> 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
    },
    {
     "line": 120,
@@ -596,7 +596,7 @@
     "cat": "results_path",
     "match": "results/",
     "class": "m",
-    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
+    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, <internal> 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
    },
    {
     "line": 120,
@@ -604,7 +604,7 @@
     "cat": "faz",
     "match": "faz5_D1used",
     "class": "m",
-    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, critic 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
+    "text": "-- (Lean round 1.4a: `Goldbach.instCoeD1BMORD1used` removed, <internal> 0140 (d); its line of the faz5_D1used record stays in results/faz5_D1used/20261127-235442/print_axioms.txt)"
    }
   ],
   "code/lean/Goldbach/Analytic/DigammaBound.lean": [
@@ -706,9 +706,9 @@
     "line": 4,
     "col": 11,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "Items of `reviews/2026-11-27_critic_M1.md`:"
+    "text": "Items of `<internal>`:"
    }
   ],
   "code/lean/Goldbach/Analytic/Farey.lean": [
@@ -718,7 +718,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §4, Lemma 4.3 (`lem:P2`, \"Farey dissection\"), parts (1)–(3) and the gap statement"
+    "text": "Faz 5 M5d (<internal> \"M5p\"). Paper §4, Lemma 4.3 (`lem:P2`, \"Farey dissection\"), parts (1)–(3) and the gap statement"
    },
    {
     "line": 2,
@@ -726,15 +726,15 @@
     "cat": "milestone",
     "match": "M5d",
     "class": "m",
-    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §4, Lemma 4.3 (`lem:P2`, \"Farey dissection\"), parts (1)–(3) and the gap statement"
+    "text": "Faz 5 M5d (<internal> \"M5p\"). Paper §4, Lemma 4.3 (`lem:P2`, \"Farey dissection\"), parts (1)–(3) and the gap statement"
    },
    {
     "line": 2,
     "col": 12,
     "cat": "state_file",
-    "match": "plan.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §4, Lemma 4.3 (`lem:P2`, \"Farey dissection\"), parts (1)–(3) and the gap statement"
+    "text": "Faz 5 M5d (<internal> \"M5p\"). Paper §4, Lemma 4.3 (`lem:P2`, \"Farey dissection\"), parts (1)–(3) and the gap statement"
    }
   ],
   "code/lean/Goldbach/Analytic/Faz14aAxioms.lean": [
@@ -744,7 +744,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5 Lean round 1.4a (definitions.md Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or"
+    "text": "Faz 5 Lean round 1.4a (<internal> Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or"
    },
    {
     "line": 2,
@@ -752,15 +752,15 @@
     "cat": "round",
     "match": "Lean round",
     "class": "m",
-    "text": "Faz 5 Lean round 1.4a (definitions.md Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or"
+    "text": "Faz 5 Lean round 1.4a (<internal> Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or"
    },
    {
     "line": 2,
     "col": 24,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5 Lean round 1.4a (definitions.md Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or"
+    "text": "Faz 5 Lean round 1.4a (<internal> Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or"
    },
    {
     "line": 2,
@@ -768,7 +768,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "Faz 5 Lean round 1.4a (definitions.md Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or"
+    "text": "Faz 5 Lean round 1.4a (<internal> Sürüm 1.4a): `#print axioms` for every declaration of the Lean files changed or"
    },
    {
     "line": 5,
@@ -786,7 +786,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5 M5e. Bridges between the three forms of `e(x) = exp(2πix)` used in the project (critic 20261129-1530 K2), and"
+    "text": "Faz 5 M5e. Bridges between the three forms of `e(x) = exp(2πix)` used in the project (<internal> 20261129-1530 K2), and"
    },
    {
     "line": 2,
@@ -794,15 +794,15 @@
     "cat": "milestone",
     "match": "M5e",
     "class": "m",
-    "text": "Faz 5 M5e. Bridges between the three forms of `e(x) = exp(2πix)` used in the project (critic 20261129-1530 K2), and"
+    "text": "Faz 5 M5e. Bridges between the three forms of `e(x) = exp(2πix)` used in the project (<internal> 20261129-1530 K2), and"
    },
    {
     "line": 2,
     "col": 87,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5 M5e. Bridges between the three forms of `e(x) = exp(2πix)` used in the project (critic 20261129-1530 K2), and"
+    "text": "Faz 5 M5e. Bridges between the three forms of `e(x) = exp(2πix)` used in the project (<internal> 20261129-1530 K2), and"
    },
    {
     "line": 5,
@@ -856,9 +856,9 @@
     "line": 32,
     "col": 29,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-! ## The forms of `e(x)` (critic 1530 K2) -/"
+    "text": "/-! ## The forms of `e(x)` (<internal> 1530 K2) -/"
    }
   ],
   "code/lean/Goldbach/Analytic/GammaDecay.lean": [
@@ -1028,9 +1028,9 @@
     "line": 134,
     "col": 41,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-! ### Non-vanishing on `Re s = -1/2` (critic 1850 K1) -/"
+    "text": "/-! ### Non-vanishing on `Re s = -1/2` (<internal> 1850 K1) -/"
    }
   ],
   "code/lean/Goldbach/Analytic/Landau.lean": [
@@ -1158,7 +1158,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2)."
+    "text": "Faz 5, small Lean round after M3 (`<internal>` T1, T2)."
    },
    {
     "line": 2,
@@ -1166,7 +1166,7 @@
     "cat": "round",
     "match": "small Lean round",
     "class": "m",
-    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2)."
+    "text": "Faz 5, small Lean round after M3 (`<internal>` T1, T2)."
    },
    {
     "line": 2,
@@ -1174,31 +1174,31 @@
     "cat": "milestone",
     "match": "M3",
     "class": "m",
-    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2)."
+    "text": "Faz 5, small Lean round after M3 (`<internal>` T1, T2)."
    },
    {
     "line": 2,
     "col": 36,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2)."
+    "text": "Faz 5, small Lean round after M3 (`<internal>` T1, T2)."
    },
    {
     "line": 2,
     "col": 58,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5, small Lean round after M3 (`reviews/20261127-1915-critic.md` T1, T2)."
+    "text": "Faz 5, small Lean round after M3 (`<internal>` T1, T2)."
    },
    {
     "line": 25,
     "col": 53,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **Lemma 5.9(2) (P3c*(2)), conditional on L11** (critic M3, T1): under GRH, (D1), (D2) and the"
+    "text": "/-- **Lemma 5.9(2) (P3c*(2)), conditional on L11** (<internal> M3, T1): under GRH, (D1), (D2) and the"
    },
    {
     "line": 25,
@@ -1206,15 +1206,15 @@
     "cat": "milestone",
     "match": "M3",
     "class": "m",
-    "text": "/-- **Lemma 5.9(2) (P3c*(2)), conditional on L11** (critic M3, T1): under GRH, (D1), (D2) and the"
+    "text": "/-- **Lemma 5.9(2) (P3c*(2)), conditional on L11** (<internal> M3, T1): under GRH, (D1), (D2) and the"
    },
    {
     "line": 80,
     "col": 47,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **Lemma 5.8(3), finiteness of `𝒥_q(ϑ)`** (critic M3, T2): for every real `c` and `|ϑ| < π/2`,"
+    "text": "/-- **Lemma 5.8(3), finiteness of `𝒥_q(ϑ)`** (<internal> M3, T2): for every real `c` and `|ϑ| < π/2`,"
    },
    {
     "line": 80,
@@ -1222,7 +1222,7 @@
     "cat": "milestone",
     "match": "M3",
     "class": "m",
-    "text": "/-- **Lemma 5.8(3), finiteness of `𝒥_q(ϑ)`** (critic M3, T2): for every real `c` and `|ϑ| < π/2`,"
+    "text": "/-- **Lemma 5.8(3), finiteness of `𝒥_q(ϑ)`** (<internal> M3, T2): for every real `c` and `|ϑ| < π/2`,"
    }
   ],
   "code/lean/Goldbach/Analytic/LemmaA9.lean": [
@@ -1298,9 +1298,9 @@
     "line": 15,
     "col": 7,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "(i+) (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §2, §3, §9; faz5_iplus): `lemmaU_main` now uses the"
+    "text": "(i+) (<internal> Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §2, §3, §9; faz5_iplus): `lemmaU_main` now uses the"
    },
    {
     "line": 15,
@@ -1308,7 +1308,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "(i+) (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §2, §3, §9; faz5_iplus): `lemmaU_main` now uses the"
+    "text": "(i+) (<internal> Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §2, §3, §9; faz5_iplus): `lemmaU_main` now uses the"
    },
    {
     "line": 15,
@@ -1316,7 +1316,7 @@
     "cat": "faz",
     "match": "faz5_iplus",
     "class": "m",
-    "text": "(i+) (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §2, §3, §9; faz5_iplus): `lemmaU_main` now uses the"
+    "text": "(i+) (<internal> Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §2, §3, §9; faz5_iplus): `lemmaU_main` now uses the"
    },
    {
     "line": 19,
@@ -1330,9 +1330,9 @@
     "line": 326,
     "col": 97,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "`Φ̄_N = sup_{𝓡̄_N} Ḡ_N ≤ a₁ log N + a₀'`. The hypothesis `N ≥ N_*` (Lemma S′) replaces `N ≥ 1` (critic A1). -/"
+    "text": "`Φ̄_N = sup_{𝓡̄_N} Ḡ_N ≤ a₁ log N + a₀'`. The hypothesis `N ≥ N_*` (Lemma S′) replaces `N ≥ 1` (<internal> A1). -/"
    }
   ],
   "code/lean/Goldbach/Analytic/LowOrder.lean": [
@@ -1356,17 +1356,17 @@
     "line": 6,
     "col": 16,
     "cat": "orchestrator",
-    "match": "orchestrator",
+    "match": "<internal>",
     "class": "m",
-    "text": "**Definitions (orchestrator decision Σ, plan.md 2026-11-29).** The paper's `N`-dependent quantities are formalised"
+    "text": "**Definitions (<internal> decision Σ, <internal> 2026-11-29).** The paper's `N`-dependent quantities are formalised"
    },
    {
     "line": 6,
     "col": 41,
     "cat": "state_file",
-    "match": "plan.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "**Definitions (orchestrator decision Σ, plan.md 2026-11-29).** The paper's `N`-dependent quantities are formalised"
+    "text": "**Definitions (<internal> decision Σ, <internal> 2026-11-29).** The paper's `N`-dependent quantities are formalised"
    }
   ],
   "code/lean/Goldbach/Analytic/LowerBoundL.lean": [
@@ -1522,7 +1522,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the"
+    "text": "Faz 5 M3b, extra (<internal> `<internal>` K1): `summable_Zchi` exposes the convergence of the"
    },
    {
     "line": 2,
@@ -1530,39 +1530,39 @@
     "cat": "milestone",
     "match": "M3b",
     "class": "m",
-    "text": "Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the"
+    "text": "Faz 5 M3b, extra (<internal> `<internal>` K1): `summable_Zchi` exposes the convergence of the"
    },
    {
     "line": 2,
     "col": 19,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the"
+    "text": "Faz 5 M3b, extra (<internal> `<internal>` K1): `summable_Zchi` exposes the convergence of the"
    },
    {
     "line": 2,
     "col": 27,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the"
+    "text": "Faz 5 M3b, extra (<internal> `<internal>` K1): `summable_Zchi` exposes the convergence of the"
    },
    {
     "line": 2,
     "col": 49,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5 M3b, extra (critic `reviews/20261127-2320-critic.md` K1): `summable_Zchi` exposes the convergence of the"
+    "text": "Faz 5 M3b, extra (<internal> `<internal>` K1): `summable_Zchi` exposes the convergence of the"
    },
    {
     "line": 4,
     "col": 92,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "(D1) (`q > 1`) and (D2) (`q = 1`). No GRH. (D1) is assumed in the form `Goldbach.D1_used` (definitions.md Sürüm 1.4,"
+    "text": "(D1) (`q > 1`) and (D2) (`q = 1`). No GRH. (D1) is assumed in the form `Goldbach.D1_used` (<internal> Sürüm 1.4,"
    },
    {
     "line": 4,
@@ -1570,7 +1570,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "(D1) (`q > 1`) and (D2) (`q = 1`). No GRH. (D1) is assumed in the form `Goldbach.D1_used` (definitions.md Sürüm 1.4,"
+    "text": "(D1) (`q > 1`) and (D2) (`q = 1`). No GRH. (D1) is assumed in the form `Goldbach.D1_used` (<internal> Sürüm 1.4,"
    },
    {
     "line": 5,
@@ -2360,7 +2360,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §4, Lemma 4.3(4) (`lem:P2`: the function `𝔐`), the first sentence of Lemma 4.1"
+    "text": "Faz 5 M5d (<internal> \"M5p\"). Paper §4, Lemma 4.3(4) (`lem:P2`: the function `𝔐`), the first sentence of Lemma 4.1"
    },
    {
     "line": 2,
@@ -2368,15 +2368,15 @@
     "cat": "milestone",
     "match": "M5d",
     "class": "m",
-    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §4, Lemma 4.3(4) (`lem:P2`: the function `𝔐`), the first sentence of Lemma 4.1"
+    "text": "Faz 5 M5d (<internal> \"M5p\"). Paper §4, Lemma 4.3(4) (`lem:P2`: the function `𝔐`), the first sentence of Lemma 4.1"
    },
    {
     "line": 2,
     "col": 12,
     "cat": "state_file",
-    "match": "plan.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5 M5d (plan.md \"M5p\"). Paper §4, Lemma 4.3(4) (`lem:P2`: the function `𝔐`), the first sentence of Lemma 4.1"
+    "text": "Faz 5 M5d (<internal> \"M5p\"). Paper §4, Lemma 4.3(4) (`lem:P2`: the function `𝔐`), the first sentence of Lemma 4.1"
    },
    {
     "line": 10,
@@ -2440,9 +2440,9 @@
     "line": 9,
     "col": 49,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`)."
+    "text": "  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (<internal> Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`)."
    },
    {
     "line": 9,
@@ -2450,7 +2450,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`)."
+    "text": "  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (<internal> Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`)."
    },
    {
     "line": 9,
@@ -2458,7 +2458,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`)."
+    "text": "  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (<internal> Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`)."
    },
    {
     "line": 9,
@@ -2466,7 +2466,7 @@
     "cat": "turkish_misc",
     "match": "geçersiz",
     "class": "m",
-    "text": "  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`)."
+    "text": "  `X ≥ 4·10^18`, `E(X) ≤ (311/100)√X (log X)³` (<internal> Sürüm 1.5; Sürüm 1.3 (geçersiz): `22/5`)."
    }
   ],
   "code/lean/Goldbach/Analytic/Parseval.lean": [
@@ -2570,7 +2570,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5 M3 (prerequisite Ö1 of `reviews/2026-11-27_critic_M1.md`). Residue theorem on rectangles for"
+    "text": "Faz 5 M3 (prerequisite Ö1 of `<internal>`). Residue theorem on rectangles for"
    },
    {
     "line": 2,
@@ -2578,15 +2578,15 @@
     "cat": "milestone",
     "match": "M3",
     "class": "m",
-    "text": "Faz 5 M3 (prerequisite Ö1 of `reviews/2026-11-27_critic_M1.md`). Residue theorem on rectangles for"
+    "text": "Faz 5 M3 (prerequisite Ö1 of `<internal>`). Residue theorem on rectangles for"
    },
    {
     "line": 2,
     "col": 31,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5 M3 (prerequisite Ö1 of `reviews/2026-11-27_critic_M1.md`). Residue theorem on rectangles for"
+    "text": "Faz 5 M3 (prerequisite Ö1 of `<internal>`). Residue theorem on rectangles for"
    }
   ],
   "code/lean/Goldbach/Analytic/RightEdge.lean": [
@@ -2622,7 +2622,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5 small Lean round (after M3 and const44 critics): `#print axioms` for every new or changed"
+    "text": "Faz 5 small Lean round (after M3 and const44 <internal>): `#print axioms` for every new or changed"
    },
    {
     "line": 2,
@@ -2630,7 +2630,7 @@
     "cat": "round",
     "match": "small Lean round",
     "class": "m",
-    "text": "Faz 5 small Lean round (after M3 and const44 critics): `#print axioms` for every new or changed"
+    "text": "Faz 5 small Lean round (after M3 and const44 <internal>): `#print axioms` for every new or changed"
    },
    {
     "line": 2,
@@ -2638,7 +2638,7 @@
     "cat": "milestone",
     "match": "M3",
     "class": "m",
-    "text": "Faz 5 small Lean round (after M3 and const44 critics): `#print axioms` for every new or changed"
+    "text": "Faz 5 small Lean round (after M3 and const44 <internal>): `#print axioms` for every new or changed"
    },
    {
     "line": 4,
@@ -2762,15 +2762,15 @@
     "cat": "milestone",
     "match": "M5e",
     "class": "m",
-    "text": "Bridges (M5e critic (c), K3):"
+    "text": "Bridges (M5e <internal> (c), K3):"
    },
    {
     "line": 9,
     "col": 14,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "Bridges (M5e critic (c), K3):"
+    "text": "Bridges (M5e <internal> (c), K3):"
    }
   ],
   "code/lean/Goldbach/Analytic/VarImaj.lean": [
@@ -2820,17 +2820,17 @@
     "line": 13,
     "col": 75,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "character `(1 : DirichletCharacter ℂ q).primitiveCharacter` (conductor 1; critic 1730 (f)9: the type difference is"
+    "text": "character `(1 : DirichletCharacter ℂ q).primitiveCharacter` (conductor 1; <internal> 1730 (f)9: the type difference is"
    },
    {
     "line": 17,
     "col": 63,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "`s = 3/2` applied to the continuous pointwise A6(a) majorant (critic 1730 (d)); `∫₀^V(1+u²)^{−3/4} ≤ 3`,"
+    "text": "`s = 3/2` applied to the continuous pointwise A6(a) majorant (<internal> 1730 (d)); `∫₀^V(1+u²)^{−3/4} ≤ 3`,"
    }
   ],
   "code/lean/Goldbach/Analytic/VarP4a3.lean": [
@@ -3012,17 +3012,17 @@
     "line": 4,
     "col": 45,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "* `uOf_eq_div_nu`: `u = 2πλN|β| = 2π|β|/ν` (critic 1730 (d), (f)6, K1: the identity used by `lemmaA3`)."
+    "text": "* `uOf_eq_div_nu`: `u = 2πλN|β| = 2π|β|/ν` (<internal> 1730 (d), (f)6, K1: the identity used by `lemmaA3`)."
    },
    {
     "line": 6,
     "col": 85,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "  quotient (`P2_5_weight_sq` with `G = |E|²` and the coercion bridge `ratCast_div`, critic (f)1)."
+    "text": "  quotient (`P2_5_weight_sq` with `G = |E|²` and the coercion bridge `ratCast_div`, <internal> (f)1)."
    }
   ],
   "code/lean/Goldbach/Analytic/VarP4e3.lean": [
@@ -3054,9 +3054,9 @@
     "line": 11,
     "col": 39,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "  continuous `Ψ = (A6(c) majorant)²` (critic 1730 (d): A3 is applied to the pointwise A6 majorant, not to `Z⁺`);"
+    "text": "  continuous `Ψ = (A6(c) majorant)²` (<internal> 1730 (d): A3 is applied to the pointwise A6 majorant, not to `Z⁺`);"
    }
   ],
   "code/lean/Goldbach/Analytic/WindowCount.lean": [
@@ -3080,9 +3080,9 @@
     "line": 3,
     "col": 89,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "`code/notes/lemmas_4c_part3.md` §11 (Lemma W). Hypotheses: only `D1_used` (for `q > 1`; definitions.md"
+    "text": "`code/notes/lemmas_4c_part3.md` §11 (Lemma W). Hypotheses: only `D1_used` (for `q > 1`; <internal>"
    },
    {
     "line": 4,
@@ -3096,25 +3096,25 @@
     "line": 253,
     "col": 56,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "terms `−χ(−1)/4` no longer cancel and `+1/2` appears (`reviews/20261127-2320-critic.md` (b)). -/"
+    "text": "terms `−χ(−1)/4` no longer cancel and `+1/2` appears (`<internal>` (b)). -/"
    },
    {
     "line": 253,
     "col": 78,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "terms `−χ(−1)/4` no longer cancel and `+1/2` appears (`reviews/20261127-2320-critic.md` (b)). -/"
+    "text": "terms `−χ(−1)/4` no longer cancel and `+1/2` appears (`<internal>` (b)). -/"
    },
    {
     "line": 277,
     "col": 35,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- (D1) in real form (`D1_used`, definitions.md Sürüm 1.4): for `ℓ > 1.567`,"
+    "text": "/-- (D1) in real form (`D1_used`, <internal> Sürüm 1.4): for `ℓ > 1.567`,"
    },
    {
     "line": 277,
@@ -3122,7 +3122,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- (D1) in real form (`D1_used`, definitions.md Sürüm 1.4): for `ℓ > 1.567`,"
+    "text": "/-- (D1) in real form (`D1_used`, <internal> Sürüm 1.4): for `ℓ > 1.567`,"
    },
    {
     "line": 278,
@@ -3144,9 +3144,9 @@
     "line": 492,
     "col": 91,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **Lemma W (W3)** — paper Lemma 5.6 (W3), `lem:W`: assume (D1) (in the form `D1_used`, definitions.md"
+    "text": "/-- **Lemma W (W3)** — paper Lemma 5.6 (W3), `lem:W`: assume (D1) (in the form `D1_used`, <internal>"
    },
    {
     "line": 493,
@@ -3178,9 +3178,9 @@
     "line": 8,
     "col": 67,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "* `zeroCountL_le_NplusD1` : (D1) (in the form `Goldbach.D1_used`, definitions.md Sürüm 1.4; only its upper half"
+    "text": "* `zeroCountL_le_NplusD1` : (D1) (in the form `Goldbach.D1_used`, <internal> Sürüm 1.4; only its upper half"
    },
    {
     "line": 8,
@@ -3188,7 +3188,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "* `zeroCountL_le_NplusD1` : (D1) (in the form `Goldbach.D1_used`, definitions.md Sürüm 1.4; only its upper half"
+    "text": "* `zeroCountL_le_NplusD1` : (D1) (in the form `Goldbach.D1_used`, <internal> Sürüm 1.4; only its upper half"
    },
    {
     "line": 13,
@@ -3376,7 +3376,7 @@
     "cat": "faz",
     "match": "Faz",
     "class": "m",
-    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
+    "text": "Faz 5, Lean round 1.4a (<internal> `<internal>` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
    },
    {
     "line": 2,
@@ -3384,31 +3384,31 @@
     "cat": "round",
     "match": "Lean round",
     "class": "m",
-    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
+    "text": "Faz 5, Lean round 1.4a (<internal> `<internal>` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
    },
    {
     "line": 2,
     "col": 25,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
+    "text": "Faz 5, Lean round 1.4a (<internal> `<internal>` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
    },
    {
     "line": 2,
     "col": 33,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
+    "text": "Faz 5, Lean round 1.4a (<internal> `<internal>` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
    },
    {
     "line": 2,
     "col": 55,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "Faz 5, Lean round 1.4a (critic `reviews/20261127-2320-critic.md` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
+    "text": "Faz 5, Lean round 1.4a (<internal> `<internal>` T3): for `q = 1`, `a_𝟏(θ) = Z_𝟏(θ)`."
    },
    {
     "line": 5,
@@ -3422,9 +3422,9 @@
     "line": 32,
     "col": 54,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **`a_𝟏(θ) = Z_𝟏(θ)`** (Lemma 6.2(2) for `q = 1`; critic 2320 T3): for the character mod 1 and every real"
+    "text": "/-- **`a_𝟏(θ) = Z_𝟏(θ)`** (Lemma 6.2(2) for `q = 1`; <internal> 2320 T3): for the character mod 1 and every real"
    }
   ],
   "code/lean/Goldbach/AxiomsFaz5.lean": [
@@ -3442,17 +3442,17 @@
     "line": 7,
     "col": 6,
     "cat": "state_path",
-    "match": "state/",
+    "match": "<internal>",
     "class": "m",
-    "text": "See `state/definitions.md` (Version 0.1, G4; Version 0.4)."
+    "text": "See `<internal>` (Version 0.1, G4; Version 0.4)."
    },
    {
     "line": 7,
     "col": 12,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "See `state/definitions.md` (Version 0.1, G4; Version 0.4)."
+    "text": "See `<internal>` (Version 0.1, G4; Version 0.4)."
    },
    {
     "line": 47,
@@ -3498,9 +3498,9 @@
     "line": 48,
     "col": 103,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "`k = 3`, `X₀ = 4·10^18` and adds the named hypotheses `D1_BMOR`, `D2_BW` (main formal statement since definitions.md"
+    "text": "`k = 3`, `X₀ = 4·10^18` and adds the named hypotheses `D1_BMOR`, `D2_BW` (main formal statement since <internal>"
    },
    {
     "line": 49,
@@ -3516,9 +3516,9 @@
     "line": 10,
     "col": 46,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "`propext`, `Classical.choice`, `Quot.sound` (definitions.md, iddia kuralı 1)."
+    "text": "`propext`, `Classical.choice`, `Quot.sound` (<internal>, iddia kuralı 1)."
    }
   ],
   "code/lean/Goldbach/Cert/BoxEstar.lean": [
@@ -3864,9 +3864,9 @@
     "line": 796,
     "col": 36,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-! ## (i+) Lemma 7.4 — new proof (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §3, §5, §9)"
+    "text": "/-! ## (i+) Lemma 7.4 — new proof (<internal> Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §3, §5, §9)"
    },
    {
     "line": 796,
@@ -3874,7 +3874,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-! ## (i+) Lemma 7.4 — new proof (definitions.md Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §3, §5, §9)"
+    "text": "/-! ## (i+) Lemma 7.4 — new proof (<internal> Sürüm 1.5/1.5a; `code/notes/S1_iplus_lemma.md` §3, §5, §9)"
    },
    {
     "line": 799,
@@ -3914,9 +3914,9 @@
     "line": 52,
     "col": 48,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- D1's majorant `N^{+,+1}_q(t)` (part 1 P3d; definitions.md Sürüm 1.4, `Goldbach.D1_used`): for `t ≥ 5/7` it is"
+    "text": "/-- D1's majorant `N^{+,+1}_q(t)` (part 1 P3d; <internal> Sürüm 1.4, `Goldbach.D1_used`): for `t ≥ 5/7` it is"
    },
    {
     "line": 52,
@@ -3924,7 +3924,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- D1's majorant `N^{+,+1}_q(t)` (part 1 P3d; definitions.md Sürüm 1.4, `Goldbach.D1_used`): for `t ≥ 5/7` it is"
+    "text": "/-- D1's majorant `N^{+,+1}_q(t)` (part 1 P3d; <internal> Sürüm 1.4, `Goldbach.D1_used`): for `t ≥ 5/7` it is"
    },
    {
     "line": 53,
@@ -3938,9 +3938,9 @@
     "line": 141,
     "col": 85,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "`PD1_five_sevenths_le`, `PD1_ge_le`, which was used there only through `1 + ℓ > 0` (definitions.md Sürüm 1.4). -/"
+    "text": "`PD1_five_sevenths_le`, `PD1_ge_le`, which was used there only through `1 + ℓ > 0` (<internal> Sürüm 1.4). -/"
    },
    {
     "line": 141,
@@ -3948,7 +3948,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "`PD1_five_sevenths_le`, `PD1_ge_le`, which was used there only through `1 + ℓ > 0` (definitions.md Sürüm 1.4). -/"
+    "text": "`PD1_five_sevenths_le`, `PD1_ge_le`, which was used there only through `1 + ℓ > 0` (<internal> Sürüm 1.4). -/"
    },
    {
     "line": 150,
@@ -3972,9 +3972,9 @@
     "line": 18,
     "col": 99,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "* the boxed constant: `C ≤ C_A = 311/100` (`Sharp.C_le_C_A`, via the (i+) bound `Sharp.C_le_C_I`; definitions.md Sürüm 1.5;"
+    "text": "* the boxed constant: `C ≤ C_A = 311/100` (`Sharp.C_le_C_A`, via the (i+) bound `Sharp.C_le_C_I`; <internal> Sürüm 1.5;"
    },
    {
     "line": 18,
@@ -3982,7 +3982,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "* the boxed constant: `C ≤ C_A = 311/100` (`Sharp.C_le_C_A`, via the (i+) bound `Sharp.C_le_C_I`; definitions.md Sürüm 1.5;"
+    "text": "* the boxed constant: `C ≤ C_A = 311/100` (`Sharp.C_le_C_A`, via the (i+) bound `Sharp.C_le_C_I`; <internal> Sürüm 1.5;"
    },
    {
     "line": 19,
@@ -4070,17 +4070,17 @@
     "line": 7,
     "col": 2,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "`reviews/2026-11-27_critic_faz5_step2b.md` items Ö-2, K-1 (first half), K-2:"
+    "text": "`<internal>` items Ö-2, K-1 (first half), K-2:"
    },
    {
     "line": 13,
     "col": 9,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "  (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,"
+    "text": "  (i+) (<internal> Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,"
    },
    {
     "line": 13,
@@ -4088,7 +4088,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "  (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,"
+    "text": "  (i+) (<internal> Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,"
    },
    {
     "line": 13,
@@ -4096,7 +4096,7 @@
     "cat": "faz",
     "match": "faz5_iplus",
     "class": "m",
-    "text": "  (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,"
+    "text": "  (i+) (<internal> Sürüm 1.5/1.5a; faz5_iplus): `a₀ = a₀'` (`code/notes/S1_iplus_lemma.md` §3.6; `Box.phi0I` = `φ₀'`,"
    },
    {
     "line": 16,
@@ -4206,9 +4206,9 @@
     "line": 126,
     "col": 72,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **K-1 (first half).** The `ℓ` of hypotheses `D1_used` (main chain, definitions.md Sürüm 1.4) and `D1_BMOR`"
+    "text": "/-- **K-1 (first half).** The `ℓ` of hypotheses `D1_used` (main chain, <internal> Sürüm 1.4) and `D1_BMOR`"
    },
    {
     "line": 126,
@@ -4216,7 +4216,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- **K-1 (first half).** The `ℓ` of hypotheses `D1_used` (main chain, definitions.md Sürüm 1.4) and `D1_BMOR`"
+    "text": "/-- **K-1 (first half).** The `ℓ` of hypotheses `D1_used` (main chain, <internal> Sürüm 1.4) and `D1_BMOR`"
    }
   ],
   "code/lean/Goldbach/Cert/Close2d.lean": [
@@ -4224,25 +4224,25 @@
     "line": 6,
     "col": 2,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "`reviews/2026-11-27_critic_faz5_step2c.md` T-3, K-2 and `reviews/2026-11-27_critic_faz5_step2a.md`"
+    "text": "`<internal>` T-3, K-2 and `<internal>`"
    },
    {
     "line": 6,
     "col": 58,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "`reviews/2026-11-27_critic_faz5_step2c.md` T-3, K-2 and `reviews/2026-11-27_critic_faz5_step2a.md`"
+    "text": "`<internal>` T-3, K-2 and `<internal>`"
    },
    {
     "line": 18,
     "col": 42,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "That D1 (in the form `Goldbach.D1_used`, definitions.md Sürüm 1.4), D2 give `N ≤ N⁺` for the majorants"
+    "text": "That D1 (in the form `Goldbach.D1_used`, <internal> Sürüm 1.4), D2 give `N ≤ N⁺` for the majorants"
    },
    {
     "line": 18,
@@ -4250,7 +4250,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "That D1 (in the form `Goldbach.D1_used`, definitions.md Sürüm 1.4), D2 give `N ≤ N⁺` for the majorants"
+    "text": "That D1 (in the form `Goldbach.D1_used`, <internal> Sürüm 1.4), D2 give `N ≤ N⁺` for the majorants"
    },
    {
     "line": 20,
@@ -4378,9 +4378,9 @@
     "line": 22,
     "col": 16,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "  value `a₀'` (definitions.md Sürüm 1.5/1.5a), with the sharper bound `a₀' ≤ A0I = 326443/100000` (`enc_a0Val_I`)."
+    "text": "  value `a₀'` (<internal> Sürüm 1.5/1.5a), with the sharper bound `a₀' ≤ A0I = 326443/100000` (`enc_a0Val_I`)."
    },
    {
     "line": 22,
@@ -4388,7 +4388,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "  value `a₀'` (definitions.md Sürüm 1.5/1.5a), with the sharper bound `a₀' ≤ A0I = 326443/100000` (`enc_a0Val_I`)."
+    "text": "  value `a₀'` (<internal> Sürüm 1.5/1.5a), with the sharper bound `a₀' ≤ A0I = 326443/100000` (`enc_a0Val_I`)."
    },
    {
     "line": 24,
@@ -4402,9 +4402,9 @@
     "line": 26,
     "col": 34,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
+    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; <internal> Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
    },
    {
     "line": 26,
@@ -4412,7 +4412,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
+    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; <internal> Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
    },
    {
     "line": 26,
@@ -4420,7 +4420,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
+    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; <internal> Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
    },
    {
     "line": 26,
@@ -4428,7 +4428,7 @@
     "cat": "turkish_misc",
     "match": "geçersiz",
     "class": "m",
-    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
+    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; <internal> Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
    },
    {
     "line": 26,
@@ -4436,7 +4436,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; definitions.md Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
+    "text": "`C ≤ C_A = 311/100` (`C_le_C_A`; <internal> Sürüm 1.5). Sürüm 1.3 (geçersiz, Sürüm 1.5): `C ≤ 22/5`"
    },
    {
     "line": 45,
@@ -4498,9 +4498,9 @@
     "line": 92,
     "col": 11,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus; hand edit, not produced by `gen_sharp.py`):"
+    "text": "/-- (i+) (<internal> Sürüm 1.5/1.5a; faz5_iplus; hand edit, not produced by `gen_sharp.py`):"
    },
    {
     "line": 92,
@@ -4508,7 +4508,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus; hand edit, not produced by `gen_sharp.py`):"
+    "text": "/-- (i+) (<internal> Sürüm 1.5/1.5a; faz5_iplus; hand edit, not produced by `gen_sharp.py`):"
    },
    {
     "line": 92,
@@ -4516,7 +4516,7 @@
     "cat": "faz",
     "match": "faz5_iplus",
     "class": "m",
-    "text": "/-- (i+) (definitions.md Sürüm 1.5/1.5a; faz5_iplus; hand edit, not produced by `gen_sharp.py`):"
+    "text": "/-- (i+) (<internal> Sürüm 1.5/1.5a; faz5_iplus; hand edit, not produced by `gen_sharp.py`):"
    },
    {
     "line": 95,
@@ -4530,9 +4530,9 @@
     "line": 147,
     "col": 14,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-! ## (i+) (definitions.md Sürüm 1.5/1.5a): `a₀ ≤ A0I` and the Lean-certified C bound"
+    "text": "/-! ## (i+) (<internal> Sürüm 1.5/1.5a): `a₀ ≤ A0I` and the Lean-certified C bound"
    },
    {
     "line": 147,
@@ -4540,7 +4540,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-! ## (i+) (definitions.md Sürüm 1.5/1.5a): `a₀ ≤ A0I` and the Lean-certified C bound"
+    "text": "/-! ## (i+) (<internal> Sürüm 1.5/1.5a): `a₀ ≤ A0I` and the Lean-certified C bound"
    },
    {
     "line": 150,
@@ -4562,9 +4562,9 @@
     "line": 184,
     "col": 44,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "hypothesis. `C_le_C_A` (`≤ C_A = 311/100`, definitions.md Sürüm 1.5) is proved from this bound. -/"
+    "text": "hypothesis. `C_le_C_A` (`≤ C_A = 311/100`, <internal> Sürüm 1.5) is proved from this bound. -/"
    },
    {
     "line": 184,
@@ -4572,15 +4572,15 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "hypothesis. `C_le_C_A` (`≤ C_A = 311/100`, definitions.md Sürüm 1.5) is proved from this bound. -/"
+    "text": "hypothesis. `C_le_C_A` (`≤ C_A = 311/100`, <internal> Sürüm 1.5) is proved from this bound. -/"
    },
    {
     "line": 213,
     "col": 46,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **Main certificate (steps 2a + 2b, (i+); definitions.md Sürüm 1.5).** With `n₀^{D1} = 372453/500000`,"
+    "text": "/-- **Main certificate (steps 2a + 2b, (i+); <internal> Sürüm 1.5).** With `n₀^{D1} = 372453/500000`,"
    },
    {
     "line": 213,
@@ -4588,7 +4588,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- **Main certificate (steps 2a + 2b, (i+); definitions.md Sürüm 1.5).** With `n₀^{D1} = 372453/500000`,"
+    "text": "/-- **Main certificate (steps 2a + 2b, (i+); <internal> Sürüm 1.5).** With `n₀^{D1} = 372453/500000`,"
    },
    {
     "line": 220,
@@ -4628,9 +4628,9 @@
     "line": 5,
     "col": 44,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "# Axiom audit — constant renewal C = 22/5 (definitions.md Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)"
+    "text": "# Axiom audit — constant renewal C = 22/5 (<internal> Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)"
    },
    {
     "line": 5,
@@ -4638,7 +4638,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "# Axiom audit — constant renewal C = 22/5 (definitions.md Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)"
+    "text": "# Axiom audit — constant renewal C = 22/5 (<internal> Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)"
    },
    {
     "line": 5,
@@ -4646,7 +4646,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "# Axiom audit — constant renewal C = 22/5 (definitions.md Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)"
+    "text": "# Axiom audit — constant renewal C = 22/5 (<internal> Sürüm 1.3; the constant is now `C_A = 311/100`, Sürüm 1.5)"
    },
    {
     "line": 7,
@@ -4712,9 +4712,9 @@
     "line": 45,
     "col": 59,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "constant `C₂ = ∏_{p≥3}(1 - (p-1)^{-2})`, normalisation of definitions.md Sürüm 0.1). -/"
+    "text": "constant `C₂ = ∏_{p≥3}(1 - (p-1)^{-2})`, normalisation of <internal> Sürüm 0.1). -/"
    },
    {
     "line": 45,
@@ -4722,7 +4722,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "constant `C₂ = ∏_{p≥3}(1 - (p-1)^{-2})`, normalisation of definitions.md Sürüm 0.1). -/"
+    "text": "constant `C₂ = ∏_{p≥3}(1 - (p-1)^{-2})`, normalisation of <internal> Sürüm 0.1). -/"
    }
   ],
   "code/lean/Goldbach/Cert/Prototype.lean": [
@@ -4762,9 +4762,9 @@
     "line": 22,
     "col": 9,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "  Since definitions.md Sürüm 1.1 (user decision 2026-11-26) the constant of `TheoremA_final` is"
+    "text": "  Since <internal> Sürüm 1.1 (user decision 2026-11-26) the constant of `TheoremA_final` is"
    },
    {
     "line": 22,
@@ -4772,7 +4772,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "  Since definitions.md Sürüm 1.1 (user decision 2026-11-26) the constant of `TheoremA_final` is"
+    "text": "  Since <internal> Sürüm 1.1 (user decision 2026-11-26) the constant of `TheoremA_final` is"
    },
    {
     "line": 179,
@@ -4922,9 +4922,9 @@
     "line": 32,
     "col": 97,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "* **`theoremA_used_of_propKstar : PropKstar_analytic → TheoremA_used`** (main formal statement, definitions.md"
+    "text": "* **`theoremA_used_of_propKstar : PropKstar_analytic → TheoremA_used`** (main formal statement, <internal>"
    },
    {
     "line": 33,
@@ -4938,9 +4938,9 @@
     "line": 35,
     "col": 3,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "  definitions.md Sürüm 1.5) from the analytic statement of Proposition K̄* (`lemmas_4c_part3.md` §9.1, with"
+    "text": "  <internal> Sürüm 1.5) from the analytic statement of Proposition K̄* (`lemmas_4c_part3.md` §9.1, with"
    },
    {
     "line": 35,
@@ -4948,7 +4948,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "  definitions.md Sürüm 1.5) from the analytic statement of Proposition K̄* (`lemmas_4c_part3.md` §9.1, with"
+    "text": "  <internal> Sürüm 1.5) from the analytic statement of Proposition K̄* (`lemmas_4c_part3.md` §9.1, with"
    },
    {
     "line": 39,
@@ -5002,9 +5002,9 @@
     "line": 431,
     "col": 45,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "named hypotheses D1 (in the form `D1_used`, definitions.md Sürüm 1.4: upper half for every `ℓ`, lower half for"
+    "text": "named hypotheses D1 (in the form `D1_used`, <internal> Sürüm 1.4: upper half for every `ℓ`, lower half for"
    },
    {
     "line": 431,
@@ -5012,15 +5012,15 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "named hypotheses D1 (in the form `D1_used`, definitions.md Sürüm 1.4: upper half for every `ℓ`, lower half for"
+    "text": "named hypotheses D1 (in the form `D1_used`, <internal> Sürüm 1.4: upper half for every `ℓ`, lower half for"
    },
    {
     "line": 435,
     "col": 49,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "Parameters: `κ = 3773/10000` (`Cert.Sharp.kap`, definitions.md Sürüm 1.3) and `a₀ = a₀'` of the (i+) form of"
+    "text": "Parameters: `κ = 3773/10000` (`Cert.Sharp.kap`, <internal> Sürüm 1.3) and `a₀ = a₀'` of the (i+) form of"
    },
    {
     "line": 435,
@@ -5028,15 +5028,15 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "Parameters: `κ = 3773/10000` (`Cert.Sharp.kap`, definitions.md Sürüm 1.3) and `a₀ = a₀'` of the (i+) form of"
+    "text": "Parameters: `κ = 3773/10000` (`Cert.Sharp.kap`, <internal> Sürüm 1.3) and `a₀ = a₀'` of the (i+) form of"
    },
    {
     "line": 436,
     "col": 42,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "Lemma U (`code/notes/S1_iplus_lemma.md`, definitions.md Sürüm 1.5/1.5a; `Cert.Estar.Ifin.a0 = Cert.Sharp.a0Val`,"
+    "text": "Lemma U (`code/notes/S1_iplus_lemma.md`, <internal> Sürüm 1.5/1.5a; `Cert.Estar.Ifin.a0 = Cert.Sharp.a0Val`,"
    },
    {
     "line": 436,
@@ -5044,7 +5044,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "Lemma U (`code/notes/S1_iplus_lemma.md`, definitions.md Sürüm 1.5/1.5a; `Cert.Estar.Ifin.a0 = Cert.Sharp.a0Val`,"
+    "text": "Lemma U (`code/notes/S1_iplus_lemma.md`, <internal> Sürüm 1.5/1.5a; `Cert.Estar.Ifin.a0 = Cert.Sharp.a0Val`,"
    },
    {
     "line": 439,
@@ -5098,9 +5098,9 @@
     "line": 494,
     "col": 92,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **Theorem A (main formal statement) from Proposition K̄\\*** (fully proved, no `sorry`; definitions.md"
+    "text": "/-- **Theorem A (main formal statement) from Proposition K̄\\*** (fully proved, no `sorry`; <internal>"
    },
    {
     "line": 495,
@@ -5114,9 +5114,9 @@
     "line": 496,
     "col": 86,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "GRH, `D1_used`, D2, for every integer `X ≥ 4·10^18`, `E(X) ≤ (311/100)·√X·(log X)³` (definitions.md Sürüm 1.5)."
+    "text": "GRH, `D1_used`, D2, for every integer `X ≥ 4·10^18`, `E(X) ≤ (311/100)·√X·(log X)³` (<internal> Sürüm 1.5)."
    },
    {
     "line": 496,
@@ -5124,7 +5124,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "GRH, `D1_used`, D2, for every integer `X ≥ 4·10^18`, `E(X) ≤ (311/100)·√X·(log X)³` (definitions.md Sürüm 1.5)."
+    "text": "GRH, `D1_used`, D2, for every integer `X ≥ 4·10^18`, `E(X) ≤ (311/100)·√X·(log X)³` (<internal> Sürüm 1.5)."
    },
    {
     "line": 499,
@@ -5178,9 +5178,9 @@
     "line": 532,
     "col": 82,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **Corollary C (main formal statement) from Proposition K̄\\*** (fully proved; definitions.md Sürüm 1.4a): with"
+    "text": "/-- **Corollary C (main formal statement) from Proposition K̄\\*** (fully proved; <internal> Sürüm 1.4a): with"
    },
    {
     "line": 532,
@@ -5188,7 +5188,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- **Corollary C (main formal statement) from Proposition K̄\\*** (fully proved; definitions.md Sürüm 1.4a): with"
+    "text": "/-- **Corollary C (main formal statement) from Proposition K̄\\*** (fully proved; <internal> Sürüm 1.4a): with"
    },
    {
     "line": 534,
@@ -5250,9 +5250,9 @@
     "line": 541,
     "col": 64,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "`D1_BMOR` of `TheoremA_final` enters only through this bridge (definitions.md Sürüm 1.4, 1.4a). -/"
+    "text": "`D1_BMOR` of `TheoremA_final` enters only through this bridge (<internal> Sürüm 1.4, 1.4a). -/"
    },
    {
     "line": 541,
@@ -5260,7 +5260,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "`D1_BMOR` of `TheoremA_final` enters only through this bridge (definitions.md Sürüm 1.4, 1.4a). -/"
+    "text": "`D1_BMOR` of `TheoremA_final` enters only through this bridge (<internal> Sürüm 1.4, 1.4a). -/"
    },
    {
     "line": 546,
@@ -5508,9 +5508,9 @@
     "line": 29,
     "col": 2,
     "cat": "state_file",
-    "match": "limits.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "(limits.md L4, `TheoremA.lean` docstring)."
+    "text": "(<internal> L4, `TheoremA.lean` docstring)."
    }
   ],
   "code/lean/Goldbach/Final.lean": [
@@ -5528,9 +5528,9 @@
     "line": 8,
     "col": 50,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "statement, never axioms). Main formal statement (definitions.md Sürüm 1.4a): `Goldbach.TheoremA_used`, with"
+    "text": "statement, never axioms). Main formal statement (<internal> Sürüm 1.4a): `Goldbach.TheoremA_used`, with"
    },
    {
     "line": 8,
@@ -5538,15 +5538,15 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "statement, never axioms). Main formal statement (definitions.md Sürüm 1.4a): `Goldbach.TheoremA_used`, with"
+    "text": "statement, never axioms). Main formal statement (<internal> Sürüm 1.4a): `Goldbach.TheoremA_used`, with"
    },
    {
     "line": 11,
     "col": 25,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "`D1_BMOR_imp_D1_used`. (definitions.md Versions 0.8 and 0.9: the original two named hypotheses were"
+    "text": "`D1_BMOR_imp_D1_used`. (<internal> Versions 0.8 and 0.9: the original two named hypotheses were"
    },
    {
     "line": 12,
@@ -5562,15 +5562,15 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "**Sürüm 1.4 (definitions.md).** The main chain (Proposition K̄*, the explicit formula, the zero"
+    "text": "**Sürüm 1.4 (<internal>).** The main chain (Proposition K̄*, the explicit formula, the zero"
    },
    {
     "line": 22,
     "col": 14,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "**Sürüm 1.4 (definitions.md).** The main chain (Proposition K̄*, the explicit formula, the zero"
+    "text": "**Sürüm 1.4 (<internal>).** The main chain (Proposition K̄*, the explicit formula, the zero"
    },
    {
     "line": 26,
@@ -5584,25 +5584,25 @@
     "line": 31,
     "col": 17,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "by Corollary C (definitions.md Version 0.2)."
+    "text": "by Corollary C (<internal> Version 0.2)."
    },
    {
     "line": 103,
     "col": 34,
     "cat": "state_path",
-    "match": "state/",
+    "match": "<internal>",
     "class": "m",
-    "text": "Theorem 1.1 (TeX lines 170–176, `state/literature.md` Tur 15)."
+    "text": "Theorem 1.1 (TeX lines 170–176, `<internal>` Tur 15)."
    },
    {
     "line": 103,
     "col": 40,
     "cat": "state_file",
-    "match": "literature.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "Theorem 1.1 (TeX lines 170–176, `state/literature.md` Tur 15)."
+    "text": "Theorem 1.1 (TeX lines 170–176, `<internal>` Tur 15)."
    },
    {
     "line": 103,
@@ -5610,15 +5610,15 @@
     "cat": "tur",
     "match": "Tur",
     "class": "m",
-    "text": "Theorem 1.1 (TeX lines 170–176, `state/literature.md` Tur 15)."
+    "text": "Theorem 1.1 (TeX lines 170–176, `<internal>` Tur 15)."
    },
    {
     "line": 105,
     "col": 7,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "Since definitions.md Sürüm 1.4 this is **not** a hypothesis of the main chain: the main chain"
+    "text": "Since <internal> Sürüm 1.4 this is **not** a hypothesis of the main chain: the main chain"
    },
    {
     "line": 105,
@@ -5626,15 +5626,15 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "Since definitions.md Sürüm 1.4 this is **not** a hypothesis of the main chain: the main chain"
+    "text": "Since <internal> Sürüm 1.4 this is **not** a hypothesis of the main chain: the main chain"
    },
    {
     "line": 138,
     "col": 59,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-! ## D1_used: the weakest form of D1 used by the proof (definitions.md Sürüm 1.4) -/"
+    "text": "/-! ## D1_used: the weakest form of D1 used by the proof (<internal> Sürüm 1.4) -/"
    },
    {
     "line": 138,
@@ -5642,15 +5642,15 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-! ## D1_used: the weakest form of D1 used by the proof (definitions.md Sürüm 1.4) -/"
+    "text": "/-! ## D1_used: the weakest form of D1 used by the proof (<internal> Sürüm 1.4) -/"
    },
    {
     "line": 140,
     "col": 67,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **`D1_used`** — the form of (D1) that the main chain assumes (definitions.md Sürüm 1.4;"
+    "text": "/-- **`D1_used`** — the form of (D1) that the main chain assumes (<internal> Sürüm 1.4;"
    },
    {
     "line": 140,
@@ -5658,31 +5658,31 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- **`D1_used`** — the form of (D1) that the main chain assumes (definitions.md Sürüm 1.4;"
+    "text": "/-- **`D1_used`** — the form of (D1) that the main chain assumes (<internal> Sürüm 1.4;"
    },
    {
     "line": 141,
     "col": 2,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "`reviews/20261127-2320-critic.md` C1, (b)). For χ primitive mod `q > 1` and `T ≥ 5/7`, with"
+    "text": "`<internal>` C1, (b)). For χ primitive mod `q > 1` and `T ≥ 5/7`, with"
    },
    {
     "line": 141,
     "col": 24,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "`reviews/20261127-2320-critic.md` C1, (b)). For χ primitive mod `q > 1` and `T ≥ 5/7`, with"
+    "text": "`<internal>` C1, (b)). For χ primitive mod `q > 1` and `T ≥ 5/7`, with"
    },
    {
     "line": 160,
     "col": 30,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **`D1_BMOR → D1_used`** (definitions.md Sürüm 1.4, item 3). For `ℓ ≤ 1.567` the source gives"
+    "text": "/-- **`D1_BMOR → D1_used`** (<internal> Sürüm 1.4, item 3). For `ℓ ≤ 1.567` the source gives"
    },
    {
     "line": 160,
@@ -5690,7 +5690,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- **`D1_BMOR → D1_used`** (definitions.md Sürüm 1.4, item 3). For `ℓ ≤ 1.567` the source gives"
+    "text": "/-- **`D1_BMOR → D1_used`** (<internal> Sürüm 1.4, item 3). For `ℓ ≤ 1.567` the source gives"
    },
    {
     "line": 187,
@@ -5698,47 +5698,47 @@
     "cat": "round",
     "match": "Lean round",
     "class": "m",
-    "text": "/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion"
+    "text": "/- Lean round 1.4a (<internal> `<internal>` (d)): the former coercion"
    },
    {
     "line": 187,
     "col": 21,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion"
+    "text": "/- Lean round 1.4a (<internal> `<internal>` (d)): the former coercion"
    },
    {
     "line": 187,
     "col": 29,
     "cat": "reviews_path",
-    "match": "reviews/",
+    "match": "<internal>",
     "class": "m",
-    "text": "/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion"
+    "text": "/- Lean round 1.4a (<internal> `<internal>` (d)): the former coercion"
    },
    {
     "line": 187,
     "col": 51,
     "cat": "critic",
-    "match": "critic",
+    "match": "<internal>",
     "class": "m",
-    "text": "/- Lean round 1.4a (critic `reviews/20261128-0140-critic.md` (d)): the former coercion"
+    "text": "/- Lean round 1.4a (<internal> `<internal>` (d)): the former coercion"
    },
    {
     "line": 210,
     "col": 45,
     "cat": "state_path",
-    "match": "state/",
+    "match": "<internal>",
     "class": "m",
-    "text": "estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11; primary TeX check of v2: Tur 15). -/"
+    "text": "estimate is DOĞRULANMADI (not verified) in `<internal>` (Tur 11; primary TeX check of v2: Tur 15). -/"
    },
    {
     "line": 210,
     "col": 51,
     "cat": "state_file",
-    "match": "literature.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11; primary TeX check of v2: Tur 15). -/"
+    "text": "estimate is DOĞRULANMADI (not verified) in `<internal>` (Tur 11; primary TeX check of v2: Tur 15). -/"
    },
    {
     "line": 210,
@@ -5746,7 +5746,7 @@
     "cat": "tur",
     "match": "Tur",
     "class": "m",
-    "text": "estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11; primary TeX check of v2: Tur 15). -/"
+    "text": "estimate is DOĞRULANMADI (not verified) in `<internal>` (Tur 11; primary TeX check of v2: Tur 15). -/"
    },
    {
     "line": 210,
@@ -5754,23 +5754,23 @@
     "cat": "tur",
     "match": "Tur",
     "class": "m",
-    "text": "estimate is DOĞRULANMADI (not verified) in `state/literature.md` (Tur 11; primary TeX check of v2: Tur 15). -/"
+    "text": "estimate is DOĞRULANMADI (not verified) in `<internal>` (Tur 11; primary TeX check of v2: Tur 15). -/"
    },
    {
     "line": 223,
     "col": 103,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "gaps up to 4·10^18*, Math. Comp. 83 (2014), 2033–2060, DOI 10.1090/S0025-5718-2013-02787-1. **Caveat (definitions.md Version 0.2,"
+    "text": "gaps up to 4·10^18*, Math. Comp. 83 (2014), 2033–2060, DOI 10.1090/S0025-5718-2013-02787-1. **Caveat (<internal> Version 0.2,"
    },
    {
     "line": 224,
     "col": 1,
     "cat": "state_file",
-    "match": "limits.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "limits.md L1):** the test was run up to `4·10^18`, but the independent double check covers"
+    "text": "<internal> L1):** the test was run up to `4·10^18`, but the independent double check covers"
    }
   ],
   "code/lean/Goldbach/Pilot/GammaDecay.lean": [
@@ -5836,9 +5836,9 @@
     "line": 10,
     "col": 26,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "**Main formal statement (definitions.md Sürüm 1.4a): `TheoremA_used`** (and `CorollaryC_used`), with the"
+    "text": "**Main formal statement (<internal> Sürüm 1.4a): `TheoremA_used`** (and `CorollaryC_used`), with the"
    },
    {
     "line": 10,
@@ -5846,15 +5846,15 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "**Main formal statement (definitions.md Sürüm 1.4a): `TheoremA_used`** (and `CorollaryC_used`), with the"
+    "text": "**Main formal statement (<internal> Sürüm 1.4a): `TheoremA_used`** (and `CorollaryC_used`), with the"
    },
    {
     "line": 25,
     "col": 12,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "Constants (definitions.md Sürüm 1.5, user decision 2026-12-01):"
+    "text": "Constants (<internal> Sürüm 1.5, user decision 2026-12-01):"
    },
    {
     "line": 25,
@@ -5862,15 +5862,15 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "Constants (definitions.md Sürüm 1.5, user decision 2026-12-01):"
+    "text": "Constants (<internal> Sürüm 1.5, user decision 2026-12-01):"
    },
    {
     "line": 26,
     "col": 98,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "* `C = 311 / 100 = 3.11`. Reason: with the (i+) form of Lemma U (`code/notes/S1_iplus_lemma.md`; definitions.md"
+    "text": "* `C = 311 / 100 = 3.11`. Reason: with the (i+) form of Lemma U (`code/notes/S1_iplus_lemma.md`; <internal>"
    },
    {
     "line": 27,
@@ -6020,9 +6020,9 @@
     "line": 73,
     "col": 56,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- The constant `C` of Theorem A: `311 / 100 = 3.11` (definitions.md Sürüm 1.5, user decision 2026-12-01). The"
+    "text": "/-- The constant `C` of Theorem A: `311 / 100 = 3.11` (<internal> Sürüm 1.5, user decision 2026-12-01). The"
    },
    {
     "line": 73,
@@ -6030,7 +6030,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- The constant `C` of Theorem A: `311 / 100 = 3.11` (definitions.md Sürüm 1.5, user decision 2026-12-01). The"
+    "text": "/-- The constant `C` of Theorem A: `311 / 100 = 3.11` (<internal> Sürüm 1.5, user decision 2026-12-01). The"
    },
    {
     "line": 76,
@@ -6110,7 +6110,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,"
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (<internal> Sürüm 1.3,"
    },
    {
     "line": 81,
@@ -6118,7 +6118,7 @@
     "cat": "turkish_misc",
     "match": "geçersiz",
     "class": "m",
-    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,"
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (<internal> Sürüm 1.3,"
    },
    {
     "line": 81,
@@ -6126,15 +6126,15 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,"
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (<internal> Sürüm 1.3,"
    },
    {
     "line": 81,
     "col": 90,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,"
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (<internal> Sürüm 1.3,"
    },
    {
     "line": 81,
@@ -6142,7 +6142,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (definitions.md Sürüm 1.3,"
+    "text": "/-- **Sürüm 1.3 (geçersiz, Sürüm 1.5).** The former constant of Theorem A, `22/5 = 4.4` (<internal> Sürüm 1.3,"
    },
    {
     "line": 82,
@@ -6158,7 +6158,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md"
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (<internal>"
    },
    {
     "line": 86,
@@ -6166,7 +6166,7 @@
     "cat": "turkish_misc",
     "match": "geçersiz",
     "class": "m",
-    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md"
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (<internal>"
    },
    {
     "line": 86,
@@ -6174,15 +6174,15 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md"
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (<internal>"
    },
    {
     "line": 86,
     "col": 94,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (definitions.md"
+    "text": "/-- **Sürüm 1.1 (geçersiz, Sürüm 1.3).** The former constant of Theorem A, `513/100 = 5.13` (<internal>"
    },
    {
     "line": 87,
@@ -6204,9 +6204,9 @@
     "line": 101,
     "col": 17,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "`X₀ = 4·10^18` (definitions.md Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2)."
+    "text": "`X₀ = 4·10^18` (<internal> Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2)."
    },
    {
     "line": 101,
@@ -6214,7 +6214,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "`X₀ = 4·10^18` (definitions.md Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2)."
+    "text": "`X₀ = 4·10^18` (<internal> Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2)."
    },
    {
     "line": 101,
@@ -6222,7 +6222,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "`X₀ = 4·10^18` (definitions.md Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2)."
+    "text": "`X₀ = 4·10^18` (<internal> Sürüm 1.5; in the formal statement D1, D2 are named hypotheses, Sürüm 1.2)."
    },
    {
     "line": 105,
@@ -6308,25 +6308,25 @@
     "line": 118,
     "col": 1,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "definitions.md Version 0.2, limits.md L1), the bound of Theorem A,"
+    "text": "<internal> Version 0.2, <internal> L1), the bound of Theorem A,"
    },
    {
     "line": 118,
     "col": 29,
     "cat": "state_file",
-    "match": "limits.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "definitions.md Version 0.2, limits.md L1), the bound of Theorem A,"
+    "text": "<internal> Version 0.2, <internal> L1), the bound of Theorem A,"
    },
    {
     "line": 119,
     "col": 50,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
+    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, <internal> Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
    },
    {
     "line": 119,
@@ -6334,7 +6334,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
+    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, <internal> Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
    },
    {
     "line": 119,
@@ -6342,7 +6342,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
+    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, <internal> Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
    },
    {
     "line": 119,
@@ -6350,7 +6350,7 @@
     "cat": "turkish_misc",
     "match": "geçersiz",
     "class": "m",
-    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
+    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, <internal> Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
    },
    {
     "line": 119,
@@ -6358,7 +6358,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, definitions.md Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
+    "text": "`E(X) ≤ (311/100) · √X · (log X)^3` (`C = 3.11`, <internal> Sürüm 1.5; Sürüm 1.3 (geçersiz, Sürüm 1.5):"
    },
    {
     "line": 120,
@@ -6412,9 +6412,9 @@
     "line": 160,
     "col": 41,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **Theorem A (main formal statement, definitions.md Sürüm 1.4a).** Assume GRH for all Dirichlet"
+    "text": "/-- **Theorem A (main formal statement, <internal> Sürüm 1.4a).** Assume GRH for all Dirichlet"
    },
    {
     "line": 160,
@@ -6422,15 +6422,15 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- **Theorem A (main formal statement, definitions.md Sürüm 1.4a).** Assume GRH for all Dirichlet"
+    "text": "/-- **Theorem A (main formal statement, <internal> Sürüm 1.4a).** Assume GRH for all Dirichlet"
    },
    {
     "line": 172,
     "col": 43,
     "cat": "state_file",
-    "match": "definitions.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "/-- **Corollary C (main formal statement, definitions.md Sürüm 1.4a).** Under the hypotheses of"
+    "text": "/-- **Corollary C (main formal statement, <internal> Sürüm 1.4a).** Under the hypotheses of"
    },
    {
     "line": 172,
@@ -6438,7 +6438,7 @@
     "cat": "surum",
     "match": "Sürüm",
     "class": "m",
-    "text": "/-- **Corollary C (main formal statement, definitions.md Sürüm 1.4a).** Under the hypotheses of"
+    "text": "/-- **Corollary C (main formal statement, <internal> Sürüm 1.4a).** Under the hypotheses of"
    },
    {
     "line": 208,
@@ -6660,17 +6660,17 @@
     "line": 256,
     "col": 2,
     "cat": "state_path",
-    "match": "state/",
+    "match": "<internal>",
     "class": "m",
-    "text": "`state/claims.md` and earlier `#print axioms` files stay valid. Not to be confused with"
+    "text": "`<internal>` and earlier `#print axioms` files stay valid. Not to be confused with"
    },
    {
     "line": 256,
     "col": 8,
     "cat": "state_file",
-    "match": "claims.md",
+    "match": "<internal>",
     "class": "m",
-    "text": "`state/claims.md` and earlier `#print axioms` files stay valid. Not to be confused with"
+    "text": "`<internal>` and earlier `#print axioms` files stay valid. Not to be confused with"
    },
    {
     "line": 257,

@@ -1,4 +1,4 @@
-"""Faz 4d-on ek: (G)'nin ikiye bolunmesi (critic part3 C-1, orchestrator istegi). Titiz aralik (arb).
+"""Faz 4d-on ek: (G)'nin ikiye bolunmesi (<internal> part3 C-1, <internal> istegi). Titiz aralik (arb).
 
 Uc deger ayri anahtarlarla:
  (i)   n0_combined : Lemma G'(2) birlesik tanim (constants_4d_pre.n0_config ile ayni).

@@ -9,4 +9,4 @@ biten/toplam (asama): 6/6 (%100)
 baslangic (devam): 2026-12-01 17:10:45
 son guncelleme: 2026-12-01 17:45
 TAHMIN bitis: -
-durum: bitti (sonraki adim: critic L34_prep2 kisa kontrol, sonra L34)
+durum: bitti (sonraki adim: <internal> L34_prep2 kisa kontrol, sonra L34)

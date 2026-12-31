@@ -1,7 +1,7 @@
 # Ön kayıt — Faz 4d: Teorem A'nın C sabiti (results/4d_C/20261126-221304)
 
 Yazılma zamanı: 2026-11-26 22:13 (+03), **C'nin, K⁺_*'ın, a₁'in ya da herhangi bir ♯-niceliğin hiçbir değeri
-hesaplanmadan önce** (duman testi dahil). Yazan: experimenter. Bu dosya koşudan sonra değiştirilmez.
+hesaplanmadan önce** (duman testi dahil). Yazan: <internal>. Bu dosya koşudan sonra değiştirilmez.
 
 ## 1. Formül kaynağı (bağlayıcı)
 
@@ -10,7 +10,7 @@ hesaplanmadan önce** (duman testi dahil). Yazan: experimenter. Bu dosya koşuda
   𝔞_{1,n}, 𝔷_{1,n}, c_A, c_Z: Lemma A6^sp (§4R.3); ε_{A1}^♯, 𝔥₁^♯, 𝔥_Q^♯: §3.4; değişmeyen satırlar
   (X_Z^♯, X_Θ^♯, J_Z^♯, J_H^♯, B₁^♯, B₂^♯, i₀): `lemmas_4c_part2.md` §5.1 / §9.1; (E*) açılım kuralı: §12.1 (Rev. 2),
   biçim listesi §12.3, monotonluk ölçütü Lemma A7′ (§12.2). n₀^{D1}, n₀^ζ: Lemma G′ (Rev. 1) (§4R.2).
-- critic T-1 (4d-15(b)) doğru okuması uygulanır: K^{(ζ)}_* yalnız tanıdır, sınır değildir; n₀^ζ > n₀^{D1} iken
+- <internal> T-1 (4d-15(b)) doğru okuması uygulanır: K^{(ζ)}_* yalnız tanıdır, sınır değildir; n₀^ζ > n₀^{D1} iken
   K^{(ζ)}_* ≤ K⁺_* ve pay 1 − K^{(ζ)}_*/K⁺_* ≥ 0.
 
 ## 2. Sabit tutulanlar (arama dışı)

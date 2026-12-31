@@ -1,10 +1,10 @@
 # Ön kayıt — A6♮ (keskin A6) ile C sabiti (results/4d_C_A6sharp/20261127-153308)
 
 Yazılma zamanı: 2026-11-27 15:33 (+03), **a₀♮'ın, C'nin ya da bu deneyin herhangi bir sayısının hiçbir değeri hesaplanmadan önce**
-(duman testi dahil). Yazan: experimenter. Bu dosya koşudan sonra değiştirilmez.
+(duman testi dahil). Yazan: <internal>. Bu dosya koşudan sonra değiştirilmez.
 
-**Bu koşu teorem sabitini DEĞİŞTİRMEZ.** Teorem A'nın sabiti definitions.md'deki değerdir. Bu koşunun C'si "A6 keskin sürüm;
-teorem sabiti DEĞİL — kullanıcı kararı bekliyor" etiketiyle kaydedilir. Hiçbir yuvarlak aday "öneri" olarak seçilmez; yalnız pay ölçülür.
+**Bu koşu teorem sabitini DEĞİŞTİRMEZ.** Teorem A'nın sabiti <internal>'deki değerdir. Bu koşunun C'si "A6 keskin sürüm;
+teorem sabiti DEĞİL — <internal> kararı bekliyor" etiketiyle kaydedilir. Hiçbir yuvarlak aday "öneri" olarak seçilmez; yalnız pay ölçülür.
 
 ## 1. Formül kaynağı (bağlayıcı)
 

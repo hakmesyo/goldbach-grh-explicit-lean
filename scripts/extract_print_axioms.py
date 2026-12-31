@@ -3,7 +3,7 @@
 Usage: python -B code/scripts/extract_print_axioms.py <build_log> <start_marker> <end_marker> <out_file>
 
 Lean wraps long `info: ... depends on axioms: [a, b,\n c]` messages over several lines; a plain
-`grep` keeps only the first physical line (critic M1, K1). This script takes the section of the log
+`grep` keeps only the first physical line (<internal> M1, K1). This script takes the section of the log
 between the two marker lines, joins each `depends on axioms: [...]` message up to its closing `]`
 (and keeps `does not depend on any axioms` messages), collapses internal whitespace and writes one
 entry per line. Nothing else is changed.

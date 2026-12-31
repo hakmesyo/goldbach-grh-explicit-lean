@@ -1,11 +1,11 @@
-"""Lean sertifika ureteclerinin ortak parametreleri (definitions.md surumleri).
+"""Lean sertifika ureteclerinin ortak parametreleri (<internal> surumleri).
 
 Ureteclerin (gen_all.py / gen_sharp.py / check_sharp.py, gen_estar_2c.py, cert_box_2b.py) hepsi parametreleri ve
 a_0 formulunu buradan okur; `--params <surum>` ile secilir. Varsayilan: gecerli surum (1.3).
 
-* "1.1": definitions.md Surum 1.1 (C = 513/100), kappa = 937/2000, a_0 = Lemma U (Rev. 1) (lemmas_4c_part3.md §5R),
+* "1.1": <internal> Surum 1.1 (C = 513/100), kappa = 937/2000, a_0 = Lemma U (Rev. 1) (lemmas_4c_part3.md §5R),
   A0 = 102757/10000 (adim 2b). Yalniz geriye donuk yeniden uretim (bayt-ayni kontrol) icin; GECERSIZ (Surum 1.3).
-* "1.3": definitions.md Surum 1.3 (C = 22/5), kappa = 3773/10000, a_0 = a_0-natural (Lemma U-natural,
+* "1.3": <internal> Surum 1.3 (C = 22/5), kappa = 3773/10000, a_0 = a_0-natural (Lemma U-natural,
   lemmas_4c_part4.md §4). A0 (a_0-natural'in rasyonel ust siniri) on kayitli kurala gore secilir
   (results/faz5_const44/<damga>/prereg.md); deger burada sabitlenir.
 b, lambda, N_*, X_0, n_0^{D1}, n_0^zeta, P = 10^4 iki surumde ayni.

@@ -1,5 +1,5 @@
 """Phase 5 M8c: negative test of the metrics script (code/scripts/m8c_util.py metrics) on SYNTHETIC inputs, run
-before the record (critic 20261129-2335 K3/T2 hygiene).
+before the record (<internal> 20261129-2335 K3/T2 hygiene).
 
 Usage: python -B code/scripts/m8c_negtest.py <work_dir (big-file path)> <summary_dir (results/...)>
 Builds one synthetic all-pass run (P) and, for each criterion key X of m8c_util.CRITERIA, one synthetic run in

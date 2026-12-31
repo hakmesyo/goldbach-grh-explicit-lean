@@ -3,7 +3,7 @@
   "statement_lean_path": "code/lean/Goldbach/Statement.lean",
   "statement_lean_full_sha256": "caba0916420de82ee67f18004059e73b9a0c528ef90e4d7401c83c34ae6f7e1c",
   "statement_lean_full_sha256_matches_appC_printed": true,
-  "appC_path": "paper/sections/appC_lean.tex",
+  "appC_path": "<internal>",
   "appC_verbatim_tex_lines": [
     13,
     73

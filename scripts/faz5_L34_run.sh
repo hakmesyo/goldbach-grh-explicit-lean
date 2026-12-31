@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# faz5_L34: gonderim oncesi son temiz derleme + leanchecker + olcumler (C_A = 311/100). On kayit: definitions.md
-# Surum 1.5d (1.5b/1.5c ile), reviews/20261201-1600-critic.md L34 brief'i, <run>/prereg.md (+ ekler).
+# faz5_L34: <internal> son temiz derleme + leanchecker + olcumler (C_A = 311/100). On kayit: <internal>
+# Surum 1.5d (1.5b/1.5c ile), <internal> L34 brief'i, <run>/prereg.md (+ ekler).
 # Sirali; ayni anda tek Lean sureci (14 GB RAM). Fazlar ayri cagrilardir (her biri <= RUN_LIMIT_S saniye):
 #   dry   : kuru sinama (1.5d dort madde + 1.5b dort d' sinamasi + ekler) -> <run>/dry_test.txt (prereg gerekmez)
 #   build : (kosu 1) M8a protokolu: .lake/build tasinir (silinmez), her modul ayri `lake -v --no-cache build <M>`,
@@ -11,7 +11,7 @@
 #   final : betik/kaynak sha (metrics oncesi), metrics_<faz>.json, final --pre (metrics_final_pre.json; FAILED yazmaz),
 #           betik/kaynak sha (metrics SONRASI), final (metrics.json; olcut false ise FAILED.txt'ye EKLER)
 # Her fazin basinda ve sonunda kaynak agaci SRC_FREEZE ile, betikler SCRIPTS_FREEZE ile karsilastirilir (olcut).
-# Hazirlik-2 (definitions.md Surum 1.5f): faz basinda prereg/kaynak/betik tutmazsa faz calismaz (exit 4, FAILED.txt'ye
+# Hazirlik-2 (<internal> Surum 1.5f): faz basinda prereg/kaynak/betik tutmazsa faz calismaz (exit 4, FAILED.txt'ye
 # satir); bir faz ayni kosu klasorunde bir kez calisir (phase_started_<faz>.txt); tekrar yeni damga ya da <run>/attemptN/.
 # Kullanim (proje kokunden): bash code/scripts/faz5_L34_run.sh --run <results/faz5_L34/STAMP> --phase <faz> [--seed N]
 set -u
@@ -47,7 +47,7 @@ PROG="$ROOT/results/_progress/$EXPDIR.txt"
 LIMIT=${RUN_LIMIT_S:-6900}
 export PATH="$HOME/.elan/bin:$PATH"
 START=$(date '+%Y-%m-%d %H:%M:%S'); START_S=$(date +%s)
-# evidence protection (definitions.md Surum 1.5f; critic 1700 Soru 5): a phase runs at most once per run folder; a repeat
+# evidence protection (<internal> Surum 1.5f; <internal> 1700 Soru 5): a phase runs at most once per run folder; a repeat
 # goes to a new stamp or to <run>/attemptN/ (a complete new run folder). Nothing in an existing run folder is overwritten.
 if [ -e "$RUN/phase_started_$PHASE.txt" ]; then
   echo "phase $PHASE already started in $RUN ($(cat "$RUN/phase_started_$PHASE.txt")); use a new stamp or $RUN/attemptN/"; exit 2
@@ -93,14 +93,14 @@ REFSTOP="$BIG/progress_stop_$PHASE"; rm -f "$REFSTOP"
     fi
   done ) &
 REFPID=$!
-MEMSTOP="$BIG/mem_stop_$PHASE"; rm -f "$MEMSTOP"   # control file in results_big (critic 1700 Soru 5)
+MEMSTOP="$BIG/mem_stop_$PHASE"; rm -f "$MEMSTOP"   # control file in results_big (<internal> 1700 Soru 5)
 cleanup() { touch "$REFSTOP" "$MEMSTOP"; kill $REFPID 2>/dev/null; }
 trap cleanup EXIT
 stage() { STAGE="$1"; echo "$DONE $NSTEPS $1" > "$BIG/stage_$PHASE.txt"; progress calisiyor; }
 verify() { # kind label -> exit code of the comparison (0 = equal); recorded in verify_<kind>_<label>.json
   "$PY" -B "$UTIL" verify "$1" "$RUN" "$2" >> "$LOG" 2>&1; local R=$?; ev "== verify $1 $2 exit=$R"; return $R
 }
-fail_early() { # reason: phase start check failed -> the phase does not run (definitions.md Surum 1.5f, critic 1700 K2)
+fail_early() { # reason: phase start check failed -> the phase does not run (<internal> Surum 1.5f, <internal> 1700 K2)
   ev "== EARLY EXIT: $1"
   echo "FAILED: phase $PHASE early exit: $1 ($(date '+%F %T'))" >> "$RUN/FAILED.txt"
   STAGE="faz $PHASE"; progress "basarisiz: erken cikis ($1)"; exit 4
@@ -324,7 +324,7 @@ if [ "$PHASE" = final ]; then
     "$PY" -B "$UTIL" metrics "$P2" --run "$RUN" --big "$BIG" --seed "$SEED" >> "$LOG" 2>&1; ev "== metrics $P2 exit=$?"
     DONE=$((DONE + 1))
   done
-  # C1 (critic 1700): provisional call (metrics_final_pre.json, never FAILED.txt), post-metrics verification, final call
+  # C1 (<internal> 1700): provisional call (metrics_final_pre.json, never FAILED.txt), post-metrics verification, final call
   "$PY" -B "$UTIL" final --run "$RUN" --pre >> "$LOG" 2>&1; ev "== final --pre exit=$?"
   verify src final_post_metrics; verify scripts final_post_metrics
   "$PY" -B "$UTIL" final --run "$RUN" >> "$LOG" 2>&1; MRC=$?

@@ -2,6 +2,7 @@
 lean/.lake/
 # outputs of the commands in README.md (repository root only; logs/**/neg/ are recorded files)
 /neg/
+/out/
 /work/
 /.venv/
 __pycache__/

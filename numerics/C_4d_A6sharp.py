@@ -1,6 +1,6 @@
 """A6 keskin surumu (A6-natural) ile C sabiti: Lemma U-natural (a_0) + 4d'nin AYNI aramasi ve secim kurali.
 
-TEOREM SABITI DEGIL (kullanici karari bekliyor). On kayit: results/4d_C_A6sharp/<damga>/prereg.md.
+TEOREM SABITI DEGIL (<internal> karari bekliyor). On kayit: results/4d_C_A6sharp/<damga>/prereg.md.
 Formul kaynagi: code/notes/lemmas_4c_part4.md §4 (Lemma U-natural); geri kalan her sey C_4d.py ile birebir.
 
 C_4d.py DEGISTIRILMEZ: bu betik onu ice aktarir, yalniz `lemma_U` ve `progress` adlarini calisma aninda yeni

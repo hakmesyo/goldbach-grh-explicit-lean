@@ -90,7 +90,7 @@
    "code/scripts/m8c_mini_util.py"
   ],
   "paper_paths_differ_info": [
-   "paper/sections/s11_lean.tex"
+   "<internal>"
   ]
  },
  "forbidden_tokens": {
@@ -407,7 +407,7 @@
  "sources_start_end": {
   "non_paper_differ": [],
   "paper_differ_info": [
-   "paper/sections/s11_lean.tex"
+   "<internal>"
   ],
   "n_non_paper": 160
  },

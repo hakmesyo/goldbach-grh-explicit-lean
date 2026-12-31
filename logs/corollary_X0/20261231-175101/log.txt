@@ -1,0 +1,41 @@
+[    0.11s] constant of the corollary from the blocks above X_0 (V1 and V2); ball interval arithmetic (Arb, 120 bits)
+[    0.11s] ROUNDING: Every lower end is rounded down and every upper end is rounded up (directed decimal rounding of the exact endpoints of the Arb enclosures); an enclosure [lo, hi] contains the exact value.
+[    0.11s] smoke=False; settings {'P': 100000000, 'M': 100000000, 'route': 'lemma', 'n': 200000, 'tol0': 1e-06, 'tolU': 1e-12}; t1 = 1/100000
+[    0.80s] elek: 5761455 asal <= 100000000 (0.7 s)
+[   24.20s] euler_and_clambda(100000000,100000000) 24.1s, pi(X) = 5761455
+[   25.82s] z0 in [10.956 +/- 2.04e-4]; Delta_K4(0;14) in [10.956 +/- 2.04e-4]; J1(0) in [5.08 +/- 5.58e-3]; kuyruklar z:[4.271049245975271026725796175213714e-24 +/- 4.11e-58] j:[3.081026605499752073245407328087212e-28 +/- 6.54e-62]
+[   25.82s] quad n=200000 1.6s
+[   26.95s] n0 tol=1e-06: D1 372453/500000 z 3091053/500000 boxes [{'sup': 'sup_box_2d', 'splits': 26906, 'leaves': 26907, 'boxes_evaluated': 53814}, {'sup': 'sup_1d', 'splits': 427, 'leaves': 428, 'boxes_evaluated': 855}, {'sup': 'sup_1d', 'splits': 3, 'leaves': 4, 'boxes_evaluated': 7}] (1.1s)
+[   26.97s] [N_*] C in ['3.106405699212726e+0', '3.106405699213717e+0'] -> upper 1553202849607/500000000000 (record 1553202849607/500000000000: True); C <= 3.1064056993: True
+[   26.97s] [N_*] constant without the last term in ['2.900668567119748e+0', '2.900668567120739e+0'] -> upper 2900668567121/1000000000000 = 2.900668567121 (record 2900668567121/1000000000000: True); conditions {'C1': True, 'C2': True, 'C3': True, 'C4': True, 'C7': True, 'C6': True, 'C5': True}
+[   26.97s] [X_0] recomputation at N_* identical to the chain: {'K_star': True, 'C_cor': True}
+[   26.97s] [V1] Delta#(X0) ['6.015504173873295e-1', '6.015504173874424e-1']; I#(X0) ['1.334551118409457e-1', '1.334551118409458e-1']; J#(X0) ['5.760509714629887e-5', '5.760509714629888e-5']; V#(X0) ['9.384019629171802e-4', '9.384019629171803e-4']
+[   26.97s] [V1] F(X0) ['2.207514493415665e-1', '2.207514493416078e-1'] (F(N_*) ['2.461425734892627e-1', '2.461425734893048e-1']); eta(X0) ['4.717876072513787e-8', '4.717876072513788e-8'] (eta_* ['1.020550517980148e-5', '1.020550517980149e-5'])
+[   26.97s] [V1] C_cor^V1 in ['2.333044049436120e+0', '2.333044049436992e+0'] -> upper 2.333044049437; rounded up to two decimals 2.34; conditions hold: True
+[   26.97s] [V2] i0 ['-4.391257427211518e-1', '-4.391257427211517e-1']; eps_I#(X0)/X0 ['2.360595895697344e-3', '2.360595895697345e-3']; i1 ['-4.367651468254544e-1', '-4.367651468254543e-1']
+[   26.97s] [V2] sigma#(X0)/X0^(3/4) ['8.231562505474515e-5', '8.231562505474516e-5']; d ['3.264496736956787e+0', '3.264496736957005e+0']; u0 ['2.334658000811277e-2', '2.334658000811278e-2']
+[   26.97s] [V2] h(0) ['6.415194563208515e-1', '6.415194563209566e-1']; h(u0) ['5.416555064990905e-1', '5.416555064992022e-1']; lambda/4+i1 u0 ['1.232030275548844e-1', '1.232030275548845e-1']; I'(X0) ['1.232030275548844e-1', '1.232030275548845e-1']
+[   26.97s] [V2] monomial eps_I^#/N: a=1/4 factors f_20 c in ['1.6990999e+0', '1.6991000e+0'] margin in ['2.304200482e-1', '2.304200483e-1'] ok=True
+[   26.97s] [V2] monomial eps_I^#/N: a=1/2 factors 1 c in ['1.7678245e-1', '1.7678246e-1'] margin in ['5.000000000e-1', '5.000000000e-1'] ok=True
+[   26.97s] [V2] monomial eps_I^#/N: a=1/2 factors f_17 c in ['1.6977387e+1', '1.6977388e+1'] margin in ['4.673698029e-1', '4.673698030e-1'] ok=True
+[   26.97s] [V2] monomial eps_I^#/N: a=1/2 factors f_19 c in ['1.8077124e+1', '1.8077125e+1'] margin in ['4.686037023e-1', '4.686037024e-1'] ok=True
+[   26.97s] [V2] monomial eps_I^#/N: a=1/2 factors f_7 f_23 c in ['2.9433033e-1', '2.9433034e-1'] margin in ['4.399884951e-1', '4.399884952e-1'] ok=True
+[   26.97s] [V2] monomial eps_I^#/N: a=1 factors f_18 c in ['6.6381829e+1', '6.6381830e+1'] margin in ['9.675389778e-1', '9.675389779e-1'] ok=True
+[   26.97s] [V2] monomial eps_I^#/N: a=1 factors f_3 f_4 f_7 f_19 c in ['2.2313658e-1', '2.2313659e-1'] margin in ['8.753762388e-1', '8.753762389e-1'] ok=True
+[   26.97s] [V2] monomial eps_I^#/N: a=1 factors f_7 f_19 f_21 c in ['8.0715173e-2', '8.0715174e-2'] margin in ['9.304474852e-1', '9.304474853e-1'] ok=True
+[   26.97s] [V2] monomial eps_I^#/N: a=5/4 factors f_7 f_19 f_22 c in ['1.5144706e+0', '1.5144707e+0'] margin in ['1.168237886e+0', '1.168237887e+0'] ok=True
+[   26.97s] [V2] monomial eps_I^#/N: a=5/4 factors f_7 f_9^2 f_19 c in ['4.4512083e-2', '4.4512084e-2'] margin in ['1.133456565e+0', '1.133456566e+0'] ok=True
+[   26.97s] [V2] monomial eps_I^#/N: a=3/2 factors 1 c in ['3.1518864e+1', '3.1518865e+1'] margin in ['1.500000000e+0', '1.500000000e+0'] ok=True
+[   26.97s] [V2] monomial sigma^#/N^{3/4}: a=1/4 factors f_12 c in ['8.6632625e-2', '8.6632626e-2'] margin in ['2.179868706e-1', '2.179868707e-1'] ok=True
+[   26.97s] [V2] monomial sigma^#/N^{3/4}: a=1/2 factors f_16 c in ['1.9162743e+0', '1.9162744e+0'] margin in ['4.757025230e-1', '4.757025231e-1'] ok=True
+[   26.97s] [V2] monomial sigma^#/N^{3/4}: a=1/2 factors f_3 f_4 c in ['4.4308591e-1', '4.4308592e-1'] margin in ['4.344203044e-1', '4.344203045e-1'] ok=True
+[   26.97s] [V2] monomial sigma^#/N^{3/4}: a=3/4 factors f_3 f_4 c in ['7.2134752e-1', '7.2134753e-1'] margin in ['6.844203044e-1', '6.844203045e-1'] ok=True
+[   26.97s] [V2] monomial sigma^#/N^{3/4}: a=3/4 factors f_4 c in ['2.6093296e-1', '2.6093297e-1'] margin in ['7.165001604e-1', '7.165001605e-1'] ok=True
+[   26.97s] [V2] monomial sigma^#/N^{3/4}: a=1 factors f_11^2 c in ['2.0777642e-1', '2.0777643e-1'] margin in ['9.447044631e-1', '9.447044632e-1'] ok=True
+[   26.97s] [V2] monomial sigma^#/N^{3/4}: a=1 factors f_13 f_14 c in ['4.1555284e-1', '4.1555285e-1'] margin in ['9.564105199e-1', '9.564105200e-1'] ok=True
+[   26.97s] [V2] monomial sigma^#/N^{3/4}: a=1 factors f_15 c in ['3.0574669e-1', '3.0574670e-1'] margin in ['9.751053568e-1', '9.751053569e-1'] ok=True
+[   26.97s] [V2] conditions {'i1_lt_0': True, 'lambda/4+i1*u0_gt_0': True, 'h(0)_gt_0': True, 'h(u0)_gt_0': True, 'monomial_margins_positive(L0=L_star)': True}; expansion checks {'eps_I/N_at_X0': True, 'sigma/N^{3/4}_at_X0': True, 'eps_I/N_at_N_star': True, 'sigma/N^{3/4}_at_N_star': True, 'I_sharp_at_X0': True, 'Delta_sharp_at_X0': True, 'Delta_sharp(X0)=a1+d*u0': True, "I'(X0)=lambda/4+i1*u0": True, 'C_cor_V2_two_forms_overlap': True}
+[   26.97s] [V2] C_cor^V2 in ['2.154611073810982e+0', '2.154611073811788e+0'] -> upper 2.154611073812; rounded up to two decimals 2.16; conditions hold: True
+[   26.98s] [ratio V1] K_ref/C_cor >= 4.746350390e+3 (two significant digits, down: 4.7e+3); K_ref/2.34 >= 4.732241254e+3 (down: 4.7e+3)
+[   26.98s] [ratio V2] K_ref/C_cor >= 5.139416886e+3 (two significant digits, down: 5.1e+3); K_ref/2.16 >= 5.126594692e+3 (down: 5.1e+3)
+[   26.98s] finished; status finished; summary {'C_cor_V1_upper_12dp': '2.333044049437', 'C_cor_V1_printed': '2.34', 'V1_conditions_hold': True, 'C_cor_V2_upper_12dp': '2.154611073812', 'C_cor_V2_printed': '2.16', 'V2_conditions_hold': True, 'ratio_V1_lower_2sig': '4.7e+3', 'ratio_V2_lower_2sig': '5.1e+3', 'check_at_N_star_holds': True}

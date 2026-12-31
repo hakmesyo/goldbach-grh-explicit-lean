@@ -1,6 +1,6 @@
-# Ön kayıt eki K5 — L34 hazırlık-2 (definitions.md Sürüm 1.5f (b) "kümeye eklenir" maddesi)
+# Ön kayıt eki K5 — L34 hazırlık-2 (<internal> Sürüm 1.5f (b) "kümeye eklenir" maddesi)
 
-Yazıldı: 2026-12-01, experimenter. K5 yorum temizliğinden SONRA, betik değişikliklerinden ÖNCE.
+Yazıldı: 2026-12-01, <internal>. K5 yorum temizliğinden SONRA, betik değişikliklerinden ÖNCE.
 Kayıt klasörü: results/L34_prep2/20261201-160840 (hazırlık turu; kayıt değil).
 
 ## 1. K5'te değişen Lean dosyaları (yalnız yorum)
@@ -22,14 +22,14 @@ Hypotheses.lean ve Final.lean Sürüm 1.5f (b) kümesinde ZATEN var. Bu yüzden 
 Cert/Close2c, Cert/Close2d, Analytic/Montage, Cert/Const44Axioms, Hypotheses, Analytic/VarAssembly} (14 dosya).
 Kurallar değişmez: Final "yalnız literal" (R′ üzerinde; yorum değişikliği kuralı etkilemez), Hypotheses "yalnız yorum".
 
-## 3. Kapsam (dürüst kayıt; orchestrator kararına)
+## 3. Kapsam (dürüst kayıt; <internal> kararına)
 
-- Görev metninin adlandırdığı yerler temizlendi: Hypotheses.lean :140-141 (reviews/ atfı), :187-189 ("Lean round 1.4a",
-  critic/reviews atfı), :210 ("Tur 11 … Tur 15", state/literature.md). Aynı dosyadaki bütün diğer iç atıflar da temizlendi
-  (definitions.md Sürüm/Version, limits.md L1, state/literature.md, "DOĞRULANMADI"); Final.lean:2 "(faz5_M8pre)".
+- Görev metninin adlandırdığı yerler temizlendi: Hypotheses.lean :140-141 (<internal> atfı), :187-189 ("Lean round 1.4a",
+  <internal> atfı), :210 ("Tur 11 … Tur 15", <internal>). Aynı dosyadaki bütün diğer iç atıflar da temizlendi
+  (<internal> Sürüm/Version, <internal> L1, <internal>, "DOĞRULANMADI"); Final.lean:2 "(faz5_M8pre)".
 - Bütün Lean ağacının taraması: k5scan_pre.txt/json (önce) ve k5scan_post.txt/json (sonra). Sonra: 114 dosyada
   414 yorum satırı, 792 eşleşme kalıyor (kategoriler: Faz 149, milestone M1…M8 214, Sürüm 213, state dosya adı 56,
-  results/ 37, Türkçe süreç sözcükleri 56, critic 24, prereg 21, reviews/ 11, round 8, state/ 2, orchestrator 1);
+  results/ 37, Türkçe süreç sözcükleri 56, <internal> 24, prereg 21, <internal> 11, round 8, <internal> 2, <internal> 1);
   kod içinde 1 (modül adı `Goldbach.Analytic.Faz14aAxioms`; ayrıca dosya adları M1Axioms…M7eAxioms ve
   `Goldbach.CheckM5a` gibi ad alanları koddur, yorum değil).
 - Kalanlar bu turda DEĞİŞTİRİLMEDİ. Gerekçe:
@@ -37,8 +37,8 @@ Kurallar değişmez: Final "yalnız literal" (R′ üzerinde; yorum değişikli�
   (ii) bunların bir kısmı üretilmiş dosyalarda ("Generated; do not edit by hand": 20 *Axioms dosyası, BoxEstar,
       BoxLemmaU, Const44Axioms, EstarForms, EstarMono, EulerProducts, LemmaUa1, Primes10k, SharpBounds, SharpDefs);
       elle düzenleme üreticiyle bayt eşliğini bozar; Compose.lean (i+) bloğunun ilk satırı
-      (`/-! ## (i+) (definitions.md Sürüm 1.5/1.5a) …`) (h) ölçütünün blok çıkarma çapası ve blok sha'sı d331fd85…'nin parçası;
+      (`/-! ## (i+) (<internal> Sürüm 1.5/1.5a) …`) (h) ölçütünün blok çıkarma çapası ve blok sha'sı d331fd85…'nin parçası;
   (iii) TheoremA.lean'deki 60 satır sabitin sürüm geçmişidir (C_A_v13, C_A_v11); İngilizce yeniden yazımı içerik kararıdır;
   (iv) "Faz 5 Mx" / `results/faz5_Mx/…` etiketleri yayımlanmış depodaki `logs/faz5_Mx/…` klasörlerine README eşleme
       tablosuyla karşılık gelir.
-  Karar orchestrator/kullanıcının: kalanlar temizlenecekse L34'ten ÖNCE ayrı bir tur gerekir (yeni kaynak donması).
+  Karar <internal>/<internal>: kalanlar temizlenecekse L34'ten ÖNCE ayrı bir tur gerekir (yeni kaynak donması).

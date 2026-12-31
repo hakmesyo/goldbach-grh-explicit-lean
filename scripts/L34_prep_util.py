@@ -39,7 +39,7 @@ EDIT_FILES = [
     'code/lean/Goldbach/Elementary/Chebyshev.lean',
     'code/lean/Goldbach/Analytic/VarAssembly.lean',
 ]
-# T2 (critic 20261201-1600): eski ad -> yeni ad (yalniz bu dosyalarda bildirim; *Axioms dosyalari degismez)
+# T2 (<internal> 20261201-1600): eski ad -> yeni ad (yalniz bu dosyalarda bildirim; *Axioms dosyalari degismez)
 RENAMES = {
     'code/lean/Goldbach/TheoremA.lean': [
         ('C_A6sharp_coarse_le_C_A', 'C_A6sharp_coarse_le_C_A_v13'),

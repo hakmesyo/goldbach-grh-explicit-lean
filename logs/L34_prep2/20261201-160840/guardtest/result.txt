@@ -1,4 +1,4 @@
-L34 ek kuru sinama (guardtest) -- definitions.md Surum 1.5g (O3); critic 20261201-1900 bolum 2
+L34 ek kuru sinama (guardtest) -- <internal> Surum 1.5g (O3); <internal> 20261201-1900 bolum 2
 arac: code/scripts/L34_guardtest_util.py sha256 c5a1b93b861ce629b87265c7af788f2f6267d2504d57d29cfe03c569662df87f
 donmus betikler degistirilmedi: scripts_freeze f56d6c2758e4901b066ad046b168a8839fc6423d9e2c0b65b418b620587a0fa7, verify asagida
 rapor zamani: 2026-12-01 17:50:25

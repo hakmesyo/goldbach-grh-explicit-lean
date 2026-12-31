@@ -1,0 +1,57 @@
+[    0.15s] fixed subdivisions for the two branches of the segment entry of a_0; smoke=False; settings {'P': 100000000, 'M': 100000000, 'route': 'lemma', 'n': 200000, 'tol0': 1e-06, 'tolU': 1e-12}
+[    0.15s] ROUNDING: upper bounds are rounded up, lower bounds down
+[    1.43s] n0 tol=1e-06: D1 372453/500000 z 3091053/500000 boxes [{'sup': 'sup_box_2d', 'splits': 26906, 'leaves': 26907, 'boxes_evaluated': 53814}, {'sup': 'sup_1d', 'splits': 427, 'leaves': 428, 'boxes_evaluated': 855}, {'sup': 'sup_1d', 'splits': 3, 'leaves': 4, 'boxes_evaluated': 7}] (1.3s)
+[    1.44s] cbar in ['23.551705664661776', '23.551705664661777']; a_0 in ['3.264414421331732', '3.264414421331950'], upper end rounded up 3.264414421332
+[    1.44s] first branch: 7 subintervals, criterion on all: True, worst {'value': '-1.723068086028086', 'rounded_6dp': '-1.723068', 'float': -1.723068086028087, 'at_cbar': '[1/4, 1/2]'}; bisection: 7 subintervals, same: True
+[    1.45s] second branch: 31 subintervals, criterion on all: True, worst {'value': '0.021663238178007', 'rounded_6dp': '0.021663', 'float': 0.021663238178007305, 'at_cbar': '[5/8, 3/4]'}; bisection: 31 subintervals, same: True
+[    1.45s] subintervals (branch, k, part of cbar, u, bound):
+[    1.45s]   first   1 [      0,    1/32]  u in [  0.000000,   0.735991]  -10.864169  F(m)+r sup|F'(I)|
+[    1.45s]   first   2 [   1/32,    1/16]  u in [  0.735990,   1.471982]  -10.799079  sup F(I)
+[    1.45s]   first   3 [   1/16,     1/8]  u in [  1.471981,   2.943964]   -7.344901  sup F(I)
+[    1.45s]   first   4 [    1/8,     1/4]  u in [  2.943963,   5.887927]   -4.177080  sup F(I)
+[    1.45s]   first   5 [    1/4,     1/2]  u in [  5.887926,  11.775853]   -1.723068  sup F(I)
+[    1.45s]   first   6 [    1/2,     3/4]  u in [ 11.775852,  17.663780]  -11.342988  F(m)+r sup|F'(I)|
+[    1.45s]   first   7 [    3/4,       1]  u in [ 17.663779,  23.551706]  -17.391780  F(m)+r sup|F'(I)|
+[    1.45s]   second  1 [      0,    1/64]  u in [  0.000000,   0.367996]    0.450582  inf F'(I)
+[    1.45s]   second  2 [   1/64,   3/128]  u in [  0.367995,   0.551994]    0.370556  inf F'(I)
+[    1.45s]   second  3 [  3/128,    1/32]  u in [  0.551993,   0.735991]    0.236586  inf F'(I)
+[    1.45s]   second  4 [   1/32,   5/128]  u in [  0.735990,   0.919989]    0.151042  inf F'(I)
+[    1.45s]   second  5 [  5/128,    3/64]  u in [  0.919988,   1.103987]    0.105805  inf F'(I)
+[    1.45s]   second  6 [   3/64,   7/128]  u in [  1.103986,   1.287984]    0.087827  inf F'(I)
+[    1.45s]   second  7 [  7/128,    1/16]  u in [  1.287983,   1.471982]    0.086015  inf F'(I)
+[    1.45s]   second  8 [   1/16,   9/128]  u in [  1.471981,   1.655980]    0.092818  inf F'(I)
+[    1.45s]   second  9 [  9/128,    5/64]  u in [  1.655979,   1.839978]    0.103649  inf F'(I)
+[    1.45s]   second 10 [   5/64,  11/128]  u in [  1.839977,   2.023975]    0.115903  inf F'(I)
+[    1.45s]   second 11 [ 11/128,    3/32]  u in [  2.023974,   2.207973]    0.128189  inf F'(I)
+[    1.45s]   second 12 [   3/32,  13/128]  u in [  2.207972,   2.391971]    0.139812  inf F'(I)
+[    1.45s]   second 13 [ 13/128,    7/64]  u in [  2.391970,   2.575968]    0.150464  inf F'(I)
+[    1.45s]   second 14 [   7/64,     1/8]  u in [  2.575967,   2.943964]    0.037543  inf F'(I)
+[    1.45s]   second 15 [    1/8,    9/64]  u in [  2.943963,   3.311959]    0.074128  inf F'(I)
+[    1.45s]   second 16 [   9/64,    5/32]  u in [  3.311958,   3.679955]    0.102056  inf F'(I)
+[    1.45s]   second 17 [   5/32,   11/64]  u in [  3.679954,   4.047950]    0.123583  inf F'(I)
+[    1.45s]   second 18 [  11/64,    3/16]  u in [  4.047949,   4.415945]    0.140355  inf F'(I)
+[    1.45s]   second 19 [   3/16,    7/32]  u in [  4.415944,   5.151936]    0.024137  inf F'(I)
+[    1.45s]   second 20 [   7/32,     1/4]  u in [  5.151935,   5.887927]    0.070237  inf F'(I)
+[    1.45s]   second 21 [    1/4,    9/32]  u in [  5.887926,   6.623918]    0.101090  inf F'(I)
+[    1.45s]   second 22 [   9/32,    5/16]  u in [  6.623917,   7.359909]    0.122549  inf F'(I)
+[    1.45s]   second 23 [   5/16,   11/32]  u in [  7.359908,   8.095899]    0.137910  inf F'(I)
+[    1.45s]   second 24 [  11/32,     3/8]  u in [  8.095898,   8.831890]    0.149143  inf F'(I)
+[    1.45s]   second 25 [    3/8,    7/16]  u in [  8.831889,  10.303872]    0.054001  inf F'(I)
+[    1.45s]   second 26 [   7/16,     1/2]  u in [ 10.303871,  11.775853]    0.086984  inf F'(I)
+[    1.45s]   second 27 [    1/2,    9/16]  u in [ 11.775852,  13.247835]    0.108166  inf F'(I)
+[    1.45s]   second 28 [   9/16,     5/8]  u in [ 13.247834,  14.719817]    0.122357  inf F'(I)
+[    1.45s]   second 29 [    5/8,     3/4]  u in [ 14.719816,  17.663780]    0.021663  inf F'(I)
+[    1.45s]   second 30 [    3/4,     7/8]  u in [ 17.663779,  20.607743]    0.061304  inf F'(I)
+[    1.45s]   second 31 [    7/8,       1]  u in [ 20.607742,  23.551706]    0.084682  inf F'(I)
+[    1.45s] second branch at cbar in ['7.275351401904181', '7.275351401904182']; (kappa lambda)^(1/2) times it in ['3.264414421331732', '3.264414421331733']; branch-and-bound maximum on the segment in ['7.275351401904181', '7.275351401904665']
+[    1.45s] checks
+[    1.45s]   points rise from 0 to 1, subintervals [i/2^l, (i+1)/2^l]                                     holds
+[    1.45s]   first branch: criterion holds on all 7 subintervals                                          holds
+[    1.45s]   second branch: criterion holds on all 31 subintervals                                        holds
+[    1.45s]   largest upper bound of the first branch <= -1.723                                            holds
+[    1.45s]   smallest lower bound of the derivative of the second branch >= 0.0216                        holds
+[    1.45s]   bisection ends with the listed subintervals and the same bounds                              holds
+[    1.45s]   second branch at cbar lies in the branch-and-bound enclosure of the maximum on the segment   holds
+[    1.45s]   regression: upper end of a_0 rounded up to 12 decimals is 3.264414421332                     holds
+[    1.45s] all required checks hold: True
+[    1.45s] finished; status finished; seconds 1.4

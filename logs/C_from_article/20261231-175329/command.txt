@@ -1,0 +1,2 @@
+cwd: <data>\release_v1.2.0\goldbach-grh-explicit-lean
+<data>\venv\Scripts\python.exe -B numerics/independent4/C_from_article.py --workers 1 --out <project>/results/C_from_article/20261231-175329 --progress <project>/results/_progress/C_from_article.txt

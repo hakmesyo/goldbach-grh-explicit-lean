@@ -1,7 +1,7 @@
 """Faz 5 adim 2a: K^+_*, eta_*, F2, N-terimi, (C1)-(C4),(C7), (E*)(i) ve a_1 (Lemma U) icin Lean sertifika ureteci.
 
 Formul: code/numerics/C_4d.py sharp(), eta_star(), X0_term(), lemma_U() (a_1 kismi) ile BIREBIR ayni sira
-(lemmas_4c_part3.md §9.1, §9.2, §5R). Dis girdiler (2b ajaninin kutu/kareleme sertifikalari):
+(lemmas_4c_part3.md §9.1, §9.2, §5R). Dis girdiler (2b <internal> kutu/kareleme sertifikalari):
 n0^{D1}, n0^zeta, a_0, z_0, J_1(0) -> Lean'de `Inputs` yapisi + `Inputs.Bounds` hipotezleri.
 a_1, n0^{D1}'e bagli olarak burada sertifikalanir (LemmaUa1.lean: parcali tegetle polinom esitsizligi).
 

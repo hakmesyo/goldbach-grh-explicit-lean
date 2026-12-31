@@ -1,4 +1,4 @@
-"""L34 ek kuru sinama (guardtest) -- definitions.md Surum 1.5g (O3), critic 20261201-1900 bolum 2.
+"""L34 ek kuru sinama (guardtest) -- <internal> Surum 1.5g (O3), <internal> 20261201-1900 bolum 2.
 
 Hazirlik araci (L34 olcut betigi DEGIL; donmus betikler degistirilmez, yalniz ice aktarilir ya da cagrilir).
 Python: <data>/venv/Scripts/python.exe -B code/scripts/L34_guardtest_util.py <alt komut> <res> <big>

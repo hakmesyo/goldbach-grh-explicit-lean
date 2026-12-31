@@ -1,0 +1,2 @@
+cwd: <data>\release_v1.2.0\goldbach-grh-explicit-lean
+<data>\venv\Scripts\python.exe -B numerics/corollary_X0.py --low-priority --out <project>/results/corollary_X0/20261231-175101 --progress <project>/results/_progress/corollary_X0.txt --seed 0

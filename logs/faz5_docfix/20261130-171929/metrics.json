@@ -1,5 +1,5 @@
 {
- "experiment": "faz5_docfix (docfix2: critic 20261130-1810 C1)",
+ "experiment": "faz5_docfix (docfix2: <internal> 20261130-1810 C1)",
  "prereg_check": "ok 8336691ee3356bfaa44eed5a6348b13504f52d2767a5fae75685a331a4419a3d",
  "strip": {
   "Statement.lean": {

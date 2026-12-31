@@ -1,0 +1,2 @@
+cwd: <data>\release_v1.2.0\goldbach-grh-explicit-lean
+<data>\venv\Scripts\python.exe -B numerics/lean_certs/check_sharp_current.py --out <project>/results/check_sharp_current/20261231-175059 --seed 0

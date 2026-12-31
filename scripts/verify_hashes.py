@@ -1,25 +1,27 @@
 #!/usr/bin/env python3
-"""Recompute the SHA-256 values printed in the paper (standard library only, Python >= 3.8).
+"""Recompute the SHA-256 values listed in README.md (standard library only, Python >= 3.8).
 
-Checks (each one is skipped if its input is not given or not present):
+Checks (each one is skipped if its input is not given or, for a file of this repository, not present):
 
   1. lean/Goldbach/Statement.lean, complete file           -> STATEMENT_FULL
-  2. the same file normalised by rule (R1)-(R5) of the
-     Supplement (comments removed)                          -> STATEMENT_STRIPPED
+  2. the same file normalised by rule (R1)-(R5) below
+     (comments removed)                                     -> STATEMENT_STRIPPED
   3. object files of Mathlib and of all packages, from a
      package directory (lean/.lake/packages after
      `lake exe cache get`), or from the recorded per-file
      list logs/faz5_M8c/20261129-234328/big/packages_olean_sha256.tsv
                                                             -> MATHLIB_LIST, ALL_PACKAGES_LIST
-  4. every line of a "sha256 *path" manifest (MANIFEST.sha256 of this repository)
+  4. every line "<sha256>  <path>" (two spaces) of a manifest such as MANIFEST.sha256 of this repository;
+     the form "<sha256> *<path>" is also accepted
 
-Usage (from the repository root):
-  python3 scripts/verify_hashes.py
-  python3 scripts/verify_hashes.py --packages lean/.lake/packages
-  python3 scripts/verify_hashes.py --manifest MANIFEST.sha256
-Exit code 0 iff every check that ran gave the expected value.
+Usage (from the repository root; `python` is a Python 3 interpreter, on Windows also `py`):
+  python scripts/verify_hashes.py
+  python scripts/verify_hashes.py --packages lean/.lake/packages    (after `lake exe cache get` in lean/)
+  python scripts/verify_hashes.py --manifest MANIFEST.sha256
+Exit code 0 iff every check that ran gave the expected value. A directory given with --packages that does not exist is
+reported as a failed check, with a message.
 
-List format (Data and code availability): one line "<sha256>  <path>\\n" per .olean file, lower-case hex, '/' as
+List format: one line "<sha256>  <path>\\n" per .olean file, lower-case hex, '/' as
 separator, lines sorted by path in code-point order, UTF-8. For the Mathlib list the path is relative to the package
 directory (it begins with ".lake/build/"); for the list of all packages it is relative to .lake/packages (it begins
 with the package directory name).
@@ -34,10 +36,10 @@ import hashlib
 import os
 import sys
 
-# Repository version 1.1.0 (C_A = 311/100). Versions 1.0.0 and 1.0.1 (C_A = 22/5) had
+# Repository versions 1.1.0 and 1.2.0 (C_A = 311/100; same Lean sources). Versions 1.0.0 and 1.0.1 (C_A = 22/5) had
 # STATEMENT_FULL ae3d32a8535896d23691b9274b841597bd519016d37a5a90bed1bb86059baa17 and
 # STATEMENT_STRIPPED 04ccd73dbd8d27c5e5eb2bc771abeeea01f77a54adfb02371c289631fa1eeca0; the object-file lists
-# (Mathlib, all packages) are the same in all three versions.
+# (Mathlib, all packages) are the same in all four versions.
 STATEMENT_FULL = "b63ddde78dfa4bb8c087c2f17edfb4807207888b3cc7927d3ccb4dc640d44843"
 STATEMENT_STRIPPED = "ee398ed1e8ce3e4a5fd142131796f35c449bdc922d950ae3b71ec4fa5393432b"
 MATHLIB_LIST = "4ff47481f84e7410951164f24507ff6dbfe7a3a183b6890b0210c454f80eb585"
@@ -158,7 +160,7 @@ def main():
     ap.add_argument("--repo", default=os.path.dirname(here), help="repository root (default: parent of scripts/)")
     ap.add_argument("--packages", help="a .lake/packages directory to hash (reads every .olean)")
     ap.add_argument("--olean-tsv", help="per-file list (package, relpath, ..., sha256) to recompute the list hashes from")
-    ap.add_argument("--manifest", help="a 'sha256 *path' manifest to verify, paths relative to --repo")
+    ap.add_argument("--manifest", help="a manifest with lines '<sha256>  <path>' to verify, paths relative to --repo")
     a = ap.parse_args()
     ok = True
     results = []
@@ -191,7 +193,11 @@ def main():
         report("Mathlib .olean list (recorded)", hm, MATHLIB_LIST)
         report("all packages .olean list (rec.)", ha, ALL_PACKAGES_LIST)
         report("number of .olean files (rec.)", str(na), str(N_OLEAN_ALL))
-    if a.packages:
+    if a.packages and not os.path.isdir(a.packages):
+        ok = False
+        print("--packages: directory not found: %s" % a.packages)
+        print("  It is created by `lake exe cache get`, run in lean/ (see README.md); this check did not run.")
+    elif a.packages:
         nm, hm, na, ha = list_hashes(rows_from_packages(a.packages))
         print("olean list from %s: %d Mathlib files, %d files in all packages" % (a.packages, nm, na))
         report("Mathlib .olean list (local)", hm, MATHLIB_LIST)

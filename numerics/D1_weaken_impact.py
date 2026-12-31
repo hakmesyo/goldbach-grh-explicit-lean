@@ -2,7 +2,7 @@
 
 Measurement only (user decision 2026-11-27: "tamam, once etkisini olc sonra karar verelim"). No Lean is run.
 
-Variants (critic reviews/20261127-1910-critic.md C2, K4):
+Variants (<internal> <internal> C2, K4):
   V0  D1 as in Hypotheses.lean (branch "l <= 1.567 => N = 0" kept)  -> regression reference
   V1  branch dropped; for every T >= 5/7: |N - (M_q - chi(-1)/4)| <= E(l)       => N+ = max(0, P_q) everywhere
   V2  V1 and sign-free:                   |N - M_q| <= E(l) + 1/4               => N+ = max(0, P_q) everywhere
@@ -324,7 +324,7 @@ def main():
                           "in_new_region_at_5_7": bool(ell57.upper() <= c.C1567)}
     c.D1_ONLY = False
     D["per_integer_q_V1"] = per_q
-    # critic C2 check: q = 11, l = 1.567 (t from l)
+    # <internal> C2 check: q = 11, l = 1.567 (t from l)
     t11 = 2 * PI * c.C1567.exp() / 11 - 2
     s11 = t11 if t11 > c.FIVE7 else c.FIVE7
     P11 = _P(arb(11), s11, (arb(11) * (s11 + 2) / (2 * PI)).log())

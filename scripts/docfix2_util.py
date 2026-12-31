@@ -1,4 +1,4 @@
-"""Phase 5 docfix2 (critic 20261130-1810 C1): comment-only edit of Goldbach/Statement.lean and
+"""Phase 5 docfix2 (<internal> 20261130-1810 C1): comment-only edit of Goldbach/Statement.lean and
 Goldbach/StatementBridge.lean. Helper for code/scripts/faz5_docfix2_run.sh.
 
 Subcommands

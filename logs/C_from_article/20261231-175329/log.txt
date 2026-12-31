@@ -1,0 +1,101 @@
+C_from_article; full ; precision 200 bits; prime cut 100000000 ; boxes of the Riemann sums 200000 ; seed 20261231
+primes counted: {10000: 1229, 100000000: 5761455}
+
+auxiliary constants (enclosures)
+  c1           [1.943596455253519431094 +/- 3.25e-22]   upper end 1.943596455253520
+  c2           [3.072319140402728393352 +/- 1.94e-22]   upper end 3.072319140402729
+  c3           [4.431077913758094066025 +/- 2.49e-22]   upper end 4.431077913758095
+  c4           [9.311178160832079012629 +/- 3.32e-23]   upper end 9.311178160832080
+  C2m          [0.6601618095859997181477 +/- 4.92e-23]   upper end 0.6601618095859998
+  cLam         [1.509119490016980927003 +/- 4.50e-23]   upper end 1.509119490016981
+  cTh          [0.5218659384598790890467 +/- 2.63e-23]   upper end 0.5218659384598791
+  ce           [0.1742322995139459531154 +/- 6.87e-24]   upper end 0.1742322995139460
+  cL           [7.039460517476092535193 +/- 4.82e-22]   upper end 7.039460517476093
+  Phi_tight    [10.95595682048850288317 +/- 4.05e-21]   upper end 10.95595682048851
+  Phi_riemann  [10.956 +/- 2.04e-4]   upper end 10.95611762291892
+  Ups_tight    [5.084652622909287185041 +/- 2.95e-22]   upper end 5.084652622909288
+  Ups_riemann  [5.08 +/- 5.58e-3]   upper end 5.085579358044015
+  a1           [0.5253355831317448181956 +/- 3.58e-24]   upper end 0.5253355831317449
+  a0           [3.264414421331732673915 +/- 1.63e-22]   upper end 3.264414421331733
+
+constant of the theorem and constant for all X >= 4 (formula without its last term)
+  pref   [47.87674704391405777408 +/- 9.78e-22]
+  Kst    [0.06058616648391756001551 +/- 9.06e-25]
+  last   [0.2057371320929783408525 +/- 2.83e-23]
+  C'     [2.900668567110985005005 +/- 4.30e-22]
+  C      [3.106405699203963345857 +/- 9.91e-23]
+  Clead  [1.762601361025678340378 +/- 3.90e-22]
+  C with tight enclosures of the two integrals: [3.1064056986019429560 +/- 3.76e-20]
+  C with the inputs of the Lean certificate: [3.1074419446240073787 +/- 4.85e-20]
+
+parameter points: C, conditions
+  base       C in [3.106405699203963 +/- 3.46e-16] conditions True
+  lam x0.95  C in [3.271279355174838 +/- 4.98e-16] conditions True
+  lam x0.98  C in [3.166427484606105 +/- 2.90e-16] conditions True
+  lam x1.02  C in [3.212337060956829 +/- 3.33e-17] conditions True
+  lam x1.05  C in [3.383463639568287 +/- 2.16e-16] conditions True
+  kap x0.95  C in [3.187475821902724 +/- 2.81e-17] conditions True
+  kap x0.98  C in [3.137031654541019 +/- 4.96e-16] conditions True
+  kap x1.02  C in [3.078021303750469 +/- 3.94e-16] conditions True
+  kap x1.05  C in [3.039376298761435 +/- 1.81e-17] conditions True
+  b x0.95    C in [3.181108829206006 +/- 2.42e-16] conditions True
+  b x0.98    C in [3.135149312387841 +/- 3.66e-16] conditions True
+  b x1.02    C in [3.138449504837983 +/- 2.17e-16] conditions True
+  b x1.05    C in [3.194906043098072 +/- 3.48e-16] conditions True
+  Ns x0.5    C in [3.099718893070903 +/- 2.07e-16] conditions True
+  Ns x2      C in [3.230366010022945 +/- 1.83e-16] conditions True
+  Ns x10     C in [4.728777418066836 +/- 1.50e-17] conditions True
+  X0 = 1e20  C in [2.933776785572850 +/- 4.85e-16] conditions True
+  X0 = 1e25  C in [2.900722172169345 +/- 2.90e-16] conditions True
+  X0 = 1e30  C in [2.900668665209410 +/- 7.73e-17] conditions True
+  X0 = 1e40  C in [2.900668567111399 +/- 1.43e-16] conditions True
+
+second program (tight enclosures of the two integrals)
+  here 3.10640569860194296, recorded 3.1064056986019434453
+
+comparison with the records (upper ends)
+  base       C                        here 3.10640569920396335    recorded 1553202849607/500000000000                   rel. diff.  -3.23e-12 
+  base       leading part of C        here 1.76260136102567835    recorded 220325170129/125000000000                    rel. diff.  -3.59e-12 
+  base       K_*                      here 0.0605861664839175601  recorded 15146541621/250000000000                     rel. diff.  -1.36e-12 
+  base       a_1                      here 0.525335583131744819   recorded 131333895783/250000000000                    rel. diff.  -4.86e-13 
+  base       a_0                      here 3.26441442133173268    recorded 816103605333/250000000000                    rel. diff.  -8.19e-14 
+  base       Delta                    here 0.628021026639122427   recorded 7850262833/12500000000                       rel. diff.  -1.40e-12 
+  base       I                        here 0.134367850185217938   recorded 67183925093/500000000000                     rel. diff.  -5.82e-12 
+  base       J                        here 0.000919989133250454891 recorded 459994567/500000000000                       rel. diff.  -8.15e-10 
+  base       V                        here 0.0150138120013333858  recorded 7506906001/500000000000                      rel. diff.  -4.44e-11 
+  base       eta_*                    here 0.0000102055051797860282 recorded 510275259/50000000000000                     rel. diff.  -2.10e-11 
+  base       m_b                      here 0.0942474436676415803  recorded 23561860917/250000000000                     rel. diff.  -3.80e-12 
+  lam x0.95  C                        here 3.27127935517483850    recorded 1635639677593/500000000000                   rel. diff.  -3.41e-12 
+  lam x0.98  C                        here 3.16642748460610529    recorded 3166427484617/1000000000000                  rel. diff.  -3.44e-12 
+  lam x1.02  C                        here 3.21233706095682897    recorded 3212337060967/1000000000000                  rel. diff.  -3.17e-12 
+  lam x1.05  C                        here 3.38346363956828679    recorded 3383463639579/1000000000000                  rel. diff.  -3.17e-12 
+  kap x0.95  C                        here 3.18747582190272403    recorded 3187475821913/1000000000000                  rel. diff.  -3.22e-12 
+  kap x0.98  C                        here 3.13703165454101950    recorded 3137031654551/1000000000000                  rel. diff.  -3.18e-12 
+  kap x1.02  C                        here 3.07802130375046940    recorded 3078021303761/1000000000000                  rel. diff.  -3.42e-12 
+  kap x1.05  C                        here 3.03937629876143499    recorded 3039376298771/1000000000000                  rel. diff.  -3.15e-12 
+  b x0.95    C                        here 3.18110882920600576    recorded 3181108829217/1000000000000                  rel. diff.  -3.46e-12 
+  b x0.98    C                        here 3.13514931238784064    recorded 1567574656199/500000000000                   rel. diff.  -3.24e-12 
+  b x1.02    C                        here 3.13844950483798322    recorded 196153094053/62500000000                     rel. diff.  -3.19e-12 
+  b x1.05    C                        here 3.19490604309807166    recorded 3194906043109/1000000000000                  rel. diff.  -3.42e-12 
+  Ns x0.5    C                        here 3.09971889307090280    recorded 3099718893081/1000000000000                  rel. diff.  -3.26e-12 
+  Ns x2      C                        here 3.23036601002294482    recorded 3230366010033/1000000000000                  rel. diff.  -3.11e-12 
+  Ns x10     C                        here 4.72877741806683599    recorded 1182194354519/250000000000                   rel. diff.  -1.94e-12 
+  X0 = 1e20  C                        here 2.93377678557285049    recorded 2933776785583/1000000000000                  rel. diff.  -3.46e-12 
+  X0 = 1e25  C                        here 2.90072217216934529    recorded 145036108609/50000000000                     rel. diff.  -3.67e-12 
+  X0 = 1e30  C                        here 2.90066866520941008    recorded 145033433261/50000000000                     rel. diff.  -3.65e-12 
+  X0 = 1e40  C                        here 2.90066856711139886    recorded 1450334283561/500000000000                   rel. diff.  -3.65e-12 
+  base       constant for all X >= 4  here 2.90066856711098501    recorded 2900668567121/1000000000000                  rel. diff.  -3.45e-12 
+  base       C, tight integrals       here 3.10640569860194296    recorded 31064056986019434453/10000000000000000000    rel. diff.  -1.58e-16 
+values compared: 222; largest relative difference -1.23e-09 (Ns x2, J)
+
+checks
+  C <= 311/100                                                             holds
+  constant for all X >= 4 is <= 291/100                                    holds
+  C with the Lean inputs <= 776861545863/250000000000                      holds
+  conditions on the parameters at all 20 points                            holds
+  six quantities = sums of 46 monomials in 30 forms                        holds
+  algebraic side identities                                                holds
+  C monotone in the inserted bounds (1% test)                              holds
+  numerical inequalities for the growth constants                          holds
+  222 compared values agree with the records (relative 1e-6)               holds
+all checks hold: True

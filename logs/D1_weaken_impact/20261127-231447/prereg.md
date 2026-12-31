@@ -1,6 +1,6 @@
 # Ön kayıt — D1_weaken_impact (hesaptan önce yazıldı, 2026-11-27)
 
-Görev: kullanıcı kararı "tamam, önce etkisini ölç sonra karar verelim" (plan.md). Ölçüm; karar kullanıcının.
+Görev: <internal> kararı "tamam, önce etkisini ölç sonra karar verelim" (<internal>). Ölçüm; karar <internal>.
 Varyantlar: V0 (D1_BMOR olduğu gibi), V1 (ℓ ≤ 1.567 ⇒ N = 0 kolu yok; N⁺ = max(0, P_q) her yerde),
 V2 (V1 + |N − M_q| ≤ 𝓔 + 1/4, işaretten bağımsız).
 Kurallar (önceden):

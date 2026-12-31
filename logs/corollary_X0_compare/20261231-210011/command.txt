@@ -1,0 +1,2 @@
+cwd: <data>\release_v1.2.0\goldbach-grh-explicit-lean
+<data>\venv\Scripts\python.exe -B numerics/independent4/compare_corollary.py --out <project>/results/corollary_X0_compare/20261231-210011 --seed 0

@@ -1,0 +1,32 @@
+working precision: 120 bits
+bound of a_0 in the current certificate (Box.A0I): 326443/100000 = 3.26443
+input bounds of the structure Inputs.Bounds: J10 <= 1719401761884363991853/75000000000000000000, a0 <= 186/25, a1 <= 525335583659/1000000000000, n0D1 <= 372453/500000, n0z <= 3091053/500000, z0 <= 77/4
+
+case current: a_0 <= 326443/100000, C with these input bounds <= 3.107446183040
+       generated expression       full-precision formula     |diff| <=    overlap
+  Kp   0.060596968814608881       0.060596968814608881       2.64e-36     True
+  s    0.62802158281592479        0.62802158281592479        5.05e-36     True
+  i    0.13438685524016189        0.13438685524016189        8.01e-37     True
+  j    0.00092003065483619835     0.00092003065483619835     5.69e-38     True
+  b    0.015019229007565681       0.015019229007565681       9.75e-37     True
+  eta  1.0206425541410386e-05     1.0206425541410386e-05     1.98e-40     True
+  F2   2.2949727585395037         2.2949727585395037         2.05e-35     True
+
+case earlier: a_0 <= 186/25, C with these input bounds <= 4.353201092981
+       generated expression       full-precision formula     |diff| <=    overlap
+  Kp   0.086612317046638382       0.086612317046638382       4.17e-36     True
+  s    0.75932750026699347        0.75932750026699347        5.63e-36     True
+  i    0.13438685524016189        0.13438685524016189        8.01e-37     True
+  j    0.00092003065483619835     0.00092003065483619835     5.69e-38     True
+  b    0.015019229007565681       0.015019229007565681       9.75e-37     True
+  eta  1.0206425541410386e-05     1.0206425541410386e-05     1.98e-40     True
+  F2   2.2949727585395037         2.2949727585395037         2.05e-35     True
+
+checks
+  current: input bounds equal those in Lean            holds
+  current: seven quantities agree                      holds
+  earlier: input bounds equal those in Lean            holds
+  earlier: seven quantities agree                      holds
+  generated text identical to the Lean files           holds
+  earlier: values equal the archived comparison        holds
+all checks hold: True

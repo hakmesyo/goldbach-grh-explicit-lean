@@ -2,7 +2,7 @@
 Isolated recomputation of the Theorem A constant C (Version 1.3 parameters, sharp form A6-natural).
 
 Sources used for the formulas (and nothing else):
-  paper/sections/s2_inputs.tex, s3_outline.tex (eq:C), s5_explicit.tex (L11, P3c, P3c*), s6_zeros.tex
+  <internal>, s3_outline.tex (eq:C), s5_explicit.tex (L11, P3c, P3c*), s6_zeros.tex
   (Lemma G', A6 (a)-(d)), s7_arcs.tex (Lemma U with A6-natural, sigma_S), s8_variance.tex (A4, P4a, P4e, P4b),
   s9_chebyshev.tex (P5, P6, P7), appA_sharp.tex (Lemma A8, Table tab:sharp); code/notes/lemmas_4c_part4.md (A6-natural,
   Lemma U-natural).  Structure (not code) of code/numerics/independent/C_recheck.py was looked at.
@@ -134,7 +134,7 @@ SQPI2 = (PI / 2).sqrt()   # sqrt(pi/2)
 LOG2 = arb(2).log()
 n1 = 1 / PI
 
-# ---------------------------------------------------------------- parameters (definitions.md Version 1.3)
+# ---------------------------------------------------------------- parameters (<internal> Version 1.3)
 b = Q(207, 50)
 lam = Q(667, 1250)
 kap = Q(3773, 10000)

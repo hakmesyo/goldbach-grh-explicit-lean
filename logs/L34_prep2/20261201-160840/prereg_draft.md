@@ -1,6 +1,6 @@
 # L34 ön kayıt TASLAĞI (prereg_draft) — faz5_L34, C_A = 311/100, son temiz derleme + leanchecker + ölçümler
 
-Durum: TASLAK. Yazan: experimenter (L34 hazırlık-2, results/L34_prep2/20261201-160840). Kesin `prereg.md`yi orchestrator yazar
+Durum: TASLAK. Yazan: <internal> (L34 hazırlık-2, results/L34_prep2/20261201-160840). Kesin `prereg.md`yi <internal> yazar
 ve L34 koşu klasörüne (results/faz5_L34/<damga>/) koyar; sha'sı `prereg_sha256.txt`ye yazılır. Betik (`faz5_L34_util.py prereg`)
 koşu klasöründeki BÜTÜN `prereg*.md` dosyalarını kendi `*_sha256.txt` dosyalarıyla denetler (CR yok); biri tutmazsa faz çalışmaz
 (erken çıkış, exit 4, FAILED.txt'ye satır EKLENİR).
@@ -8,9 +8,9 @@ Deterministik; seed=0 yalnız kaydedilir.
 
 ## 1. Dayanak (ön kayıt metinleri; çelişkide sonraki sürüm geçerli)
 
-- state/definitions.md Sürüm 1.5 (4(c)–(e)), 1.5a, 1.5b (d′), 1.5c, 1.5d (L34 kesin biçim), 1.5e (f′ yöntem ayrıntısı; Pilot), 1.5f
-  (critic 20261201-1700 ekleri). Bu taslak yazılırken definitions.md sha256: 9c3dec7b518ef1dbe1c9d40d91ddb6fc84f739a74b7f824293334918a67fad49.
-- reviews/20261201-1600-critic.md (L34 brief), reviews/20261201-1700-critic.md (C1, C2, Soru 2–6, K1–K5; sha a015ac68…3f45).
+- <internal> Sürüm 1.5 (4(c)–(e)), 1.5a, 1.5b (d′), 1.5c, 1.5d (L34 kesin biçim), 1.5e (f′ yöntem ayrıntısı; Pilot), 1.5f
+  (<internal> 20261201-1700 ekleri). Bu taslak yazılırken <internal> sha256: 9c3dec7b518ef1dbe1c9d40d91ddb6fc84f739a74b7f824293334918a67fad49.
+- <internal> (L34 brief), <internal> (C1, C2, Soru 2–6, K1–K5; sha a015ac68…3f45).
 - Hazırlık turları: results/L34_prep/20261201-150405 (T2, kuru sınama 4. deneme, claims #409); results/L34_prep_pilot/20261201-155845
   (Pilot 5/5, claims #410); results/L34_prep2/20261201-160840 (K5 yorum temizliği, 1.5f betik düzeltmeleri, yeni kuru sınama ve donma).
 - Hazırlık-2 ekleri (bu klasörde): prereg_ek_K5.md (K5 değişiklikleri; (b) kümesi değişmez), prereg_ek_scripts.md (betik
@@ -31,7 +31,7 @@ Deterministik; seed=0 yalnız kaydedilir.
   cert_box_iplus.py ad4ee53a…36c; diğerleri listede.
 - Donma sonrası doğrulama: attempt2/verify_src_prep2_after_freeze.json ve verify_scripts_prep2_after_freeze.json → equal true;
   (b) gerçek ağaçta donma dahil true (attempt2/bsrc_after_freeze.json).
-- Not (critic 1700 Soru 3, sıra kuralı): betik değişikliğinden önce yazılan ek prereg_ek_scripts.md planı ve "önce" sha'larını
+- Not (<internal> 1700 Soru 3, sıra kuralı): betik değişikliğinden önce yazılan ek prereg_ek_scripts.md planı ve "önce" sha'larını
   içerir; "sonra" sha'ları (S0) değişiklikten SONRA ölçülüp eklendi (yeni sha değişiklikten önce bilinemezdi). Kuru sınamada
   uygulama düzeltmesi gerekmedi.
 
@@ -72,7 +72,7 @@ check: f_prime_expr_eqv (f′; §5), b_source_tree ((b); §6), e_named_axioms, e
   m_sources_frozen, m_scripts_frozen.
 final: <faz>.present ve bütün faz ölçütleri, final.scripts_pre_and_post_metrics, final.sources_pre_and_post_metrics, final.prereg.
 Yalnız bilgi (ölçüt değil): ham Expr.eqv; boşluk-normalleştirilmiş metin karşılaştırması; bellek tepe değeri; deprecated uyarı sayısı
-(makalede "warning-free" denmez; critic 1700 K7); cache_state.txt.
+(makalede "warning-free" denmez; <internal> 1700 K7); cache_state.txt.
 
 ## 5. f′ usulü (Sürüm 1.5d/1.5e/1.5f) ve usul cümlesi
 
@@ -80,10 +80,10 @@ Yöntem: her F_ENTRIES girdisinin taban metni Aşama 2 taban kaynağından MEKAN
 HER durumda Aşama 2 taban listesine eşit olmalı), literal `22 / 5` → `311 / 100` mekanik değiştirilir (taban literal sayıları
 önceden sabit), yeni ortamda elaborate edilir; her ispat alt-terimi (`Meta.isProof`) kendi tipine uygulanmış sabit bir işaretle
 değiştirildikten sonra `Expr.eqv`. Girdiler: 17 ifade/değer girdisi + Statement.lean ve Hypotheses.lean'deki BÜTÜN `def` gövdeleri
-(ad-düzeyi karşılaştırma boşluğu; critic 1700 C2); iki dosyadaki `def` adlarının mekanik listesi betikteki listeyle aynı olmalı.
+(ad-düzeyi karşılaştırma boşluğu; <internal> 1700 C2); iki dosyadaki `def` adlarının mekanik listesi betikteki listeyle aynı olmalı.
 Bilinçli fark: yalnız C_A literal'i. Not: `Expr.eqv` bağlayıcı türünü (örtük/açık) ayırt etmeyebilir; anlamsal etkisi yok.
 
-Usul cümlesi (aynen, 1.5f / critic 1700 Soru 3): "f′ eşitlik ilişkisi (ispat-ilgisizliği normalleştirmesi) gerçek karşılaştırma
+Usul cümlesi (aynen, 1.5f / <internal> 1700 Soru 3): "f′ eşitlik ilişkisi (ispat-ilgisizliği normalleştirmesi) gerçek karşılaştırma
 görüldükten SONRA seçildi; ham `Expr.eqv` bilgi olarak raporlanır; ayırt ediciliği negatif varyantlarla (fazladan hipotez, başka
 literal, bağlayıcı içi literal 5/7→5/8 ve 4·10^18→4·10^17) gösterildi. Bu yüzden L34'teki f′ = true bağımsız bir sınama sayılmaz;
 kanıt değeri yöntemin sağlamlığından gelir. Makalede asıl dayanak StatementBridge'in kernel tarafından eşlenmesidir; f′ destekleyici
@@ -106,7 +106,7 @@ literal, d′(ii) temiz/axiom, negatif testler) + 1.5f ekleri: final sentetik (g
 korur, ekler), bağlayıcı-literal 3 varyant false, gövdesi değişmiş bağımlılık (ifade f′ true = ad-düzeyi boşluk; bağımlılık f′ false;
 sentetik ağaçta (b) false), küme dışı yorum değişikliği (b) false, (b) gerçek ağaç true, Pilot axscan (5784 sabit, 103 Pilot,
 standart dışı 0, axiomInfo 0), def listeleri mekanik eşit. Gerçek karşılaştırma f′ 37/37 (17 + Statement 11 + Hypotheses 9 `def`).
-Not (critic 1700 K1): 1.5d (i) taban-taban maddesi neredeyse totolojik; asıl sınama "gerçek karşılaştırma" maddesidir.
+Not (<internal> 1700 K1): 1.5d (i) taban-taban maddesi neredeyse totolojik; asıl sınama "gerçek karşılaştırma" maddesidir.
 
 ## 8. Bilgi ölçümleri (L34 öncesi; ölçüt değil) — attempt2/info_K3_K4.json
 
@@ -117,7 +117,7 @@ Not (critic 1700 K1): 1.5d (i) taban-taban maddesi neredeyse totolojik; asıl s�
   5696 − 5681 = 15 denetim dosyası sabiti; 5692 → 5696 farkı 4 = T2'deki 4 deprecated alias ile tutarlı. Makaleye bir sayı girecekse
   L34 check fazının `L34_AXSCAN` değeri (kapsam: Goldbach.* + Goldbach.Pilot.*, denetim dosyası hariç) kullanılmalı.
 
-## 9. Orchestrator'a açık noktalar (taslak; karar orchestrator/kullanıcının)
+## 9. <internal>'a açık noktalar (taslak; karar <internal>/<internal>)
 
 - K5 kapsamı: yalnız Hypotheses.lean ve Final.lean temizlendi; Lean ağacında 114 dosyada 414 yorum satırı iç süreç atfı kalıyor
   (prereg_ek_K5.md §3; üretilmiş dosyalar ve (h) çapası nedeniyle). Temizlenecekse L34'ten ÖNCE ayrı tur + yeni donma gerekir.

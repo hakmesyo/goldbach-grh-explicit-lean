@@ -1,6 +1,6 @@
 """
 Compare the isolated (i+) C_new upper bound (independent3/S1_isolated.py) with the main computation.
-Reads ONLY the key scenarios.full.iplus.C_rational_upper of the main run's metrics.json (definitions.md Version 1.5, 4(b)).
+Reads ONLY the key scenarios.full.iplus.C_rational_upper of the main run's metrics.json (<internal> Version 1.5, 4(b)).
 
 Run: <venv>/python.exe -B code/numerics/independent3/compare.py --mine <run dir> --main <metrics.json> --seed 0
 """

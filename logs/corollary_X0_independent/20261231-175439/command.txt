@@ -1,0 +1,2 @@
+cwd: <data>\release_v1.2.0\goldbach-grh-explicit-lean
+<data>\venv\Scripts\python.exe -B numerics/independent4/corollary_X0_independent.py --out <project>/results/corollary_X0_independent/20261231-175439 --seed 20261231 --progress <project>/results/_progress/corollary_X0_independent.txt
